@@ -5,6 +5,7 @@
   "region": "East Asia",
   "globalRank": 7,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Japanese_Winter_Flecktarn.png/250px-Japanese_Winter_Flecktarn.png",
   "activePersonnel": "247,150",
   "activePersonnelNum": 247150,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "1.4% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $62.2B (1.4% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $62.2B (1.4% of GDP)."
   },
   "budgetHistory": [
     {
@@ -758,8 +759,49 @@
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Japan",
+      "share": 29
+    },
+    {
+      "country": "United States",
+      "share": 20
+    },
+    {
+      "country": "Germany",
+      "share": 16
+    },
+    {
+      "country": "Sweden",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 85,
+    "status": "On Track",
+    "modernization": 67,
+    "forceBalance": 89,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 105 catalogued systems from 18 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-715962ec414878a1",
+      "title": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
+      "supplier": "Naval News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-18",
+      "summary": "Japan’s 2026 Defense Buildup Program cuts the JMSDF surface fleet target to 46 and weighs nuclear-powered submarines. Three VLS boats are also planned. The post Japan to Build VLS Submarines, Consider Nuclear Propulsion ...",
+      "confidence": "Likely",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

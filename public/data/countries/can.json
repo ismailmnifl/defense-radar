@@ -5,6 +5,7 @@
   "region": "North America",
   "globalRank": 28,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/MRAPs_Arrive_in_Kuwait_DVIDS67332.jpg/250px-MRAPs_Arrive_in_Kuwait_DVIDS67332.jpg",
   "activePersonnel": "62,300",
   "activePersonnelNum": 62300,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "1.6% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $37.5B (1.6% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $37.5B (1.6% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,699 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-trans-maldivian-airways",
+      "branch": "Air Force",
+      "quantity": "84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-kenn-borek-air",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-grand-canyon-airlines",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-maldivian",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-transwest-air",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-zimex-aviation",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-aerogeo",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-air-borealis",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-air-adelphi",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-air-inuit",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-lade",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-airfast-indonesia",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-aviastar-mandiri",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-manta-air",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-airborneo",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-merpati",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-23-november-1968",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-29-june-1972",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-5-january-1975",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-9-january-1975",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-30-september-1975",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-3-may-1976",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-12-december-1976",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-14-january-1977",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-18-january-1978",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-2-september-1978",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-18-november-1978",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-4-december-1978",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-30-may-1979",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-17-june-1979",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-24-july-1981",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-31-july-1981",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-21-february-1982",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-11-march-1982",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-14-june-1986",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-18-june-1986",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-4-august-1986",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-28-october-1989",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-12-april-1990",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-22-april-1992",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-27-october-1993",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-17-december-1994",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-10-january-1995",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-30-november-1996",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-7-january-1997",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-27-july-2000",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-24-march-2001",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-22-august-2002",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-26-may-2006",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-21-june-2006",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-9-august-2007",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-6-may-2007",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-8-october-2008",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-2-august-2009",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-11-august-2009",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-15-december-2010",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-20-january-2011",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-22-september-2011",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-23-january-2013",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-10-october-2013",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+    },
+    {
+      "equipmentId": "eq-builder",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-victoria",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-windsor",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-corner-brook",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-chicoutimi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-halifax",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-vancouver",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-ville-de-qu-bec",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-toronto",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-regina",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-calgary",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-montr-al",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-fredericton",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-winnipeg",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-charlottetown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-st-john-s",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-ottawa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-harry-dewolf",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-margaret-brooke",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-max-bernays",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-william-hall",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-fr-d-rick-rolette",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-robert-hampton-gray",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-kingston",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-edmonton",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-yellowknife",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-hmcs-moncton",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-orca",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-raven",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-caribou",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-renard",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-wolf",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-grizzly",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-cougar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-moose",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-propulsion",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-service",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-laid-down",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
+    {
+      "equipmentId": "eq-launched",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Royal Canadian Navy)."
+    },
     {
       "equipmentId": "eq-cg634",
       "branch": "Ground Troops",
@@ -443,11 +1137,54 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Canada",
+      "share": 27
+    },
+    {
+      "country": "United States",
+      "share": 20
+    },
+    {
+      "country": "Indonesia",
+      "share": 4
+    },
+    {
+      "country": "Nepal",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 73,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 159 catalogued systems from 42 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-a3a4fea03c038ac6",
+      "title": "Canada Names Second Joint Support Ship, Future HMCS Preserver",
+      "supplier": "Naval News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-19",
+      "summary": "Seaspan named the Royal Canadian Navy's second Protecteur-class JSS, future HMCS Preserver, on Dec. 18, 2026. Delivery is expected in early 2028. The post Canada Names Second Joint Support Ship, Future HMCS Preserver app...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "De Havilland Canada DHC-6 Twin Otter",
+      "List of current ships of the Royal Canadian Navy",
       "List of equipment of the Canadian Armed Forces"
     ]
   }

@@ -5,6 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 29,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2010-07-08_BD700_Tyrolean_OE-IGS_EDDF_03.jpg/250px-2010-07-08_BD700_Tyrolean_OE-IGS_EDDF_03.jpg",
   "activePersonnel": "51,000",
   "activePersonnelNum": 51000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "3.0% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $17.4B (3.0% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $17.4B (3.0% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,531 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-airbus-a319-133x-cj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321-200",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321lr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-5000",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-6000",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as532-cougar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-40b-clipper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-17-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-7x",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-737-bbj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a319cj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-200",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-vc-25a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-vc-25b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-32a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-40-clipper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-archer-former-v-sterg-tland",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-swordsman",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-invincible-type-218sg",
+      "branch": "Navy",
+      "quantity": "4 (+ 2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-impeccable",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-illustrious",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-inimitable",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-formidable-derived-from-la-fayette",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-singapore-france",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-steadfast",
+      "branch": "Navy",
+      "quantity": "70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-tenacious",
+      "branch": "Navy",
+      "quantity": "71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-stalwart",
+      "branch": "Navy",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-supreme",
+      "branch": "Navy",
+      "quantity": "73",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-victory-derived-from-mgb-62",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-valour",
+      "branch": "Navy",
+      "quantity": "89",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-vigilance",
+      "branch": "Navy",
+      "quantity": "90",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-valiant",
+      "branch": "Navy",
+      "quantity": "91",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-vigour",
+      "branch": "Navy",
+      "quantity": "92",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-vengeance",
+      "branch": "Navy",
+      "quantity": "93",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-independence",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-sovereignty",
+      "branch": "Navy",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-unity",
+      "branch": "Navy",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-justice",
+      "branch": "Navy",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-indomitable",
+      "branch": "Navy",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-fortitude",
+      "branch": "Navy",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-dauntless",
+      "branch": "Navy",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-fearless",
+      "branch": "Navy",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-sentinel-former-fearless",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-msrv-guardian",
+      "branch": "Navy",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-msrv-protector",
+      "branch": "Navy",
+      "quantity": "57",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-msrv-bastion",
+      "branch": "Navy",
+      "quantity": "58",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-bedok-derived-from-landsort",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-kallang",
+      "branch": "Navy",
+      "quantity": "M106",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-katong",
+      "branch": "Navy",
+      "quantity": "M107",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-punggol",
+      "branch": "Navy",
+      "quantity": "M107",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-endurance",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-resolution",
+      "branch": "Navy",
+      "quantity": "208",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-persistence",
+      "branch": "Navy",
+      "quantity": "209",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-rss-endeavour",
+      "branch": "Navy",
+      "quantity": "210",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-smc-specialised-marine-craft",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-smc-ii-specialised-marine-craft-type-ii",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-ccm-zodiac-milpro-zh-1100-mach-ii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-ccu-combatant-craft-underwater-jfd-carrier-seal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-venus-16-usv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-protector-usv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-spartan-scout",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-vigilant-usv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-point",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-mv-swift-rescue",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-dsar-500-deep-search-and-rescue-500",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-valour",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-vigilance",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-valiant",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-vigour",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-vengeance",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-guardian",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-protector",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-bastion",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
+    },
     {
       "equipmentId": "eq-leopard-2sg",
       "branch": "Ground Troops",
@@ -441,85 +967,44 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
-    },
-    {
-      "equipmentId": "eq-boeing-insitu-scaneagle",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-aster",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-mica",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-mistral",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-barak-1",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-harpoon",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-blue-spear-ssm",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-a244-s",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-black-shark",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
-    },
-    {
-      "equipmentId": "eq-tp617",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Singapore",
+      "share": 20
+    },
+    {
+      "country": "United States",
+      "share": 13
+    },
+    {
+      "country": "Germany",
+      "share": 9
+    },
+    {
+      "country": "United Kingdom",
+      "share": 3
+    }
+  ],
+  "rightTrack": {
+    "score": 87,
+    "status": "On Track",
+    "modernization": 71,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 85,
+    "analysis": "Algorithmic baseline from open-source data: 135 catalogued systems from 45 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Singapore Army",
-      "List of equipment of the Republic of Singapore Navy"
+      "Air transports of heads of state and government",
+      "List of ships of the Republic of Singapore Navy",
+      "List of equipment of the Singapore Army"
     ]
   }
 }

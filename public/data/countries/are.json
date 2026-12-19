@@ -5,6 +5,7 @@
   "region": "Middle East",
   "globalRank": 54,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg/250px-Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg",
   "activePersonnel": "63,000",
   "activePersonnelNum": 63000,
   "economy": {
@@ -13,10 +14,213 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-a-29-super-tucano",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-m-346-master",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-74",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-27j-spartan",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw109",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw139",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-selex-es-falco",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-tb2",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-casic-wj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-casc-rainbow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Turkmen Air Force)."
+    },
+    {
+      "equipmentId": "eq-bani-yas",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-abu-dhabi",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-banynunah",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-muray-jib",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-falaj-3-patrol-vessel",
+      "branch": "Navy",
+      "quantity": "1+(3) ordered",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-falaj-2-patrol-vessel",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-arialah",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-mubarraz",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-ban-yas",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-ardhana",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-frankenthal",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-makassar-lpd",
+      "branch": "Navy",
+      "quantity": "0+(1) ordered",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-al-quwaisat-lst",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
+    {
+      "equipmentId": "eq-ghannatha",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (United Arab Emirates Navy)."
+    },
     {
       "equipmentId": "eq-caracal-pistol",
       "branch": "Ground Troops",
@@ -410,11 +614,41 @@
       "note": "Synced from Wikipedia (List of equipment of the United Arab Emirates Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 18
+    },
+    {
+      "country": "Germany",
+      "share": 7
+    },
+    {
+      "country": "United Arab Emirates",
+      "share": 7
+    },
+    {
+      "country": "Italy",
+      "share": 6
+    }
+  ],
+  "rightTrack": {
+    "score": 75,
+    "status": "On Track",
+    "modernization": 64,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 85 catalogued systems from 37 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "Turkmen Air Force",
+      "United Arab Emirates Navy",
       "List of equipment of the United Arab Emirates Army"
     ]
   }

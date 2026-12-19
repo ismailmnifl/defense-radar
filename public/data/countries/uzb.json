@@ -5,6 +5,7 @@
   "region": "Central Asia",
   "globalRank": 53,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/T.21-04_C-295_Ej%C3%A9rcito_del_Aire_LEN.jpg/250px-T.21-04_C-295_Ej%C3%A9rcito_del_Aire_LEN.jpg",
   "activePersonnel": "48,000",
   "activePersonnelNum": 48000,
   "economy": {
@@ -13,437 +14,494 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-10",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-tb2",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-tai-anka",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-tai-aksungur",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-wing-loong",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-12",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-eads-casa-c-295",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-embraer-c-390-millennium",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as532",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as550",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-aero-l-39-albatros",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-pac-mfi-17-mushshak",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-northwest-military-district",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-southwest-special-military-district",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-central-military-district",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-eastern-military-district",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tashkent-military-district",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
     {
       "equipmentId": "eq-makarov-pm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-psm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-fort-12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-akm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-ak-74",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-aks-74u",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-rpk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-rpk-74",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-pk",
+      "equipmentId": "eq-pkm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-nsv",
+      "equipmentId": "eq-svd",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-rpg-7",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-m141-bunker-defeat-munition",
+      "equipmentId": "eq-rpg-16",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-9m14-malyutka",
+      "equipmentId": "eq-spg-9",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-9k111-fagot",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-t-80",
-      "branch": "Ground Troops",
-      "quantity": "100",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-t-72",
       "branch": "Ground Troops",
-      "quantity": "100",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-t-64",
-      "branch": "Ground Troops",
-      "quantity": "100",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-t-62",
-      "branch": "Ground Troops",
-      "quantity": "170",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-brdm-2",
-      "branch": "Ground Troops",
-      "quantity": "13",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-brm-1",
+      "equipmentId": "eq-t-64b",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-bmp-2",
-      "branch": "Ground Troops",
-      "quantity": "270",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-btr-82",
+      "equipmentId": "eq-t-62m-mv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-bmp-1",
       "branch": "Ground Troops",
-      "quantity": "180",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-bmd-2",
+      "equipmentId": "eq-bmp-2",
       "branch": "Ground Troops",
-      "quantity": "9",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-bmd-1",
       "branch": "Ground Troops",
-      "quantity": "120",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bmd-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-brm-1k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-oshkosh-m-atv",
       "branch": "Ground Troops",
-      "quantity": "308",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-international-maxxpro",
       "branch": "Ground Troops",
-      "quantity": "50",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-cougar",
-      "branch": "Ground Troops",
-      "quantity": "50",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-typhoon-k",
       "branch": "Ground Troops",
-      "quantity": "100",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-ejder-yalcin-4x4",
-      "branch": "Ground Troops",
-      "quantity": "24 (1000)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-tarlon",
+      "equipmentId": "eq-nurol-ejder",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-tigr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-qalqon",
-      "branch": "Ground Troops",
-      "quantity": "The Qalqon-1 and Qalqon-2 vari",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-aksum-armored-cars",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-btr-80",
-      "branch": "Ground Troops",
-      "quantity": "210",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-btr-70",
-      "branch": "Ground Troops",
-      "quantity": "25",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-btr-60",
       "branch": "Ground Troops",
-      "quantity": "44",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-btr-70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-btr-80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-btr-82a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-btr-d",
       "branch": "Ground Troops",
-      "quantity": "50",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-arslon-8x8",
+      "equipmentId": "eq-brdm-2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-arslon-6x6",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-maxxpro",
-      "branch": "Ground Troops",
-      "quantity": "20",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-bm-21-grad",
       "branch": "Ground Troops",
-      "quantity": "113",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-bm-27-uragan",
       "branch": "Ground Troops",
-      "quantity": "48",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-hq-9",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-hq-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-hq-7",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-2s1-gvozdika",
       "branch": "Ground Troops",
-      "quantity": "18",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-2s3-akatsiya",
       "branch": "Ground Troops",
-      "quantity": "17",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s9-nona",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-2s5-giatsint-s",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
       "equipmentId": "eq-2s7-pion",
       "branch": "Ground Troops",
-      "quantity": "48",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-2s9-nona",
-      "branch": "Ground Troops",
-      "quantity": "54",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-to-fon",
+      "equipmentId": "eq-uaz-469",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     },
     {
-      "equipmentId": "eq-2a18",
-      "branch": "Ground Troops",
-      "quantity": "60",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-2a36-giatsint-b",
+      "equipmentId": "eq-zil-131",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-mt-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-mig-29",
-      "branch": "Ground Troops",
-      "quantity": "38",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-27",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-25",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-24",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbek Ground Forces)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Soviet Union",
+      "share": 47
+    },
+    {
+      "country": "Russia",
+      "share": 9
+    },
+    {
+      "country": "China",
+      "share": 9
+    },
+    {
+      "country": "France",
+      "share": 6
+    }
+  ],
+  "rightTrack": {
+    "score": 69,
+    "status": "Mixed",
+    "modernization": 60,
+    "forceBalance": 75,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 64 catalogued systems from 14 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Armed Forces of the Republic of Uzbekistan"
+      "Uzbekistan Air and Air Defence Forces",
+      "Uzbek Ground Forces"
     ]
   }
 }

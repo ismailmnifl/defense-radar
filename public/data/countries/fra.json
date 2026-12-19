@@ -5,6 +5,7 @@
   "region": "Western Europe",
   "globalRank": 6,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bariolage_multi-environnement_%28NORMDEF_0001%29.png/250px-Bariolage_multi-environnement_%28NORMDEF_0001%29.png",
   "activePersonnel": "202,000",
   "activePersonnelNum": 202000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.0% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $68.0B (2.0% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $68.0B (2.0% of GDP)."
   },
   "budgetHistory": [
     {
@@ -681,8 +682,49 @@
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "France",
+      "share": 18
+    },
+    {
+      "country": "Germany",
+      "share": 9
+    },
+    {
+      "country": "Belgium",
+      "share": 9
+    },
+    {
+      "country": "France Switzerland",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 87,
+    "status": "On Track",
+    "modernization": 66,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 94 catalogued systems from 30 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-542f9d598e999e2d",
+      "title": "French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron",
+      "supplier": "Naval News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-17",
+      "summary": "The French Navy inaugurated Flottille 41F, its first aerial drone squadron, at BAN Hyères on Dec. 15, 2026, to operate S-100, Capa-X, AR3, and U070 UAVs. The post French Navy Stands Up Flottille 41F, Its First Dedicated ...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

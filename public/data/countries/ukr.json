@@ -5,6 +5,7 @@
   "region": "Eastern Europe",
   "globalRank": 20,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AIM_9L_Sidewinder_%28modified%29_copy.jpg/250px-AIM_9L_Sidewinder_%28modified%29_copy.jpg",
   "activePersonnel": "730,000",
   "activePersonnelNum": 730000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "40.0% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $84.1B (40.0% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $84.1B (40.0% of GDP)."
   },
   "budgetHistory": [
     {
@@ -23,432 +24,1375 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-tt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-general-dynamics-f-16",
+      "branch": "Air Force",
+      "quantity": "39",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-psm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "45",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-makarov-pm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sukhoi-su-24",
+      "branch": "Air Force",
+      "quantity": "13",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-pb",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "17",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fort-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sukhoi-su-27",
+      "branch": "Air Force",
+      "quantity": "23",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fort-14",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-dassault-mirage-2000",
+      "branch": "Air Force",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fort-17",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-antonov-an-30",
+      "branch": "Air Force",
+      "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-vz-82",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-saab-340",
+      "branch": "Air Force",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-glock-17",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-antonov-an-24",
+      "branch": "Air Force",
+      "quantity": "22",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-h-k-sfp9",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-kimber-r7-mako",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-antonov-an-70",
+      "branch": "Air Force",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-aps",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "15",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-korpion",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-mil-mi-9",
+      "branch": "Air Force",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fort-224",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-cz-scorpion-evo-3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-aero-l-39",
+      "branch": "Air Force",
+      "quantity": "42",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-uzi",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-direct-fly-alto",
+      "branch": "Air Force",
+      "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-carl-gustaf-m-45",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-bayraktar-tb2",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-ks-23",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-storm-shadow-scalp-eg",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fort-500",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-r-73",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-mossberg-500",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-r-60",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-mka-1919",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-r-27",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-m26-mass",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-saiga-12",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-aim-7-sparrow",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-akms",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-rim-7-sea-sparrow",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-ak-74",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-asraam",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-aks-74",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-kh-25",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-ak-12",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-kh-29",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-ar-15-style-rifle",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-kh-58",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fort-221",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-agm-88-harm",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-m4-wac-47",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-adm-160-mald",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-uar-15",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-kab-1500l",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-ipi-malyuk",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-kab-500kr",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-vz-58",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-mam-l",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-zastava-m70",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-mam-c",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-type-56",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-joint-direct-attack-munition",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fb-tantal",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-gbu-39-small-diameter-bomb",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fb-msbs-grot",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-armement-air-sol-modulaire",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-cz-bren-2",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-paveway",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fn-fnc",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-unnamed-guided-aerial-bomb",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fn-f2000",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-ofab-100-120",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fn-scar",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-ofab-250-270",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-colt-canada-c7",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-fab-250",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-m16",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-fab-500",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk416",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-s-8",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g36",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-s-13",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g95",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-s-24",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk433",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-s-25",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-australian-combat-assault-rifle",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-hydra-70",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-haenel-mk-556",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-sab-250-200",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-sig-sauer-sig516",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-s-300pss-300pts-300vs-300pmu",
+      "branch": "Air Force",
+      "quantity": "170 ? 8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-steyr-aug",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-s-200",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-cetme-model-l",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-9k37-buk-m1",
+      "branch": "Air Force",
+      "quantity": "50",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-famas",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-s-125-neva-pechora",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-aks-74u",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-iris-t-slm",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-kel-tec-sub-2000",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-iris-t-sls",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-m4-carbine",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-nasams",
+      "branch": "Air Force",
+      "quantity": "14",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-colt-canada-c8",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-mim-104-patriot",
+      "branch": "Air Force",
+      "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-samp-t",
+      "branch": "Air Force",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
     },
     {
-      "equipmentId": "eq-fn-fal",
+      "equipmentId": "eq-aspide",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ukrainian Air Force)."
+    },
+    {
+      "equipmentId": "eq-unknown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kentavr-project-58181",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sandown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cherkasy",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tripartite",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mariupol",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-henichensk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bereza-project-130",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-matka-project-206mr",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-zhuk-project-1400m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-po-2-project-376",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rivne",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ak-02",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-gyurza-m-project-58155",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-nikopol",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kostopil",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bucha",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-navy-18-wp",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-reni",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-island",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sumy",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fastiv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-flamingo-project-1415",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-muna-project-1824b",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-1849",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-1430",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sura-project-419",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-1387",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bryza-project-772u",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pivdennyi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-2262",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-sk620",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-yelva-project-535m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pochaiv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-romni",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-prometey-project-498",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-petrushka-project-uk-3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-nova-kakhovka",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-20641",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-889a",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-project-50479",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cb90",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-40-pb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sea-ark-dauntless",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-small-unit-riverine-craft",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sherp-the-shuttle",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-uisko",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-metal-shark",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-wing",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-willard",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chibis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-richkovi-tramva",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-a001-admiralsky",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-a927-rk-1039",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-aist",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-head-no-9008",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sokolenok",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-strizh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fleet-unmanned-surface-vessel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ada",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Ukrainian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-arjun-mk-1arjun-mk-1a",
+      "branch": "Ground Troops",
+      "quantity": "124 (Mk 1) 2 (Mk 1A)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-t-90s-bhishma-t-90s-bhishma-mk-2-t-90-bhishma-mk-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-t-72m1-ajeyat-72-ajeya-mk-2-t-72-combat-improved-ajeya",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-zorawar",
+      "branch": "Ground Troops",
+      "quantity": "59 (on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-bmp-2-sarath",
+      "branch": "Ground Troops",
+      "quantity": "2,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-kestrel",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-namica",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-nbc-reconnaissance-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-carrier-mortar-tracked",
+      "branch": "Ground Troops",
+      "quantity": "220",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-drdo-armoured-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "275",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-kalyani-m4",
+      "branch": "Ground Troops",
+      "quantity": "126",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-quick-reaction-fighting-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-straton-plus",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-casspir",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ofb-aditya",
+      "branch": "Ground Troops",
+      "quantity": "1,600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-armado",
+      "branch": "Ground Troops",
+      "quantity": "1,300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-airawat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-marksman",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-rakshak",
+      "branch": "Ground Troops",
+      "quantity": "1,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-renault-sherpa",
+      "branch": "Ground Troops",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-drdo-prahaar-510",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-force-gurkha-4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-safari-storme",
+      "branch": "Ground Troops",
+      "quantity": "1,300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-xenon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-royal-enfield-bullet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-sumo",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-hilux",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-scorpio",
+      "branch": "Ground Troops",
+      "quantity": "3300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-scorpio-pik-up",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-550",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-maruti-suzuki-gypsy",
+      "branch": "Ground Troops",
+      "quantity": "35000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-fortuner",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-pajero",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-short-chassis-4-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-sportsman-6x6-atv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-ranger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-mrzr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-arctic-cat-alterra-tbx-700",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-jsw-kapidhwaj",
+      "branch": "Ground Troops",
+      "quantity": "96",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-bsv10-sindhu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-4-4-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "825",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-4x4-refueling-tanker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-lpta-713-tc",
+      "branch": "Ground Troops",
+      "quantity": "15,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-lpta-2038-hmv",
+      "branch": "Ground Troops",
+      "quantity": "1,239",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-stallion",
+      "branch": "Ground Troops",
+      "quantity": "70,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-beml-tatra",
+      "branch": "Ground Troops",
+      "quantity": "10,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-topchi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-fat-6-6-or-gun-towing-vehicle-6-6",
+      "branch": "Ground Troops",
+      "quantity": "450",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-scania-sba111",
+      "branch": "Ground Troops",
+      "quantity": "660",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-kraz-255",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-wzt-3m",
+      "branch": "Ground Troops",
+      "quantity": "352",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-vt-72b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-armoured-vehicle-tracked-light-repair",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-armoured-engineer-reconnaissance-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mechanical-minefield-marking-equipment-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-hydrema",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-bridge-laying-tank-t-72",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-pontoonova-mostova-subravia",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-arjun-blt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-kartik-blt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "India",
+      "share": 30
+    },
+    {
+      "country": "Soviet Union",
+      "share": 23
+    },
+    {
+      "country": "United States",
+      "share": 12
+    },
+    {
+      "country": "France",
+      "share": 3
+    }
+  ],
+  "rightTrack": {
+    "score": 73,
+    "status": "On Track",
+    "modernization": 75,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 25,
+    "analysis": "Algorithmic baseline from open-source data: 180 catalogued systems from 32 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-693c20fc881ce773",
+      "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
+      "id": "news-rss-6910ed52c9a7efa0",
+      "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "Outgoing Sen. Thom Tillis, R-N.C., upbraids President Trump for offering Russian President Vladimir Putin anything but ‘disdain’ for the invasion of Ukraine.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
+      "id": "news-rss-688c4275839ffdfb",
+      "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. The post Ukraine Makes Another Run At Dropping Russia&#8217;s Kerch Bridge Rail Span appeared first on TW...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
+    {
+      "id": "news-rss-65f81397ddb9650e",
+      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-17",
+      "summary": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
+      "id": "news-rss-f15a372c1afdf038",
+      "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-17",
+      "summary": "The threat of sea mines from the war in Ukraine had been a major concern for Black Sea mariners, now it's lost explosive-laden drones. The post Lost Drones, Not Sea Mines, Now Black Sea&#8217;s Most Common Unexploded Ord...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
+    {
+      "id": "news-rss-70e92445dc3959d8",
+      "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-17",
+      "summary": "SPECTATOR streams a horizon-stabilized day and thermal view from the gun barrel to a helmet-mounted monocular. The post Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners appeared first on TWZ...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Armed Forces of Ukraine"
+      "Ukrainian Air Force",
+      "List of active Ukrainian Navy ships",
+      "List of equipment of the Indian Army"
     ]
   }
 }

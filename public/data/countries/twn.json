@@ -5,6 +5,7 @@
   "region": "East Asia",
   "globalRank": 22,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E6%9D%BE%E5%B1%B1%E5%9F%BA%E5%9C%B0%E6%8C%87%E6%8F%AE%E9%83%A8.png/40px-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E6%9D%BE%E5%B1%B1%E5%9F%BA%E5%9C%B0%E6%8C%87%E6%8F%AE%E9%83%A8.png",
   "activePersonnel": "169,000",
   "activePersonnelNum": 169000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.1% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $18.2B (2.1% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $18.2B (2.1% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,510 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-beech-1900-fokker-50-boeing-737-800",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-aidc-f-ck-1-ching-kuo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-2000-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-16am-bm-sikorsky-s-70-uh-60m-ec-225",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-16am-bm-rf-16",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-e-2k-c-130h-p-3c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-16c-d-t-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-t-5-t-34",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-rb-69a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-u-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-123b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-104g",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of China Air Force)."
+    },
+    {
+      "equipmentId": "eq-hai-shih",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cramp-shipbuilding-company",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hai-lung",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-hai-hu",
+      "branch": "Navy",
+      "quantity": "SS-794",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kee-lung",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-su-ao",
+      "branch": "Navy",
+      "quantity": "DDG-1802 (DDG-994)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-tso-ying",
+      "branch": "Navy",
+      "quantity": "DDG-1803 (DDG-995)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-ma-kong",
+      "branch": "Navy",
+      "quantity": "DDG-1805(DDG-996)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chi-yang",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-fen-yang",
+      "branch": "Navy",
+      "quantity": "FFG-934 (FF-1087)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-hwai-yang",
+      "branch": "Navy",
+      "quantity": "FFG-937(FF-1088)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-ning-yang",
+      "branch": "Navy",
+      "quantity": "FFG-938(FF-1081)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-yi-yang",
+      "branch": "Navy",
+      "quantity": "FFG-939(FF-1096)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-oliver-hazard-perry",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-todd-pacific-shipyards",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cheng-kung",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-cheng-ho",
+      "branch": "Navy",
+      "quantity": "PFG-1103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-chi-kuang",
+      "branch": "Navy",
+      "quantity": "PFG-1105",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-yueh-fei",
+      "branch": "Navy",
+      "quantity": "PFG-1106",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-tzu-i",
+      "branch": "Navy",
+      "quantity": "PFG-1107",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-pan-chao",
+      "branch": "Navy",
+      "quantity": "PFG-1108",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-chang-chien",
+      "branch": "Navy",
+      "quantity": "PFG-1109",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-tian-dan",
+      "branch": "Navy",
+      "quantity": "PFG-1110",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kang-ding",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-si-ning",
+      "branch": "Navy",
+      "quantity": "PFG-1203",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-kun-ming",
+      "branch": "Navy",
+      "quantity": "PFG-1205",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-di-hua",
+      "branch": "Navy",
+      "quantity": "PFG-1206",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-wu-chang",
+      "branch": "Navy",
+      "quantity": "PFG-1207",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-chen-de",
+      "branch": "Navy",
+      "quantity": "PFG-1208",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ching-chiang",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tuo-chiang",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-fu-chiang",
+      "branch": "Navy",
+      "quantity": "PGG-620",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-hsu-chiang",
+      "branch": "Navy",
+      "quantity": "PGG-621",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-wu-chiang",
+      "branch": "Navy",
+      "quantity": "PGG-622",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-an-chiang",
+      "branch": "Navy",
+      "quantity": "PGG-625",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-wan-chiang",
+      "branch": "Navy",
+      "quantity": "PGG-626",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kung-hua-vi",
+      "branch": "Navy",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-min-jiang",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-yung-jin",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-yung-an",
+      "branch": "Navy",
+      "quantity": "MHC-1311(MHC-59)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-yung-feng",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-yung-chia",
+      "branch": "Navy",
+      "quantity": "MHC-1302",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-yung-nien",
+      "branch": "Navy",
+      "quantity": "MHC-1303",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-yung-shun",
+      "branch": "Navy",
+      "quantity": "MHC-1305",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-yushan",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hsu-hai",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chung-he",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-chung-ping",
+      "branch": "Navy",
+      "quantity": "LST-233(LST-1181)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chung-hai",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-american-bridge-company",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chicago-bridge-and-iron-co",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-jeffersonville-boat-machine-co",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-wu-yi",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pan-shi",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-da-wu",
+      "branch": "Navy",
+      "quantity": "1(+ 5 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-da-quan",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ho-zhi",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-he-gong",
+      "branch": "Navy",
+      "quantity": "LCU-498",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-he-cyun",
+      "branch": "Navy",
+      "quantity": "LCU-481",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rocs-he-chuna",
+      "branch": "Navy",
+      "quantity": "LCU-489",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Republic of China Navy ships)."
+    },
     {
       "equipmentId": "eq-embh105",
       "branch": "Ground Troops",
@@ -441,435 +946,57 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 29
     },
     {
-      "equipmentId": "eq-aidc-f-ck-1",
-      "branch": "Air Force",
-      "quantity": "103",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
+      "country": "Republic of China",
+      "share": 11
     },
     {
-      "equipmentId": "eq-conversion-trainer",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
+      "country": "Taiwan",
+      "share": 8
     },
     {
-      "equipmentId": "eq-dassault-mirage-2000",
-      "branch": "Air Force",
-      "quantity": "43",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
+      "country": "Austria",
+      "share": 5
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 71,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 35 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
     {
-      "equipmentId": "eq-lockheed-martin-f-16v-viper",
-      "branch": "Air Force",
-      "quantity": "111",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-f-16c-70",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-f-16d-70",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-grumman-e-2-hawkeye",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-c-130-hercules",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-p-3-orion",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-fokker-50",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-737",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-beech-1900",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-aidc-t-5",
-      "branch": "Air Force",
-      "quantity": "52",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-beechcraft-t-34-mentor",
-      "branch": "Air Force",
-      "quantity": "34",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-ncsist-teng-yun",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-general-atomics-mq-9",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-airbus-helicopters-h225",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-uh-60-black-hawk",
-      "branch": "Air Force",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-s-70",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-120c5-c7-amraam",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-120c8-amraam",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-7-sparrow",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-mbda-mica",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-9-sidewinder",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sky-sword-i",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sky-sword-ii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-magic-ii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-65-maverick",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-wan-chien",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-tc-2a",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-88-harm",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-84h-slam-er",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-84-harpoon",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-hsiung-feng-ii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-hsiung-feng-iii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-154-jsow",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-paveway",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-joint-direct-attack-munition",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-mark-82-bomb",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-mark-83-bomb",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-mark-84-bomb",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sniper-targeting-pod",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-lantirn",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-vds-5-lorop-eo",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-ms-110",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-infrared-search-and-track-system",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-alq-184",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-alq-254",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-ncsist-chien-hsiang",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-hsiung-feng-iie",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-yun-feng",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sky-spear",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-mim-104-patriot",
-      "branch": "Air Force",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sky-bow-ii",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sky-bow-iii",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-sky-bow-iv",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-skyguard",
-      "branch": "Air Force",
-      "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-7-sparrow-rim-7-sea-sparrow",
-      "branch": "Air Force",
-      "quantity": "500",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-fps-117",
-      "branch": "Air Force",
-      "quantity": "11",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-pave-paws",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
+      "id": "news-rss-74c74321ac8d4115",
+      "title": "Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS",
+      "supplier": "Naval News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-19",
+      "summary": "An aerial photo shows the eight-cell Hua Yang VLS aboard Taiwan's upgraded Kang Ding-class frigate ROCS Cheng De (PFG-1208), holding up to 32 TC-2N SAMs. The post Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang V...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Republic of China Army",
-      "List of equipment of the Republic of China Air Force"
+      "Republic of China Air Force",
+      "List of Republic of China Navy ships",
+      "List of equipment of the Republic of China Army"
     ]
   }
 }

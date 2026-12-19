@@ -5,6 +5,7 @@
   "region": "North Africa",
   "globalRank": 56,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2010-07-21_G550_NetJets_CS-DKE_EDDF_01.jpg/250px-2010-07-21_G550_NetJets_CS-DKE_EDDF_01.jpg",
   "activePersonnel": "195,800",
   "activePersonnelNum": 195800,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "3.5% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $6.3B (3.5% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $6.3B (3.5% of GDP)."
   },
   "budgetHistory": [
     {
@@ -877,8 +878,36 @@
       "note": "Synced from Wikipedia (Royal_Moroccan_Navy)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 28
+    },
+    {
+      "country": "France",
+      "share": 16
+    },
+    {
+      "country": "Soviet Union",
+      "share": 5
+    },
+    {
+      "country": "Spain",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 84,
+    "status": "On Track",
+    "modernization": 69,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 77,
+    "analysis": "Algorithmic baseline from open-source data: 122 catalogued systems from 43 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

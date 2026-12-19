@@ -5,6 +5,7 @@
   "region": "North Africa",
   "globalRank": 19,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/S44_Egyptian_submarine_of_German_submarine_class_209-1400mod_at_Kiel.jpg/250px-S44_Egyptian_submarine_of_German_submarine_class_209-1400mod_at_Kiel.jpg",
   "activePersonnel": "438,500",
   "activePersonnelNum": 438500,
   "economy": {
@@ -13,10 +14,185 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-jet",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-propeller",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-rotorcraft",
+      "branch": "Air Force",
+      "quantity": "46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-type-209",
+      "branch": "Navy",
+      "quantity": "4 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-type-033-submarine",
+      "branch": "Navy",
+      "quantity": "4 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Navy",
+      "quantity": "2 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-fremm-multipurpose-frigate",
+      "branch": "Navy",
+      "quantity": "1 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-ezzat",
+      "branch": "Navy",
+      "quantity": "4 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-project-12418",
+      "branch": "Navy",
+      "quantity": "1 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-october",
+      "branch": "Navy",
+      "quantity": "6 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-osa",
+      "branch": "Navy",
+      "quantity": "235 tonnes",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-ramadan",
+      "branch": "Navy",
+      "quantity": "317 tonnes",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-tiger",
+      "branch": "Navy",
+      "quantity": "265 tonnes",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-shanghai-ii",
+      "branch": "Navy",
+      "quantity": "4 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-hainan-submarine-chaser",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-cyclone",
+      "branch": "Navy",
+      "quantity": "3 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-type-024",
+      "branch": "Navy",
+      "quantity": "2 in reserve",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-shershen",
+      "branch": "Navy",
+      "quantity": "4 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-project-205",
+      "branch": "Navy",
+      "quantity": "4 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-kaan-20",
+      "branch": "Navy",
+      "quantity": "6 active",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-assiut",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-aswan",
+      "branch": "Navy",
+      "quantity": "569 tonnes",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-dhat-al-sawari",
+      "branch": "Navy",
+      "quantity": "203 tonnes",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-al-siddiq",
+      "branch": "Navy",
+      "quantity": "904 tonnes",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
+    {
+      "equipmentId": "eq-safaga",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
+    },
     {
       "equipmentId": "eq-m-3e",
       "branch": "Ground Troops",
@@ -436,372 +612,44 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-mas-36",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-karabiner-98k",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-47",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-74m",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-63",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-amd-65",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-56-assault-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mpi-km",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-vz-58",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kbk-akms",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-68",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-bushmaster-xm-15",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m16-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-stg-44",
-      "branch": "Ground Troops",
-      "quantity": "2,200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-norinco-cq",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-daewoo-k2c",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-fn-fal",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-heckler-and-koch-g3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mosin-nagant",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dragunov-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-psl-fpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-tabuk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m14-ebr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-elmech-em-992",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-steyr-ssg-69",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-am-50-sayyad",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-67-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-80",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-mg3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m240",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m249",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rp-46",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-81",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-m1919a6",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kgk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m2-browning",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-benelli-m3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-franchi-spas-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-double-barreled-shotgun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-19",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-walther-p99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-makarov-pm-pistol",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mk-2-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m62-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rgd-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-f1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-hg-85",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 16
+    },
+    {
+      "country": "Soviet Union",
+      "share": 12
+    },
+    {
+      "country": "Russia",
+      "share": 8
+    },
+    {
+      "country": "Germany",
+      "share": 6
+    }
+  ],
+  "rightTrack": {
+    "score": 75,
+    "status": "On Track",
+    "modernization": 64,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 85 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Egyptian Army",
-      "List of military equipment of the Islamic State"
+      "List of aircraft of the Egyptian Air Force",
+      "List of ships of the Egyptian Navy",
+      "List of equipment of the Egyptian Army"
     ]
   }
 }

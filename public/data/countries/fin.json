@@ -5,6 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 48,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/VPAF%27s_Airbus_C295.jpg/250px-VPAF%27s_Airbus_C295.jpg",
   "activePersonnel": "23,850",
   "activePersonnelNum": 23850,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.6% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $8.1B (2.6% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $8.1B (2.6% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,748 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-boeing-f-a-18-hornet",
+      "branch": "Air Force",
+      "quantity": "53",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-c295",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-learjet-35",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-ascend",
+      "branch": "Air Force",
+      "quantity": "(+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-12",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-f-a-18",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-grob-g-115e",
+      "branch": "Air Force",
+      "quantity": "28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-m61-vulcan",
+      "branch": "Air Force",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gau-22-a",
+      "branch": "Air Force",
+      "quantity": "12 (+ 52 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
+      "quantity": "370",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9x",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9x-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
+      "quantity": "445",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120c-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120d-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-158-jassm",
+      "branch": "Air Force",
+      "quantity": "70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-158b-2-jassm-er",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-88-harm",
+      "branch": "Air Force",
+      "quantity": "0 (+ 150 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-154-jsow-joint-standoff-weapon",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-154c-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-39-b-small-diameter-bomb",
+      "branch": "Air Force",
+      "quantity": "0 (on order; quantity not disc",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-53-b-stormbreaker",
+      "branch": "Air Force",
+      "quantity": "0 (+ 500 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-31-jdam-joint-direct-attack-munition",
+      "branch": "Air Force",
+      "quantity": "Part of 114 (+ 120 on order fo",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-32-jdam-joint-direct-attack-munition",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-38-jdam-joint-direct-attack-munition",
+      "branch": "Air Force",
+      "quantity": "? (+ 150 KMU-572 kits and + 15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-54-jdam-laser-jdam-ljdam-joint-direct-attack-munition",
+      "branch": "Air Force",
+      "quantity": "0 (included in the GBU-38/54 p",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-thales-groundmaster-403",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-thompson-trs-2215d",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-saab-giraffe-100-aaa",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-carl-seber",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-torsten-aminoff",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-sixtus-hjelmmann",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-arne-somersalo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-v-in-vuori",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-jarl-lundqvist",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-frans-helminen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-reino-artola",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-fjalar-seeve",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-reino-turkki",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-eero-salmela",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-rauno-meri",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-pertti-jokinen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-heikki-nikunen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-matti-ahola",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-jouni-pystynen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-heikki-lyytinen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-jarmo-lindberg",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-lauri-puranen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-kim-j-meri",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-sampo-eskelinen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-pasi-jokinen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-juha-pekka-ker-nen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish Air Force)."
+    },
+    {
+      "equipmentId": "eq-hamina",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tornio",
+      "branch": "Navy",
+      "quantity": "81",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hanko",
+      "branch": "Navy",
+      "quantity": "82",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pori",
+      "branch": "Navy",
+      "quantity": "83",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rauma",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-raahe",
+      "branch": "Navy",
+      "quantity": "71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-finnyards",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-naantali",
+      "branch": "Navy",
+      "quantity": "73",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-h-meenmaa",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-6th-surface-warfare-squadron-pansio",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pansio",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-7th-surface-warfare-squadron-upinniemi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-porkkala",
+      "branch": "Navy",
+      "quantity": "91",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-katanp",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-purunp",
+      "branch": "Navy",
+      "quantity": "41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vahterp",
+      "branch": "Navy",
+      "quantity": "42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kuha",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kuha-23",
+      "branch": "Navy",
+      "quantity": "23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kuha-24",
+      "branch": "Navy",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kuha-26",
+      "branch": "Navy",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiiski",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiiski-3",
+      "branch": "Navy",
+      "quantity": "523",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiiski-4",
+      "branch": "Navy",
+      "quantity": "524",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiiski-5",
+      "branch": "Navy",
+      "quantity": "525",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiiski-6",
+      "branch": "Navy",
+      "quantity": "526",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiiski-7",
+      "branch": "Navy",
+      "quantity": "527",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-jehu",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-jurmo",
+      "branch": "Navy",
+      "quantity": "38",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-uisko",
+      "branch": "Navy",
+      "quantity": "> 24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-g",
+      "branch": "Navy",
+      "quantity": "37",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-l",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-louhi",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-halli",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hylje",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hila",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-haruna",
+      "branch": "Navy",
+      "quantity": "238",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-h-st",
+      "branch": "Navy",
+      "quantity": "739",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-h-gs-ra",
+      "branch": "Navy",
+      "quantity": "830",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ut",
+      "branch": "Navy",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sy-ksy",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-raju",
+      "branch": "Navy",
+      "quantity": "512",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vinha",
+      "branch": "Navy",
+      "quantity": "541",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-isku",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-k410",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-k411",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-haukip",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kallanp",
+      "branch": "Navy",
+      "quantity": "831",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fabian-wrede",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-wilhelm-carpelan",
+      "branch": "Navy",
+      "quantity": "691",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lokki",
+      "branch": "Navy",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pohjanmaa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lokki-replacement",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
+    },
     {
       "equipmentId": "eq-leopard-2a6",
       "branch": "Ground Troops",
@@ -392,372 +1135,57 @@
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "Finland",
+      "share": 35
     },
     {
-      "equipmentId": "eq-pohjanmaa-corvette",
-      "branch": "Navy",
-      "quantity": "0 (+ 4 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+      "country": "United States",
+      "share": 17
     },
     {
-      "equipmentId": "eq-hamina-missile-boat",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+      "country": "Germany",
+      "share": 5
     },
     {
-      "equipmentId": "eq-rauma-missile-boat",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
+      "country": "Sweden",
+      "share": 5
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 73,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 159 catalogued systems from 33 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
     {
-      "equipmentId": "eq-h-meenmaa-minelayer",
+      "id": "news-rss-449fba07113ef52f",
+      "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+      "supplier": "Breaking Defense",
+      "stage": "In Talks",
+      "value": "Undisclosed",
       "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-pansio-minelayer",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-katanp-mine-countermeasure-vessel",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-kuha-minesweeper",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-kiiski-minesweeper",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-jehu-landing-craft",
-      "branch": "Navy",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-jurmo-landing-craft",
-      "branch": "Navy",
-      "quantity": "55 (+18 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-uisko-landing-craft",
-      "branch": "Navy",
-      "quantity": ">24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-g-landing-craft",
-      "branch": "Navy",
-      "quantity": "37",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-l-landing-craft",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-louhi-pollution-control-vessel",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-halli-pollution-control-vessel",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-hylje-pollution-control-vessel",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-hila-transport-vessel",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-sy-ksy-command-support-vessel",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-isku-research-vessel",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-k410-cable-layer",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-haukip-tugboat",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-fabian-wrede-training-ship",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-torped-45",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-slwt-saab-lightweight-torpedo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-rim-162-essm-2",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-umkhonto-mk2",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-gabriel-v",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-rbs-15-sf-iii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-bofors-57-mk-1",
-      "branch": "Navy",
-      "quantity": "2 (1 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-bofors-57-mk-3",
-      "branch": "Navy",
-      "quantity": "4 (1 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-bofors-40-mk-2",
-      "branch": "Navy",
-      "quantity": "7 (1 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-bofors-40-mk-4",
-      "branch": "Navy",
-      "quantity": "4 (1 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-sako-23-mm-87",
-      "branch": "Navy",
-      "quantity": "4 (1 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-saab-trackfire",
-      "branch": "Navy",
-      "quantity": "8 (2 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-elma-asw-601",
-      "branch": "Navy",
-      "quantity": "8 (2 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-rbu-1200-asroc",
-      "branch": "Navy",
-      "quantity": "4 (2 × per ship)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-stonefish",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-pm-85r",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-pm-85e",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-merimiina-2000",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-blocker",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-double-eagle-mk-iii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-seafox-combat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-seafox-i",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-rbs-15-sf-iii-command-post",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-tampella-130tk",
-      "branch": "Navy",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-rta-2776",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-atmos-2000-8-8",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-spike-er",
-      "branch": "Navy",
-      "quantity": "400",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-spike-er2",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
-    },
-    {
-      "equipmentId": "eq-bor-a-550",
-      "branch": "Navy",
-      "quantity": "26",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+      "date": "2026-12-18",
+      "summary": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
+      "confidence": "Confirmed",
+      "source": "Breaking Defense"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Finnish Army",
-      "List of equipment of the Finnish Navy"
+      "Finnish Air Force",
+      "List of active Finnish Navy ships",
+      "List of equipment of the Finnish Army"
     ]
   }
 }

@@ -5,6 +5,7 @@
   "region": "Western Europe",
   "globalRank": 12,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Fregatte_Mecklenburg-Vorpommern_F218.jpg/250px-Fregatte_Mecklenburg-Vorpommern_F218.jpg",
   "activePersonnel": "179,850",
   "activePersonnelNum": 179850,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.3% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $114.0B (2.3% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $114.0B (2.3% of GDP)."
   },
   "budgetHistory": [
     {
@@ -443,8 +444,61 @@
       "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Germany",
+      "share": 22
+    },
+    {
+      "country": "1994",
+      "share": 10
+    },
+    {
+      "country": "1993",
+      "share": 8
+    },
+    {
+      "country": "2013",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 85,
+    "status": "On Track",
+    "modernization": 59,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 60 catalogued systems from 29 supplier nations, defence spending 2.3% of GDP (~$114.0B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-f45bb1e90acd9d0c",
+      "title": "Germany Becomes Equal Co-Owner of Tank Maker KNDS With France",
+      "supplier": "KNDS",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-19",
+      "summary": "Germany has agreed to buy the 50 percent stake in land defense group KNDS held by Wegmann &#38; Co., making the German state an equal owner of the Franco-German company alongside France. The post Germany Becomes Equal Co...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-2c5e510daee89c95",
+      "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+      "supplier": "The War Zone",
+      "stage": "Signed",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "Upgraded truck-mounted Patriot systems offer increasingly vital benefits in terms of tactical flexibility and survivability. The post Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian &#8216;SAMbus...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

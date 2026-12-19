@@ -5,6 +5,7 @@
   "region": "North America",
   "globalRank": 36,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Beechcraft_b200_superkingair_zk453_arp.jpg/250px-Beechcraft_b200_superkingair_zk453_arp.jpg",
   "activePersonnel": "287,000",
   "activePersonnelNum": 287000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "0.7% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $13.6B (0.7% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $13.6B (0.7% of GDP)."
   },
   "budgetHistory": [
     {
@@ -23,215 +24,1302 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-aml-90",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-bam-n-1-gral-div-p-a-alfredo-lezama-lvarez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-112-air-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-3rd",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-302-air-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-303-air-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-aerial-surveillance-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-vip-transport-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-2-general-div-p-a-antonio-c-rdenas-rodr-guez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-402-air-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-3-general-div-p-a-alberto-leopoldo-salinas-carranza",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-4-general-brig-p-a-eduardo-aldasoro-su-rez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-5-captain-p-a-emilio-carranza-rodr-guez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-111-air-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-air-force-academy",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-primary-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-advanced-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-6-general-ala-p-a-ngel-hip-lito-corzo-molina",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-7-general-div-p-a-gustavo-le-n-gonz-lez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-5th",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-8-general-div-p-a-roberto-fierro-villalobos",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-9-general-div-p-a-gustavo-adolfo-salinas-cami-a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-10-general-brig-p-a-radam-s-gaxiola-andrade",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-11-lieutenant-colonel-p-a-juan-pablo-aldasoro-su-rez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-12-lieutenant-colonel-p-a-horacio-ruiz-gavi-o",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-13-colonel-p-a-pablo-l-sidar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-14-general-div-ing-artca-juan-francisco-azc-rate-pino",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-15-general-div-p-a-alfonso-cruz-rivera",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-16-general-div-p-a-alberto-hip-lito-vieytes-y-vieytes",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-17-general-div-p-a-lu-s-farell-cubillas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-18-general-div-p-a-d-e-m-a-roberto-salido-beltr-n",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-19-general-ala-p-a-d-e-m-a-fernando-hern-ndez-vega",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bam-n-20-general-brig-p-a-samuel-carlos-rojas-rasso",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-8",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-9",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-estaci-n-a-rea-militar-n-10",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-an-tps-78",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-tps-camazot-220",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-northrop-f-5",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-e-99",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-king-air",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-i",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-737",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-27j-spartan",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-super-king-air",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-casa-c-295",
+      "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (Mexican Air Force)."
     },
     {
-      "equipmentId": "eq-val-cashuat",
-      "branch": "Ground Troops",
-      "quantity": "30",
+      "equipmentId": "eq-pilatus-pc-6",
+      "branch": "Air Force",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (Mexican Air Force)."
     },
     {
-      "equipmentId": "eq-ur-416",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-turbo-commander",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-206",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-407",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (Mexican Air Force)."
     },
     {
-      "equipmentId": "eq-bmc-vuran",
-      "branch": "Ground Troops",
-      "quantity": "11",
+      "equipmentId": "eq-bell-uh-1",
+      "branch": "Air Force",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (Mexican Air Force)."
     },
     {
-      "equipmentId": "eq-sand-cat",
-      "branch": "Ground Troops",
-      "quantity": "5",
+      "equipmentId": "eq-benito-ju-rez",
+      "branch": "Navy",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-hurac-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-tormenta",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-juan-de-la-barrera",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-mariano-escobedo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-manuel-doblado",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-juan-n-lvarez",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-manuel-guti-rrez-zamora",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-valent-n-g-mez-far-as",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-francisco-zarco",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-ignacio-l-vallarta",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-jes-s-gonz-lez-ortega",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-mariano-matamoros",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-uribe",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-azueta",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-baranda",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-bret-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-blanco",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-monasterio",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-holzinger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-god-nez",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-de-la-vega",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-berriozabal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-sierra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-prierto",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-romero",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-durango",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-sonora",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-guanajuato",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-veracruz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-oaxaca",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-baja-california",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-independencia",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-revoluci-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-chiapas",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-hidalgo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-jalisco",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-tabasco",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-cordova",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-ray-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-rej-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-de-la-fuente",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-guzm-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-ram-rez",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-mariscal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-jara",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-colima",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-lizardi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-mugica",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-velazco",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-mac-as",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-tamaulipas",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-yucat-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-cochimie",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-puebla",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-vicario",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-ort-z",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-dem-crata",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-francisco-i-madero",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-tenochtitlan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Mexican Navy)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-cz-75",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-jericho-941",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-hk-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fnc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-t65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-car-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-ak-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-imi-galil",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-galil-ace",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m2hb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-hk21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-c90-cr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
       "equipmentId": "eq-m67",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-m40a1",
+      "equipmentId": "eq-m40",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-m198",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-m102",
+      "equipmentId": "eq-m18",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-m-56",
+      "equipmentId": "eq-m79",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-oto-melara-mod-56",
+      "equipmentId": "eq-m203",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-m-74",
+      "equipmentId": "eq-aml-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-ubm-52",
+      "equipmentId": "eq-ur-416",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-yagu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-hurricane",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-sandcat-mx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-black-mamba",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-cashuat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-vct-a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-vct-a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-bc7a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m113",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-cj-8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-bmc-vuran",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-f",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-d22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-ail-storm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-2011-ford-ranger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-jeep-cj",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m151",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m35-truck",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m809-truck",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-man-630-truck",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
+    },
+    {
+      "equipmentId": "eq-m19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
       "equipmentId": "eq-m29",
       "branch": "Ground Troops",
-      "quantity": "151",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-tcm-20",
-      "branch": "Ground Troops",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-m-55",
-      "branch": "Ground Troops",
-      "quantity": "31",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-o-2a-skymaster",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-cessna-310",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-md-520n",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-md-500e",
+      "equipmentId": "eq-m74",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-bell-205",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-r-44-raven-ii",
+      "equipmentId": "eq-ub-m-52",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     },
     {
-      "equipmentId": "eq-bering-65",
+      "equipmentId": "eq-m101",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-camcraft",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-yp-660",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-defiant-85",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-swiftships-77",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-swiftships-65",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-type-44",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Salvadoran Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 51
+    },
+    {
+      "country": "Spain",
+      "share": 4
+    },
+    {
+      "country": "Belgium",
+      "share": 4
+    },
+    {
+      "country": "Germany",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 89,
+    "status": "On Track",
+    "modernization": 75,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 180 catalogued systems from 23 supplier nations, defence spending 0.7% of GDP (~$13.6B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Salvadoran Armed Forces"
+      "Mexican Air Force",
+      "List of ships of the Mexican Navy",
+      "List of equipment of the Salvadoran Army"
     ]
   }
 }

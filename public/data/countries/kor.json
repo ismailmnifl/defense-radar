@@ -5,6 +5,7 @@
   "region": "East Asia",
   "globalRank": 5,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Area_IV_ROK_Commander_CoC_%288760853%29.jpg/250px-Area_IV_ROK_Commander_CoC_%288760853%29.jpg",
   "activePersonnel": "500,000",
   "activePersonnelNum": 500000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.6% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $47.8B (2.6% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $47.8B (2.6% of GDP)."
   },
   "budgetHistory": [
     {
@@ -653,8 +654,49 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Daewoo Precision Industries",
+      "share": 13
+    },
+    {
+      "country": "SNT Motiv",
+      "share": 9
+    },
+    {
+      "country": "—",
+      "share": 7
+    },
+    {
+      "country": "Korea Tacoma",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 86,
+    "status": "On Track",
+    "modernization": 65,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 90 catalogued systems from 33 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-68b98fe0f0cfae71",
+      "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "Faced by a belligerent neighbor to its north, one whose military outnumbers it by nearly three to one, South Korea is putting its trust in unmanned technology.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

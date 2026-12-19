@@ -5,6 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 41,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Philippines_Army_Sabrah_tank.jpg/250px-Philippines_Army_Sabrah_tank.jpg",
   "activePersonnel": "146,250",
   "activePersonnelNum": 146250,
   "economy": {
@@ -13,849 +14,240 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
     {
-      "equipmentId": "eq-aav7a1",
-      "branch": "Marines",
-      "quantity": "8",
+      "equipmentId": "eq-colonel-jesus-villamor-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (Philippine Air Force)."
     },
     {
-      "equipmentId": "eq-chaiseri-awav",
-      "branch": "Marines",
-      "quantity": "- (+5)",
+      "equipmentId": "eq-clark-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (Philippine Air Force)."
     },
     {
-      "equipmentId": "eq-lav-300",
-      "branch": "Marines",
-      "quantity": "1211",
+      "equipmentId": "eq-colonel-ernesto-rabina-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (Philippine Air Force)."
     },
     {
-      "equipmentId": "eq-commando",
-      "branch": "Marines",
-      "quantity": "18",
+      "equipmentId": "eq-cesar-basa-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (Philippine Air Force)."
     },
     {
-      "equipmentId": "eq-kia-kltv",
-      "branch": "Marines",
+      "equipmentId": "eq-basilio-fernando-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-major-danilo-atienza-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-naval-station-ernesto-ogbinar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-isidro-juan-paredes-air-station",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-jose-gozar-air-station",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-restituto-para-al-air-station",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-benito-ebuen-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-guiuan-airfield",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonio-bautista-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-mt-salakot-air-station",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-edwin-andrews-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-rajah-buayan-air-station",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-colonel-godofredo-juliano-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-davao-air-station",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Philippine Air Force)."
+    },
+    {
+      "equipmentId": "eq-displacement-3-200-tonnes-length-118-4-meters-complement-tbc",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-miguel-malvar",
+      "branch": "Navy",
+      "quantity": "2 (+2 )",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-diego-silang",
+      "branch": "Navy",
+      "quantity": "FFG-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-tbc",
+      "branch": "Navy",
+      "quantity": "FFG-8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-jose-rizal",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-antonio-luna",
+      "branch": "Navy",
+      "quantity": "FFG-15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-displacement-1-200-tonnes-length-88-3-meters-complement-95",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
+    },
+    {
+      "equipmentId": "eq-conrado-yap",
+      "branch": "Navy",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-kovico-kmpv",
-      "branch": "Marines",
-      "quantity": "61",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-cs-vp3-mrap",
-      "branch": "Marines",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-am-general-hmmwv",
-      "branch": "Marines",
+      "equipmentId": "eq-displacement-2-400-2450-tonnes-length-94-5-meters-complement",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-maxi-ambulance",
-      "branch": "Marines",
-      "quantity": "4",
+      "equipmentId": "eq-rajah-sulayman",
+      "branch": "Navy",
+      "quantity": "2 (+4)",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-uro-vamtac",
-      "branch": "Marines",
-      "quantity": "2",
+      "equipmentId": "eq-rajah-lakandula",
+      "branch": "Navy",
+      "quantity": "PS-21",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-marine-multi-purpose-vehicle",
-      "branch": "Marines",
-      "quantity": "8",
+      "equipmentId": "eq-rajah-humabon",
+      "branch": "Navy",
+      "quantity": "PS-22",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-delta-mini-cruiser",
-      "branch": "Marines",
-      "quantity": "In Service",
+      "equipmentId": "eq-sultan-kudarat",
+      "branch": "Navy",
+      "quantity": "PS-23",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-m151",
-      "branch": "Marines",
-      "quantity": "In Service",
+      "equipmentId": "eq-datu-marikudo",
+      "branch": "Navy",
+      "quantity": "PS-24",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
-      "equipmentId": "eq-kia-km45",
-      "branch": "Marines",
-      "quantity": "<5012",
+      "equipmentId": "eq-datu-sikatuna",
+      "branch": "Navy",
+      "quantity": "PS-25",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-freightliner-m2",
-      "branch": "Marines",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-uro-tturo-4wd",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m35-truck",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-kia-km25",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m939-truck",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-kia-km50",
-      "branch": "Marines",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-mack-defense-granite",
-      "branch": "Marines",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-larc-v",
-      "branch": "Marines",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-rsg60",
-      "branch": "Marines",
-      "quantity": "- (+240)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m75-mortar",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-81-pth1-mortar",
-      "branch": "Marines",
-      "quantity": "- (+6)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-81-mx2-km-mortar",
-      "branch": "Marines",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m29-mortar",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-120-mx2-sm",
-      "branch": "Marines",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-soltam-m-71",
-      "branch": "Marines",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m101",
-      "branch": "Marines",
-      "quantity": "~23",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-mod-56",
-      "branch": "Marines",
-      "quantity": "~20",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-brahmos",
-      "branch": "Marines",
-      "quantity": "2 Missile Batteries (+1)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-aerovironment-rq-20-puma",
-      "branch": "Marines",
-      "quantity": "2 systems",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-aerovironment-rq-11-raven",
-      "branch": "Marines",
-      "quantity": "1 system",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-mag-aerospace-super-swiper-ii",
-      "branch": "Marines",
-      "quantity": "6 system",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-riverine-patrol-boat",
-      "branch": "Marines",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-combat-rubber-raiding-craft",
-      "branch": "Marines",
-      "quantity": ">25",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-patrol-craft-coastal",
-      "branch": "Marines",
-      "quantity": "+16",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-martac-devil-ray-t38",
-      "branch": "Marines",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-phlippine-marine-pattern",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-full-assault-shell-technology",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-pasgt",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-cvch",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-marom-dolphin-fusion-system",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-all-purpose-lightweight-individual-carrying-equipment",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m1911-pistol",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-rock-island-armory-1911",
-      "branch": "Marines",
-      "quantity": "unknown (+5,000)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-glock-21",
-      "branch": "Marines",
-      "quantity": "200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-glock-17",
-      "branch": "Marines",
-      "quantity": "– (+5,000)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-mp5",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m16-rifle",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-pvar-rifle",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-night-fighting-weapons-system",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-m4-m4a1",
-      "branch": "Marines",
-      "quantity": "unknown~7,412",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-dasan-dsar",
-      "branch": "Marines",
-      "quantity": "1,420",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-lmt-mk-18-cqbr",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-lmt-cqb",
-      "branch": "Marines",
-      "quantity": "300",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-hk416",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-car-15",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-sr-88",
-      "branch": "Marines",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-t-50-golden-eagle",
-      "branch": "Air Force",
-      "quantity": "11",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-embraer-emb-314",
-      "branch": "Air Force",
-      "quantity": "6 (+6)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna-208",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-atr-72",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-ptdi-nc-212",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-casa-c-295",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-c-130-hercules",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-c-130j-super-hercules",
-      "branch": "Air Force",
-      "quantity": "- (+3)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-gulfstream-g280",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-hawker-800",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna-210",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-bell-205",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-bell-412",
-      "branch": "Air Force",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-pzl-w-3",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-uh-60",
-      "branch": "Air Force",
-      "quantity": "48",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-s-76",
-      "branch": "Air Force",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-md-500-defender",
-      "branch": "Air Force",
-      "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-aw109",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-tai-t129",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-chinook-ch-47",
-      "branch": "Air Force",
-      "quantity": "- (+6)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna-t-41",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-siai-marchetti-sf-260",
-      "branch": "Air Force",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-siai-marchetti-s-211",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-hermes-900",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-hermes-450",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-blue-horizon",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-insitu-scaneagle",
-      "branch": "Air Force",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-military-air-ordnance-inflictor",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-paragon-quadcopter-drone",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-air-military-ordnance-carrier",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-fixed-wing-armed-drone",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-skywalker",
-      "branch": "Air Force",
-      "quantity": "1 1 1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-long-range-armed-wing-integrated-network-drone",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-spyder-philippine-air-defense-system",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-m39-cannon",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-iai-elta-elm-2288er-ad-star",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-iai-elta-elm-2106ng-atar",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-mitsubishi-electric-j-fps-3me",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-mitsubishi-electric-j-tps-p14me",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cadillac-gage-commando-4-4",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-kia-kltv",
-      "branch": "Air Force",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-kovico-kmpv",
-      "branch": "Air Force",
-      "quantity": "- (+2)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-kia-km450",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-kia-km250",
-      "branch": "Air Force",
-      "quantity": "50",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-m35",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-isuzu-n",
-      "branch": "Air Force",
-      "quantity": "40",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-isuzu-f",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-mitsubishi-fuso-canter",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-tatra-t815-7",
-      "branch": "Air Force",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-sinotruk-howo",
-      "branch": "Air Force",
-      "quantity": "6 2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-nissan-navara",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-toyota-hi-lux",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-mitsubishi-strada",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-toyota-innova",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-toyota-corolla",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-ford-e350",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-solar-air-conditioned-vehicle-electric-recycled-system",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-hyundai-70df-7-tailift-fd-30-jac-cpcd30h",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-sany-stc250",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
-    },
-    {
-      "equipmentId": "eq-doosan-dx",
-      "branch": "Air Force",
-      "quantity": "4 2 6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Navy)."
     },
     {
       "equipmentId": "eq-sabrah",
@@ -1278,13 +670,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Philippine Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 22
+    },
+    {
+      "country": "China",
+      "share": 17
+    },
+    {
+      "country": "Japan",
+      "share": 12
+    },
+    {
+      "country": "Japan Philippines",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 75,
+    "status": "On Track",
+    "modernization": 66,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 93 catalogued systems from 20 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Philippine Marine Corps",
-      "List of equipment of the Philippine Air Force",
+      "Philippine Air Force",
+      "List of equipment of the Philippine Navy",
       "List of equipment of the Philippine Army"
     ]
   }

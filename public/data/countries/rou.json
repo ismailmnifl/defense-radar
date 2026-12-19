@@ -5,6 +5,7 @@
   "region": "Eastern Europe",
   "globalRank": 52,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/20100717_EC225_1.jpg/250px-20100717_EC225_1.jpg",
   "activePersonnel": "69,900",
   "activePersonnelNum": 69900,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.3% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $9.7B (2.3% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $9.7B (2.3% of GDP)."
   },
   "budgetHistory": [
     {
@@ -23,424 +24,599 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-set-7k",
-      "branch": "Ground Troops",
-      "quantity": "20",
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "64 / 67",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-set-7kb",
-      "branch": "Ground Troops",
-      "quantity": "20",
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "0",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-set-7kd",
-      "branch": "Ground Troops",
-      "quantity": "20",
+      "equipmentId": "eq-antonov-an-30",
+      "branch": "Air Force",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-iar-37",
-      "branch": "Ground Troops",
-      "quantity": "50",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-38",
-      "branch": "Ground Troops",
-      "quantity": "75",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-39",
-      "branch": "Ground Troops",
-      "quantity": "255",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-80",
-      "branch": "Ground Troops",
-      "quantity": "49",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-80a",
-      "branch": "Ground Troops",
-      "quantity": "85",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-80b",
-      "branch": "Ground Troops",
-      "quantity": "55",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-80c",
-      "branch": "Ground Troops",
-      "quantity": "60",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-81",
-      "branch": "Ground Troops",
-      "quantity": "50",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-iar-81c",
-      "branch": "Ground Troops",
-      "quantity": "150",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-jrs-79b",
-      "branch": "Ground Troops",
-      "quantity": "36",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-jrs-79b1",
-      "branch": "Ground Troops",
-      "quantity": "31",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-tacam-t-60",
-      "branch": "Ground Troops",
-      "quantity": "34 converted from captured T-6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-tacam-r-2",
-      "branch": "Ground Troops",
-      "quantity": "21 converted from Panzer 35(t)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-v-n-torul-de-care-r35",
-      "branch": "Ground Troops",
-      "quantity": "30 converted from R35s",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-mare-al",
-      "branch": "Ground Troops",
-      "quantity": "6 prototypes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-br-tianu",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-amiral-murgescu",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-marsuinul",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-rechinul",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-ori-a-m1941",
-      "branch": "Ground Troops",
-      "quantity": "6,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-arge",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-15-2-mm-model-1943",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-75-mm-re-i-a-model-1943",
-      "branch": "Ground Troops",
-      "quantity": "375",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-120-mm-re-i-a-model-1942",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-malaxa-ue-carrier",
-      "branch": "Ground Troops",
-      "quantity": "300",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-t-1-tractor",
-      "branch": "Ground Troops",
-      "quantity": "1,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-bloch-mb-210",
-      "branch": "Ground Troops",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-bristol-blenheim-mk-i",
-      "branch": "Ground Troops",
-      "quantity": "40",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-dornier-do-17m",
-      "branch": "Ground Troops",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-focke-wulf-fw-189a-2",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-focke-wulf-fw-58",
-      "branch": "Ground Troops",
-      "quantity": "34",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-hawker-hurricane-mk-i",
-      "branch": "Ground Troops",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-heinkel-he-111e",
-      "branch": "Ground Troops",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-heinkel-he-111h",
-      "branch": "Ground Troops",
-      "quantity": "42",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-heinkel-he-112b-1-b-2",
-      "branch": "Ground Troops",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-henschel-hs-129b-2",
-      "branch": "Ground Troops",
-      "quantity": "40",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-junkers-ju-86e",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-junkers-ju-87d-3-d-5",
-      "branch": "Ground Troops",
-      "quantity": "90",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-junkers-ju-88a",
-      "branch": "Ground Troops",
-      "quantity": "69",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-junkers-ju-88d",
-      "branch": "Ground Troops",
-      "quantity": "19",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-messerschmitt-bf-109e",
-      "branch": "Ground Troops",
-      "quantity": "69",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-messerschmitt-bf-109f",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-c-27j-spartan",
+      "branch": "Air Force",
       "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-messerschmitt-bf-109g",
-      "branch": "Ground Troops",
-      "quantity": "200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-messerschmitt-bf-110c",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-messerschmitt-bf-110e",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
-    },
-    {
-      "equipmentId": "eq-messerschmitt-bf-110f",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
       "quantity": "9",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-potez-543",
-      "branch": "Ground Troops",
-      "quantity": "10",
+      "equipmentId": "eq-airbus-h175",
+      "branch": "Air Force",
+      "quantity": "0",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-potez-631-633",
-      "branch": "Ground Troops",
-      "quantity": "53",
+      "equipmentId": "eq-airbus-h225",
+      "branch": "Air Force",
+      "quantity": "0",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-pzl-p-11b",
-      "branch": "Ground Troops",
-      "quantity": "50",
+      "equipmentId": "eq-iar-330",
+      "branch": "Air Force",
+      "quantity": "56",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-pzl-p-11f",
-      "branch": "Ground Troops",
-      "quantity": "95",
+      "equipmentId": "eq-iar-99",
+      "branch": "Air Force",
+      "quantity": "21",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-pzl-p-24e",
-      "branch": "Ground Troops",
-      "quantity": "30",
+      "equipmentId": "eq-iar-316",
+      "branch": "Air Force",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-savoia-marchetti-sm-79b",
-      "branch": "Ground Troops",
-      "quantity": "24",
+      "equipmentId": "eq-yakovlev-yak-52",
+      "branch": "Air Force",
+      "quantity": "14",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-renault-ft",
-      "branch": "Ground Troops",
-      "quantity": "78",
+      "equipmentId": "eq-mim-104-patriot",
+      "branch": "Air Force",
+      "quantity": "3 batteries",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-r-1",
-      "branch": "Ground Troops",
-      "quantity": "36",
+      "equipmentId": "eq-mim-23-hawk",
+      "branch": "Air Force",
+      "quantity": "8 batteries",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-r-2",
-      "branch": "Ground Troops",
-      "quantity": "152",
+      "equipmentId": "eq-iris-t-sl",
+      "branch": "Air Force",
+      "quantity": "0",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-renault-r35",
-      "branch": "Ground Troops",
-      "quantity": "75",
+      "equipmentId": "eq-spyder",
+      "branch": "Air Force",
+      "quantity": "0",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
     },
     {
-      "equipmentId": "eq-t-3",
-      "branch": "Ground Troops",
-      "quantity": "12",
+      "equipmentId": "eq-s-60-57mm",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-skynex",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-p-14",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-p-18",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-p-37",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-prv-13",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-an-tps-79",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-an-fps-117",
+      "branch": "Air Force",
+      "quantity": "(5) FPS-117 / (7) TPS-77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gm200-mm-a",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian Air Force)."
+    },
+    {
+      "equipmentId": "eq-vanguard",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-victorious",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-vigilant",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-vengeance",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-astute",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-ambush",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-artful",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-audacious",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-anson",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-agamemnon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-queen-elizabeth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-prince-of-wales",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-45-destroyer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dauntless",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-diamond",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dragon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-defender",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-duncan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-23-frigate",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-sutherland",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-kent",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-portland",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-st-albans",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-river",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-severn",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-mersey",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-forth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-medway",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-trent",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-tamar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-spey",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hunt",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-cattistock",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-brocklesby",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-middleton",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-hurworth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sandown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-archer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-biter",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-smiter",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-pursuer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-blazer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dasher",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-puncher",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-charger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-ranger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-trumpeter",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-express",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-example",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-explorer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-exploit",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-tracker",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-raider",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cutlass",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dagger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-scott",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sea",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-aln-139",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-buccaneer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sea-vixen",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Navy ships)."
     },
     {
       "equipmentId": "eq-m2017",
@@ -863,12 +1039,54 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Romania",
+      "share": 29
+    },
+    {
+      "country": "United States",
+      "share": 18
+    },
+    {
+      "country": "Soviet Union",
+      "share": 11
+    },
+    {
+      "country": "Germany",
+      "share": 8
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 72,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 145 catalogued systems from 24 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-faebeb79282a1e60",
+      "title": "Romania Says Russian Drones Hit Three Merchant Ships in Its Territorial Waters",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-19",
+      "summary": "Romania's president has said that drones launched by Russia from Crimea struck three merchant ships off the Romanian Black Sea coast near Sulina, setting at least two of them on fire, Radio Romania Constanta reported. Th...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of Romanian military equipment of World War II",
+      "Romanian Air Force",
+      "List of active Royal Navy ships",
       "List of equipment of the Romanian Armed Forces"
     ]
   }

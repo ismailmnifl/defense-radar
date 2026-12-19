@@ -5,6 +5,7 @@
   "region": "East Asia",
   "globalRank": 31,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gangneung_sub_8990.jpg/250px-Gangneung_sub_8990.jpg",
   "activePersonnel": "1,280,000",
   "activePersonnelNum": 1280000,
   "economy": {
@@ -13,10 +14,612 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-uiju-airfield",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-panghyon-naamsi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-taechon-airfield",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-kaech-on-airfield",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-pukch-ang-airport",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-samjangkol",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-sunchon-airport",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-kanch-on",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-21",
+      "branch": "Air Force",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-29",
+      "branch": "Air Force",
+      "quantity": "35 (4 airworthy)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23",
+      "branch": "Air Force",
+      "quantity": "56 (6 airworthy)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "34 (10 airworthy)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-28",
+      "branch": "Air Force",
+      "quantity": "80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-shenyang-f-5",
+      "branch": "Air Force",
+      "quantity": "106",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-6",
+      "branch": "Air Force",
+      "quantity": "97",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-7",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-il-76td",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-pac-p-750",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-an-2",
+      "branch": "Air Force",
+      "quantity": "270",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-24",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-pzl-mi-2",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-harbin-z-5",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-14",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-26",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-md-helicopters-md-500",
+      "branch": "Air Force",
+      "quantity": "84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-15",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-shenyang-ft-2",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-tupolev-tu-143",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-pchela",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-saetbyol-4",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-saetbyol-9",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-k-13",
+      "branch": "Air Force",
+      "quantity": "1050 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-23",
+      "branch": "Air Force",
+      "quantity": "250 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-27",
+      "branch": "Air Force",
+      "quantity": "60 medium range missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-unnamed-medium-range-air-to-air-missile",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-60",
+      "branch": "Air Force",
+      "quantity": "190 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-73",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-kn-05",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-agp-250",
+      "branch": "Air Force",
+      "quantity": "250 kg GNSS guided bomb",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-75",
+      "branch": "Air Force",
+      "quantity": "1950 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-125",
+      "branch": "Air Force",
+      "quantity": "300 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-200",
+      "branch": "Air Force",
+      "quantity": "75 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-pongae-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-pyoljji-1-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-kn-13",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-malligyong-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Korean People's Army Air Force)."
+    },
+    {
+      "equipmentId": "eq-sinpo-gorae",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-sang-o",
+      "branch": "Navy",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-yono",
+      "branch": "Navy",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-type-033",
+      "branch": "Navy",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-choe-hyon",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-najin",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-amnok",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-nampo",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-sariwon",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-fugas-minesweeper",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-nongo",
+      "branch": "Navy",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-soju",
+      "branch": "Navy",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-huangfeng",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-komar",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-sin-hung-torpedo-boat-ku-song-torpedo-boat",
+      "branch": "Navy",
+      "quantity": "84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-daedong-torpedo-boat",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-t-patrol-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-mayang-patrol-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-taechong-i-ii-patrol-boat",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hainan",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-chong-ju-patrol-boat",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-so-1-patrol-boat",
+      "branch": "Navy",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-shanghai-2",
+      "branch": "Navy",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-sinpo",
+      "branch": "Navy",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-chongjin",
+      "branch": "Navy",
+      "quantity": "54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-chaho",
+      "branch": "Navy",
+      "quantity": "59",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hantae",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hungnam",
+      "branch": "Navy",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hanchon",
+      "branch": "Navy",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-kong-bang-i-ii-iii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-chong-jin-based-on-chaho",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-nampo-a-b",
+      "branch": "Navy",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-kongbang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-yukto",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-at-f",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-yongdo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-kowan",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
+    {
+      "equipmentId": "eq-nalchi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Korean People's Navy)."
+    },
     {
       "equipmentId": "eq-granite-b",
       "branch": "Ground Troops",
@@ -436,393 +1039,44 @@
       "quantity": "260 in service 150 more planne",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
-    },
-    {
-      "equipmentId": "eq-ssh-40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-ushanka",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-peaked-cap",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-chicom",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-granite-b-style",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-multicam",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-64",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-makarov-pm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-70",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-baek-du-san",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-cz-82",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-fn-baby-browning",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-inglis-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-pps-43",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-vz-61",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-98-submachine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-sterling",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-ks-23",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-vepr-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-98-assault-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-98",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-56",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-68",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-88",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-ak-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-88-bullpup",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-unnamed-oicw-type-weapon-type-88-3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-norinco-cq",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-jeogyeok-bochong-type-78",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-dragunov-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-rpd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-rpk-74",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-73",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-82",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-gun-2-minigun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-dshkm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-nsv",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-kpv",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-gp-25",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-ags-17",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-roks-3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-zm-87",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-mosin-nagant",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-63",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-t-54-55",
-      "branch": "Ground Troops",
-      "quantity": "1,000 −1,600",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-type-59",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-t-62",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-chonma-ho",
-      "branch": "Ground Troops",
-      "quantity": "Locally produced T-62",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-pokpung-ho",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-songun-915",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-cheonma-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-pt-76",
-      "branch": "Ground Troops",
-      "quantity": "560",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-m1985",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
-    },
-    {
-      "equipmentId": "eq-btr-80a",
-      "branch": "Ground Troops",
-      "quantity": "32",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "North Korea",
+      "share": 30
+    },
+    {
+      "country": "Soviet Union",
+      "share": 17
+    },
+    {
+      "country": "China",
+      "share": 7
+    },
+    {
+      "country": "Daewoo Precision Industries",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 77,
+    "status": "On Track",
+    "modernization": 72,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 146 catalogued systems from 34 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Republic of Korea Army",
-      "List of equipment of the Korean People's Army Ground Force"
+      "Korean People's Army Air Force",
+      "List of active ships of the Korean People's Navy",
+      "List of equipment of the Republic of Korea Army"
     ]
   }
 }

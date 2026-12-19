@@ -5,6 +5,7 @@
   "region": "South Asia",
   "globalRank": 4,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/INSV_Kaundinya.jpg/250px-INSV_Kaundinya.jpg",
   "activePersonnel": "1,475,750",
   "activePersonnelNum": 1475750,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.3% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $92.1B (2.3% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $92.1B (2.3% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,846 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-dassault-mirage-2000",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-rafale",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-rafale-dh",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-tejas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-tejas-mk-1a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mig-29upg",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mig-29ub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30mki",
+      "branch": "Air Force",
+      "quantity": "12 on order, 84 to be upgraded",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-sepecat-jaguar",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-jaguar-is",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-tejas-mk-1a-trainer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-beriev-a-50",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-145i",
+      "branch": "Air Force",
+      "quantity": "6 planned",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321",
+      "branch": "Air Force",
+      "quantity": "6 ex-Air India aircraft, to be",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-5000",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-707",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-737",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-g100",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-kc-135",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-78",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-kc-767",
+      "branch": "Air Force",
+      "quantity": "6 Planned. Pre-owned aircraft",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-777",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-legacy-600",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-c-295",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-32",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-an-32",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-dornier-228",
+      "branch": "Air Force",
+      "quantity": "6 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hawker-siddeley-hs-748",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-17",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-alouette-iii",
+      "branch": "Air Force",
+      "quantity": "79",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cheetal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-sa-315b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-dhruv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-light-utility-helicopter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-ah-64",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-prachand",
+      "branch": "Air Force",
+      "quantity": "66 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-rudra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Air Force",
+      "quantity": "102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-kiran",
+      "branch": "Air Force",
+      "quantity": "77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-htt-40",
+      "branch": "Air Force",
+      "quantity": "67 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-pipistrel-virus",
+      "branch": "Air Force",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-searcher",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-9-reaper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-asteria-at",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-drdo-nishant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ift-switch",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-johnnette-jf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-newspace-beluga-nimbus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-endure-sabal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-raphe-mphibr-mr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-gati",
+      "branch": "Air Force",
+      "quantity": "20 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Indian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-unknown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kaundinya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-arihant",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-arighaat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-aridhaman",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kalvari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-khanderi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-karanj",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vela",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vagir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vagsheer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sindhughosh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhuratna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhukesari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhukirti",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhuvijay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhurashtra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-shishumar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shankush",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shalki",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shankul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vikrant",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kiev",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-austin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-shardul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kesari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-airavat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-magar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mk-iv-lcu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-52",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-53",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-54",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-55",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-56",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-57",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-58",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-visakhapatnam",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mormugao",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-imphal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-surat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kolkata",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kochi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-chennai",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-delhi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mysore",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mumbai",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rajput",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ranvir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ranvijay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-nilgiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-himgiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-udaygiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-taragiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-dunagiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mahendragiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-shivalik",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-satpura",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sahyadri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-talwar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ins-trishul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indian Navy ships)."
+    },
     {
       "equipmentId": "eq-arjun-mk-1arjun-mk-1a",
       "branch": "Ground Troops",
@@ -443,11 +1284,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "India",
+      "share": 36
+    },
+    {
+      "country": "United States",
+      "share": 8
+    },
+    {
+      "country": "Soviet Union",
+      "share": 3
+    },
+    {
+      "country": "France",
+      "share": 2
+    }
+  ],
+  "rightTrack": {
+    "score": 89,
+    "status": "On Track",
+    "modernization": 75,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 180 catalogued systems from 54 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List of active Indian military aircraft",
+      "List of active Indian Navy ships",
       "List of equipment of the Indian Army"
     ]
   }

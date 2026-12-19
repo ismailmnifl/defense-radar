@@ -5,6 +5,7 @@
   "region": "Middle East",
   "globalRank": 16,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Velayat_94_-_Last_day_%2874%29.jpg/250px-Velayat_94_-_Last_day_%2874%29.jpg",
   "activePersonnel": "610,000",
   "activePersonnelNum": 610000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.1% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $7.4B (2.1% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $7.4B (2.1% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,454 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-grumman-f-14-tomcat",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hesa-saeqeh",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hesa-kowsar",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hesa-azarakhsh",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-7",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-f1",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-northrop-f-5-tiger-ii",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-24",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3-orion",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-20",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-50",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-fokker-f27-friendship",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-6-porter",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-707",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-747",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-jetstar",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-yak-130",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pac-mfi-17-mushshak",
+      "branch": "Air Force",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7-turbo-trainer",
+      "branch": "Air Force",
+      "quantity": "45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-bonanza",
+      "branch": "Air Force",
+      "quantity": "28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agusta-bell-206",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agusta-bell-212",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kilo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-ghadir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-kaman",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-sina",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-hendijan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-kaivan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-parvin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-kajami",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-mil-55",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-c14",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-mk-ii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-mk-iii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-shahin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-hengam",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-larak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-tonb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-lavan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-karbala",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-qeshm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-hormoz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-farour",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-sr-n6",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-bh-7",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-kangan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-taheri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-shahid-marjni",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-amir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-bandar-abbas",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-bushehr",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-delvar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-delvar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-sirjan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-charak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-chiroo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-souru",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
+    {
+      "equipmentId": "eq-iris-dayer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current ships of the Islamic Republic of Iran Navy)."
+    },
     {
       "equipmentId": "eq-dpm",
       "branch": "Ground Troops",
@@ -443,11 +892,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Iran",
+      "share": 33
+    },
+    {
+      "country": "US",
+      "share": 9
+    },
+    {
+      "country": "United States",
+      "share": 6
+    },
+    {
+      "country": "Iran Soviet Union",
+      "share": 5
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 70,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 124 catalogued systems from 37 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List of aircraft of the Iranian Air Force",
+      "List of current ships of the Islamic Republic of Iran Navy",
       "List of equipment of the Iranian Army"
     ]
   }

@@ -5,6 +5,7 @@
   "region": "West Africa",
   "globalRank": 33,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pakistan_JF-17_%28modified%29.jpg/250px-Pakistan_JF-17_%28modified%29.jpg",
   "activePersonnel": "143,000",
   "activePersonnelNum": 143000,
   "economy": {
@@ -13,150 +14,10 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
-    {
-      "equipmentId": "eq-multicam",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-u-s-woodland",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-corlon-m80",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-mich",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-fast",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-thales-sophie-lr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-eotech-gpnvg-18",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-mepro-m21",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-mepro-mx3-f-t",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-mp5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-iwi-tavor",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-alfa",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-beryl-m762",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-103",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-fb-mini-beryl",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-fn-fnc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-daewoo-k2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-47",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
     {
       "equipmentId": "eq-jf-17-thunder",
       "branch": "Air Force",
@@ -578,406 +439,455 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Air Force)."
     },
     {
-      "equipmentId": "eq-mas-36",
+      "equipmentId": "eq-meko-360-type-h1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-thunder",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-centenary",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-opv-76",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-tuzla",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-andoni",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-sagbama",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-zaria",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-chamsuri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-nguru",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-dorina",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-okpoku",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-shaldag",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-manta",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-c-falcon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-aresa-1800-fighter-ii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-wave-rider",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-defender-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-cedric",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-epenal-gunboat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-swift-sea-stalker",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-lst-100",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-emer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-argungu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-makurdi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-lerici",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-osv-190",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-osv-115",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-fcs-4008",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-rigid-hulled-inflatable-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-asr-tug",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-kyanwa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-westland-lynx",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw109",
+      "branch": "Navy",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-aw139",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-ar-500b",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-alti-transition",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-ads-aerostar",
+      "branch": "Navy",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-remoeye-002bs",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Nigerian Navy)."
+    },
+    {
+      "equipmentId": "eq-multicam",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-karabiner-98k",
+      "equipmentId": "eq-u-s-woodland",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-sks",
+      "equipmentId": "eq-corlon-m80",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-ak-74m",
+      "equipmentId": "eq-mich",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-ak-63",
+      "equipmentId": "eq-fast",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-amd-65",
+      "equipmentId": "eq-thales-sophie-lr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-zastava-m70",
+      "equipmentId": "eq-eotech-gpnvg-18",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-type-56-assault-rifle",
+      "equipmentId": "eq-mepro-m21",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-mpi-km",
+      "equipmentId": "eq-mepro-mx3-f-t",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
+      "equipmentId": "eq-browning-hi-power",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-vz-58",
+      "equipmentId": "eq-heckler-koch-mp5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-kbk-akms",
+      "equipmentId": "eq-iwi-tavor",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-type-68",
+      "equipmentId": "eq-ak-alfa",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-bushmaster-xm-15",
+      "equipmentId": "eq-beryl-m762",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-m16-rifle",
+      "equipmentId": "eq-ak-103",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-stg-44",
-      "branch": "Ground Troops",
-      "quantity": "2,200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-norinco-cq",
+      "equipmentId": "eq-fb-mini-beryl",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-daewoo-k2c",
+      "equipmentId": "eq-fn-fnc",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g36",
+      "equipmentId": "eq-daewoo-k2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-fn-fal",
+      "equipmentId": "eq-ak-47",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-heckler-and-koch-g3",
+      "equipmentId": "eq-akm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mosin-nagant",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dragunov-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-psl-fpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-tabuk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m14-ebr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-elmech-em-992",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-steyr-ssg-69",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-am-50-sayyad",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-67-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-80",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-mg3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m240",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m249",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rp-46",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-81",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-m1919a6",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kgk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dshk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kpv",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m2-browning",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-benelli-m3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-franchi-spas-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-double-barreled-shotgun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-17",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-19",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-walther-p99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-makarov-pm-pistol",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mk-2-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m62-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rgd-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-f1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-hg-85",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 16
+    },
+    {
+      "country": "China",
+      "share": 12
+    },
+    {
+      "country": "France",
+      "share": 12
+    },
+    {
+      "country": "Turkey",
+      "share": 5
+    }
+  ],
+  "rightTrack": {
+    "score": 76,
+    "status": "On Track",
+    "modernization": 69,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 43 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Nigerian Army",
       "List of equipment of the Nigerian Air Force",
-      "List of military equipment of the Islamic State"
+      "Nigerian Navy",
+      "List of equipment of the Nigerian Army"
     ]
   }
 }

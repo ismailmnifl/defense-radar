@@ -5,6 +5,7 @@
   "region": "North America",
   "globalRank": 1,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/XM17-XM18_Modular_Handgun.jpg/250px-XM17-XM18_Modular_Handgun.jpg",
   "activePersonnel": "1,315,600",
   "activePersonnelNum": 1315600,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "3.1% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $954.0B (3.1% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $954.0B (3.1% of GDP)."
   },
   "budgetHistory": [
     {
@@ -1284,168 +1285,257 @@
     },
     {
       "equipmentId": "eq-acv",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "352 ACV-P 29 ACV-C",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-lav-25",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "488",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-command-and-control",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-logistics-cargo-carrier",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-electronic-warfare",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-recovery",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-anti-tank",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-self-propelled-mortar",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-light-nuclear-biological-and-chemical-reconnaissance",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-m142-himars",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "47 (as of 2022) 10 batteries",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-nmesis",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "261 by 2033",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-mtvr",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "11,400",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-lvsr",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-cougar",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "1,725",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-jltv",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "3,700",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-m-atv",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "704",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-m1161-growler",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "~1,600",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-mrzr",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-hmmwv",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-buffalo",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "38",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-husky",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-m9-ace",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     },
     {
       "equipmentId": "eq-p-19r-arff",
-      "branch": "Marines",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 39
+    },
+    {
+      "country": "Boeing",
+      "share": 10
+    },
+    {
+      "country": "Lockheed Martin",
+      "share": 8
+    },
+    {
+      "country": "Belgium United States",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 77,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 84,
+    "analysis": "Algorithmic baseline from open-source data: 203 catalogued systems from 42 supplier nations, defence spending 3.1% of GDP (~$954.0B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-95aed0d022ddef5e",
+      "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-19",
+      "summary": "The Pentagon needs to \"take a hard look at what will have to be cut\" to continue with Sentinel, Rep. Adam Smith has warned. The post Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair appear...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
+    {
+      "id": "news-rss-9f64fae0bd1ef091",
+      "title": "US Navy Takes Delivery of Virginia-Class Attack Submarine Arkansas",
+      "supplier": "HII",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-19",
+      "summary": "The US Navy has taken delivery of the Virginia-class fast-attack submarine Arkansas (SSN 800) from HII's Newport News Shipbuilding, the shipyard's final delivery from the class's Block IV batch, Naval News reported. The ...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-05f41312fefddf33",
+      "title": "Pentagon Officials Meet to Update Plans for Possible Cuba Operation: Report",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-19",
+      "summary": "Senior Pentagon officials have met this week to review and update plans for a possible US military operation against Cuba, ABC News reported, citing two US officials. The post Pentagon Officials Meet to Update Plans for ...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-c65214be671d8b87",
+      "title": "The Pentagon&#8217;s acquisition overhaul is stalling. America&#8217;s allies can help.",
+      "supplier": "Breaking Defense",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+      "confidence": "Confirmed",
+      "source": "Breaking Defense"
+    },
+    {
+      "id": "news-rss-193d772206598589",
+      "title": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard",
+      "supplier": "Rheinmetall",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-18",
+      "summary": "American Rheinmetall and Port Tampa Bay have signed a memorandum of understanding (MOU) to develop Rheinmetall’s first U.S. shipyard, dedicated to serial production of the GMF140-class frigate. Contingent on future procu...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

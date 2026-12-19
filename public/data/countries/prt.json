@@ -5,6 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 38,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/VPAF%27s_Airbus_C295.jpg/250px-VPAF%27s_Airbus_C295.jpg",
   "activePersonnel": "26,050",
   "activePersonnelNum": 26050,
   "economy": {
@@ -13,10 +14,584 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3-orion",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-c295",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-c-390",
+      "branch": "Air Force",
+      "quantity": "4(+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-50",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-6x",
+      "branch": "Air Force",
+      "quantity": "0(+3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-900",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canadair-dhc-515",
+      "branch": "Air Force",
+      "quantity": "0(+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw101",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-sar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-maritime-surveillance",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw119",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-uh-60l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-a-29-super-tucano",
+      "branch": "Air Force",
+      "quantity": "5(+7 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-socata-tb-30",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-dhc-1-chipmunk",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-tecnam-p-mentor",
+      "branch": "Air Force",
+      "quantity": "0(+7 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-uavision-ogassa",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-tekever-arx",
+      "branch": "Air Force",
+      "quantity": "0(+8 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-tekever-ar5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-iceye",
+      "branch": "Air Force",
+      "quantity": "3(+1 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Portuguese Air Force)."
+    },
+    {
+      "equipmentId": "eq-rainha-dona-am-lia",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-vasco-da-gama",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-adamastor",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-s-o-gabriel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-s-o-rafael",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-dom-carlos-i",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-carvalho-ara-jo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-rep-blica",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-gon-alo-velho",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-gon-alves-zarco",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-afonso-de-albuquerque",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-bartolomeu-dias",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-pedro-nunes",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-jo-o-de-lisboa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-bengo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-almeida-carvalho",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-cacheu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-ant-nio-enes",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-jo-o-coutinho",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-jacinto-c-ndido",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-general-pereira-d-e-a",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-augusto-castilho",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-hon-rio-barreto",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-baptista-de-andrade",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-jo-o-roby",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-afonso-cerqueira",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-oliveira-e-carmo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-tejo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-liz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-guadiana",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-douro",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-tamega",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-vouga",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-lima",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-d-o",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-nuno-trist-o",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-diogo-gomes",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-diogo-c-o",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-corte-real",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-p-ro-escobar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-lvares-cabral",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-pacheco-pereira",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-dom-francisco-de-almeida",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-almirante-pereira-da-silva",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-almirante-gago-coutinho",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-almirante-magalh-es-correia",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-comandante-jo-o-belo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-comandante-roberto-ivens",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-comandante-hermenegildo-capelo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-comandante-sacadura-cabral",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-cacine",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-cunene",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-mandovi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-rovuma",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-cuanza",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-geba",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-zaire",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-zambeze",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
+    {
+      "equipmentId": "eq-argos",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Portuguese Navy)."
+    },
     {
       "equipmentId": "eq-scssoldier-combat-system",
       "branch": "Ground Troops",
@@ -438,11 +1013,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 19
+    },
+    {
+      "country": "Germany",
+      "share": 11
+    },
+    {
+      "country": "Italy",
+      "share": 7
+    },
+    {
+      "country": "Portugal",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 77,
+    "status": "On Track",
+    "modernization": 72,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 142 catalogued systems from 38 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "Portuguese Air Force",
+      "List of ships of the Portuguese Navy",
       "List of equipment of the Portuguese Army"
     ]
   }

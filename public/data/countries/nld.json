@@ -5,6 +5,7 @@
   "region": "Western Europe",
   "globalRank": 34,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Netherlands-AirForce-King.svg/60px-Netherlands-AirForce-King.svg.png",
   "activePersonnel": "33,650",
   "activePersonnelNum": 33650,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "2.2% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $28.9B (2.2% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $28.9B (2.2% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,545 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-koning-der-nederlanden",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "52 (+ 5 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-saab-globaleye",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-mrtt",
+      "branch": "Air Force",
+      "quantity": "10 (+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-c-130h-30",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-c-390-millennium",
+      "branch": "Air Force",
+      "quantity": "0 (+ 5 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-g650",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-ah-64-apache",
+      "branch": "Air Force",
+      "quantity": "28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-nhindustries-nh90",
+      "branch": "Air Force",
+      "quantity": "19 (+ 5 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-as532-cougar",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-h225m-caracal",
+      "branch": "Air Force",
+      "quantity": "0 (+ 12 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-pc-7-mkx",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-mq-9a-reaper",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-iceye-sar",
+      "branch": "Air Force",
+      "quantity": "1 (+ 3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
+    },
+    {
+      "equipmentId": "eq-walrus",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-dolfijn",
+      "branch": "Navy",
+      "quantity": "S808",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bruinvis",
+      "branch": "Navy",
+      "quantity": "S810",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-karel-doorman-m",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-van-speijk",
+      "branch": "Navy",
+      "quantity": "F828",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-de-zeven-provinci-n",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tromp",
+      "branch": "Navy",
+      "quantity": "F803",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-de-ruyter",
+      "branch": "Navy",
+      "quantity": "F804",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-evertsen",
+      "branch": "Navy",
+      "quantity": "F805",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-holland",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-zeeland",
+      "branch": "Navy",
+      "quantity": "P841",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-friesland",
+      "branch": "Navy",
+      "quantity": "P842",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-groningen",
+      "branch": "Navy",
+      "quantity": "P843",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-den-helder",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rotterdam",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-karel-doorman",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lcu-3607",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lcvp-mk-v",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-alkmaar-tripartite-minehunter",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-zierikzee",
+      "branch": "Navy",
+      "quantity": "M862",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-willemstad",
+      "branch": "Navy",
+      "quantity": "M864",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-frisc-bc",
+      "branch": "Navy",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-frisc-rc",
+      "branch": "Navy",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-frisc-sc",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rhib-700",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rhib-2000",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rhib-2000d",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-alunaut-a7-frb",
+      "branch": "Navy",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pelikaan",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-soemba",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cerberus",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-argus",
+      "branch": "Navy",
+      "quantity": "A852",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-nautilus",
+      "branch": "Navy",
+      "quantity": "A853",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hydra",
+      "branch": "Navy",
+      "quantity": "A854",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-snellius",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-luymes",
+      "branch": "Navy",
+      "quantity": "A803",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-esb1604",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-noorderhaaks",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-zuiderhaaks",
+      "branch": "Navy",
+      "quantity": "Y8209",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-noordzee-asd-tug-2810-hybrid",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-waddenzee",
+      "branch": "Navy",
+      "quantity": "A872",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-zuiderzee",
+      "branch": "Navy",
+      "quantity": "A873",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-linge-delta-tug-2750",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-breezand",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-balgzand",
+      "branch": "Navy",
+      "quantity": "Y8019",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bolder",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-beting",
+      "branch": "Navy",
+      "quantity": "Y8024",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bakspier",
+      "branch": "Navy",
+      "quantity": "Y8025",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mv-new-amsterdam",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mv-southern-rock",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-trica",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-plyca",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-a",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-t",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-damen-stan-patrol-4207",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-zeearend",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-damen-stan-patrol-2706",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-damen-stan-patrol-2506",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-p42",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-p44",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
     {
       "equipmentId": "eq-m19-nfp-green",
       "branch": "Ground Troops",
@@ -219,11 +759,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Netherlands",
+      "share": 34
+    },
+    {
+      "country": "United States",
+      "share": 8
+    },
+    {
+      "country": "–",
+      "share": 4
+    },
+    {
+      "country": "Canada",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 87,
+    "status": "On Track",
+    "modernization": 67,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 105 catalogued systems from 45 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "Royal Netherlands Air and Space Force",
+      "List of active Royal Netherlands Navy ships",
       "List of equipment of the Royal Netherlands Army"
     ]
   }

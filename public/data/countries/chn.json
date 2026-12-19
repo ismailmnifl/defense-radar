@@ -5,6 +5,7 @@
   "region": "East Asia",
   "globalRank": 3,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/PLA-TACSHOOTER2021.png/250px-PLA-TACSHOOTER2021.png",
   "activePersonnel": "2,035,000",
   "activePersonnelNum": 2035000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "1.7% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $336.0B (1.7% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $336.0B (1.7% of GDP)."
   },
   "budgetHistory": [
     {
@@ -1087,8 +1088,61 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "China",
+      "share": 79
+    },
+    {
+      "country": "Soviet Union",
+      "share": 3
+    },
+    {
+      "country": "Russia",
+      "share": 2
+    },
+    {
+      "country": "France",
+      "share": 2
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 73,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 152 catalogued systems from 20 supplier nations, defence spending 1.7% of GDP (~$336.0B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-d82a60de7545292e",
+      "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+      "supplier": "Breaking Defense",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. ...",
+      "confidence": "Confirmed",
+      "source": "Breaking Defense"
+    },
+    {
+      "id": "news-rss-9d7b8ce49e6ace0b",
+      "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-18",
+      "summary": "The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan app...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

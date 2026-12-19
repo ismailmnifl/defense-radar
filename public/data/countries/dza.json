@@ -5,6 +5,7 @@
   "region": "North Africa",
   "globalRank": 27,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/KJ-500.jpg/250px-KJ-500.jpg",
   "activePersonnel": "139,000",
   "activePersonnelNum": 139000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "8.8% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $25.4B (8.8% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $25.4B (8.8% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,552 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-29m",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-24",
+      "branch": "Air Force",
+      "quantity": "39",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-reconnaissance",
+      "branch": "Air Force",
+      "quantity": "Modernised to MRK2 format in 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-34",
+      "branch": "Air Force",
+      "quantity": "14 N/A",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-35",
+      "branch": "Air Force",
+      "quantity": "9(+ 6 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-j-10",
+      "branch": "Air Force",
+      "quantity": "+40 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-57",
+      "branch": "Air Force",
+      "quantity": "2 (+ 4 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-1900",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-super-king-air",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-b350er",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beriev-be-200",
+      "branch": "Air Force",
+      "quantity": "2 (+ 2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kj-500",
+      "branch": "Air Force",
+      "quantity": "+5 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-il-76md",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-130h-30",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-l-100-hercules",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-casa-c295",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-6-porter",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-a340",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-iv",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-v",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-zlin-z-142",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-39-albatros",
+      "branch": "Air Force",
+      "quantity": "54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-advanced-trainer-light-attack-aircraft",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-130",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-28",
+      "branch": "Air Force",
+      "quantity": "42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-attack-helicopter-trainer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "104",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-26",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw139",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as355-cureuil",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kamov-ka-32",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-2",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-eh101-merlin",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw119",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pzl-w-3-sok",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-casic-wj-700-falcon",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-caig-wing-loong-ii",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-yabhon-flash-20",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-yabhon-united-40",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-tai-aksungur",
+      "branch": "Air Force",
+      "quantity": "0(+ 6 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-tai-anka",
+      "branch": "Air Force",
+      "quantity": "0(+ 10 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-denel-seeker",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-casc-rainbow",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ch-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aisheng-asn-209",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-project-636-1",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-project-877ekm",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-san-giorgio",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-kalaat-beni-hammed",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-kalaat-beni-rached",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-meko-a200",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-adhafer",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-koni",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-nanuchka",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-djebel-chenoua",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-type-056",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-lerici",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-osa-ii-missile-boat",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-kebir-patrol-boat",
+      "branch": "Navy",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-fpb98-mki-ocea-patrol-boat",
+      "branch": "Navy",
+      "quantity": "41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-alusafe-2000",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-el-idrissi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-osv-95",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-soummam",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-el-mellah",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-el-mourafik",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-el-mounjid",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-westland-super-lynx",
+      "branch": "Navy",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw101",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw139",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Algerian National Navy)."
+    },
     {
       "equipmentId": "eq-t-90sa",
       "branch": "Ground Troops",
@@ -441,435 +988,44 @@
       "quantity": "~225",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
-    },
-    {
-      "equipmentId": "eq-mas-36",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-karabiner-98k",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-sks",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-47",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-74m",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-103",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-63",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-amd-65",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-zastava-m70",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-56-assault-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mpi-km",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-vz-58",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kbk-akms",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-68",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-bushmaster-xm-15",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m16-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-stg-44",
-      "branch": "Ground Troops",
-      "quantity": "2,200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-norinco-cq",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-daewoo-k2c",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-g36",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-fn-fal",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-heckler-and-koch-g3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mosin-nagant",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dragunov-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-psl-fpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-tabuk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m14-ebr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-elmech-em-992",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-steyr-ssg-69",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-am-50-sayyad",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-67-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-80",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-mg3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m240",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m249",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rp-46",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-81",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-m1919a6",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kgk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dshk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kpv",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m2-browning",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-benelli-m3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-franchi-spas-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-double-barreled-shotgun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-17",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-19",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-walther-p99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-makarov-pm-pistol",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mk-2-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m62-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rgd-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-f1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-hg-85",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Soviet Union",
+      "share": 26
+    },
+    {
+      "country": "Russia",
+      "share": 13
+    },
+    {
+      "country": "China",
+      "share": 10
+    },
+    {
+      "country": "United States",
+      "share": 7
+    }
+  ],
+  "rightTrack": {
+    "score": 72,
+    "status": "On Track",
+    "modernization": 71,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 25,
+    "analysis": "Algorithmic baseline from open-source data: 138 catalogued systems from 47 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Algerian Land Forces",
-      "List of military equipment of the Islamic State"
+      "Algerian Air Force",
+      "Algerian National Navy",
+      "List of equipment of the Algerian Land Forces"
     ]
   }
 }

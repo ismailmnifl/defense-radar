@@ -5,6 +5,7 @@
   "region": "South America",
   "globalRank": 43,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2010-07-08_BD700_Tyrolean_OE-IGS_EDDF_03.jpg/250px-2010-07-08_BD700_Tyrolean_OE-IGS_EDDF_03.jpg",
   "activePersonnel": "269,000",
   "activePersonnelNum": 269000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "3.2% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $14.5B (3.2% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $14.5B (3.2% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,517 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-airbus-a319-133x-cj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321-200",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321lr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-5000",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-6000",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as532-cougar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-40b-clipper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-17-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-7x",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-737-bbj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a319cj",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-200",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-vc-25a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-vc-25b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-32a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-40-clipper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Air transports of heads of state and government)."
+    },
+    {
+      "equipmentId": "eq-role",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-group",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-unknown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-number",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-construction",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-commission",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-sigma10514",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-almirante-padilla",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-donghae",
+      "branch": "Navy",
+      "quantity": "CM-55",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-pohang",
+      "branch": "Navy",
+      "quantity": "CM-56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-fassmer-80",
+      "branch": "Navy",
+      "quantity": "PZE-46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-type-209-1200",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-type-206",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-tactical-chariot",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-cosmos-ce2f",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-riohacha",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-riverine-mothership",
+      "branch": "Navy",
+      "quantity": "NF-601",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-paf-i",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-paf-ii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-paf-iii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-paf-iv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-tenerife",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-magdalena",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-diligente",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-paf-l",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-lpr-40",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-anguila",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-piranha",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-reliance",
+      "branch": "Navy",
+      "quantity": "PO-44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-180-a",
+      "branch": "Navy",
+      "quantity": "PO-45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-asheville",
+      "branch": "Navy",
+      "quantity": "PO-111",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-toledo",
+      "branch": "Navy",
+      "quantity": "PO-113",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-point",
+      "branch": "Navy",
+      "quantity": "PC-141",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-cpv-40",
+      "branch": "Navy",
+      "quantity": "PC-145",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-cpv-46",
+      "branch": "Navy",
+      "quantity": "PC-146",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-island",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-swiftships-105",
+      "branch": "Navy",
+      "quantity": "PM-102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-swiftships-110",
+      "branch": "Navy",
+      "quantity": "PM-103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-sea-spectre-mk-iii",
+      "branch": "Navy",
+      "quantity": "PM-105",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-langostera",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-delfin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-orca",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-interceptora",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-midnight-express",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-go-fast",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-barque",
+      "branch": "Navy",
+      "quantity": "160",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-whaler",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-laser",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-glider",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-jetski",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-l-neburg-type-701",
+      "branch": "Navy",
+      "quantity": "161",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-lcm-8",
+      "branch": "Navy",
+      "quantity": "240",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-lcu-1466",
+      "branch": "Navy",
+      "quantity": "246",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-recreational",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
+    {
+      "equipmentId": "eq-taxi-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Colombian Navy)."
+    },
     {
       "equipmentId": "eq-lav-iii",
       "branch": "Ground Troops",
@@ -441,29 +953,57 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 34
     },
     {
-      "equipmentId": "eq-military",
-      "branch": "Ground Troops",
-      "quantity": "246,325",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Military Forces of Colombia)."
+      "country": "Israel",
+      "share": 11
     },
     {
-      "equipmentId": "eq-public",
+      "country": "Colombia",
+      "share": 4
+    },
+    {
+      "country": "France",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 86,
+    "status": "On Track",
+    "modernization": 71,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 82,
+    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 36 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-fdd108656d5c9319",
+      "title": "From Colombia&#8217;s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+      "supplier": "Breaking Defense",
+      "stage": "In Talks",
+      "value": "Undisclosed",
       "branch": "Ground Troops",
-      "quantity": "176,557",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Military Forces of Colombia)."
+      "date": "2026-12-18",
+      "summary": "US defense and foreign policy officials had a busy year while also dealing with some more under-the-radar topics, like new weapons testing along the border with Mexico and questions about the drone demand signal.",
+      "confidence": "Confirmed",
+      "source": "Breaking Defense"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the National Army of Colombia",
-      "Military Forces of Colombia"
+      "Air transports of heads of state and government",
+      "List of active ships of the Colombian Navy",
+      "List of equipment of the National Army of Colombia"
     ]
   }
 }

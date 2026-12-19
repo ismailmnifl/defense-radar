@@ -5,6 +5,7 @@
   "region": "Middle East",
   "globalRank": 25,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/US_Navy_030414-N-2257R-002_Master_Chief_Petty_Officer_of_the_Navy_%28MCPON%29_Terry_D._Scott_stands_in_the_court_yard_of_a_secondary_school_for_girls%2C_while_a_Navy_Seabee_from_Naval_Reserve_Naval_Mobile_Construction_Battalion_21.jpg/250px-thumbnail.jpg",
   "activePersonnel": "257,000",
   "activePersonnelNum": 257000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "6.5% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $83.2B (6.5% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $83.2B (6.5% of GDP)."
   },
   "budgetHistory": [
     {
@@ -441,57 +442,55 @@
       "quantity": "140",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 35
     },
     {
-      "equipmentId": "eq-fariq-awal",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+      "country": "France",
+      "share": 11
     },
     {
-      "equipmentId": "eq-administrative",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+      "country": "United Kingdom",
+      "share": 5
     },
     {
-      "equipmentId": "eq-field",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Saudi Arabian Army)."
-    },
+      "country": "Russia",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 71,
+    "status": "On Track",
+    "modernization": 59,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 33,
+    "analysis": "Algorithmic baseline from open-source data: 60 catalogued systems from 24 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
     {
-      "equipmentId": "eq-fighter",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Saudi Arabian Army)."
-    },
-    {
-      "equipmentId": "eq-rayiys-ruqaba",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Saudi Arabian Army)."
-    },
-    {
-      "equipmentId": "eq-military-police-cap",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+      "id": "news-rss-a7693c99c910f1ba",
+      "title": "Eight Nations Urge End to Attacks on Ships in Hormuz, Bab al-Mandab",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-19",
+      "summary": "Germany, France, Italy, and Britain have joined Saudi Arabia, Turkey, Egypt, and Pakistan in calling for an end to attacks on commercial ships and civilian infrastructure in the Gulf and the Red Sea. The post Eight Natio...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Saudi Arabian Army",
-      "Saudi Arabian Army"
+      "List of equipment of the Saudi Arabian Army"
     ]
   }
 }

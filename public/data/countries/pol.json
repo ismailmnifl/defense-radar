@@ -5,6 +5,7 @@
   "region": "Eastern Europe",
   "globalRank": 21,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Wojsko_Polskie_korzysta_z_wyrzutni_Javelin_i_zestaw%C3%B3w_Piorun.jpg/250px-Wojsko_Polskie_korzysta_z_wyrzutni_Javelin_i_zestaw%C3%B3w_Piorun.jpg",
   "activePersonnel": "164,100",
   "activePersonnelNum": 164100,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "4.5% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $46.8B (4.5% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $46.8B (4.5% of GDP)."
   },
   "budgetHistory": [
     {
@@ -667,8 +668,49 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Poland",
+      "share": 56
+    },
+    {
+      "country": "2020",
+      "share": 3
+    },
+    {
+      "country": "1991",
+      "share": 2
+    },
+    {
+      "country": "2021",
+      "share": 2
+    }
+  ],
+  "rightTrack": {
+    "score": 80,
+    "status": "On Track",
+    "modernization": 65,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 63,
+    "analysis": "Algorithmic baseline from open-source data: 92 catalogued systems from 34 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-8d754bb12c9d2b54",
+      "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-18",
+      "summary": "Authorities in Poland are tightening security at Europe’s only major production facility of trinitrotoluene (TNT) in the country, following a catastrophic blast at a Serbian plant earlier this month.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

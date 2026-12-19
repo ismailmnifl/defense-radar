@@ -5,6 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Beechcraft_b200_superkingair_zk453_arp.jpg/250px-Beechcraft_b200_superkingair_zk453_arp.jpg",
   "activePersonnel": "132,000",
   "activePersonnelNum": 132000,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "3.0% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $8.4B (3.0% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $8.4B (3.0% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,468 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-rafale",
+      "branch": "Air Force",
+      "quantity": "18 6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "113 39 60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-2000",
+      "branch": "Air Force",
+      "quantity": "19 5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-145h",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3-orion",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130",
+      "branch": "Air Force",
+      "quantity": "5 10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-c-390",
+      "branch": "Air Force",
+      "quantity": "3+3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-alenia-c-27j",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-7x",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-v",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-135",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-super-king-air",
+      "branch": "Air Force",
+      "quantity": "2 1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-alenia-aermacchi-m-346-master",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-t-6-texan-ii",
+      "branch": "Air Force",
+      "quantity": "45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-tecnam-p2002-sierra",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-dhc-515",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-canadair-cl-415",
+      "branch": "Air Force",
+      "quantity": "7 1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-canadair-cl-215",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-pzl-mielec-m-18",
+      "branch": "Air Force",
+      "quantity": "18 3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-64-skycrane",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as332-super-puma",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-mbb-kawasaki-bk-117",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-leonardo-aw139",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-205",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-212",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-agusta-aw109",
+      "branch": "Air Force",
+      "quantity": "3 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-eav-pegasus",
+      "branch": "Air Force",
+      "quantity": "10 6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-iai-eitan-heron-tp",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-general-atomics-mq-9-reaper",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-mim-104-patriot-pac-2-pac-3-mse",
+      "branch": "Air Force",
+      "quantity": "6 squadrons, 36 launchers, 320",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-300-pmu-1",
+      "branch": "Air Force",
+      "quantity": "1 squadron, 4 systems, 32 laun",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-tor-m1",
+      "branch": "Air Force",
+      "quantity": "4 systems, 16 launchers protec",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-rim-7-sea-sparrow",
+      "branch": "Air Force",
+      "quantity": "20 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-crotale-ng",
+      "branch": "Air Force",
+      "quantity": "9 systems, 18 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf",
+      "branch": "Air Force",
+      "quantity": "40 guns",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mk-20-rh-202",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Hellenic Air Force)."
+    },
+    {
+      "equipmentId": "eq-glavkos",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-poseidon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-s119",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-okeanos",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-papanikolis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-s121",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-s122",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-s123",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pyrpolitis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-corsair",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-plutino-miki",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pluto-plus",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-trireme",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pisa-armoured-cruiser",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fletcher-destroyer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kimon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-f602",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-f603",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-f604",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bergamini",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tba",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3-orion",
+      "branch": "Navy",
+      "quantity": "1(+ 4)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-sh-60-seahawk",
+      "branch": "Navy",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mh-60r-seahawk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bell-ab-212",
+      "branch": "Navy",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-alpha-900-systems",
+      "branch": "Navy",
+      "quantity": "5(systems) 10 × A900",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-schiebel-camcopter-s-100",
+      "branch": "Navy",
+      "quantity": "4(systems) 8 × S-100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ucandrone-archytas",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Hellenic Navy ships)."
+    },
     {
       "equipmentId": "eq-greek-lizard",
       "branch": "Ground Troops",
@@ -443,11 +906,54 @@
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 25
+    },
+    {
+      "country": "Greece",
+      "share": 11
+    },
+    {
+      "country": "France",
+      "share": 6
+    },
+    {
+      "country": "Italy",
+      "share": 6
+    }
+  ],
+  "rightTrack": {
+    "score": 86,
+    "status": "On Track",
+    "modernization": 70,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 85,
+    "analysis": "Algorithmic baseline from open-source data: 126 catalogued systems from 42 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-2953e00288d08ada",
+      "title": "Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year",
+      "supplier": "Naval Group",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-17",
+      "summary": "Naval Group has delivered the third of four Defense and Intervention Frigates (FDI HN) to the Hellenic Navy, with all three ships handed over within just one year. The third ship, Formion (F603), was handed over in the i...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "Hellenic Air Force",
+      "List of active Hellenic Navy ships",
       "List of equipment of the Hellenic Army"
     ]
   }

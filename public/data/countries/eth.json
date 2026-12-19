@@ -5,6 +5,7 @@
   "region": "East Africa",
   "globalRank": 47,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Yakovlev_Yak-_130_%28modify%29.jpg/250px-Yakovlev_Yak-_130_%28modify%29.jpg",
   "activePersonnel": "503,000",
   "activePersonnelNum": 503000,
   "economy": {
@@ -13,10 +14,612 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-mig-23",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-27",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-35",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-12",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-32",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dhc-5-buffalo",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-king-air",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-78",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-alouette-iii",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-tsehay-2-0",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-130",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-39",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-grob-g-120tp",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-tb2",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-ak-nc",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-wing-loong-ii",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-qods-mohajer-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kronshtadt-orion",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-wing-loong-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ethiopian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ae",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-afs",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-aht",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ahts",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ao",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-aog",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-aor",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-aot",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-asds",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-atb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-crv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-c-f",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-cs",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-db",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-depv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-dlb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-dcv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-dsv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-dv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-errv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ev",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-fpso",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-fpv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ft",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-fv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-gts",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-hlv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-hmt",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-hmhs",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-hsc",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-hsf",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-htv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-irv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-itb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-lb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-lng-c",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-lpg-c",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-mf",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-mfv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ms",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-msv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-msy",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-mt",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-mts",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-mv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-my",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-nb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-nrv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ns",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-osv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-ps",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-psv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-qsmv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-qtev",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-rmp",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-rms",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-rmv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-rmmv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-rnlb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
+    {
+      "equipmentId": "eq-rrs",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Ship prefix)."
+    },
     {
       "equipmentId": "eq-pasgt",
       "branch": "Ground Troops",
@@ -345,141 +948,44 @@
       "quantity": "369",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
-    },
-    {
-      "equipmentId": "eq-6h2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-m1895-bayonet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-multicam",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-pf-90",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-om-90",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-pmk-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-pde-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-pmg",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-ach-bts",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-ops-core-fast",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-sps-10",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-eod-9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-diana-m40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-diana-a",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-diana-tt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-makarov",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-sig-sauer-sp2022",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-sig-sauer-p226",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Soviet Union",
+      "share": 26
+    },
+    {
+      "country": "United States",
+      "share": 9
+    },
+    {
+      "country": "Russia",
+      "share": 7
+    },
+    {
+      "country": "Czechoslovakia",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 77,
+    "status": "On Track",
+    "modernization": 71,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 38 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Ethiopian Army",
-      "List of modern equipment of the Bulgarian Armed Forces"
+      "Ethiopian Air Force",
+      "Ship prefix",
+      "List of equipment of the Ethiopian Army"
     ]
   }
 }

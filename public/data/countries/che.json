@@ -5,6 +5,7 @@
   "region": "Central Europe",
   "globalRank": 46,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Swiss_F_A-18_Hornet_taking_off_from_Payerne_%28cropped%29.jpg/250px-Swiss_F_A-18_Hornet_taking_off_from_Payerne_%28cropped%29.jpg",
   "activePersonnel": "21,300",
   "activePersonnelNum": 21300,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "0.8% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $7.6B (0.8% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $7.6B (0.8% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,846 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-f-a-18-hornet",
+      "branch": "Air Force",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-5-tiger",
+      "branch": "Air Force",
+      "quantity": "98",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-6-porter",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-bombardier-challenger-600",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-900",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-express",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-21",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-super-king-air",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-diamond-da42",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-12",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as332-super-puma-swiss-designation-th-89-06",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-as-332m1-super-puma-flir-forward-looking-infrared",
+      "branch": "Air Force",
+      "quantity": "2013",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as532-cougar-swiss-designation-th-98-18",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-vip-transport-helicopter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec635-swiss-designation-th-05",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-900",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-aw139",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-hunter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-mk-58a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-venom",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-d-h-112-mk-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-p-51-mustang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-vampire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-united-kingdom-switzerland",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt-bf-109",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-bf-109-e-1-e-3a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-bf-109-e-3a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-bf-109-g-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-m-s-406",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-potez-25",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-dewoitine-d-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-hanriot-hd-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-nieuport-28",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-twin-bonanza",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-p-51d-mustang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-piper-super-cub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-ekw-c-36",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-fieseler-fi-156",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt-bf-108",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-ekw-c-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-fokker-c-v",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-h-feli-dh-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-h-feli-dh-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-h-feli-dh-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-dornier-do-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-junkers-ju-52",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-model-18",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-siebel-si-204",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt-m-18",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-24",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-excel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-1900",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-learjet-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-d-h-115-mk-55",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Swiss Air Force)."
+    },
+    {
+      "equipmentId": "eq-sriwijaya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tbd",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-nagapasa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cakra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-drass-dgk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pal-ksot",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-drass-ds8-sdv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-balaputradewa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-brawijaya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-istanbul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-martadinata",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ahmad-yani",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bung-tomo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-diponegoro",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bung-karno",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fatahillah",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kapitan-pattimura",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-raja-haji-fisabilillah",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-multatuli",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-makassar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-semarang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-teluk-bintuni",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-teluk-langsa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-teluk-semangka",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-teluk-gilimanuk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fac-m-70m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-belati",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-klewang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sampari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-clurit",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mandau",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-fpb-57",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-dorang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sibarau",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-badau",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-krait",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cucut",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-boa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kudungga",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mamuju",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pc-28m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bireuen",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-kal-28m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sinabang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-geledek",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-antasena",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-combat-boat-18m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-samadar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pulau-ismoyo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pulau-ambo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-x-38-combat-cat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pintar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-nirwana",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pulau-fani",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pulau-rengat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pulau-rote",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sudirohusodo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tanjung-dalpele",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bima-suci",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Indonesian Navy ships)."
+    },
     {
       "equipmentId": "eq-soldatenmesser-08",
       "branch": "Ground Troops",
@@ -441,435 +1282,44 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-mas-36",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-karabiner-98k",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-sks",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-47",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-74m",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-103",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-ak-63",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-amd-65",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-zastava-m70",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-56-assault-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mpi-km",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-vz-58",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kbk-akms",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-68",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-bushmaster-xm-15",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m16-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-stg-44",
-      "branch": "Ground Troops",
-      "quantity": "2,200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-norinco-cq",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-daewoo-k2c",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-g36",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-fn-fal",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-heckler-and-koch-g3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mosin-nagant",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dragunov-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-psl-fpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-tabuk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m14-ebr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-elmech-em-992",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-steyr-ssg-69",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-am-50-sayyad",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-pk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-67-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-80",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-mg3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m240",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m249",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rp-46",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rpk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-type-81",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-m1919a6",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kgk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-dshk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kpv",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m2-browning",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-benelli-m3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-franchi-spas-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-double-barreled-shotgun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-17",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-19",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-walther-p99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-makarov-pm-pistol",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mk-2-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m62-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rgd-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-f1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-hg-85",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Switzerland",
+      "share": 18
+    },
+    {
+      "country": "Indonesia",
+      "share": 8
+    },
+    {
+      "country": "United States",
+      "share": 6
+    },
+    {
+      "country": "France",
+      "share": 5
+    }
+  ],
+  "rightTrack": {
+    "score": 89,
+    "status": "On Track",
+    "modernization": 75,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 180 catalogued systems from 66 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Swiss Army",
-      "List of military equipment of the Islamic State"
+      "List of aircraft of the Swiss Air Force",
+      "List of active Indonesian Navy ships",
+      "List of equipment of the Swiss Army"
     ]
   }
 }

@@ -5,6 +5,7 @@
   "region": "Middle East / Europe",
   "globalRank": 9,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/SAR_9_METE.jpg/250px-SAR_9_METE.jpg",
   "activePersonnel": "355,200",
   "activePersonnelNum": 355200,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "1.9% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $30.0B (1.9% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $30.0B (1.9% of GDP)."
   },
   "budgetHistory": [
     {
@@ -443,8 +444,36 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Turkey",
+      "share": 19
+    },
+    {
+      "country": "Germany",
+      "share": 6
+    },
+    {
+      "country": "West Germany Turkey",
+      "share": 6
+    },
+    {
+      "country": "Used by the Special Forces Command.",
+      "share": 6
+    }
+  ],
+  "rightTrack": {
+    "score": 85,
+    "status": "On Track",
+    "modernization": 59,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 60 catalogued systems from 33 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

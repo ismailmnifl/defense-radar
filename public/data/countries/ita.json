@@ -5,6 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 10,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Longobardo_%28S524%29.jpg/250px-Longobardo_%28S524%29.jpg",
   "activePersonnel": "161,850",
   "activePersonnelNum": 161850,
   "economy": {
@@ -13,7 +14,7 @@
     "gdpShare": "1.9% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "World Bank/SIPRI military expenditure for 2025: $48.1B (1.9% of GDP)."
+    "summary": "SIPRI military expenditure for 2025: $48.1B (1.9% of GDP)."
   },
   "budgetHistory": [
     {
@@ -22,6 +23,650 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-dm-40-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-d-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-d-70",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurofighter-typhoon",
+      "branch": "Air Force",
+      "quantity": "24 planned",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tranche-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-kaan",
+      "branch": "Air Force",
+      "quantity": "20 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-7-peace-eagle",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-cn-235",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-global-express",
+      "branch": "Air Force",
+      "quantity": "4 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-kc-135-stratotanker",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-a400m-atlas",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-as532-cougar",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-sar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-uh-1-iroquois",
+      "branch": "Air Force",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-s-70-black-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-t625-g-kbey",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-szd-50-puchacz",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-sf-260",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-mfi-395-super-mushshak",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-kt-1-woongbi",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-h-rku",
+      "branch": "Air Force",
+      "quantity": "55 ordered in total. The first",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-38-talon",
+      "branch": "Air Force",
+      "quantity": "68",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-cf-5a-b-freedom-fighter",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-h-rjet",
+      "branch": "Air Force",
+      "quantity": "16 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-k-z-lelma",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-anka",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-akinci",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-aksungur",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-sauro",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-giuliano-prini",
+      "branch": "Navy",
+      "quantity": "S 523",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-primo-longobardo",
+      "branch": "Navy",
+      "quantity": "S 524",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-gianfranco-gazzana-priaroggia",
+      "branch": "Navy",
+      "quantity": "S 525",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-todaro-type-212a",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-scir",
+      "branch": "Navy",
+      "quantity": "S 527",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pietro-venuti",
+      "branch": "Navy",
+      "quantity": "S 528",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-romeo-romei",
+      "branch": "Navy",
+      "quantity": "S 529",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cavour",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-trieste",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-san-giorgio",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-san-marco",
+      "branch": "Navy",
+      "quantity": "L 9893",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-san-giusto",
+      "branch": "Navy",
+      "quantity": "L 9894",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-orizzonte",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-caio-duilio",
+      "branch": "Navy",
+      "quantity": "D 554",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-bergamini",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-luigi-rizzo",
+      "branch": "Navy",
+      "quantity": "F 595",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-federico-martinengo",
+      "branch": "Navy",
+      "quantity": "F 596",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-antonio-marceglia",
+      "branch": "Navy",
+      "quantity": "F 597",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-carlo-margottini",
+      "branch": "Navy",
+      "quantity": "F 592",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-carabiniere",
+      "branch": "Navy",
+      "quantity": "F 593",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-alpino",
+      "branch": "Navy",
+      "quantity": "F 594",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-emilio-bianchi",
+      "branch": "Navy",
+      "quantity": "F 599",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-thaon-di-revel",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-francesco-morosini",
+      "branch": "Navy",
+      "quantity": "P 431",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-domenico-millelire",
+      "branch": "Navy",
+      "quantity": "p 436",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-comandanti",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-comandante-borsini",
+      "branch": "Navy",
+      "quantity": "P 491",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-comandante-bettica",
+      "branch": "Navy",
+      "quantity": "P 492",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-comandante-foscari",
+      "branch": "Navy",
+      "quantity": "P 493",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sirio",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-orione",
+      "branch": "Navy",
+      "quantity": "P 410",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cassiopea",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-spica",
+      "branch": "Navy",
+      "quantity": "P 403",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vega",
+      "branch": "Navy",
+      "quantity": "P 404",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-esploratore",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sentinella",
+      "branch": "Navy",
+      "quantity": "P 406",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vedetta",
+      "branch": "Navy",
+      "quantity": "P 407",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-staffetta",
+      "branch": "Navy",
+      "quantity": "P 408",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-angelo-cabrini",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tullio-tedeschi",
+      "branch": "Navy",
+      "quantity": "P 421",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lerici",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-gaeta",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-termoli",
+      "branch": "Navy",
+      "quantity": "M 5555",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-alghero",
+      "branch": "Navy",
+      "quantity": "M 5556",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-numana",
+      "branch": "Navy",
+      "quantity": "M 5557",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-crotone",
+      "branch": "Navy",
+      "quantity": "M 5558",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-viareggio",
+      "branch": "Navy",
+      "quantity": "M 5559",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chioggia",
+      "branch": "Navy",
+      "quantity": "M 5560",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rimini",
+      "branch": "Navy",
+      "quantity": "M 5561",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-classe-elettra",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vulcano",
+      "branch": "Navy",
+      "quantity": "2(+2 planned)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-atlante",
+      "branch": "Navy",
+      "quantity": "A 5336",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-etna",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-panarea",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-linosa",
+      "branch": "Navy",
+      "quantity": "A 5371",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-favignana",
+      "branch": "Navy",
+      "quantity": "A 5372",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-salina",
+      "branch": "Navy",
+      "quantity": "A 5373",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-simeto",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tirso",
+      "branch": "Navy",
+      "quantity": "A 5377",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
+    },
     {
       "equipmentId": "eq-extrema-ratio-fulcrum",
       "branch": "Ground Troops",
@@ -443,11 +1088,54 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "Italy",
+      "share": 18
+    },
+    {
+      "country": "United States",
+      "share": 16
+    },
+    {
+      "country": "Turkey",
+      "share": 5
+    },
+    {
+      "country": "Israel",
+      "share": 5
+    }
+  ],
+  "rightTrack": {
+    "score": 88,
+    "status": "On Track",
+    "modernization": 73,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 90,
+    "analysis": "Algorithmic baseline from open-source data: 152 catalogued systems from 40 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [
+    {
+      "id": "news-rss-396913ca1342bf12",
+      "title": "Fincantieri-Leonardo JV to Build New Italian Navy AGS SIGINT Ship",
+      "supplier": "Leonardo",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-19",
+      "summary": "The Italian Navy's future AGS SIGINT ship is an 8,300-ton \"spy ship\" for electronic intelligence, unmanned systems, and critical infrastructure protection. The post Fincantieri-Leonardo JV to Build New Italian Navy AGS S...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List of Turkish Air Force aircraft",
+      "List of active Italian Navy ships",
       "List of equipment of the Italian Army"
     ]
   }

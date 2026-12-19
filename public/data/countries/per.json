@@ -5,6 +5,7 @@
   "region": "South America",
   "globalRank": 50,
   "gfpRankSource": "Global Firepower 2026",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/VektorSP1.jpg/250px-VektorSP1.jpg",
   "activePersonnel": "81,000",
   "activePersonnelNum": 81000,
   "economy": {
@@ -13,10 +14,381 @@
     "gdpShare": "Pending",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
   "inventory": [
+    {
+      "equipmentId": "eq-commissioned-officers",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-non-commissioned-officers",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cadets",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-nco-in-training",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-enlisted",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-civilians",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-16v-viper",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-16d-70",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-2000",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-2000dp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-29",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-a-37",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kc-130-hercules",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kc-135-stratotanker",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-26-metroliner",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-learjet-35",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-737",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-learjet-45",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-737-ng",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-piper-pa-34",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-super-king-air",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-commander-690b",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-27j-spartan",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-32",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-baron",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-l-100",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-6",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-212",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-25",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mbb-bo-105",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kaman-super-seasprite",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-zl-n-z-42",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ch2000",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-piper-pa-44",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-300",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-enstrom-280",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kt-1-woongbi",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-uav-fap",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-vektor-sp1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-imi-galil",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-milkor-bxp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-9k38-igla",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-javelin",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-btr-60",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
+    {
+      "equipmentId": "eq-brdm-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Peruvian Air Force)."
+    },
     {
       "equipmentId": "eq-unipat",
       "branch": "Ground Troops",
@@ -368,11 +740,40 @@
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
     }
   ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 30
+    },
+    {
+      "country": "Soviet Union",
+      "share": 11
+    },
+    {
+      "country": "Belgium",
+      "share": 5
+    },
+    {
+      "country": "Russia",
+      "share": 4
+    }
+  ],
+  "rightTrack": {
+    "score": 76,
+    "status": "On Track",
+    "modernization": 67,
+    "forceBalance": 95,
+    "supplyResilience": 95,
+    "sustainability": 45,
+    "analysis": "Algorithmic baseline from open-source data: 103 catalogued systems from 37 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+  },
+  "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:56:57.942Z",
+  "generatedAt": "2026-12-19T20:04:33.904Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "Peruvian Air Force",
       "List of equipment of the Peruvian Army"
     ]
   }
