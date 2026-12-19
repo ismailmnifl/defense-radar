@@ -208,6 +208,46 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         onToggleWatchlist={onToggleWatchlist}
       />
 
+      {/* Military Branch Tabs + Full Arsenal Sync Button */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0 sm:flex-wrap sm:overflow-visible">
+          {TABS.map((tab) => {
+            const isActive = activeTab === tab.id;
+            return (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap border transition cursor-pointer ${
+                  isActive
+                    ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-transparent shadow-sm'
+                    : 'glass-card text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10'
+                }`}
+              >
+                {tab.icon}
+                <span>{tab.label}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {country.dataStatus !== 'generated' && (
+          <button
+            onClick={() => onSyncArsenal(country.id)}
+            disabled={isSyncingArsenal}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-500/20 transition cursor-pointer disabled:opacity-50 self-start sm:self-auto shrink-0"
+          >
+            <RefreshCw
+              className={`w-3.5 h-3.5 ${isSyncingArsenal ? 'animate-spin' : ''}`}
+            />
+            <span>
+              {isSyncingArsenal
+                ? `Pulling ${country.name} Arsenal...`
+                : `Sync Full ${country.name} Arsenal (${country.inventory.length})`}
+            </span>
+          </button>
+        )}
+      </div>
+
       {/* Bento Hero: Country Overview + Economy + Right Track HUD */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
         {/* Left 7 Cols: Hero Image & Defense Economy */}
@@ -471,46 +511,6 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             {country.rightTrack.analysis}
           </p>
         </div>
-      </div>
-
-      {/* Military Branch Tabs + Full Arsenal Sync Button */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
-          {TABS.map((tab) => {
-            const isActive = activeTab === tab.id;
-            return (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap border transition cursor-pointer ${
-                  isActive
-                    ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-transparent shadow-sm'
-                    : 'glass-card text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10'
-                }`}
-              >
-                {tab.icon}
-                <span>{tab.label}</span>
-              </button>
-            );
-          })}
-        </div>
-
-        {country.dataStatus !== 'generated' && (
-          <button
-            onClick={() => onSyncArsenal(country.id)}
-            disabled={isSyncingArsenal}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-500/20 transition cursor-pointer disabled:opacity-50 self-start sm:self-auto shrink-0"
-          >
-            <RefreshCw
-              className={`w-3.5 h-3.5 ${isSyncingArsenal ? 'animate-spin' : ''}`}
-            />
-            <span>
-              {isSyncingArsenal
-                ? `Pulling ${country.name} Arsenal...`
-                : `Sync Full ${country.name} Arsenal (${country.inventory.length})`}
-            </span>
-          </button>
-        )}
       </div>
 
       {/* Content Area */}

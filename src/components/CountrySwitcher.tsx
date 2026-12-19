@@ -184,7 +184,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
       {/* Flag ribbon - all tracked countries in rank order */}
       <div
         ref={ribbonRef}
-        className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 scroll-smooth"
+        className="flex items-center gap-2 sm:gap-2.5 overflow-x-auto no-scrollbar py-2 scroll-smooth"
       >
         {sorted.map((country) => {
           const entry = REGISTRY_BY_ID[country.id];
@@ -196,15 +196,15 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
               type="button"
               onClick={() => onSelect(country.id)}
               title={`#${country.globalRank} ${country.name}`}
-              className={`shrink-0 rounded-md transition-all cursor-pointer ${
+              className={`shrink-0 rounded-md p-0.5 transition-all cursor-pointer ${
                 isActive
-                  ? 'scale-110 ring-2 ring-indigo-500 ring-offset-1 ring-offset-transparent'
+                  ? 'scale-110 ring-2 ring-indigo-500 ring-offset-2 ring-offset-transparent'
                   : 'opacity-60 hover:opacity-100 hover:scale-105'
               }`}
             >
               <Flag
                 iso2={entry?.iso2 ?? 'UN'}
-                className="w-6 h-4 rounded-[3px]"
+                className="w-8 h-5 sm:w-10 sm:h-6 rounded-[4px]"
               />
             </button>
           );
