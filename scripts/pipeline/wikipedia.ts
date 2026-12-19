@@ -67,7 +67,9 @@ function branchForPage(title: string): MilitaryBranch {
 function normalizeWikiThumb(src: string): string {
   let url = src.startsWith('//') ? `https:${src}` : src;
   if (url.startsWith('/')) url = `https://en.wikipedia.org${url}`;
-  return url.replace(/\/\d+px-/, '/440px-');
+  // Keep the parser's thumbnail width: requesting a different width can fail,
+  // and drop the tracking query parameters.
+  return url.split('?')[0];
 }
 
 function parseTables(
