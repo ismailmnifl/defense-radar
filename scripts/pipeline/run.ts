@@ -11,7 +11,11 @@ import {
 } from './wikipedia';
 import { fetchCountryStats, type CountryStats } from './wikiStats';
 import { collectRssItems, type RadarNewsItem } from './rss';
-import { equipmentIdFromName, classifyEquipmentCategory } from './normalize';
+import {
+  equipmentIdFromName,
+  classifyEquipmentCategory,
+  branchForCategory,
+} from './normalize';
 import { enrichMissingImages, type ImageCache } from './wikidata';
 import { FLAGSHIP_MATCHERS } from './sources';
 import {
@@ -225,24 +229,27 @@ async function main() {
     const inventory = new Map<string, GeneratedInventory>();
     for (const row of rowsByCountry[country.id] ?? []) {
       const equipmentId = equipmentIdFromName(row.name);
+      const category = classifyEquipmentCategory(row.name, row.role, row.branch);
+      const branch = branchForCategory(category) ?? row.branch;
+
       if (!equipmentCatalog.has(equipmentId)) {
         equipmentCatalog.set(equipmentId, {
           id: equipmentId,
           name: row.name,
           role: row.role,
-          branch: row.branch,
-          category: classifyEquipmentCategory(row.name, row.role, row.branch),
+          branch,
+          category,
           manufacturer: row.origin,
           originCountry: row.origin,
           imageUrl: row.imageUrl ?? null,
           sourcePage: row.page,
         });
       }
-      const key = `${equipmentId}:${row.branch}`;
+      const key = `${equipmentId}:${branch}`;
       if (!inventory.has(key)) {
         inventory.set(key, {
           equipmentId,
-          branch: row.branch,
+          branch,
           quantity: row.quantity,
           status: /order|planned|future/i.test(row.quantity)
             ? 'On Order'

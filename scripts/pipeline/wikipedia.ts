@@ -1,7 +1,7 @@
 import * as cheerio from 'cheerio';
 import type { MilitaryBranch } from '../../src/types/defense';
 import { cleanText } from './normalize';
-import { USER_AGENT, WIKI_PAGE_OVERRIDES } from './sources';
+import { USER_AGENT, WIKI_PAGE_OVERRIDES, COUNTRY_MATCH_ALIASES } from './sources';
 
 export interface WikiEquipmentRow {
   name: string;
@@ -15,7 +15,7 @@ export interface WikiEquipmentRow {
 }
 
 const WIKI_API = 'https://en.wikipedia.org/w/api.php';
-const MAX_ROWS_PER_PAGE = 60;
+const MAX_ROWS_PER_PAGE = 150;
 const MIN_INTERVAL_MS = 1100;
 
 /** Gear that is not a military platform/weapon - kept out of the catalog. */
@@ -72,12 +72,63 @@ function branchForPage(title: string): MilitaryBranch {
   return 'Ground Troops';
 }
 
+/** Branch implied by a table's section heading, if any. */
+function branchForHeading(heading: string): MilitaryBranch | null {
+  const lower = heading.toLowerCase();
+  if (!lower) return null;
+  if (/(air force|aircraft|aviation|helicopter|drone|uav)/.test(lower))
+    return 'Air Force';
+  if (/(navy|naval|ships?|fleet|maritime|submarine|marine)/.test(lower))
+    return 'Navy';
+  if (/(army|ground|land force|infantry|armou?r|artillery)/.test(lower))
+    return 'Ground Troops';
+  return null;
+}
+
+/** Country-scoped category members: exact country name, no false positives. */
+async function categoryPages(countryName: string): Promise<string[]> {
+  const url = `${WIKI_API}?action=query&list=categorymembers&cmtitle=${encodeURIComponent(
+    `Category:Military equipment of ${countryName}`
+  )}&cmlimit=100&format=json&formatversion=2`;
+  const res = await politeFetch(url);
+  if (!res.ok) return [];
+  const json = (await res.json()) as {
+    query?: { categorymembers?: { title: string }[] };
+  };
+  return (json.query?.categorymembers ?? [])
+    .map((member) => member.title)
+    .filter((title) => !title.startsWith('Category:'));
+}
+
 /** Search one likely Wikipedia page per service branch. */
 const BRANCH_SEARCHES: { branch: MilitaryBranch; query: (name: string) => string }[] = [
   { branch: 'Air Force', query: (name) => `${name} Air Force aircraft inventory` },
   { branch: 'Navy', query: (name) => `${name} Navy ships list` },
   { branch: 'Ground Troops', query: (name) => `${name} Army equipment list` },
 ];
+
+function escapeRegExp(input: string): string {
+  return input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function containsTerm(haystack: string, term: string): boolean {
+  const cleaned = term.trim().toLowerCase();
+  if (!cleaned) return false;
+  return new RegExp(`\\b${escapeRegExp(cleaned)}`).test(haystack);
+}
+
+/**
+ * Positive country check for search candidates: the title must name the
+ * country (or a known adjective/alias). This is stricter than "not another
+ * country" and prevents pages like the Iranian Air Force sneaking in.
+ */
+function isTitleAboutCountry(title: string, countryId: string, countryName: string): boolean {
+  const lower = title.toLowerCase();
+  if (containsTerm(lower, countryName)) return true;
+  return (COUNTRY_MATCH_ALIASES[countryId] ?? []).some((alias) =>
+    containsTerm(lower, alias)
+  );
+}
 
 function normalizeWikiThumb(src: string): string {
   let url = src.startsWith('//') ? `https:${src}` : src;
@@ -98,8 +149,15 @@ function parseTables(
   const seen = new Set<string>();
 
   $('table.wikitable')
-    .slice(0, 8)
+    .slice(0, 12)
     .each((_, table) => {
+      const heading = $(table)
+        .prevAll('h2, h3, h4')
+        .first()
+        .text()
+        .trim();
+      const tableBranch = branchForHeading(heading) ?? branch;
+
       const headerCells = $(table)
         .find('tr')
         .first()
@@ -150,7 +208,7 @@ function parseTables(
             return;
           }
 
-          const key = `${branch}:${rawName.toLowerCase()}`;
+          const key = `${tableBranch}:${rawName.toLowerCase()}`;
           if (seen.has(key)) return;
           seen.add(key);
 
@@ -178,8 +236,8 @@ function parseTables(
           const role =
             typeCol >= 0 && typeCol < cells.length && typeCol !== nameIdx
               ? cleanText($(cells[typeCol]).text()).slice(0, 60) ||
-                `${branch} System`
-              : `${branch} System`;
+                `${tableBranch} System`
+              : `${tableBranch} System`;
 
           const qtyRaw =
             qtyCol >= 0 && qtyCol < cells.length
@@ -190,7 +248,7 @@ function parseTables(
 
           rows.push({
             name: rawName,
-            branch,
+            branch: tableBranch,
             role,
             origin,
             quantity: qtyRaw && /\d/.test(qtyRaw) ? qtyRaw : 'In Service',
@@ -213,10 +271,25 @@ export async function collectCountryEquipment(
   if (overrides) {
     targets.push(...overrides);
   } else {
-    for (const search of BRANCH_SEARCHES) {
-      const [page] = await searchPages(search.query(countryName), 1);
-      if (page) targets.push({ page, branch: search.branch });
+    // Country-scoped category members are far more reliable than search.
+    const pages = new Set<string>(
+      (await categoryPages(countryName)).filter((title) =>
+        /list of|equipment|ships|aircraft|armed forces/i.test(title)
+      )
+    );
+
+    // Complement with positively-verified branch searches when thin.
+    if (pages.size < 2) {
+      for (const search of BRANCH_SEARCHES) {
+        const candidates = await searchPages(search.query(countryName), 5);
+        const page = candidates.find((title) =>
+          isTitleAboutCountry(title, countryId, countryName)
+        );
+        if (page) pages.add(page);
+      }
     }
+
+    for (const page of [...pages].slice(0, 4)) targets.push({ page });
   }
 
   const results: WikiEquipmentRow[] = [];

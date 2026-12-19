@@ -31,6 +31,21 @@ export function classifyEquipmentCategory(
   return 'Support';
 }
 
+/** Map an equipment category to the service branch that operates it. */
+export function branchForCategory(
+  category: EquipmentCategory | undefined
+): MilitaryBranch | null {
+  if (!category) return null;
+  if (
+    category === 'Combat Aircraft' ||
+    category === 'Helicopters' ||
+    category === 'Drones'
+  )
+    return 'Air Force';
+  if (category === 'Naval') return 'Navy';
+  return null;
+}
+
 export function canonicalEquipmentKey(name: string): string {
   return name
     .toLowerCase()
