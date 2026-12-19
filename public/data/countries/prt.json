@@ -775,71 +775,78 @@
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
+      "equipmentId": "eq-piper-pa-18-l-21-b-super-cub",
+      "branch": "Ground Troops",
+      "quantity": "1952",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
       "equipmentId": "eq-griffon-aerospace-mqm-170-outlaw",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2012",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-dji-mavic-pro",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2018",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-aerovironment-rq-11-raven",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2019",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-sensefly-ebee-x",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2020",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-dji-matrice-300-rtk",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2020",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-myflydream-nimbus-tricopter-1800",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2020",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-parrot-anafi",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2022",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-microuav",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2022",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-autel-evo-ii-dual-640t-enterprise-v2",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2023",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-beyond-vision-bvq418",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2024",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
@@ -848,6 +855,13 @@
       "equipmentId": "eq-tekever-ar4",
       "branch": "Air Force",
       "quantity": "2014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-dji-mavic-pro",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -1044,27 +1058,6 @@
       "equipmentId": "eq-curtiss-sb2c-4-helldiver",
       "branch": "Air Force",
       "quantity": "1950",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-super-lynx-mk-95a",
-      "branch": "Air Force",
-      "quantity": "1993",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-tekever-ar3",
-      "branch": "Air Force",
-      "quantity": "2015",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-uavision-ogassa-ogs42-v",
-      "branch": "Air Force",
-      "quantity": "2020",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -1840,11 +1833,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 256 catalogued systems from 53 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 255 catalogued systems from 53 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

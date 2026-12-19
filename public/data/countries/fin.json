@@ -1809,50 +1809,57 @@
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
+      "equipmentId": "eq-rbs-15-sf-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
       "equipmentId": "eq-rbs-15-sf-iii-command-post",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
       "equipmentId": "eq-tampella-130tk",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "15",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
       "equipmentId": "eq-rta-2776",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
       "equipmentId": "eq-atmos-2000-8-8",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
       "equipmentId": "eq-spike-er",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "400",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
       "equipmentId": "eq-spike-er2",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     },
     {
       "equipmentId": "eq-bor-a-550",
-      "branch": "Navy",
+      "branch": "Ground Troops",
       "quantity": "26",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
@@ -1887,7 +1894,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 262 catalogued systems from 41 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 263 catalogued systems from 41 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1904,7 +1911,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

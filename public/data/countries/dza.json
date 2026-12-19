@@ -823,7 +823,7 @@
     },
     {
       "equipmentId": "eq-kronshtadt-orion",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
@@ -837,7 +837,7 @@
     },
     {
       "equipmentId": "eq-wing-loong-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "24 units",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
@@ -858,35 +858,35 @@
     },
     {
       "equipmentId": "eq-wj-700",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4 units",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
     },
     {
       "equipmentId": "eq-sakr-el-jazair-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
     },
     {
       "equipmentId": "eq-asn-209",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
     },
     {
       "equipmentId": "eq-al-fajer-l-10",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
     },
     {
       "equipmentId": "eq-aures-700",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
@@ -1418,22 +1418,15 @@
     },
     {
       "equipmentId": "eq-westland-super-lynx",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (Algerian National Navy)."
     },
     {
       "equipmentId": "eq-agustawestland-aw101",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-aw139",
-      "branch": "Navy",
-      "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (Algerian National Navy)."
     }
@@ -1467,11 +1460,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 202 catalogued systems from 56 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 56 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

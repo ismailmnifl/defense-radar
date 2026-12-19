@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 43,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20KC-767J%20of%20404th%20Squadron.jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pzj_Tow_PIRANHA_-_Schweizer_Armee_-_Steel_Parade_2006.jpg/500px-Pzj_Tow_PIRANHA_-_Schweizer_Armee_-_Steel_Parade_2006.jpg",
   "activePersonnel": "269,000",
   "activePersonnelNum": 269000,
   "economy": {
@@ -186,63 +186,63 @@
     },
     {
       "equipmentId": "eq-m-8-tow-aa",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-m-462-abir-nimrod-anti-aircraft-system",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "500",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-nimrod-anti-aircraft-system",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-anti-aircraft-batteries-eagle-eye",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "120",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-oerlikon-dual-gun-system",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "75",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-bofors-m1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "150",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-m8-m-55-aaa",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "75",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-fim-92-stinger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "60",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-mbda-mistral",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
@@ -487,56 +487,56 @@
     },
     {
       "equipmentId": "eq-gulfstream-turbo-commander",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-beechcraft-king-air",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-beechcraft-super-king-air",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-convair-580",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-cessna-208-caravan",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-aero-commander-500",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-casa-c-212-aviocar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
       "equipmentId": "eq-antonov-an-32",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
@@ -564,7 +564,7 @@
     },
     {
       "equipmentId": "eq-rq-11-raven",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "15",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
@@ -1211,7 +1211,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

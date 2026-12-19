@@ -1670,7 +1670,7 @@
     },
     {
       "equipmentId": "eq-ld-3000",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
@@ -1789,42 +1789,42 @@
     },
     {
       "equipmentId": "eq-type-003",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     },
     {
       "equipmentId": "eq-type-002",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     },
     {
       "equipmentId": "eq-type-001",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     },
     {
       "equipmentId": "eq-type-004",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "≥1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     },
     {
       "equipmentId": "eq-type-075",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     },
     {
       "equipmentId": "eq-type-076",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
@@ -2063,7 +2063,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

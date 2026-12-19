@@ -1047,21 +1047,21 @@
     },
     {
       "equipmentId": "eq-mistral",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
     },
     {
       "equipmentId": "eq-tonnerre",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "L9014",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
     },
     {
       "equipmentId": "eq-dixmude",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "L9015",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
@@ -1764,7 +1764,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

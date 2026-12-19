@@ -676,35 +676,35 @@
     },
     {
       "equipmentId": "eq-km-sam",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
       "equipmentId": "eq-pantsir-s1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
       "equipmentId": "eq-twq-1-avenger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
       "equipmentId": "eq-mim-23-hawk",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "50",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
       "equipmentId": "eq-bofors-40-mm",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
@@ -753,7 +753,7 @@
     },
     {
       "equipmentId": "eq-eurocopter-ec725",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
@@ -781,21 +781,21 @@
     },
     {
       "equipmentId": "eq-aerospatiale-gazelle",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
       "equipmentId": "eq-bell-407",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
       "equipmentId": "eq-eurocopter-ec635",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
@@ -1212,7 +1212,7 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

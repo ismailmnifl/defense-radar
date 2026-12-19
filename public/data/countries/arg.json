@@ -433,35 +433,35 @@
     },
     {
       "equipmentId": "eq-roland-ii",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-rheinmetall-rh-202",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "36",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-oerlikon-20-mm",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-oerlikon-gdf",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-rbs-70-ng",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
@@ -859,23 +859,9 @@
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     },
     {
-      "equipmentId": "eq-oerlikon-gdf",
-      "branch": "Ground Troops",
-      "quantity": "38",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
-    },
-    {
       "equipmentId": "eq-bofors-40-mm-gun",
       "branch": "Ground Troops",
       "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
-    },
-    {
-      "equipmentId": "eq-rbs-70-ng",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     },
@@ -1574,11 +1560,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 218 catalogued systems from 41 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 41 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:24:55.863Z",
+  "generatedAt": "2026-12-19T21:39:17.030Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
