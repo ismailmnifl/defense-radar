@@ -46,6 +46,11 @@ export const WIKI_PAGE_OVERRIDES: Record<
   string,
   { branch: MilitaryBranch; page: string }[]
 > = {
+  isr: [
+    { branch: 'Air Force', page: 'List_of_aircraft_of_the_Israeli_Air_Force' },
+    { branch: 'Navy', page: 'List_of_ships_of_the_Israeli_Navy' },
+    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Israel_Defense_Forces' },
+  ],
   mar: [
     { branch: 'Air Force', page: 'Royal_Moroccan_Air_Force' },
     { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Royal_Moroccan_Army' },
