@@ -193,9 +193,15 @@ function parseTables(
             nameCol >= 0 && nameCol < cells.length ? nameCol : 0;
           const nameCell = $(cells[nameIdx]);
           const wikiTitle = nameCell.find('a').first().attr('title')?.trim();
-          const rawName = cleanText(nameCell.text())
-            .replace(/\(.*?\)/g, '')
-            .trim();
+          const rawName = (() => {
+            const links = nameCell
+              .find('a')
+              .map((___, a) => $(a).text().trim())
+              .get()
+              .filter(Boolean);
+            const text = links.length > 1 ? links.join(' ') : nameCell.text();
+            return cleanText(text).replace(/\(.*?\)/g, '').trim();
+          })();
 
           if (
             !rawName ||
@@ -228,10 +234,23 @@ function parseTables(
             rowImages[0] ??
             (cells.length < headerCells.length ? lastRowImage : undefined);
 
-          const origin =
+          const originCell =
             originCol >= 0 && originCol < cells.length
-              ? cleanText($(cells[originCol]).text()).slice(0, 40) || 'Unknown'
-              : 'Unknown';
+              ? $(cells[originCol])
+              : null;
+          const originLinks = originCell
+            ? originCell
+                .find('a')
+                .map((___, a) => $(a).text().trim())
+                .get()
+                .filter(Boolean)
+            : [];
+          const origin = originCell
+            ? (originLinks.length > 1
+                ? originLinks.join(' / ')
+                : cleanText(originCell.text())
+              ).slice(0, 40) || 'Unknown'
+            : 'Unknown';
 
           const role =
             typeCol >= 0 && typeCol < cells.length && typeCol !== nameIdx
