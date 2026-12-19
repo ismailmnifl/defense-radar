@@ -10,6 +10,7 @@ export interface WikiEquipmentRow {
   origin: string;
   quantity: string;
   imageUrl?: string;
+  wikiTitle?: string;
   page: string;
 }
 
@@ -19,7 +20,7 @@ const MIN_INTERVAL_MS = 1100;
 
 /** Gear that is not a military platform/weapon - kept out of the catalog. */
 const EXCLUDED_NAME_PATTERN =
-  /(helmet|camouflage|uniform|boots?\b|vest\b|body armor|armor system|plate carrier|sights?\b|scope\b|red dot|binocular|goggles?\b|mask\b|patch\b|insignia|beret|badge|\bpvs-)/i;
+  /(helmet|camouflage|uniform|boots?\b|vest\b|body armor|armor system|plate carrier|sights?\b|scope\b|red dot|binocular|goggles?\b|mask\b|patch\b|insignia|beret|badge|\bpvs-|\bpattern\b|\bpasgt\b|\bmich\b|ops-core)/i;
 
 let lastRequestAt = 0;
 
@@ -28,9 +29,16 @@ async function politeFetch(url: string): Promise<Response> {
   const wait = MIN_INTERVAL_MS - (Date.now() - lastRequestAt);
   if (wait > 0) await new Promise((resolve) => setTimeout(resolve, wait));
   lastRequestAt = Date.now();
-  return fetch(url, {
+  const init = {
     headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
-  });
+  };
+  const res = await fetch(url, init);
+  if (res.status === 429 || res.status >= 500) {
+    await new Promise((resolve) => setTimeout(resolve, 4000));
+    lastRequestAt = Date.now();
+    return fetch(url, init);
+  }
+  return res;
 }
 
 async function searchPages(query: string, limit = 3): Promise<string[]> {
@@ -48,7 +56,7 @@ async function searchPages(query: string, limit = 3): Promise<string[]> {
 export async function fetchParsedHtml(page: string): Promise<string | null> {
   const url = `${WIKI_API}?action=parse&page=${encodeURIComponent(
     page
-  )}&prop=text&format=json&formatversion=2`;
+  )}&prop=text&format=json&formatversion=2&redirects=1`;
   const res = await politeFetch(url);
   if (!res.ok) return null;
   const json = (await res.json()) as { parse?: { text?: string } };
@@ -74,9 +82,10 @@ const BRANCH_SEARCHES: { branch: MilitaryBranch; query: (name: string) => string
 function normalizeWikiThumb(src: string): string {
   let url = src.startsWith('//') ? `https:${src}` : src;
   if (url.startsWith('/')) url = `https://en.wikipedia.org${url}`;
-  // Keep the parser's thumbnail width: requesting a different width can fail,
-  // and drop the tracking query parameters.
-  return url.split('?')[0];
+  // Wikimedia only serves specific thumbnail buckets (250/330/500/1280).
+  // 500px is the best quality/size compromise; the client falls back to
+  // smaller buckets if a file lacks it, and upgrades heroes to 1280px.
+  return url.split('?')[0].replace(/\/\d+px-/, '/500px-');
 }
 
 function parseTables(
@@ -124,7 +133,9 @@ function parseTables(
 
           const nameIdx =
             nameCol >= 0 && nameCol < cells.length ? nameCol : 0;
-          const rawName = cleanText($(cells[nameIdx]).text())
+          const nameCell = $(cells[nameIdx]);
+          const wikiTitle = nameCell.find('a').first().attr('title')?.trim();
+          const rawName = cleanText(nameCell.text())
             .replace(/\(.*?\)/g, '')
             .trim();
 
@@ -184,6 +195,7 @@ function parseTables(
             origin,
             quantity: qtyRaw && /\d/.test(qtyRaw) ? qtyRaw : 'In Service',
             imageUrl: imgSrc ? normalizeWikiThumb(imgSrc) : undefined,
+            wikiTitle,
             page,
           });
         });
@@ -216,4 +228,51 @@ export async function collectCountryEquipment(
     );
   }
   return results;
+}
+
+/**
+ * Intro extracts for equipment articles, batched 50 titles per request.
+ * Titles are mapped through normalization/redirects back to the requested name.
+ */
+export async function fetchArticleExtracts(
+  titles: string[]
+): Promise<Map<string, string>> {
+  const extracts = new Map<string, string>();
+
+  for (let index = 0; index < titles.length; index += 50) {
+    const batch = titles.slice(index, index + 50);
+    const url = `${WIKI_API}?action=query&prop=extracts&exintro=1&explaintext=1&redirects=1&format=json&formatversion=2&titles=${encodeURIComponent(
+      batch.join('|')
+    )}`;
+    const res = await politeFetch(url);
+    if (!res.ok) continue;
+
+    const json = (await res.json()) as {
+      query?: {
+        pages?: { title: string; extract?: string }[];
+        redirects?: { from: string; to: string }[];
+        normalized?: { from: string; to: string }[];
+      };
+    };
+
+    const byTitle = new Map<string, string>();
+    for (const page of json.query?.pages ?? []) {
+      if (page.extract) byTitle.set(page.title, page.extract);
+    }
+    const normalized = new Map(
+      (json.query?.normalized ?? []).map((entry) => [entry.from, entry.to])
+    );
+    const redirects = new Map(
+      (json.query?.redirects ?? []).map((entry) => [entry.from, entry.to])
+    );
+
+    for (const title of batch) {
+      const normalizedTitle = normalized.get(title) ?? title;
+      const finalTitle = redirects.get(normalizedTitle) ?? normalizedTitle;
+      const extract = byTitle.get(finalTitle);
+      if (extract) extracts.set(title, extract);
+    }
+  }
+
+  return extracts;
 }

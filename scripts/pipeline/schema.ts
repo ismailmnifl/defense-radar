@@ -25,6 +25,7 @@ export const GeneratedEquipmentSchema = z.object({
   originCountry: z.string(),
   imageUrl: z.string().nullable(),
   sourcePage: z.string(),
+  description: z.string().optional(),
 });
 
 export const GeneratedInventorySchema = z.object({

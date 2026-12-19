@@ -53,6 +53,7 @@ export interface Equipment {
   verdict: VerdictLabel;
   ratings: EquipmentRatings;
   summary: string;
+  description?: string;
   strengths: string[];
   weaknesses: string[];
   specs: EquipmentSpec[];

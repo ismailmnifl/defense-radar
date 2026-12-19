@@ -54,7 +54,7 @@ async function fetchCommonsImage(name: string): Promise<string | null> {
 
     return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(
       file
-    )}?width=250`;
+    )}?width=500`;
   } catch {
     return null;
   }

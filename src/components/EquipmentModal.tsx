@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import type { Equipment } from '../types/defense';
 import { SafeImage } from './SafeImage';
+import { upgradeImageWidth } from '../lib/images';
 
 interface EquipmentModalProps {
   equipment: Equipment | null;
@@ -66,7 +67,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
           {/* Spacious Hero Photo */}
           <div className="relative h-60 sm:h-72 w-full overflow-hidden">
             <SafeImage
-              src={equipment.imageUrl}
+              src={upgradeImageWidth(equipment.imageUrl)}
               alt={equipment.name}
               className="w-full h-full object-cover"
             />
@@ -152,8 +153,14 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
             </div>
 
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              {equipment.summary}
+              {equipment.description ?? equipment.summary}
             </p>
+
+            {equipment.description && (
+              <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500 -mt-3">
+                {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
+              </p>
+            )}
 
             {/* Tactical Telemetry: SVG Diamond Radar + 4-Axis Bars */}
             <div className="glass-card rounded-3xl p-5 sm:p-6">

@@ -4,11 +4,16 @@ import {
   COUNTRY_REGISTRY,
   MAX_TRACKED_RANK,
 } from '../../src/data/countryRegistry';
-import { collectCountryEquipment, type WikiEquipmentRow } from './wikipedia';
+import {
+  collectCountryEquipment,
+  fetchArticleExtracts,
+  type WikiEquipmentRow,
+} from './wikipedia';
 import { fetchCountryStats, type CountryStats } from './wikiStats';
 import { collectRssItems, type RadarNewsItem } from './rss';
 import { equipmentIdFromName, classifyEquipmentCategory } from './normalize';
 import { enrichMissingImages, type ImageCache } from './wikidata';
+import { FLAGSHIP_MATCHERS } from './sources';
 import {
   GeneratedCountrySchema,
   ManifestSchema,
@@ -28,6 +33,21 @@ const generatedAt = new Date().toISOString();
 
 function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
+}
+
+/** Cut an extract at the last full sentence under the limit. */
+function truncateAtSentence(text: string, maxLength: number): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLength) return clean;
+  const cut = clean.slice(0, maxLength);
+  const lastStop = Math.max(
+    cut.lastIndexOf('. '),
+    cut.lastIndexOf('! '),
+    cut.lastIndexOf('? ')
+  );
+  return lastStop > 200
+    ? cut.slice(0, lastStop + 1)
+    : `${cut.trimEnd()}...`;
 }
 
 /**
@@ -104,6 +124,51 @@ function dealsFromRadar(countryId: string, items: RadarNewsItem[]) {
       confidence: item.confidence,
       source: item.source,
     }));
+}
+
+/** Pick the hero banner image: explicit flagship first, then category weight. */
+const HERO_CATEGORY_WEIGHT: Record<string, number> = {
+  'Combat Aircraft': 100,
+  Naval: 95,
+  Helicopters: 80,
+  Armor: 70,
+  Missiles: 65,
+  'Air Defense': 60,
+  Drones: 55,
+  Artillery: 50,
+  Support: 20,
+  'Small Arms': 10,
+};
+
+function pickHeroImage(
+  countryId: string,
+  inventory: GeneratedInventory[],
+  catalog: Map<string, GeneratedEquipment>
+): string {
+  const candidates = inventory
+    .map((entry) => catalog.get(entry.equipmentId))
+    .filter((entry): entry is GeneratedEquipment => Boolean(entry?.imageUrl));
+  if (candidates.length === 0) return '';
+
+  const flagship = FLAGSHIP_MATCHERS[countryId];
+  if (flagship) {
+    const match = candidates.find((entry) => flagship.test(entry.name));
+    if (match?.imageUrl) return match.imageUrl;
+  }
+
+  const best = candidates
+    .map((entry) => ({
+      entry,
+      score:
+        (HERO_CATEGORY_WEIGHT[entry.category] ?? 30) +
+        (/(f-35|f-22|su-57|j-20|rafale|typhoon|f-15|f-16|gripen|carrier|destroyer|frigate|submarine|abrams|leopard|\bk2\b|t-90|s-400|patriot|himars)/i.test(
+          entry.name
+        )
+          ? 30
+          : 0),
+    }))
+    .sort((a, b) => b.score - a.score);
+  return best[0]?.entry.imageUrl ?? candidates[0].imageUrl ?? '';
 }
 
 async function main() {
@@ -189,7 +254,31 @@ async function main() {
     inventoryByCountry[country.id] = [...inventory.values()];
   }
 
-  // 3b) Enrich missing images from Wikidata/Commons (cached across runs)
+  // 3b) Article descriptions (batched Wikipedia extracts)
+  console.log('→ Wikipedia article descriptions...');
+  const titleByEquipment = new Map<string, string>();
+  for (const country of countries) {
+    for (const row of rowsByCountry[country.id] ?? []) {
+      const title = row.wikiTitle ?? row.name;
+      const equipmentId = equipmentIdFromName(row.name);
+      if (!titleByEquipment.has(equipmentId)) {
+        titleByEquipment.set(equipmentId, title);
+      }
+    }
+  }
+  const extracts = await fetchArticleExtracts([...new Set(titleByEquipment.values())]);
+  let describedCount = 0;
+  for (const entry of equipmentCatalog.values()) {
+    const title = titleByEquipment.get(entry.id);
+    const extract = title ? extracts.get(title) : undefined;
+    if (extract) {
+      entry.description = truncateAtSentence(extract, 700);
+      describedCount++;
+    }
+  }
+  console.log(`  ${describedCount}/${equipmentCatalog.size} descriptions`);
+
+  // 3c) Enrich missing images from Wikidata/Commons (cached across runs)
   console.log('→ Wikidata/Commons image enrichment...');
   const cacheDir = path.resolve('scripts/pipeline/cache');
   const cachePath = path.join(cacheDir, 'wikidata-images.json');
@@ -296,10 +385,11 @@ async function main() {
       suppliers.push({ country: 'Other suppliers', share: 100 - coveredShare });
     }
 
-    const heroImageUrl =
-      inventory
-        .map((entry) => equipmentCatalog.get(entry.equipmentId)?.imageUrl)
-        .find((url): url is string => Boolean(url)) ?? '';
+    const heroImageUrl = pickHeroImage(
+      country.id,
+      inventory,
+      equipmentCatalog
+    );
 
     return GeneratedCountrySchema.parse({
       id: country.id,

@@ -33,6 +33,7 @@ interface GeneratedEquipmentFile {
   manufacturer: string;
   originCountry: string;
   imageUrl: string | null;
+  description?: string;
 }
 
 interface Manifest {
@@ -143,6 +144,7 @@ async function loadEquipment(): Promise<Equipment[] | null> {
       overall: 0,
     },
     summary: `${eq.name} (${eq.role}). Open-source record synced from Wikipedia.`,
+    description: eq.description,
     strengths: [],
     weaknesses: ['Ratings pending analyst review'],
     specs: [],

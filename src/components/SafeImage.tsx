@@ -1,9 +1,21 @@
 import React from 'react';
 import placeholderUrl from '../assets/placeholder.svg';
 
+/** Thumbnail sizes Wikimedia actually serves (others 404). */
+const WIDTH_BUCKETS = [1280, 500, 330, 250];
+
+function nextSmallerWidth(url: string): string | null {
+  const match = url.match(/\/(\d+)px-/);
+  if (!match) return null;
+  const current = Number(match[1]);
+  const next = WIDTH_BUCKETS.find((width) => width < current);
+  return next ? url.replace(/\/\d+px-/, `/${next}px-`) : null;
+}
+
 /**
- * <img> that never shows a broken image: empty or failed sources fall back to
- * the bundled placeholder.
+ * <img> that never shows a broken image: empty or failed sources step down
+ * through the available Wikimedia thumbnail sizes, then fall back to the
+ * bundled placeholder.
  */
 export const SafeImage: React.FC<
   React.ImgHTMLAttributes<HTMLImageElement>
@@ -11,10 +23,16 @@ export const SafeImage: React.FC<
   <img
     src={src || placeholderUrl}
     alt={alt}
+    loading="lazy"
     onError={(event) => {
       const img = event.currentTarget;
-      img.onerror = null;
-      img.src = placeholderUrl;
+      const smaller = nextSmallerWidth(img.src);
+      if (smaller) {
+        img.src = smaller;
+      } else {
+        img.onerror = null;
+        img.src = placeholderUrl;
+      }
     }}
     {...props}
   />

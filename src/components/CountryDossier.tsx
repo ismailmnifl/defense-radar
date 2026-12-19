@@ -24,6 +24,7 @@ import { CountrySwitcher } from './CountrySwitcher';
 import { SafeImage } from './SafeImage';
 import { Flag } from './Flag';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
+import { upgradeImageWidth } from '../lib/images';
 
 interface CountryDossierProps {
   countries: CountryDossierType[];
@@ -85,6 +86,17 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   const rumorDeals = country.deals.filter(
     (deal) => deal.stage === 'Rumor' || deal.stage === 'In Talks'
   );
+
+  const tabCount = (tab: DossierTab): number => {
+    if (tab === 'All') return country.inventory.length;
+    if (tab === 'Deals') return country.deals.length;
+    if (tab === 'In Talks') return rumorDeals.length;
+    if (tab === 'Small Arms')
+      return country.inventory.filter(
+        (item) => getEquipment(item.equipmentId)?.category === 'Small Arms'
+      ).length;
+    return country.inventory.filter((item) => item.branch === tab).length;
+  };
 
   // Keyed by country + tab so switching country resets the visible page.
   const inventoryKey = `${country.id}:${activeTab}`;
@@ -225,6 +237,13 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               >
                 {tab.icon}
                 <span>{tab.label}</span>
+                <span
+                  className={`px-1.5 rounded-full text-[10px] font-mono ${
+                    isActive ? 'bg-white/20 dark:bg-slate-900/15' : 'bg-slate-500/10'
+                  }`}
+                >
+                  {tabCount(tab.id)}
+                </span>
               </button>
             );
           })}
@@ -254,7 +273,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         <div className="lg:col-span-7 glass-card rounded-3xl overflow-hidden flex flex-col">
           <div className="relative h-48 sm:h-56 overflow-hidden">
             <SafeImage
-              src={country.heroImageUrl}
+              src={upgradeImageWidth(country.heroImageUrl)}
               alt={country.name}
               className="w-full h-full object-cover"
             />
