@@ -354,6 +354,20 @@ async function main() {
     .slice(0, 250);
 
   // 5) Build & validate country files
+  const previousById: Record<string, { inventory?: GeneratedInventory[]; heroImageUrl?: string }> = {};
+  for (const country of countries) {
+    try {
+      previousById[country.id] = JSON.parse(
+        await readFile(
+          path.join(OUT_DIR, 'countries', `${country.id}.json`),
+          'utf8'
+        )
+      );
+    } catch {
+      // First run for this country.
+    }
+  }
+
   const countryFiles = countries.map((country) => {
     const stats = statsById[country.id] ?? {
       budgetHistory: [],
@@ -373,7 +387,13 @@ async function main() {
           ).toFixed(1)}% YoY`
         : 'Pending';
 
-    const inventory = inventoryByCountry[country.id] ?? [];
+    const scrapedInventory = inventoryByCountry[country.id] ?? [];
+    // A failed scrape must not erase a country: fall back to the last good run.
+    const inventory =
+      scrapedInventory.length === 0 &&
+      (previousById[country.id]?.inventory?.length ?? 0) > 0
+        ? (previousById[country.id].inventory as GeneratedInventory[])
+        : scrapedInventory;
 
     // Supplier dependency from the origin countries of fielded equipment.
     const originCounts: Record<string, number> = {};
@@ -397,11 +417,10 @@ async function main() {
       suppliers.push({ country: 'Other suppliers', share: 100 - coveredShare });
     }
 
-    const heroImageUrl = pickHeroImage(
-      country.id,
-      inventory,
-      equipmentCatalog
-    );
+    const heroImageUrl =
+      pickHeroImage(country.id, inventory, equipmentCatalog) ||
+      previousById[country.id]?.heroImageUrl ||
+      '';
 
     return GeneratedCountrySchema.parse({
       id: country.id,

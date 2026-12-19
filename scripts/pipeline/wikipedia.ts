@@ -140,6 +140,18 @@ function normalizeWikiThumb(src: string): string {
   return url.split('?')[0].replace(/\/\d+px-/, '/500px-');
 }
 
+/** Nearest preceding heading, handling MediaWiki's <div class="mw-heading"> wrapper. */
+function nearestHeading($: cheerio.CheerioAPI, table: cheerio.Element): string {
+  let node = $(table).prev();
+  while (node.length > 0) {
+    if (node.is('h2, h3, h4, h5')) return node.text().trim();
+    const inner = node.find('h2, h3, h4, h5').last();
+    if (inner.length > 0) return inner.text().trim();
+    node = node.prev();
+  }
+  return '';
+}
+
 function parseTables(
   html: string,
   branch: MilitaryBranch,
@@ -152,11 +164,7 @@ function parseTables(
   $('table.wikitable')
     .slice(0, 12)
     .each((_, table) => {
-      const heading = $(table)
-        .prevAll('h2, h3, h4')
-        .first()
-        .text()
-        .trim();
+      const heading = nearestHeading($, table);
       const tableBranch = branchForHeading(heading) ?? branch;
 
       const headerCells = $(table)
@@ -315,11 +323,16 @@ export async function collectCountryEquipment(
 
   const results: WikiEquipmentRow[] = [];
   for (const target of targets.slice(0, 4)) {
-    const html = await fetchParsedHtml(target.page);
-    if (!html) continue;
-    results.push(
-      ...parseTables(html, target.branch ?? branchForPage(target.page), target.page)
-    );
+    try {
+      const html = await fetchParsedHtml(target.page);
+      if (!html) continue;
+      results.push(
+        ...parseTables(html, target.branch ?? branchForPage(target.page), target.page)
+      );
+    } catch {
+      // One unavailable page must not wipe the country's whole inventory.
+      continue;
+    }
   }
   return results;
 }
