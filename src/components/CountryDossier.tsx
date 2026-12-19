@@ -23,6 +23,7 @@ import type {
 import { CountrySwitcher } from './CountrySwitcher';
 import { SafeImage } from './SafeImage';
 import { Flag } from './Flag';
+import { DealModal, type DealWithContext } from './DealModal';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { upgradeImageWidth } from '../lib/images';
 
@@ -63,6 +64,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<DossierTab>('All');
   const [expandedInventory, setExpandedInventory] = useState<Record<string, number>>({});
+  const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(null);
 
   const country =
     countries.find((c) => c.id === selectedCountryId) ?? countries[0];
@@ -159,7 +161,28 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   const renderDealCard = (deal: ProcurementDeal) => (
     <div
       key={deal.id}
-      className="glass-card rounded-3xl p-5 flex flex-col justify-between gap-4"
+      role="button"
+      tabIndex={0}
+      onClick={() =>
+        setSelectedDeal({
+          ...deal,
+          countryId: country.id,
+          countryName: country.name,
+          countryFlag: country.flag,
+        })
+      }
+      onKeyDown={(event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          setSelectedDeal({
+            ...deal,
+            countryId: country.id,
+            countryName: country.name,
+            countryFlag: country.flag,
+          });
+        }
+      }}
+      className="glass-card rounded-3xl p-5 flex flex-col justify-between gap-4 cursor-pointer hover:shadow-lg transition"
     >
       <div className="space-y-2.5">
         <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -707,6 +730,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           )}
         </div>
       )}
+
+      <DealModal
+        deal={selectedDeal}
+        onClose={() => setSelectedDeal(null)}
+      />
     </div>
   );
 };

@@ -16,6 +16,7 @@ import type {
 } from '../types/defense';
 import { Flag } from './Flag';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
+import { DealModal, type DealWithContext } from './DealModal';
 
 interface RadarFeedProps {
   items: RadarItem[];
@@ -54,6 +55,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
   >('All');
   const [viewMode, setViewMode] = useState<'feed' | 'pipeline'>('feed');
   const [heroIndex, setHeroIndex] = useState<number>(0);
+  const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(null);
 
   const flagFor = (countryId: string) =>
     REGISTRY_BY_ID[countryId]?.iso2 ?? 'UN';
@@ -472,7 +474,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                   stageDeals.map((deal) => (
                     <div
                       key={deal.id}
-                      onClick={() => onSelectCountry(deal.countryId)}
+                      onClick={() => setSelectedDeal(deal)}
                       className="rounded-2xl bg-white/75 dark:bg-white/[0.04] hover:bg-white dark:hover:bg-white/[0.08] border border-white dark:border-white/10 p-3.5 space-y-2 transition cursor-pointer shadow-xs"
                     >
                       <div className="flex items-center justify-between text-xs">
@@ -502,6 +504,12 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
           })}
         </div>
       )}
+
+      <DealModal
+        deal={selectedDeal}
+        onClose={() => setSelectedDeal(null)}
+        onOpenCountry={onSelectCountry}
+      />
     </div>
   );
 };
