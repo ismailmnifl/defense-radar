@@ -23,13 +23,6 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-gids-light-weight-combat-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
       "equipmentId": "eq-bh-a-140-150",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -100,20 +93,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
-      "equipmentId": "eq-universal-camouflage-pattern",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-six-color-desert-battle-dress-uniform",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
       "equipmentId": "eq-pasgt",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -150,41 +129,6 @@
     },
     {
       "equipmentId": "eq-an-avs-9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-4",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-7",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-14",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-advanced-combat-optical-gunsight",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -248,13 +192,6 @@
     },
     {
       "equipmentId": "eq-pso-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
-    },
-    {
-      "equipmentId": "eq-beretta-92",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -437,6 +374,69 @@
     },
     {
       "equipmentId": "eq-fn-f2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-aug",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sg-552-commando",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-fn-scar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-qbz-95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-m16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk33",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-ak-103",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-ak-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-pof-azb-dmr-mk1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -864,7 +864,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

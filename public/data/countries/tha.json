@@ -32,13 +32,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
     },
     {
-      "equipmentId": "eq-desert-battle-dress-uniform",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
       "equipmentId": "eq-m1",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -88,20 +81,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
     },
     {
-      "equipmentId": "eq-personnel-armor-system-for-ground-troops",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
-      "equipmentId": "eq-scalable-plate-carrier",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
       "equipmentId": "eq-m1911",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -124,13 +103,6 @@
     },
     {
       "equipmentId": "eq-sig-sauer-p226",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
-      "equipmentId": "eq-beretta-92fs",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -438,6 +410,34 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
     },
     {
+      "equipmentId": "eq-type-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
+      "equipmentId": "eq-m40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
+      "equipmentId": "eq-vt-4",
+      "branch": "Ground Troops",
+      "quantity": "62",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
       "equipmentId": "eq-type-s26t",
       "branch": "Navy",
       "quantity": "In Service",
@@ -600,7 +600,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

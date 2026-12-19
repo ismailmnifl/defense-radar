@@ -23,20 +23,6 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-tiered-combat-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
-    },
-    {
-      "equipmentId": "eq-australian-multicam-camouflage-uniform",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
-    },
-    {
       "equipmentId": "eq-ef88-austeyr",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -213,7 +199,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

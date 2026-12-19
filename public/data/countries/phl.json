@@ -209,7 +209,7 @@
     {
       "equipmentId": "eq-military-air-ordnance-inflictor",
       "branch": "Air Force",
-      "quantity": "3+",
+      "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
     },
@@ -321,7 +321,7 @@
     {
       "equipmentId": "eq-kia-km250",
       "branch": "Air Force",
-      "quantity": "50+",
+      "quantity": "50",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
     },
@@ -335,7 +335,7 @@
     {
       "equipmentId": "eq-isuzu-n",
       "branch": "Air Force",
-      "quantity": "40+",
+      "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Philippine Air Force)."
     },
@@ -718,13 +718,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
     },
     {
-      "equipmentId": "eq-marom-dolphin-tactical-helmet",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
       "equipmentId": "eq-full-assault-shell-technology",
       "branch": "Marines",
       "quantity": "In Service",
@@ -747,13 +740,6 @@
     },
     {
       "equipmentId": "eq-marom-dolphin-fusion-system",
-      "branch": "Marines",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-scalable-plate-carrier",
       "branch": "Marines",
       "quantity": "In Service",
       "status": "Active",
@@ -783,7 +769,7 @@
     {
       "equipmentId": "eq-glock-21",
       "branch": "Marines",
-      "quantity": "200+",
+      "quantity": "200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
     },
@@ -854,6 +840,20 @@
       "equipmentId": "eq-heckler-koch-hk416",
       "branch": "Marines",
       "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-car-15",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-sr-88",
+      "branch": "Marines",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Philippine Marine Corps)."
     },
@@ -986,7 +986,7 @@
     {
       "equipmentId": "eq-stg-44",
       "branch": "Ground Troops",
-      "quantity": "2,200+",
+      "quantity": "2,200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
@@ -1187,14 +1187,14 @@
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-benelli-m3-citation-needed",
+      "equipmentId": "eq-benelli-m3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-franchi-spas-12-citation-needed",
+      "equipmentId": "eq-franchi-spas-12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1223,20 +1223,6 @@
     },
     {
       "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m1951",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1276,10 +1262,24 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-f1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-hg-85",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

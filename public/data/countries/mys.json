@@ -104,35 +104,35 @@
     {
       "equipmentId": "eq-uro-vamtac-s3",
       "branch": "Ground Troops",
-      "quantity": "103+",
+      "quantity": "103",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-cendana-auto-4x4",
       "branch": "Ground Troops",
-      "quantity": "267+",
+      "quantity": "267",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-weststar-gk-m1-m2",
       "branch": "Ground Troops",
-      "quantity": "238+",
+      "quantity": "238",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-agrale-marru",
       "branch": "Ground Troops",
-      "quantity": "163+",
+      "quantity": "163",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-mercedes-benz-g",
       "branch": "Ground Troops",
-      "quantity": "91+",
+      "quantity": "91",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
@@ -585,13 +585,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Navy)."
     },
     {
-      "equipmentId": "eq-to-be-determined",
-      "branch": "Navy",
-      "quantity": "0+(1)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Navy)."
-    },
-    {
       "equipmentId": "eq-sri-indera-sakti",
       "branch": "Navy",
       "quantity": "2",
@@ -858,6 +851,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Navy)."
     },
     {
+      "equipmentId": "eq-exocet-mm40",
+      "branch": "Navy",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Navy)."
+    },
+    {
       "equipmentId": "eq-tanfoglio-limited",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -866,13 +866,6 @@
     },
     {
       "equipmentId": "eq-glock",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-beretta-92",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1187,13 +1180,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
-      "equipmentId": "eq-beretta-arx-200",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
-    },
-    {
       "equipmentId": "eq-sako-trg",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1276,10 +1262,24 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hk21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

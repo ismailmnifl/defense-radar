@@ -46,35 +46,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     },
     {
-      "equipmentId": "eq-bk-3-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-ops-core-fast-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
       "equipmentId": "eq-pasgt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-mars-armor-modular-tactical-vest-model-58",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-defcon-5-bav-13-plate-carrier",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -235,13 +207,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     },
     {
-      "equipmentId": "eq-beretta-ar70-90",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
       "equipmentId": "eq-sks",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -382,13 +347,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     },
     {
-      "equipmentId": "eq-beretta-arx-160",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
       "equipmentId": "eq-zastava-m72",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -432,6 +390,48 @@
     },
     {
       "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-dp-27",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sg-43-goryunov",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-nsv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m2hb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-kpv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -545,7 +545,7 @@
     {
       "equipmentId": "eq-stg-44",
       "branch": "Ground Troops",
-      "quantity": "2,200+",
+      "quantity": "2,200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
@@ -711,20 +711,6 @@
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-dshk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-kpv",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
       "equipmentId": "eq-m2-browning",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -732,14 +718,14 @@
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-benelli-m3-citation-needed",
+      "equipmentId": "eq-benelli-m3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-franchi-spas-12-citation-needed",
+      "equipmentId": "eq-franchi-spas-12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -754,20 +740,6 @@
     },
     {
       "equipmentId": "eq-glock-19",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m1951",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -807,10 +779,24 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-f1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-hg-85",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

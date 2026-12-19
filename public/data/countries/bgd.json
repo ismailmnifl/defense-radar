@@ -18,13 +18,6 @@
   "budgetHistory": [],
   "inventory": [
     {
-      "equipmentId": "eq-battle-dress-uniform",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
-    },
-    {
       "equipmentId": "eq-codan-2110m",
       "branch": "Ground Troops",
       "quantity": "200",
@@ -438,6 +431,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
     },
     {
+      "equipmentId": "eq-doosan-solar-200-w-v",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
       "equipmentId": "eq-mikoyan-mig-29",
       "branch": "Air Force",
       "quantity": "8",
@@ -698,7 +698,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

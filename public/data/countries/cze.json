@@ -457,28 +457,7 @@
       "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
     },
     {
-      "equipmentId": "eq-bulgarian-land-forces-camouflage",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-bulgarian-military-police-camouflage",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
       "equipmentId": "eq-multicam",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-bulgarian-air-force-camouflage",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -549,13 +528,6 @@
     },
     {
       "equipmentId": "eq-diana-m40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -966,10 +938,17 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ag-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

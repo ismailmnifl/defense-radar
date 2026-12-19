@@ -23,13 +23,6 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-m1-helmet-all-purpose-lightweight-individual-carrying-equipm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
-    },
-    {
       "equipmentId": "eq-pasgt-mich-fast-otv-spc",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -52,13 +45,6 @@
     },
     {
       "equipmentId": "eq-dbdu",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
-    },
-    {
-      "equipmentId": "eq-desert-camouflage-uniform",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -441,14 +427,71 @@
       "quantity": "575",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-m60-patton",
+      "branch": "Ground Troops",
+      "quantity": "370",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-amx-30",
+      "branch": "Ground Troops",
+      "quantity": "140",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-fariq-awal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-administrative",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-field",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-fighter",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-rayiys-ruqaba",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-military-police-cap",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Saudi Arabian Army)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Saudi Arabian Army"
+      "List of equipment of the Saudi Arabian Army",
+      "Saudi Arabian Army"
     ]
   }
 }

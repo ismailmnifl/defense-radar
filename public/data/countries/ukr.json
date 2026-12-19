@@ -93,13 +93,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
-      "equipmentId": "eq-beretta-m9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
-    },
-    {
       "equipmentId": "eq-kimber-r7-mako",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -408,13 +401,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
-      "equipmentId": "eq-beretta-ar70-90",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
-    },
-    {
       "equipmentId": "eq-aks-74u",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -441,10 +427,24 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+    },
+    {
+      "equipmentId": "eq-fn-fal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

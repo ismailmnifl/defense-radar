@@ -37,13 +37,6 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
-      "equipmentId": "eq-beretta-92",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
-    },
-    {
       "equipmentId": "eq-glock",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -441,10 +434,17 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mete",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

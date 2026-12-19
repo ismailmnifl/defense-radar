@@ -207,7 +207,7 @@
     {
       "equipmentId": "eq-120-mm-re-i-a-model-1942",
       "branch": "Ground Troops",
-      "quantity": "12+",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
     },
@@ -291,7 +291,7 @@
     {
       "equipmentId": "eq-henschel-hs-129b-2",
       "branch": "Ground Troops",
-      "quantity": "40+",
+      "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
     },
@@ -305,21 +305,21 @@
     {
       "equipmentId": "eq-junkers-ju-87d-3-d-5",
       "branch": "Ground Troops",
-      "quantity": "90+",
+      "quantity": "90",
       "status": "Active",
       "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
     },
     {
       "equipmentId": "eq-junkers-ju-88a",
       "branch": "Ground Troops",
-      "quantity": "69+",
+      "quantity": "69",
       "status": "Active",
       "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
     },
     {
       "equipmentId": "eq-junkers-ju-88d",
       "branch": "Ground Troops",
-      "quantity": "19+",
+      "quantity": "19",
       "status": "Active",
       "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
     },
@@ -340,7 +340,7 @@
     {
       "equipmentId": "eq-messerschmitt-bf-109g",
       "branch": "Ground Troops",
-      "quantity": "200+",
+      "quantity": "200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of Romanian military equipment of World War II)."
     },
@@ -514,13 +514,6 @@
     },
     {
       "equipmentId": "eq-eod-9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -861,10 +854,17 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ag-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -23,13 +23,6 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-type-212a-u-boot-klasse-212-a",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
-    },
-    {
       "equipmentId": "eq-u-32",
       "branch": "Navy",
       "quantity": "S182",
@@ -441,10 +434,17 @@
       "quantity": "Y815",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-knechtsand",
+      "branch": "Navy",
+      "quantity": "Y814",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

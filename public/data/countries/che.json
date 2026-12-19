@@ -282,13 +282,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
     },
     {
-      "equipmentId": "eq-ops-core-fast-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
-    },
-    {
       "equipmentId": "eq-schuberth-gefechtshelm-m100",
       "branch": "Ground Troops",
       "quantity": "2024",
@@ -443,6 +436,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
     },
     {
+      "equipmentId": "eq-radiose-189-small-radios",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
       "equipmentId": "eq-mas-36",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -571,7 +571,7 @@
     {
       "equipmentId": "eq-stg-44",
       "branch": "Ground Troops",
-      "quantity": "2,200+",
+      "quantity": "2,200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
@@ -772,14 +772,14 @@
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-benelli-m3-citation-needed",
+      "equipmentId": "eq-benelli-m3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     },
     {
-      "equipmentId": "eq-franchi-spas-12-citation-needed",
+      "equipmentId": "eq-franchi-spas-12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -808,20 +808,6 @@
     },
     {
       "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m1951",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -861,10 +847,24 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-f1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-hg-85",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

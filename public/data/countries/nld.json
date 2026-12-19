@@ -51,23 +51,9 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
     {
-      "equipmentId": "eq-protectievest",
-      "branch": "Ground Troops",
-      "quantity": "7,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
-    },
-    {
       "equipmentId": "eq-tyr-tactical-female-enhanced-ep-ic-integrated-carrier",
       "branch": "Ground Troops",
       "quantity": "1,530(+ 7,000 option)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
-    },
-    {
-      "equipmentId": "eq-draagvest-b",
-      "branch": "Ground Troops",
-      "quantity": "7,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
@@ -96,13 +82,6 @@
       "equipmentId": "eq-dpm-hazmat-suit-level-4",
       "branch": "Ground Troops",
       "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
-    },
-    {
-      "equipmentId": "eq-draagvest-a",
-      "branch": "Ground Troops",
-      "quantity": "7,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
@@ -528,7 +507,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

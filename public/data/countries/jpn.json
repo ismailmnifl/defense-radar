@@ -23,13 +23,6 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-type-ii-camouflage",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
-    },
-    {
       "equipmentId": "eq-type-ii-brown-dominant-winter-pattern",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -37,28 +30,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
     },
     {
-      "equipmentId": "eq-type-iii-camouflage",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
-    },
-    {
-      "equipmentId": "eq-jgsdf-desert-camouflage",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
-    },
-    {
       "equipmentId": "eq-mich",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
-    },
-    {
-      "equipmentId": "eq-m1-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -75,13 +47,6 @@
       "equipmentId": "eq-pasgt",
       "branch": "Ground Troops",
       "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-14",
-      "branch": "Ground Troops",
-      "quantity": "> 22,942",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
     },
@@ -178,13 +143,6 @@
     },
     {
       "equipmentId": "eq-m67-fragmentation-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
-    },
-    {
-      "equipmentId": "eq-beretta-glx-160",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -801,7 +759,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

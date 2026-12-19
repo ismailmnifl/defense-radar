@@ -240,13 +240,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-beretta-silver-pigeon",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
-    },
-    {
       "equipmentId": "eq-colt-m203",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -443,6 +436,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
+      "equipmentId": "eq-mrap-imv4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
       "equipmentId": "eq-tele-hj-lm-9",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -472,20 +472,6 @@
     },
     {
       "equipmentId": "eq-hj-lm-90",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
-    },
-    {
-      "equipmentId": "eq-skydds-mask-fm54",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
-    },
-    {
-      "equipmentId": "eq-skydds-mask-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1025,7 +1011,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:43:59.484Z",
+  "generatedAt": "2026-12-19T19:50:31.368Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
