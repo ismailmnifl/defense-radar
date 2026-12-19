@@ -24,1052 +24,2286 @@
   ],
   "inventory": [
     {
+      "equipmentId": "eq-avia-s-199",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-b-17-flying-fortress",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-beaufighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-iiic",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-myst-re-iv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-ouragan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-super-myst-re-b2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fouga-cm-170-magister",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-mosquito",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-douglas-a-4-skyhawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-general-dynamics-f-16a-b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-general-dynamics-f-16c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-general-dynamics-f-16d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gloster-meteor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-kfir",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-nesher",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-lavi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-16i",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-35i",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-f-15a-b-c-d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-f-15i",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-north-american-p-51-mustang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sud-aviation-s-o-4050-vautour-iia-n",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-supermarine-spitfire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-auster-j-1-autocrat",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-queen-air-b-80",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-bonanza",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-c-45-expeditor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-super-king-air",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-377-stratocruiser-c-97",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-707",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-britten-norman-islander",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-172",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-180-182-185",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-u206-super-skywagon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-consolidated-pby-catalina",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-curtiss-c-46-commando",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-tiger-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dragon-rapide-dh-89",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dornier-do-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dornier-do-28",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-douglas-dc-3-c-47-skytrain",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-douglas-dc-4-c-54-skymaster",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-douglas-dc-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fairchild-argus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-grumman-e-2-hawkeye",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-grumman-g-44-widgeon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-grumman-ov-1-mohawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-v-gulfstream-g550",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-arava",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-westwind-seascan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-constellation",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-hudson",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-lodestar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-miles-m-57-aerovan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-miles-gemini",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-noorduyn-uc-64a-norseman",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nord-1203-nor-crin-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nord-2501-noratlas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-piaggio-p-149",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-turbo-porter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-republic-rc-3-seabee",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rwd-13",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rwd-15",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-socata-rallye",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-socata-trinidad",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-taylorcraft-auster-aop-3-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-taylorcraft-plus-c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airspeed-oxford-consul",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-alenia-aermacchi-m-346-master",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-avro-anson",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-stearman-pt-17-kaydet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-chipmunk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fokker-instructor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fouga-magister",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-grob-g-120",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-beechcraft-t-6-texan-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-north-american-t-6-texan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-piper-super-cub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-temco-buckaroo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-vultee-bt-13-valiant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-alouette-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-sa-321-super-frelon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-hh-65-dolphin",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-panther",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-uh-1-iroquois",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-206",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-212",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-ah-1-cobra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-47",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hiller-360",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hughes-500",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-ah-64a-apache",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-ah-64d-apache-longbow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-55",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-58",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-ch-53",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60-black-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ryan-bqm-34a-firebee",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ryan-bqm-34e-f-firebee-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-northrop-chukar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-tadiran-mastiff",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-scout",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-harpy",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-searcher-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-searcher-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-450",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aeronautics-aerostar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-eitan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-900",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-reshef-corvettes-israel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-sa-ar-6-corvettes-germany",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-oz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-atzmaut",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-nitzachon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-sa-ar-5-corvettes-united-states",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-lahav",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-hanit",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-sa-ar-4-5-missile-boats-israel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-keshet",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-hetz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-kidon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-tarshish",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-yaffo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-herev",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-sufa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-geula",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-sa-ar-4-missile-boats-israel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-romach",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-moledet",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-komemiyut",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-sa-ar-3-missile-boats-france",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-ga-ash",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-sa-ar-2-missile-boats-france",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-miznak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-misgav",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-eilat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-haifa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-akko",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-dakar-submarines-germany",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-dolphin-submarines-germany",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-rahav",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-drakon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-leviathan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-tkuma",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-gal-submarines-uk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-tanin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-t-submarines-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-dakar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-dolphin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-s-submarines-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-stollergrund",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-bat-galim-3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-general-frank-s-besson",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-icebreaker",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-flower-corvettes-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-haganah",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-revenue-cutter-united-states",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-germany-united-states",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-pc-461-submarine-chaser-united-states",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-nogah-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-river-frigates-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-hunt-destroyer-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-z-destroyers-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-fairmile-b-motor-launch-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-yacht",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-harbour-defence-motor-launch-united-kingdom",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-sa-ar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-ins-tirtza",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
+      "equipmentId": "eq-r-boat-germany",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Israeli_Navy)."
+    },
+    {
       "equipmentId": "eq-jericho-941",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-glock-17",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-glock-19",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-browning-hi-power",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-sig-sauer-p226",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-heckler-koch-p11",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-imi-uzi",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-ingram-mac-10",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-iwi-x95",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-suppressed-ruger-10-22",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-tavor-x95",
+      "equipmentId": "eq-tavor-x95-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-iwi-tavor-tar-21",
+      "equipmentId": "eq-iwi-tavor",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m4a1-carbine",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m16a1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m16a2",
+      "equipmentId": "eq-m16a2-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-car-15",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-imi-galil",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-imi-micro-galil",
+      "equipmentId": "eq-imi-micro-galil-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-akm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-ak-47",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-imi-negev",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-iwi-negev-ux",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m1919-browning",
+      "equipmentId": "eq-m1919-browning-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-fn-mag",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-negev-ng7",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-pkm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m60",
+      "equipmentId": "eq-m60-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-browning-m2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-armsel-striker",
+      "equipmentId": "eq-armsel-striker-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m4a1-kala-sa-ar",
+      "equipmentId": "eq-m4a1-kala-sa-ar-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-sr-25-mk-11",
+      "equipmentId": "eq-sr-25",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-tavor-x-95l-micro-tavor-kala-im",
+      "equipmentId": "eq-tavor-x-95-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m24-sws",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-idf-modernized-m24-sws",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-mauser-86sr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-barak",
+      "equipmentId": "eq-barak-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-barrett-m82a1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-mcmillan-tac-50",
+      "equipmentId": "eq-mcmillan-tac-50-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-barrett-mrad",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-barrett-rec10",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-iwi-dan",
+      "equipmentId": "eq-iwi-dan-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m26a2",
+      "equipmentId": "eq-m26a2-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-idf-m48",
+      "equipmentId": "eq-idf-m48-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-b-300-shipon",
+      "equipmentId": "eq-b-300-shipon-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m72-law",
+      "equipmentId": "eq-m72-law-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m141-bdm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-matador",
+      "equipmentId": "eq-matador-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m203",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m320",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-mk-19",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-mk-47-striker",
+      "equipmentId": "eq-mk-47-striker-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-spike",
+      "equipmentId": "eq-spike-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-bgm-71-tow",
+      "equipmentId": "eq-bgm-71-tow-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-lahat",
+      "equipmentId": "eq-lahat-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-mapats",
+      "equipmentId": "eq-mapats-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-nimrod",
+      "equipmentId": "eq-nimrod-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-merkava-mark-4m",
       "branch": "Ground Troops",
       "quantity": "~400",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-merkava-mark-iv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-merkava-mark-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m113",
       "branch": "Ground Troops",
       "quantity": "500 active 5,000 in storage",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-achzarit",
       "branch": "Ground Troops",
       "quantity": "~100",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-nagmachon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-nakpadon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-nakpuma",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-eitan",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-wolf",
+      "equipmentId": "eq-wolf-citation-needed",
       "branch": "Ground Troops",
       "quantity": "300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-ail-storm",
+      "equipmentId": "eq-ail-storm-citation-needed",
       "branch": "Ground Troops",
       "quantity": "700",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-hmmwv",
+      "equipmentId": "eq-hmmwv-citation-needed",
       "branch": "Ground Troops",
       "quantity": "2,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-jltv",
       "branch": "Ground Troops",
       "quantity": "~100",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-mdt-david",
+      "equipmentId": "eq-mdt-david-citation-needed",
       "branch": "Ground Troops",
       "quantity": "400",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-plasan-sand-cat",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-otokar-akrep",
+      "equipmentId": "eq-otokar-akrep-citation-needed",
       "branch": "Ground Troops",
       "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-ail-abir",
+      "equipmentId": "eq-ail-abir-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m35",
+      "equipmentId": "eq-m35-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-unimog-437",
+      "equipmentId": "eq-unimog-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-hemtt",
+      "equipmentId": "eq-hemtt-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-puma",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-idf-caterpillar-d9",
+      "equipmentId": "eq-idf-caterpillar-d9-citation-needed",
       "branch": "Ground Troops",
       "quantity": "175",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-idf-caterpillar-excavator-330",
+      "equipmentId": "eq-330-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-idf-caterpillar-966-wheeled-loader",
+      "equipmentId": "eq-caterpillar-966-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-m548-alfa",
+      "equipmentId": "eq-m548-alfa-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m60-avlb",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-nemmera",
+      "equipmentId": "eq-nemmera-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m88",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-nagmapop",
+      "equipmentId": "eq-nagmapop-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-ail-desert-raider",
+      "equipmentId": "eq-ail-desert-raider-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-viper",
+      "equipmentId": "eq-viper-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-guardium",
+      "equipmentId": "eq-guardium-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-dawn-thunder-black-thunder",
+      "equipmentId": "eq-dawn-thunder-black-thunder-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-idf-d9t-panda",
+      "equipmentId": "eq-idf-d9t-panda-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-ro-em",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m109-doher",
       "branch": "Ground Troops",
       "quantity": "250",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m107",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m110",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m-46",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m-68-m-71",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m-839p-m845p",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-cardom-sp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-soltam-m-65",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-soltam-m-66",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m113-tamuz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-lar-160",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-m270-menatetz",
       "branch": "Ground Troops",
       "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-puls",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-extended-range-artillery-rocket",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-lora",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-mim-104-patriot",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-iron-dome",
       "branch": "Ground Troops",
       "quantity": "9",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-iron-beam",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-david-s-sling",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-arrow",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-by-inss",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
       "branch": "Ground Troops",
       "quantity": "9",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-boeing-f-15-eagle",
       "branch": "Ground Troops",
       "quantity": "} 52",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-15c-baz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-15b-baz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-15d-baz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-boeing-f-15e-strike-eagle",
       "branch": "Ground Troops",
       "quantity": "25",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-general-dynamics-f-16-fighting-falcon",
       "branch": "Ground Troops",
       "quantity": "} 107",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-16b-netz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-16c-barak",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-16d-barak",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-f-16i-sufa",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-grob-g-120",
       "branch": "Ground Troops",
       "quantity": "27",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-beechcraft-t-6-texan-ii",
       "branch": "Ground Troops",
       "quantity": "19",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-alenia-aermacchi-m-346-master",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-air-tractor-at-802",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-beechcraft-bonanza",
       "branch": "Ground Troops",
       "quantity": "22",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-beechcraft-super-king-air",
+      "equipmentId": "eq-beechcraft-super-king-air-c-12-huron",
       "branch": "Ground Troops",
       "quantity": "} 29",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-iai-seascan",
       "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-gulfstream-g550",
       "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-caew",
       "branch": "Ground Troops",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-lockheed-c-130-hercules",
       "branch": "Ground Troops",
       "quantity": "} 12",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-c-130h-qarnaf",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-aerial-refueling",
       "branch": "Ground Troops",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-boeing-707",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-boeing-ah-64-apache",
       "branch": "Air Force",
       "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-ah-64d-saraph",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-sikorsky-ch-53-sea-stallion",
       "branch": "Ground Troops",
       "quantity": "} 36",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
       "equipmentId": "eq-ch-53-yas-ur-2025",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-sikorsky-s-70",
+      "equipmentId": "eq-sikorsky-s-70-uh-60-black-hawk",
       "branch": "Ground Troops",
       "quantity": "48",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     },
     {
-      "equipmentId": "eq-bell-206",
+      "equipmentId": "eq-bell-206-oh-58-kiowa",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
     }
   ],
   "suppliers": [
     {
-      "country": "Israel",
-      "share": 33
+      "country": "United States",
+      "share": 35
     },
     {
-      "country": "United States",
+      "country": "Israel",
       "share": 32
     },
     {
-      "country": "United States Israel",
+      "country": "United States / Israel",
       "share": 6
     },
     {
-      "country": "United Kingdom Israel",
-      "share": 4
+      "country": "United Kingdom / Israel",
+      "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 25
+      "share": 24
     }
   ],
   "rightTrack": {
-    "score": 69,
-    "status": "Mixed",
-    "modernization": 72,
+    "score": 72,
+    "status": "On Track",
+    "modernization": 83,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 144 catalogued systems from 32 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 320 catalogued systems from 33 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Israel Defense Forces"
+      "List_of_aircraft_of_the_Israeli_Air_Force",
+      "List_of_ships_of_the_Israeli_Navy",
+      "List_of_equipment_of_the_Israel_Defense_Forces"
     ]
   }
 }

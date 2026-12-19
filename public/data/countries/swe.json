@@ -108,7 +108,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g36c-and-g36k",
+      "equipmentId": "eq-heckler-koch-g36c-g36k",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -437,14 +437,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-mrap-imv4-4",
+      "equipmentId": "eq-mrap-imv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-mrap-cbrn-reconnaissance4-4",
+      "equipmentId": "eq-mrap-cbrn",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -633,7 +633,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-b-ffel-arv",
+      "equipmentId": "eq-b-ffel-arv-de",
       "branch": "Ground Troops",
       "quantity": "14",
       "status": "Active",
@@ -703,7 +703,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-skorpion-2-mine-laying-system",
+      "equipmentId": "eq-skorpion-2-mine-laying-system-de",
       "branch": "Ground Troops",
       "quantity": "0(+unknown quantity on order)",
       "status": "On Order",
@@ -997,7 +997,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
     },
     {
-      "equipmentId": "eq-pb-8-personbil-8",
+      "equipmentId": "eq-pb-8-sv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1053,7 +1053,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
     },
     {
-      "equipmentId": "eq-watercat-m8",
+      "equipmentId": "eq-marine-alutech",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1214,7 +1214,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
     },
     {
-      "equipmentId": "eq-iveco-muv",
+      "equipmentId": "eq-iveco-muv-fr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1894,7 +1894,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 84,
-    "analysis": "Algorithmic baseline from open-source data: 263 catalogued systems from 53 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 263 catalogued systems from 51 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1911,7 +1911,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

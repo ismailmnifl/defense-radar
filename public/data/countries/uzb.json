@@ -190,11 +190,7 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 22
-    },
-    {
-      "country": "Russia",
-      "share": 11
+      "share": 28
     },
     {
       "country": "China",
@@ -205,8 +201,12 @@
       "share": 11
     },
     {
+      "country": "Russia",
+      "share": 6
+    },
+    {
       "country": "Other suppliers",
-      "share": 45
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -220,7 +220,7 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -5,7 +5,7 @@
   "region": "Middle East / Europe",
   "globalRank": 9,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/BT-36015.01.jpg/500px-BT-36015.01.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SARS-CoV-2%20without%20background.png?width=500",
   "activePersonnel": "355,200",
   "activePersonnelNum": 355200,
   "economy": {
@@ -2106,16 +2106,16 @@
       "share": 10
     },
     {
+      "country": "Germany",
+      "share": 4
+    },
+    {
       "country": "Soviet Union",
       "share": 4
     },
     {
-      "country": "United States Turkey",
-      "share": 3
-    },
-    {
       "country": "Other suppliers",
-      "share": 66
+      "share": 65
     }
   ],
   "rightTrack": {
@@ -2125,11 +2125,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 296 catalogued systems from 78 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 296 catalogued systems from 79 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

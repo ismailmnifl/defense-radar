@@ -276,35 +276,35 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-zierikzee",
+      "equipmentId": "eq-zierikzee-nl",
       "branch": "Navy",
       "quantity": "M862",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-willemstad",
+      "equipmentId": "eq-willemstad-nl",
       "branch": "Navy",
       "quantity": "M864",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frisc-bc",
+      "equipmentId": "eq-frisc-bc-nl",
       "branch": "Navy",
       "quantity": "19",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frisc-rc",
+      "equipmentId": "eq-frisc-rc-nl",
       "branch": "Navy",
       "quantity": "17",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frisc-sc",
+      "equipmentId": "eq-frisc-sc-nl",
       "branch": "Navy",
       "quantity": "12",
       "status": "Active",
@@ -563,14 +563,14 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-terschelling",
+      "equipmentId": "eq-terschelling-nl",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frans-naerebout",
+      "equipmentId": "eq-frans-naerebout-nl",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -626,7 +626,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-arie-visser",
+      "equipmentId": "eq-arie-visser-nl",
       "branch": "Navy",
       "quantity": "10",
       "status": "Active",
@@ -643,6 +643,13 @@
       "equipmentId": "eq-koopmansdank",
       "branch": "Navy",
       "quantity": "Jan 2001",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-arie-visser",
+      "branch": "Navy",
+      "quantity": "Jan 1999",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
@@ -682,7 +689,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-sar-1500-johannes-frederik",
+      "equipmentId": "eq-johannes-frederik-nl",
       "branch": "Navy",
       "quantity": "5",
       "status": "Active",
@@ -717,14 +724,14 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-damen-sar-1906",
+      "equipmentId": "eq-damen-sar-1906-de",
       "branch": "Navy",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-valentijn",
+      "equipmentId": "eq-valentijn-de",
       "branch": "Navy",
       "quantity": "10",
       "status": "Active",
@@ -794,7 +801,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-valentijn-2000",
+      "equipmentId": "eq-valentijn-2000-de",
       "branch": "Navy",
       "quantity": "7",
       "status": "Active",
@@ -843,13 +850,6 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-van-wijk-valentijn-2000-improvement",
-      "branch": "Navy",
-      "quantity": "1 (+6 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
-    },
-    {
       "equipmentId": "eq-pauline",
       "branch": "Navy",
       "quantity": "2024",
@@ -871,7 +871,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-av-900-type-nikolaas-i",
+      "equipmentId": "eq-nikolaas-i-nl",
       "branch": "Navy",
       "quantity": "8",
       "status": "Active",
@@ -927,7 +927,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-av-900-type-nikolaas-ii",
+      "equipmentId": "eq-nikolaas-ii-nl",
       "branch": "Navy",
       "quantity": "9",
       "status": "Active",
@@ -990,7 +990,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-atlantic-75",
+      "equipmentId": "eq-atlantic-75-nl",
       "branch": "Navy",
       "quantity": "19",
       "status": "Active",
@@ -1116,7 +1116,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-float-500",
+      "equipmentId": "eq-float-500-nl",
       "branch": "Navy",
       "quantity": "6",
       "status": "Active",
@@ -1184,6 +1184,20 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-aswf-anti-submarine-warfare-frigate",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-m19-nfp-multitone",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
     {
       "equipmentId": "eq-m19-nfp-green",
@@ -1462,7 +1476,7 @@
   "suppliers": [
     {
       "country": "Netherlands",
-      "share": 31
+      "share": 32
     },
     {
       "country": "United States",
@@ -1478,7 +1492,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 53
     }
   ],
   "rightTrack": {
@@ -1488,11 +1502,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 205 catalogued systems from 61 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 207 catalogued systems from 61 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

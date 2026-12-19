@@ -80,7 +80,7 @@
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
     },
     {
-      "equipmentId": "eq-glock-17-l131a1-glock-19-l137a1",
+      "equipmentId": "eq-glock-17-glock-19",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -94,7 +94,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-lmt-mws-mars-h-l129a1-l129a2",
+      "equipmentId": "eq-lmt-mws-mars-h-l129a1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -136,6 +136,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
+      "equipmentId": "eq-lmt-mws-mars-h-l129a1-l129a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
       "equipmentId": "eq-accuracy-international-awm-l115a3-l115a4",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -157,7 +164,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-hk-mp5-l92a1-l91a1-l80a1-l90a1",
+      "equipmentId": "eq-hk-mp5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -178,21 +185,21 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-benelli-m4-super-90-l128a1",
+      "equipmentId": "eq-benelli-m4-super-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-remington-model-870-l74a1-l74a2",
+      "equipmentId": "eq-remington-model-870",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-ag36-l123a2-l123a3-heckler-koch-ag-c-eglm-l17a1",
+      "equipmentId": "eq-heckler-koch-ag36-heckler-koch-ag-c-eglm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -234,13 +241,6 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-l26a1-l26a2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
-    },
-    {
       "equipmentId": "eq-gladius",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -262,21 +262,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
     },
     {
-      "equipmentId": "eq-l9a8-l17a1-l18a1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
-    },
-    {
-      "equipmentId": "eq-l1a1-l1a2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
-    },
-    {
-      "equipmentId": "eq-l23a1",
+      "equipmentId": "eq-l9a8",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -416,7 +402,7 @@
       "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
     },
     {
-      "equipmentId": "eq-type-45-destroyer",
+      "equipmentId": "eq-type-45-destroyer-daring",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -458,7 +444,7 @@
       "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
     },
     {
-      "equipmentId": "eq-type-23-frigate",
+      "equipmentId": "eq-type-23-frigate-duke",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -803,16 +789,16 @@
   ],
   "suppliers": [
     {
-      "country": "United Kingdom",
-      "share": 34
+      "country": "United States",
+      "share": 29
     },
     {
-      "country": "United States",
-      "share": 25
+      "country": "United Kingdom",
+      "share": 29
     },
     {
       "country": "Germany",
-      "share": 11
+      "share": 12
     },
     {
       "country": "Austria",
@@ -830,11 +816,11 @@
     "forceBalance": 60,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 111 catalogued systems from 14 supplier nations, defence spending 2.4% of GDP (~$89.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 109 catalogued systems from 14 supplier nations, defence spending 2.4% of GDP (~$89.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

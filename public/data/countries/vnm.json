@@ -710,14 +710,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-fet-10-meter-submarine-rescue-vehicle",
+      "equipmentId": "eq-fet-submarine-rescue-vehicle",
       "branch": "Navy",
       "quantity": "1 (+1)",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-perry-xlx-c-remotely-operated-vehicle",
+      "equipmentId": "eq-perry-remotely-operated-vehicle",
       "branch": "Navy",
       "quantity": "1 (+1)",
       "status": "Active",
@@ -1200,11 +1200,11 @@
     },
     {
       "country": "Soviet Union",
-      "share": 20
+      "share": 16
     },
     {
       "country": "Russia",
-      "share": 10
+      "share": 9
     },
     {
       "country": "United States",
@@ -1212,7 +1212,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 39
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -1222,11 +1222,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 167 catalogued systems from 38 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 167 catalogued systems from 43 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

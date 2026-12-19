@@ -1172,7 +1172,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Indonesian Air Force)."
     },
     {
-      "equipmentId": "eq-ofab-250",
+      "equipmentId": "eq-ofab-250-de",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -1256,7 +1256,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Indonesian Air Force)."
     },
     {
-      "equipmentId": "eq-retia-a-s",
+      "equipmentId": "eq-retia-a-s-cs",
       "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
@@ -2657,11 +2657,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 372 catalogued systems from 90 supplier nations, defence spending 1.0% of GDP (~$15.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 372 catalogued systems from 85 supplier nations, defence spending 1.0% of GDP (~$15.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

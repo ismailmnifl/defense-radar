@@ -297,7 +297,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-k6-machine-gun",
+      "equipmentId": "eq-k6-machine-gun-ko",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -325,7 +325,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-k201",
+      "equipmentId": "eq-k201-ko",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -451,7 +451,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-t-80ut-80uk",
+      "equipmentId": "eq-t-80u-t-80uk",
       "branch": "Ground Troops",
       "quantity": "33 T-80U2 T-80UK",
       "status": "Active",
@@ -976,7 +976,7 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     },
     {
-      "equipmentId": "eq-ulsan",
+      "equipmentId": "eq-ulsan-clas-s",
       "branch": "Navy",
       "quantity": "951",
       "status": "Active",
@@ -1200,7 +1200,7 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     },
     {
-      "equipmentId": "eq-gearing",
+      "equipmentId": "eq-gearing-fram-ii",
       "branch": "Navy",
       "quantity": "95 →915a",
       "status": "Active",
@@ -1224,6 +1224,13 @@
       "equipmentId": "eq-98-918a",
       "branch": "Navy",
       "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-gearing",
+      "branch": "Navy",
+      "quantity": "99 →919a",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     },
@@ -1607,7 +1614,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 222 catalogued systems from 65 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 223 catalogued systems from 66 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1624,7 +1631,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

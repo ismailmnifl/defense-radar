@@ -241,7 +241,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
-      "equipmentId": "eq-uar-15",
+      "equipmentId": "eq-uar-15-uk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -948,7 +948,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
-      "equipmentId": "eq-uag-40",
+      "equipmentId": "eq-uag-40-uk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1116,6 +1116,13 @@
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
+      "equipmentId": "eq-uar-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
+    },
+    {
       "equipmentId": "eq-m4a1",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1221,6 +1228,13 @@
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
+      "equipmentId": "eq-uag-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
+    },
+    {
       "equipmentId": "eq-barrier",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1242,7 +1256,7 @@
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
-      "equipmentId": "eq-bulspike-at",
+      "equipmentId": "eq-bulspike-de",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1613,21 +1627,21 @@
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
-      "equipmentId": "eq-maz-4371",
+      "equipmentId": "eq-maz-4371-de",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
-      "equipmentId": "eq-maz-5316",
+      "equipmentId": "eq-maz-5316-de",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
-      "equipmentId": "eq-maz-6317",
+      "equipmentId": "eq-maz-6317-de",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -2191,7 +2205,7 @@
     },
     {
       "country": "United States",
-      "share": 9
+      "share": 8
     },
     {
       "country": "Germany",
@@ -2199,7 +2213,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 57
+      "share": 58
     }
   ],
   "rightTrack": {
@@ -2209,7 +2223,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 308 catalogued systems from 109 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 310 catalogued systems from 117 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -2286,7 +2300,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -94,6 +94,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
+      "equipmentId": "eq-molle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
       "equipmentId": "eq-pc-9-zoaf",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -507,7 +514,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
-      "equipmentId": "eq-qaemqaem-m",
+      "equipmentId": "eq-qaem-qaem-m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -689,7 +696,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
-      "equipmentId": "eq-btr-50btr-60-haidar",
+      "equipmentId": "eq-btr-50-btr-60",
       "branch": "Ground Troops",
       "quantity": "300",
       "status": "Active",
@@ -1067,13 +1074,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
-      "equipmentId": "eq-m-56",
-      "branch": "Ground Troops",
-      "quantity": "20",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
       "equipmentId": "eq-arman",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1130,7 +1130,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Islamic Republic of Iran Air Defense Force)."
     },
     {
-      "equipmentId": "eq-raad-1-2-and-khordad-3",
+      "equipmentId": "eq-raad-khordad-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1340,7 +1340,7 @@
       "share": 9
     },
     {
-      "country": "Iran Soviet Union",
+      "country": "Iran / Soviet Union",
       "share": 5
     },
     {
@@ -1355,11 +1355,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 186 catalogued systems from 38 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 186 catalogued systems from 37 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

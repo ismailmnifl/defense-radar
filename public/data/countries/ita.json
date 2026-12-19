@@ -94,7 +94,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-victrix-pugio",
+      "equipmentId": "eq-victrix-pugio-it",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -108,7 +108,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-victrix-scorpio",
+      "equipmentId": "eq-victrix-scorpio-it",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -206,7 +206,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-hero-30",
+      "equipmentId": "eq-hero-30-uvision",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -493,7 +493,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-expal-mx2-km",
+      "equipmentId": "eq-expal-fr",
       "branch": "Ground Troops",
       "quantity": "271",
       "status": "Active",
@@ -507,7 +507,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-vbm-freccia-with-2r2m-mortar",
+      "equipmentId": "eq-vbm-freccia-2r2m-mortar",
       "branch": "Ground Troops",
       "quantity": "35",
       "status": "Active",
@@ -549,14 +549,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-vulcano-ber",
+      "equipmentId": "eq-vulcano-ber-it",
       "branch": "Ground Troops",
       "quantity": "1,686",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-vulcano-glr",
+      "equipmentId": "eq-vulcano-glr-it",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -661,21 +661,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-pionierpanzer-2-based-on-leopard-1-tank-chassis",
+      "equipmentId": "eq-pionierpanzer-2-leopard-1",
       "branch": "Ground Troops",
       "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-bergepanzer-2-based-on-leopard-1-tank-chassis",
+      "equipmentId": "eq-bergepanzer-2-leopard-1",
       "branch": "Ground Troops",
       "quantity": "136",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     },
     {
-      "equipmentId": "eq-biber-based-on-leopard-1-tank-chassis",
+      "equipmentId": "eq-biber-leopard-1",
       "branch": "Ground Troops",
       "quantity": "59",
       "status": "Active",
@@ -825,7 +825,7 @@
       "share": 22
     },
     {
-      "country": "Germany Italy",
+      "country": "Germany / Italy",
       "share": 5
     },
     {
@@ -838,13 +838,13 @@
     }
   ],
   "rightTrack": {
-    "score": 81,
+    "score": 82,
     "status": "On Track",
     "modernization": 68,
-    "forceBalance": 81,
+    "forceBalance": 83,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 113 catalogued systems from 24 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 113 catalogued systems from 25 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -861,7 +861,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -5,7 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 42,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nigerian_Air_Force_Agusta_A-109_Iwelumo-2.jpg/500px-Nigerian_Air_Force_Agusta_A-109_Iwelumo-2.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/ERA_Vera_NG_2_at_ILA-2024.jpg/500px-ERA_Vera_NG_2_at_ILA-2024.jpg",
   "activePersonnel": "113,000",
   "activePersonnelNum": 113000,
   "economy": {
@@ -1307,6 +1307,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
+      "equipmentId": "eq-deftech-weststar-cendana-auto",
+      "branch": "Ground Troops",
+      "quantity": "493",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
+    },
+    {
       "equipmentId": "eq-toyota-hilux",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1746,13 +1753,6 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
-    },
-    {
-      "equipmentId": "eq-m249",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     }
   ],
   "suppliers": [
@@ -1788,7 +1788,7 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

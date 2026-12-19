@@ -397,7 +397,7 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-type-209-1400-l",
+      "equipmentId": "eq-type-209-1400-l-thomson",
       "branch": "Navy",
       "quantity": "2",
       "status": "Active",
@@ -411,14 +411,14 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-type-22-batch-2",
+      "equipmentId": "eq-type-22-batch-2-boxer",
       "branch": "Navy",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-type-23",
+      "equipmentId": "eq-type-23-duke",
       "branch": "Navy",
       "quantity": "3",
       "status": "Active",
@@ -453,7 +453,7 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-karel-doorman",
+      "equipmentId": "eq-karel-doorman-m",
       "branch": "Navy",
       "quantity": "2",
       "status": "Active",
@@ -523,7 +523,7 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-sa-ar-4",
+      "equipmentId": "eq-sa-ar-4-reshef",
       "branch": "Navy",
       "quantity": "3",
       "status": "Active",
@@ -1090,7 +1090,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
     {
-      "equipmentId": "eq-daf-1700",
+      "equipmentId": "eq-daf",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -1118,14 +1118,14 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
     {
-      "equipmentId": "eq-unimog-1300l",
+      "equipmentId": "eq-unimog",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
     {
-      "equipmentId": "eq-mercedes-benz-lak-1113",
+      "equipmentId": "eq-mercedes-benz",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -1335,7 +1335,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
-      "equipmentId": "eq-dji-inspire-1-v2",
+      "equipmentId": "eq-dji",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -1840,11 +1840,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 256 catalogued systems from 74 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 256 catalogued systems from 79 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

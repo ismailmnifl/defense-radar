@@ -5,7 +5,7 @@
   "region": "Oceania",
   "globalRank": 17,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/An_Australian_soldier_carrying_two_Javelin_missiles_to_a_firing_point_at_the_Besmaya_Range_Complex%2C_Iraq%2C_in_October_2016.jpg/500px-An_Australian_soldier_carrying_two_Javelin_missiles_to_a_firing_point_at_the_Besmaya_Range_Complex%2C_Iraq%2C_in_October_2016.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/McDonnell%20F-4B%20Phantom%20II%20of%20VF-111%20in%20flight%2C%20in%201973.jpg?width=250",
   "activePersonnel": "58,540",
   "activePersonnelNum": 58540,
   "economy": {
@@ -23,6 +23,1007 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-biplane",
+      "branch": "Air Force",
+      "quantity": "132",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-prop",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-jet",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-floatplane",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-helicopter",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-avro-504",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bleriot-xi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-boxkite",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-scout",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-caudron-g-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-deperdussin-type-a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-grahame-white-type-xv-boxkite",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-maurice-farman-seaplane",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-maurice-farman-mf-7-longhorn",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-maurice-farman-mf-11-shorthorn",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-b-e-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-f-e-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sopwith-pup",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-armstrong-whitworth-f-k-3-little-ark",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-f-2-fighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-curtiss-jn-4-jenny",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-handley-page-0-400",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-martinsyde-s-1-scout",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-martinsyde-elephant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-b-e-12",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-r-e-8",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-s-e-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sopwith-buffalo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sopwith-camel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sopwith-snipe",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sopwith-1-strutter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-9",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-9a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-se-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-vickers-vimy",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-s-e-5a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-bulldog",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gloster-gauntlet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gloster-gladiator",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-demon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boulton-paul-defiant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-curtiss-tomahawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-hurricane",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-supermarine-spitfire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-brewster-buffalo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-airacobra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dap-bristol-beaufighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-beaufighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-curtiss-kittyhawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cac-boomerang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-mosquito",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-north-american-mustang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-vampire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gloster-meteor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cac-north-american-sabre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gaf-dassault-mirage-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gaf-mcdonnell-douglas-f-a-18-hornet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-f-a-18f-super-hornet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-ea-18g-growler",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-westland-wapiti",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-hudson",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dap-bristol-beaufort",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-vultee-vengeance",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-douglas-boston",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-vickers-wellington",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-handley-page-hampden",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-blenheim",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-handley-page-halifax",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-ventura",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-martin-baltimore",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-north-american-mitchell",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-avro-manchester",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-avro-lancaster",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-consolidated-liberator",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gaf-avro-lincoln",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gaf-english-electric-canberra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-general-dynamics-f-111c-aardvark",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-fairey-iiid",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-supermarine-seagull",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-supermarine-southampton",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-supermarine-walrus-seagull-v",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-short-s-23-empire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-short-s-26-g-flying-boat",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-short-sunderland",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-consolidated-catalina",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-fairey-swordfish",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-vought-kingfisher",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-neptune",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3-orion",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-ap-3c-orion",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-p-8-poseidon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-audax",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-westland-lysander",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-piper-cub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-taylorcraft-auster-aop",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-stinson-sentinel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-180",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-scout-d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-cirrus-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-gipsy-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-avro-cadet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airspeed-oxford",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dragon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-avro-anson",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cac-wirraway",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-tiger-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-moth-minor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-douglas-dolphin",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-fairey-battle",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cac-wackett-trainer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ryan-stm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cac-winjeel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-rfd-winged-target",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-siddeley-hs-748",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cac-macchi-mb-326h",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pac-ct-4-airtrainer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-9",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-super-king-air",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk-127",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-21",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mudry-cap-10",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-piper-pa-34-seneca",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-51-dragonfly",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bristol-sycamore",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-uh-1-iroquois",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-47-sioux",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aerospatiale-alouette-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-ah-1-cobra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aerospatiale-as-350b-squirrel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-70a-blackhawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-republic-lancer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-brewster-f2a-buffalo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-lightning",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-general-dynamics-f-111c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-iiio",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gates-learjet-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-737-aew-c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
+    },
     {
       "equipmentId": "eq-hmas-adelaide",
       "branch": "Navy",
@@ -1214,7 +2215,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
     },
     {
-      "equipmentId": "eq-remington-model-870-and-870p",
+      "equipmentId": "eq-remington-model-870",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1328,41 +2329,42 @@
   ],
   "suppliers": [
     {
+      "country": "United Kingdom",
+      "share": 37
+    },
+    {
       "country": "United States",
-      "share": 46
+      "share": 33
+    },
+    {
+      "country": "France",
+      "share": 7
     },
     {
       "country": "Australia",
-      "share": 11
-    },
-    {
-      "country": "Germany",
-      "share": 11
-    },
-    {
-      "country": "Belgium",
-      "share": 11
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 21
+      "share": 18
     }
   ],
   "rightTrack": {
-    "score": 72,
+    "score": 86,
     "status": "On Track",
-    "modernization": 75,
-    "forceBalance": 55,
-    "supplyResilience": 74,
+    "modernization": 84,
+    "forceBalance": 85,
+    "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 186 catalogued systems from 9 supplier nations, defence spending 1.9% of GDP (~$35.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 329 catalogued systems from 19 supplier nations, defence spending 1.9% of GDP (~$35.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List of aircraft of the Royal Australian Air Force",
       "List of ships of the Royal Australian Navy",
       "List of equipment of the Australian Army"
     ]

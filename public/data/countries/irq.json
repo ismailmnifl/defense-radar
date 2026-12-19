@@ -304,7 +304,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-t-72mlion-of-babylon",
+      "equipmentId": "eq-t-72m-lion-of-babylon",
       "branch": "Ground Troops",
       "quantity": "478",
       "status": "Active",
@@ -1060,35 +1060,35 @@
       "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-denison-smock",
+      "equipmentId": "eq-denison-smock-united-kingdom",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-lizard",
+      "equipmentId": "eq-lizard-france",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-m81-woodland-style",
+      "equipmentId": "eq-m81-woodland-style-united-states",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-multicam",
+      "equipmentId": "eq-multicam-united-states",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-marpat-style",
+      "equipmentId": "eq-marpat-style-united-states",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1102,7 +1102,7 @@
     },
     {
       "country": "United Kingdom",
-      "share": 10
+      "share": 11
     },
     {
       "country": "Soviet Union",
@@ -1114,7 +1114,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 48
     }
   ],
   "rightTrack": {
@@ -1124,11 +1124,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 153 catalogued systems from 49 supplier nations, defence spending 2.4% of GDP (~$6.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 153 catalogued systems from 47 supplier nations, defence spending 2.4% of GDP (~$6.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

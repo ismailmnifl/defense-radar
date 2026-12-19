@@ -451,14 +451,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
     },
     {
-      "equipmentId": "eq-embh105",
+      "equipmentId": "eq-embh105-taiwan",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-cvch",
+      "equipmentId": "eq-cvch-united-states",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
+    },
+    {
+      "equipmentId": "eq-united-states-taiwan",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -493,7 +500,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-t97-hsing-hua",
+      "equipmentId": "eq-t97-hsing-hua-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -675,7 +682,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-type-57-rifle",
+      "equipmentId": "eq-type-57-rifle-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -717,7 +724,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-t108-sniper-rifle",
+      "equipmentId": "eq-t108-sniper-rifle-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -759,7 +766,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-t112-heavy-sniper-rifle",
+      "equipmentId": "eq-t112-heavy-sniper-rifle-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -787,7 +794,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-type-74-machine-gun",
+      "equipmentId": "eq-type-74-machine-gun-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1123,7 +1130,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-t-75",
+      "equipmentId": "eq-t-75-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1144,7 +1151,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-t-63",
+      "equipmentId": "eq-t-63-zh",
       "branch": "Ground Troops",
       "quantity": "700",
       "status": "Active",
@@ -1249,7 +1256,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-ncsist-capricorn",
+      "equipmentId": "eq-ncsist-capricorn-zh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1630,7 +1637,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 47
+      "share": 46
     },
     {
       "country": "Taiwan",
@@ -1641,8 +1648,8 @@
       "share": 6
     },
     {
-      "country": "United States Taiwan",
-      "share": 3
+      "country": "United States / Taiwan",
+      "share": 4
     },
     {
       "country": "Other suppliers",
@@ -1652,11 +1659,11 @@
   "rightTrack": {
     "score": 86,
     "status": "On Track",
-    "modernization": 78,
+    "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 229 catalogued systems from 44 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 230 catalogued systems from 45 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1673,7 +1680,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -332,7 +332,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-gp-25-30-34-22",
+      "equipmentId": "eq-gp-25-30-34",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1256,7 +1256,7 @@
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-btr-80btr-82a",
+      "equipmentId": "eq-btr-80-btr-82a",
       "branch": "Ground Troops",
       "quantity": "1,650",
       "status": "Active",
@@ -1270,7 +1270,7 @@
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-z-sts-akhmat",
+      "equipmentId": "eq-z-sts-akhmat-de-uk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1494,13 +1494,6 @@
       "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
     },
     {
-      "equipmentId": "eq-55-000-killed-380-000-wounded-56-700-missing-8-000-captured",
-      "branch": "Ground Troops",
-      "quantity": "24 February 2022 – 6 March 202",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
-    },
-    {
       "equipmentId": "eq-412-576-killed",
       "branch": "Ground Troops",
       "quantity": "24 February 2022 – 28 August 2",
@@ -1546,30 +1539,30 @@
       "share": 41
     },
     {
-      "country": "Soviet Union Russia",
-      "share": 5
+      "country": "Soviet Union / Russia",
+      "share": 7
     },
     {
-      "country": "Soviet Union / Russia",
+      "country": "[50] / [46]",
       "share": 1
     },
     {
       "country": "Other suppliers",
-      "share": 7
+      "share": 5
     }
   ],
   "rightTrack": {
-    "score": 66,
+    "score": 64,
     "status": "Mixed",
     "modernization": 78,
-    "forceBalance": 71,
+    "forceBalance": 63,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 16 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 215 catalogued systems from 12 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

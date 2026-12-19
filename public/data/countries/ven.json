@@ -834,7 +834,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 23
+      "share": 22
     },
     {
       "country": "Russia",
@@ -850,7 +850,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 55
     }
   ],
   "rightTrack": {
@@ -860,11 +860,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 116 catalogued systems from 32 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 116 catalogued systems from 35 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

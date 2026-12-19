@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 43,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aviogenex%20b737-200%20yu-anp%20arp.jpg?width=500",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Afghan%20Mi-17.jpg?width=500",
   "activePersonnel": "269,000",
   "activePersonnelNum": 269000,
   "economy": {
@@ -535,7 +535,7 @@
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
-      "equipmentId": "eq-uh-1-iroquoisuh-1n-twin-huey",
+      "equipmentId": "eq-uh-1-iroquois-uh-1n-twin-huey",
       "branch": "Air Force",
       "quantity": "64",
       "status": "Active",
@@ -1165,11 +1165,11 @@
     },
     {
       "country": "Israel",
-      "share": 11
+      "share": 8
     },
     {
       "country": "Brazil",
-      "share": 5
+      "share": 6
     },
     {
       "country": "France",
@@ -1177,7 +1177,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 36
+      "share": 38
     }
   ],
   "rightTrack": {
@@ -1204,7 +1204,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

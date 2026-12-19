@@ -1326,7 +1326,7 @@
       "note": "Synced from Wikipedia (Algerian National Navy)."
     },
     {
-      "equipmentId": "eq-kebir-patrol-boat",
+      "equipmentId": "eq-kebir-patrol-boat-fr",
       "branch": "Navy",
       "quantity": "14",
       "status": "Active",
@@ -1340,7 +1340,7 @@
       "note": "Synced from Wikipedia (Algerian National Navy)."
     },
     {
-      "equipmentId": "eq-alusafe-2000",
+      "equipmentId": "eq-alusafe-2000-es",
       "branch": "Navy",
       "quantity": "12",
       "status": "Active",
@@ -1417,7 +1417,7 @@
     },
     {
       "country": "Russia",
-      "share": 14
+      "share": 13
     },
     {
       "country": "China",
@@ -1429,7 +1429,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 43
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -1439,11 +1439,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 198 catalogued systems from 58 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 198 catalogued systems from 55 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -521,7 +521,7 @@
       "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
     },
     {
-      "equipmentId": "eq-ericsson-giraffe-s-amb",
+      "equipmentId": "eq-ericsson-giraffe",
       "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
@@ -612,7 +612,7 @@
       "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
     },
     {
-      "equipmentId": "eq-archer-former-v-sterg-tland",
+      "equipmentId": "eq-archer-v-sterg-tland",
       "branch": "Navy",
       "quantity": "2",
       "status": "Active",
@@ -654,7 +654,7 @@
       "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
     },
     {
-      "equipmentId": "eq-formidable-derived-from-la-fayette",
+      "equipmentId": "eq-formidable-la-fayette",
       "branch": "Navy",
       "quantity": "6",
       "status": "Active",
@@ -822,7 +822,7 @@
       "note": "Synced from Wikipedia (List of ships of the Republic of Singapore Navy)."
     },
     {
-      "equipmentId": "eq-bedok-derived-from-landsort",
+      "equipmentId": "eq-bedok-landsort",
       "branch": "Navy",
       "quantity": "4",
       "status": "Active",
@@ -1032,7 +1032,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
     },
     {
-      "equipmentId": "eq-m113a2-ultra-ifv-m113a2-ultra-ows",
+      "equipmentId": "eq-m113a2-ultra-ifv-m113a2-ultra",
       "branch": "Ground Troops",
       "quantity": "> 750",
       "status": "Active",
@@ -1554,11 +1554,11 @@
     },
     {
       "country": "Israel",
-      "share": 8
+      "share": 7
     },
     {
       "country": "Germany",
-      "share": 6
+      "share": 7
     },
     {
       "country": "Other suppliers",
@@ -1572,11 +1572,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 78,
-    "analysis": "Algorithmic baseline from open-source data: 217 catalogued systems from 56 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 217 catalogued systems from 54 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

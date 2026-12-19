@@ -304,7 +304,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-wisent-2-arv-nor",
+      "equipmentId": "eq-wisent-2-arv-nor-de",
       "branch": "Ground Troops",
       "quantity": "8 (+ 4 on order)",
       "status": "On Order",
@@ -332,7 +332,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-wisent-2-aev-nor",
+      "equipmentId": "eq-wisent-2-aev-nor-de",
       "branch": "Ground Troops",
       "quantity": "6 (+ 11 on order)",
       "status": "On Order",
@@ -353,21 +353,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-hydrema-mcv-910",
+      "equipmentId": "eq-hydrema-mcv-910-da",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-biber-avlb-nm190-broleggerpanservogn",
+      "equipmentId": "eq-biber-avlb-de",
       "branch": "Ground Troops",
       "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-leopard-2-leguan-bridge-layer",
+      "equipmentId": "eq-leopard-2-leguan-bridge-layer-de",
       "branch": "Ground Troops",
       "quantity": "5 (+ 3 remaining for delivery)",
       "status": "Active",
@@ -549,7 +549,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-k239-gungnir",
+      "equipmentId": "eq-k239",
       "branch": "Ground Troops",
       "quantity": "0 (+ 16 on order)",
       "status": "On Order",
@@ -734,7 +734,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 18
+      "share": 19
     },
     {
       "country": "Germany",
@@ -750,7 +750,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 59
+      "share": 58
     }
   ],
   "rightTrack": {
@@ -760,11 +760,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 44 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 42 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

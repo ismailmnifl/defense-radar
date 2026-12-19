@@ -353,7 +353,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
-      "equipmentId": "eq-ashok-leyland-fat-6-6-or-gun-towing-vehicle-6-6",
+      "equipmentId": "eq-ashok-leyland-fat-6-6-gun-towing-vehicle-6-6",
       "branch": "Ground Troops",
       "quantity": "450",
       "status": "Active",
@@ -1256,7 +1256,7 @@
       "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
     },
     {
-      "equipmentId": "eq-mg-2a1mg-5amg-6a",
+      "equipmentId": "eq-mg-2a1-mg-5a-mg-6a",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1445,7 +1445,7 @@
       "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
     },
     {
-      "equipmentId": "eq-9k38-igla9k338-igla-s",
+      "equipmentId": "eq-9k38-igla-9k338-igla-s",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1494,7 +1494,7 @@
       "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
     },
     {
-      "equipmentId": "eq-spikespike-lr-ii",
+      "equipmentId": "eq-spike-spike-lr-ii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1628,11 +1628,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 225 catalogued systems from 71 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 225 catalogued systems from 70 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

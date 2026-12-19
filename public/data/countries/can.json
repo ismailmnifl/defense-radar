@@ -101,7 +101,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-rheinmetall-canada-argus-integrated-soldier-system-suite",
+      "equipmentId": "eq-rheinmetall-canada-integrated-soldier-system-suite",
       "branch": "Ground Troops",
       "quantity": "4,138",
       "status": "Active",
@@ -122,7 +122,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-harris-falcon-iii-prc-117g",
+      "equipmentId": "eq-harris-prc-117g",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -472,14 +472,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-galion-850",
+      "equipmentId": "eq-galion",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-krupp-kmk-2025",
+      "equipmentId": "eq-krupp",
       "branch": "Ground Troops",
       "quantity": "20",
       "status": "Active",
@@ -521,14 +521,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-wfel-medium-girder-bridge",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-acrow-700xs-bridge",
+      "equipmentId": "eq-wfel",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -948,7 +941,7 @@
       "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-forage-cap-with-scarlet-band",
+      "equipmentId": "eq-forage-cap-citation-needed",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1095,6 +1088,13 @@
       "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
     },
     {
+      "equipmentId": "eq-forage-cap-with-scarlet-band",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
+    },
+    {
       "equipmentId": "eq-the-queen-s-own-rifles-of-canada",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1110,6 +1110,13 @@
     },
     {
       "equipmentId": "eq-the-black-watch-of-canada",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-balmoral-bonnet-tam-o-shanter-glengarry",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1515,7 +1522,7 @@
     },
     {
       "country": "United States",
-      "share": 24
+      "share": 23
     },
     {
       "country": "Germany",
@@ -1527,7 +1534,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 33
+      "share": 34
     }
   ],
   "rightTrack": {
@@ -1537,7 +1544,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 212 catalogued systems from 28 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 213 catalogued systems from 28 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1554,7 +1561,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

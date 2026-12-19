@@ -1077,7 +1077,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 32
+      "share": 31
     },
     {
       "country": "Germany",
@@ -1088,12 +1088,12 @@
       "share": 8
     },
     {
-      "country": "Germany Greece",
+      "country": "Germany / Greece",
       "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 43
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -1120,7 +1120,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

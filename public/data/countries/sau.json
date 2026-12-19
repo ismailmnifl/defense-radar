@@ -304,7 +304,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     },
     {
-      "equipmentId": "eq-bgm-71-towbgm-71c-itowbgm-71d-tow-2bgm-71e-tow-2a",
+      "equipmentId": "eq-bgm-71-tow-bgm-71c-itow-bgm-71d-tow-2-bgm-71e-tow-2a",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -780,113 +780,211 @@
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     },
     {
-      "equipmentId": "eq-m163-vads",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-eurofighter-typhoon",
+      "branch": "Air Force",
+      "quantity": "72",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-amx-30sa",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-panavia-tornado",
+      "branch": "Air Force",
+      "quantity": "81",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-oerlikon-gdf",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-f-15-eagle",
+      "branch": "Air Force",
+      "quantity": "210",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-bofors-40mm-l-70",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-f-15e-strike-eagle",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-shahine",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-f-15ex-eagle-ii",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-i-hawk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "0",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-crotale",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-e-3-sentry",
+      "branch": "Air Force",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-fim-92a-stinger-avenger",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-saab-2000",
+      "branch": "Air Force",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-fim-43-redeye",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-boeing-kc-707",
+      "branch": "Air Force",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-mistral",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-airbus-a330-mrtt",
+      "branch": "Air Force",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     },
     {
-      "equipmentId": "eq-pac-2-patriot",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-kc-130-hercules",
+      "branch": "Air Force",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (Royal Saudi Air Defence Force)."
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-kc-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-iv",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-bae-jetstream",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-ii",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-super-king-air",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "33",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-212",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as332",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Air Force",
+      "quantity": "81",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-21",
+      "branch": "Air Force",
+      "quantity": "55",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-cirrus-sr22",
+      "branch": "Air Force",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
+    },
+    {
+      "equipmentId": "eq-pac-mfi-17-mushshak",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Saudi Air Force)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 38
+      "share": 37
     },
     {
       "country": "France",
-      "share": 15
+      "share": 12
+    },
+    {
+      "country": "United Kingdom",
+      "share": 4
     },
     {
       "country": "Saudi Arabia",
       "share": 4
     },
     {
-      "country": "Russia",
-      "share": 3
-    },
-    {
       "country": "Other suppliers",
-      "share": 40
+      "share": 43
     }
   ],
   "rightTrack": {
-    "score": 71,
+    "score": 72,
     "status": "On Track",
-    "modernization": 69,
+    "modernization": 71,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 36,
-    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 38 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 48 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -903,12 +1001,12 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Saudi Arabian Army",
-      "Royal Saudi Air Defence Force"
+      "Royal Saudi Air Force"
     ]
   }
 }

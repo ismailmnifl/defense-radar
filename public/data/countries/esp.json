@@ -346,7 +346,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-dual-eimos",
+      "equipmentId": "eq-dual-eimos-es",
       "branch": "Ground Troops",
       "quantity": "89 (for the Army) (116 in the",
       "status": "Active",
@@ -409,7 +409,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-rpas-tucan",
+      "equipmentId": "eq-rpas-tucan-fr",
       "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
@@ -423,7 +423,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-leopard-2e-of-the-leopard-2a6",
+      "equipmentId": "eq-leopard-2e-leopard-2a6",
       "branch": "Ground Troops",
       "quantity": "219",
       "status": "Active",
@@ -451,7 +451,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-b-ffel-arv-leopard-2e-crec",
+      "equipmentId": "eq-b-ffel-arv-es-leopard-2e-crec",
       "branch": "Ground Troops",
       "quantity": "16",
       "status": "Active",
@@ -556,7 +556,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-wheeled-ammunition-vehicle",
+      "equipmentId": "eq-piranha-iv-8-8-piranha-iv-hmc-10-10",
       "branch": "Ground Troops",
       "quantity": "86",
       "status": "Active",
@@ -570,21 +570,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-wheeled-recovery-vehicle",
-      "branch": "Ground Troops",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
-    },
-    {
       "equipmentId": "eq-tracked-maintenance-vehicle",
-      "branch": "Ground Troops",
-      "quantity": "7 (if needed)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
-    },
-    {
-      "equipmentId": "eq-wheeled-maintenance-vehicle",
       "branch": "Ground Troops",
       "quantity": "7 (if needed)",
       "status": "Active",
@@ -626,7 +612,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-kcb-77-m1",
+      "equipmentId": "eq-kcb-77-m1-de",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1182,7 +1168,7 @@
   "suppliers": [
     {
       "country": "Spain",
-      "share": 27
+      "share": 28
     },
     {
       "country": "Germany",
@@ -1193,12 +1179,12 @@
       "share": 13
     },
     {
-      "country": "Germany Spain",
+      "country": "Germany / Spain",
       "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 40
+      "share": 39
     }
   ],
   "rightTrack": {
@@ -1208,11 +1194,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 165 catalogued systems from 39 supplier nations, defence spending 2.1% of GDP (~$40.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 39 supplier nations, defence spending 2.1% of GDP (~$40.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

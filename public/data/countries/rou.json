@@ -101,14 +101,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-6h3",
+      "equipmentId": "eq-6h3-ru",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-6h4",
+      "equipmentId": "eq-6h4-ru",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -129,7 +129,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-pistol-md-1995",
+      "equipmentId": "eq-pistol-md-1995-ro",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -416,7 +416,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-gmm-multirole-hand-grenade",
+      "equipmentId": "eq-gmm-multirole-hand-grenade-ro",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -745,21 +745,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-s-34",
+      "equipmentId": "eq-s-34-pl",
       "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-matenin-nx7",
+      "equipmentId": "eq-matenin-fr",
       "branch": "Ground Troops",
       "quantity": "10-15",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-mfrd",
+      "equipmentId": "eq-mfrd-fr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -997,7 +997,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-mlc-300",
+      "equipmentId": "eq-mlc-300-ro",
       "branch": "Ground Troops",
       "quantity": "4",
       "status": "Active",
@@ -1025,21 +1025,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-m-1977",
+      "equipmentId": "eq-m-1977-ro",
       "branch": "Ground Troops",
       "quantity": "1,342",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-m-1982",
+      "equipmentId": "eq-m-1982-ro",
       "branch": "Ground Troops",
       "quantity": "315",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-m82",
+      "equipmentId": "eq-m82-ro",
       "branch": "Ground Troops",
       "quantity": "82",
       "status": "Active",
@@ -1077,15 +1077,15 @@
   "suppliers": [
     {
       "country": "Romania",
-      "share": 35
+      "share": 36
     },
     {
       "country": "United States",
-      "share": 21
+      "share": 20
     },
     {
       "country": "Germany",
-      "share": 8
+      "share": 9
     },
     {
       "country": "Soviet Union",
@@ -1093,7 +1093,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 33
+      "share": 32
     }
   ],
   "rightTrack": {
@@ -1103,7 +1103,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 150 catalogued systems from 38 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 150 catalogued systems from 37 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1120,7 +1120,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

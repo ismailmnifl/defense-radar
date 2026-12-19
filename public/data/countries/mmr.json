@@ -649,13 +649,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     },
     {
-      "equipmentId": "eq-mmt-40",
-      "branch": "Ground Troops",
-      "quantity": "80+ including MMT-40 MK-1 and",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
-    },
-    {
       "equipmentId": "eq-btr-4em",
       "branch": "Ground Troops",
       "quantity": "200",
@@ -1083,13 +1076,6 @@
       "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
     },
     {
-      "equipmentId": "eq-osprey-50",
-      "branch": "Navy",
-      "quantity": "55 (Indaw)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
       "equipmentId": "eq-inlay",
       "branch": "Navy",
       "quantity": "54 (Inlay)",
@@ -1097,28 +1083,14 @@
       "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
     },
     {
-      "equipmentId": "eq-pgm-39-gunboat",
+      "equipmentId": "eq-gunboat",
       "branch": "Navy",
       "quantity": "401402403404405406",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
     },
     {
-      "equipmentId": "eq-y311-modified-y301",
-      "branch": "Navy",
-      "quantity": "Y311",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
-      "equipmentId": "eq-y",
-      "branch": "Navy",
-      "quantity": "301302303304305306307308309310",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
-      "equipmentId": "eq-pgm-421-or-swift",
+      "equipmentId": "eq-swift",
       "branch": "Navy",
       "quantity": "422423",
       "status": "Active",
@@ -1177,34 +1149,6 @@
       "equipmentId": "eq-michao",
       "branch": "Navy",
       "quantity": "001002003004005006007008009010",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
-      "equipmentId": "eq-carpentaria",
-      "branch": "Navy",
-      "quantity": "112",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
-      "equipmentId": "eq-no-117",
-      "branch": "Navy",
-      "quantity": "117",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
-      "equipmentId": "eq-pgm-412",
-      "branch": "Navy",
-      "quantity": "412",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
-    },
-    {
-      "equipmentId": "eq-pb-90",
-      "branch": "Navy",
-      "quantity": "424",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
     },
@@ -1279,7 +1223,7 @@
     },
     {
       "country": "Myanmar",
-      "share": 7
+      "share": 8
     },
     {
       "country": "United States",
@@ -1291,21 +1235,21 @@
     },
     {
       "country": "Other suppliers",
-      "share": 67
+      "share": 66
     }
   ],
   "rightTrack": {
     "score": 75,
     "status": "On Track",
-    "modernization": 75,
+    "modernization": 74,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 179 catalogued systems from 69 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 171 catalogued systems from 65 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:39:41.901Z",
+  "generatedAt": "2026-12-19T20:59:33.512Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
