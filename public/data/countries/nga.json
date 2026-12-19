@@ -5,7 +5,7 @@
   "region": "West Africa",
   "globalRank": 33,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pakistan_JF-17_%28modified%29.jpg/250px-Pakistan_JF-17_%28modified%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pakistan_JF-17_%28modified%29.jpg/500px-Pakistan_JF-17_%28modified%29.jpg",
   "activePersonnel": "143,000",
   "activePersonnelNum": 143000,
   "economy": {
@@ -733,13 +733,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
-      "equipmentId": "eq-mich",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
       "equipmentId": "eq-fast",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -858,20 +851,20 @@
       "share": 15
     },
     {
-      "country": "France",
-      "share": 13
-    },
-    {
       "country": "China",
       "share": 12
     },
     {
+      "country": "France",
+      "share": 11
+    },
+    {
       "country": "Turkey",
-      "share": 5
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 55
+      "share": 58
     }
   ],
   "rightTrack": {
@@ -881,11 +874,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 44 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 118 catalogued systems from 44 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -535,13 +535,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
-      "equipmentId": "eq-pasgt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
       "equipmentId": "eq-fast",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -890,12 +883,19 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
+      "equipmentId": "eq-fath",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     }
   ],
   "suppliers": [
     {
       "country": "Iran",
-      "share": 32
+      "share": 33
     },
     {
       "country": "US",
@@ -911,7 +911,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 48
+      "share": 47
     }
   ],
   "rightTrack": {
@@ -921,11 +921,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 124 catalogued systems from 37 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 124 catalogued systems from 36 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

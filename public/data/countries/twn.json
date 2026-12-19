@@ -5,7 +5,7 @@
   "region": "East Asia",
   "globalRank": 22,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E6%9D%BE%E5%B1%B1%E5%9F%BA%E5%9C%B0%E6%8C%87%E6%8F%AE%E9%83%A8.png/40px-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E6%9D%BE%E5%B1%B1%E5%9F%BA%E5%9C%B0%E6%8C%87%E6%8F%AE%E9%83%A8.png",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E7%AC%AC%E5%9B%9B%E6%88%B0%E8%A1%93%E6%88%B0%E9%AC%A5%E6%A9%9F%E8%81%AF%E9%9A%8A.png/500px-%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E7%AC%AC%E5%9B%9B%E6%88%B0%E8%A1%93%E6%88%B0%E9%AC%A5%E6%A9%9F%E8%81%AF%E9%9A%8A.png",
   "activePersonnel": "169,000",
   "activePersonnelNum": 169000,
   "economy": {
@@ -535,13 +535,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-pasgt-united-states-taiwan",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
-    },
-    {
       "equipmentId": "eq-cvch",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -550,13 +543,6 @@
     },
     {
       "equipmentId": "eq-patched-weather-parka",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
-    },
-    {
-      "equipmentId": "eq-erdl-pattern",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -946,6 +932,20 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
+    },
+    {
+      "equipmentId": "eq-ts113",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
+    },
+    {
+      "equipmentId": "eq-romeo5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     }
   ],
   "suppliers": [
@@ -955,7 +955,7 @@
     },
     {
       "country": "Republic of China",
-      "share": 11
+      "share": 13
     },
     {
       "country": "Taiwan",
@@ -967,7 +967,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 47
+      "share": 45
     }
   ],
   "rightTrack": {
@@ -977,7 +977,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 35 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 33 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -994,7 +994,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

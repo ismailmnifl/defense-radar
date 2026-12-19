@@ -5,7 +5,7 @@
   "region": "East Asia",
   "globalRank": 5,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Area_IV_ROK_Commander_CoC_%288760853%29.jpg/250px-Area_IV_ROK_Commander_CoC_%288760853%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/K2_black_panther3.jpg/500px-K2_black_panther3.jpg",
   "activePersonnel": "500,000",
   "activePersonnelNum": 500000,
   "economy": {
@@ -88,13 +88,6 @@
     },
     {
       "equipmentId": "eq-kflc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
-    },
-    {
-      "equipmentId": "eq-pasgt-style",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -444,6 +437,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
+      "equipmentId": "eq-t-62-tiran-6",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
       "equipmentId": "eq-ssm-051",
       "branch": "Navy",
       "quantity": "051",
@@ -683,7 +683,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 90 catalogued systems from 33 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 90 catalogued systems from 34 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -700,7 +700,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

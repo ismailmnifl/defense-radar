@@ -5,7 +5,7 @@
   "region": "Western Europe",
   "globalRank": 6,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bariolage_multi-environnement_%28NORMDEF_0001%29.png/250px-Bariolage_multi-environnement_%28NORMDEF_0001%29.png",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafale%20-%20RIAT%202009%20(3751416421).jpg?width=500",
   "activePersonnel": "202,000",
   "activePersonnelNum": 202000,
   "economy": {
@@ -23,6 +23,426 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-dassault-rafale",
+      "branch": "Air Force",
+      "quantity": "113(+42 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-2000",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-fighter-bomber",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mirage-2000d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a400m",
+      "branch": "Air Force",
+      "quantity": "20(+25 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130-super-hercules",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-casa-cn235",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cn-235-300",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-900",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-falcon-900-ex-easy",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-7x",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-daher-tbm700",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-mrtt-ph-nix",
+      "branch": "Air Force",
+      "quantity": "13(+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-kc-130-super-hercules",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-e-3-sentry",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-saab-globaleye",
+      "branch": "Air Force",
+      "quantity": "0(+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-archange",
+      "branch": "Air Force",
+      "quantity": "0(+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-king-air-350er",
+      "branch": "Air Force",
+      "quantity": "2(+1 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-alpha-jet",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-extra-330",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-21",
+      "branch": "Air Force",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7",
+      "branch": "Air Force",
+      "quantity": "0(+22 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-121-xingu",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-grob-g120",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cirrus-sr20",
+      "branch": "Air Force",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cirrus-sr22",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-helicopters-h225m-caracal",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-france",
+      "branch": "Air Force",
+      "quantity": "8 H225M Caracal ordered in Apr",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec225-super-puma-mk2",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sud-aviation-sa330-puma",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-helicopters-h160m-gu-pard",
+      "branch": "Air Force",
+      "quantity": "0(+40 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as555-fennec",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-aerospatiale-as332-super-puma",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-general-atomics-mq-9-reaper",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurodrone",
+      "branch": "Air Force",
+      "quantity": "0(+12 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-toutatis-programmeu-space",
+      "branch": "Air Force",
+      "quantity": "0(+1 planned)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-leo-maneuverable-hunting-satellite",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-csoairbus-defence-and-space-thales-alenia-space",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pl-iades-neo-airbus-defence-and-space",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pl-aidesairbus-defence-and-space",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sar-lupeohb-system",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ceresairbus-defence-and-space-thales-alenia-space",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-celeste-programmeairbus-defence-and-space-thales-alenia-spac",
+      "branch": "Air Force",
+      "quantity": "0(+11 planned)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-syracuse-iii-alcatel-alenia-space",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sicral-2-thales-alenia-space",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-athena-fidusthales-alenia-space",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eutelsat",
+      "branch": "Air Force",
+      "quantity": "31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-iris-ohb",
+      "branch": "Air Force",
+      "quantity": "0(+18 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-galileo",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-foc",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-g2g",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-graves",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-satam",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-samp-t-mambaeurosam",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-multi-layer-medium-to-long-range-air-defence-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-thales-crotale",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mica-vl",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_military_aircraft)."
+    },
     {
       "equipmentId": "eq-bariolage-multi-environnement",
       "branch": "Ground Troops",
@@ -685,33 +1105,33 @@
   "suppliers": [
     {
       "country": "France",
-      "share": 18
+      "share": 28
+    },
+    {
+      "country": "United States",
+      "share": 9
     },
     {
       "country": "Germany",
-      "share": 9
+      "share": 8
     },
     {
       "country": "Belgium",
-      "share": 9
-    },
-    {
-      "country": "France Switzerland",
-      "share": 7
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 57
+      "share": 51
     }
   ],
   "rightTrack": {
-    "score": 83,
+    "score": 85,
     "status": "On Track",
-    "modernization": 66,
+    "modernization": 73,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 94 catalogued systems from 30 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 154 catalogued systems from 51 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -728,10 +1148,11 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List_of_active_French_military_aircraft",
       "List_of_equipment_of_the_French_Army",
       "List_of_active_French_Navy_ships"
     ]

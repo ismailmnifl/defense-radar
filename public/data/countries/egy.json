@@ -5,7 +5,7 @@
   "region": "North Africa",
   "globalRank": 19,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/S44_Egyptian_submarine_of_German_submarine_class_209-1400mod_at_Kiel.jpg/250px-S44_Egyptian_submarine_of_German_submarine_class_209-1400mod_at_Kiel.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/M1911_A1_pistol.jpg/500px-M1911_A1_pistol.jpg",
   "activePersonnel": "438,500",
   "activePersonnelNum": 438500,
   "economy": {
@@ -216,13 +216,6 @@
     },
     {
       "equipmentId": "eq-he-m-wz-67",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-pasgt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -612,6 +605,13 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-mosin-nagant",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     }
   ],
   "suppliers": [
@@ -647,7 +647,7 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

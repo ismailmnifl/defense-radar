@@ -5,7 +5,7 @@
   "region": "Middle East / Europe",
   "globalRank": 9,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/SAR_9_METE.jpg/250px-SAR_9_METE.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/BT-36015.01.jpg/500px-BT-36015.01.jpg",
   "activePersonnel": "355,200",
   "activePersonnelNum": 355200,
   "economy": {
@@ -23,6 +23,230 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-dm-40-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-d-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-d-70",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurofighter-typhoon",
+      "branch": "Air Force",
+      "quantity": "24 planned",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tranche-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kaan",
+      "branch": "Air Force",
+      "quantity": "20 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-7-peace-eagle",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cn-235",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-global-express",
+      "branch": "Air Force",
+      "quantity": "4 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kc-135-stratotanker",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a400m-atlas",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-as532-cougar",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-uh-1-iroquois",
+      "branch": "Air Force",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-s-70-black-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t625-g-kbey",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-szd-50-puchacz",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sf-260",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mfi-395-super-mushshak",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kt-1-woongbi",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-h-rku",
+      "branch": "Air Force",
+      "quantity": "55 ordered in total. The first",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-38-talon",
+      "branch": "Air Force",
+      "quantity": "68",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cf-5a-b-freedom-fighter",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-h-rjet",
+      "branch": "Air Force",
+      "quantity": "16 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-k-z-lelma",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-anka",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-akinci",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-aksungur",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
+    },
     {
       "equipmentId": "eq-sars-lmaz-sar-9",
       "branch": "Ground Troops",
@@ -442,46 +666,468 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-unknown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-at-lay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-dolunay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-preveze",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-sakarya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-18-mart",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-anafartalar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-g-r",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-anakkale",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-burakreis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-b-i-n-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-h-z-r-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-murat-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-ayd-n-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-seydi-ali-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-selman-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-anadolu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-yavuz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-fatih",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-y-ld-r-m",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-barbaros",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-oru-reis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-salihreis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-kemalreis",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-gabya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-giresun",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-gemlik",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-gelibolu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-g-k-eada",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-gediz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-g-kova",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-g-ksu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-istif",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-i-zmir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-i-zmit",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-i-el",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-akdeniz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-karadeniz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-ege",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-marmara",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ada",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-b-y-kada",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-burgazada",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-k-nal-ada",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hisar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-seferihisar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-burak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-band-rma",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-beykoz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-bart-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-bafra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tuzla",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-karaburun",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-k-yce-iz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-kumkale",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-tarsus",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-karabiga",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-kar-yaka",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-tekirda",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     }
   ],
   "suppliers": [
     {
       "country": "Turkey",
-      "share": 19
+      "share": 18
+    },
+    {
+      "country": "United States",
+      "share": 8
     },
     {
       "country": "Germany",
-      "share": 6
+      "share": 4
     },
     {
       "country": "West Germany Turkey",
-      "share": 6
-    },
-    {
-      "country": "Used by the Special Forces Command.",
-      "share": 6
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 63
+      "share": 66
     }
   ],
   "rightTrack": {
-    "score": 81,
+    "score": 85,
     "status": "On Track",
-    "modernization": 59,
+    "modernization": 73,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 60 catalogued systems from 33 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 152 catalogued systems from 54 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List_of_equipment_of_the_Turkish_Land_Forces"
+      "List_of_active_Turkish_Air_Force_aircraft",
+      "List_of_equipment_of_the_Turkish_Land_Forces",
+      "List_of_active_Turkish_Navy_ships"
     ]
   }
 }

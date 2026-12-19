@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20030129-N-0226M-002%20P-3C%20Orion.jpg?width=250",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Destroyer_Velos.JPG/500px-Destroyer_Velos.JPG",
   "activePersonnel": "132,000",
   "activePersonnelNum": 132000,
   "economy": {
@@ -507,13 +507,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-mich",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
-    },
-    {
       "equipmentId": "eq-estan-busch-bk-ach-hc",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -904,6 +897,13 @@
       "quantity": "438",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-milan-i-ii",
+      "branch": "Ground Troops",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     }
   ],
   "suppliers": [
@@ -952,7 +952,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

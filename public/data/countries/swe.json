@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 26,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/J-35_Navy.jpg/250px-J-35_Navy.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/K32_HMS_Helsingborg_Anchored-of-Gotska-Sandoen_cropped_%28cropped%29.jpg/500px-K32_HMS_Helsingborg_Anchored-of-Gotska-Sandoen_cropped_%28cropped%29.jpg",
   "activePersonnel": "14,850",
   "activePersonnelNum": 14850,
   "economy": {
@@ -24,368 +24,228 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-j-35-cloud-dragon",
-      "branch": "Air Force",
-      "quantity": "0",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-j-10-vigorous-dragon",
-      "branch": "Air Force",
-      "quantity": "20",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-jf-17-thunder",
-      "branch": "Air Force",
-      "quantity": "175",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
       "equipmentId": "eq-f-16-fighting-falcon",
       "branch": "Air Force",
-      "quantity": "75",
+      "quantity": "34",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-mirage-iii",
+      "equipmentId": "eq-f-16c-dm-40-50",
       "branch": "Air Force",
-      "quantity": "49",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-mirage-5",
+      "equipmentId": "eq-f-16c-d-50",
       "branch": "Air Force",
-      "quantity": "37",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-f-7pg",
+      "equipmentId": "eq-f-16c-d-70",
       "branch": "Air Force",
-      "quantity": "53",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-k-8",
+      "equipmentId": "eq-eurofighter-typhoon",
       "branch": "Air Force",
-      "quantity": "58",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "quantity": "24 planned",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-t-37-tweet",
+      "equipmentId": "eq-tranche-4",
       "branch": "Air Force",
-      "quantity": "69",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-mfi-17-mushshak",
+      "equipmentId": "eq-f-4-phantom-ii",
       "branch": "Air Force",
-      "quantity": "145",
+      "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-il-78",
+      "equipmentId": "eq-kaan",
+      "branch": "Air Force",
+      "quantity": "20 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-7-peace-eagle",
       "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-c-130-hercules",
-      "branch": "Air Force",
-      "quantity": "21",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-l-100-hercules",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-saab-2000",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
       "equipmentId": "eq-cn-235",
       "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-y-12",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-super-king-air",
-      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-208-caravan",
+      "equipmentId": "eq-global-express",
       "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "quantity": "4 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-piper-m",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-vision-sf50",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-172-skyhawk",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-a319",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-embraer-lineage-1000",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-global-5000",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-gulfstream-iv",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-citation-excel",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-falcon-20",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-phenom-100",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-kj-500",
-      "branch": "Air Force",
-      "quantity": "0",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-y-8",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-bombardier-global-6000",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-shahpar",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-shahpar-ii",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-shahpar-iii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-uqab-ii",
-      "branch": "Air Force",
-      "quantity": "40",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-sarkash",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-blaze",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-burraq",
-      "branch": "Air Force",
-      "quantity": "13",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-jasoos-ii",
-      "branch": "Air Force",
-      "quantity": "46",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-falco",
-      "branch": "Air Force",
-      "quantity": "26",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-anka-s",
-      "branch": "Air Force",
-      "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-bayraktar-ak-nc",
+      "equipmentId": "eq-kc-135-stratotanker",
       "branch": "Air Force",
       "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-bayraktar-tb2",
+      "equipmentId": "eq-a400m-atlas",
       "branch": "Air Force",
-      "quantity": "24",
+      "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-baykar-k2",
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-yiha-iii",
+      "equipmentId": "eq-as532-cougar",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-sar",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-asisguard-songar",
+      "equipmentId": "eq-uh-1-iroquois",
       "branch": "Air Force",
-      "quantity": "850",
+      "quantity": "56",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-wing-loong-i",
+      "equipmentId": "eq-s-70-black-hawk",
       "branch": "Air Force",
-      "quantity": "3",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-wing-loong-ii",
+      "equipmentId": "eq-t625-g-kbey",
       "branch": "Air Force",
-      "quantity": "50",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-ch-4-rainbow",
+      "equipmentId": "eq-szd-50-puchacz",
       "branch": "Air Force",
-      "quantity": "24",
+      "quantity": "20",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-mi-17",
+      "equipmentId": "eq-sf-260",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-mfi-395-super-mushshak",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-kt-1-woongbi",
       "branch": "Air Force",
       "quantity": "40",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-aw139",
+      "equipmentId": "eq-tai-h-rku",
       "branch": "Air Force",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "quantity": "55 ordered in total. The first",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
-      "equipmentId": "eq-h125",
+      "equipmentId": "eq-t-38-talon",
       "branch": "Air Force",
-      "quantity": "1",
+      "quantity": "68",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Pakistan Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-cf-5a-b-freedom-fighter",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-h-rjet",
+      "branch": "Air Force",
+      "quantity": "16 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-k-z-lelma",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-anka",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-akinci",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+    },
+    {
+      "equipmentId": "eq-tai-aksungur",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
     },
     {
       "equipmentId": "eq-s-dermanland-projekt-a17",
@@ -958,33 +818,33 @@
   "suppliers": [
     {
       "country": "Sweden",
-      "share": 22
-    },
-    {
-      "country": "Global Industrial Defence Solutions",
-      "share": 5
-    },
-    {
-      "country": "Cessna",
-      "share": 3
+      "share": 27
     },
     {
       "country": "United States",
+      "share": 7
+    },
+    {
+      "country": "Turkey",
+      "share": 6
+    },
+    {
+      "country": "1994",
       "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 67
+      "share": 57
     }
   ],
   "rightTrack": {
-    "score": 84,
+    "score": 83,
     "status": "On Track",
-    "modernization": 71,
+    "modernization": 68,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 84,
-    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 71 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 113 catalogued systems from 57 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1001,11 +861,11 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of active Pakistan Air Force aircraft",
+      "List of Turkish Air Force aircraft",
       "List of active Swedish Navy ships",
       "List of equipment of the Swedish Army"
     ]

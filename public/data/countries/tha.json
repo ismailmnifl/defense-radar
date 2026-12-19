@@ -5,7 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 24,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Philippine_Air_Force_FA-50PH.jpg/120px-Philippine_Air_Force_FA-50PH.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/NORINCO_VT-4_at_IDEX_2017.jpg/500px-NORINCO_VT-4_at_IDEX_2017.jpg",
   "activePersonnel": "360,850",
   "activePersonnelNum": 360850,
   "economy": {
@@ -607,13 +607,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
     },
     {
-      "equipmentId": "eq-erdl-pattern",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
       "equipmentId": "eq-m1",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -628,21 +621,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
     },
     {
-      "equipmentId": "eq-pasgt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
       "equipmentId": "eq-ach",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
-    },
-    {
-      "equipmentId": "eq-mich",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1018,6 +997,27 @@
       "quantity": "62",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
+      "equipmentId": "eq-t-84-oplot",
+      "branch": "Ground Troops",
+      "quantity": "49",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
+      "equipmentId": "eq-m60a3-tts",
+      "branch": "Ground Troops",
+      "quantity": "125",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
+    },
+    {
+      "equipmentId": "eq-m60a1-rise",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Thai Army)."
     }
   ],
   "suppliers": [
@@ -1053,7 +1053,7 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

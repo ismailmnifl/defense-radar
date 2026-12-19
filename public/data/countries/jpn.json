@@ -5,7 +5,7 @@
   "region": "East Asia",
   "globalRank": 7,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Japanese_Winter_Flecktarn.png/250px-Japanese_Winter_Flecktarn.png",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lockheed%20C-130%20Hercules.jpg?width=250",
   "activePersonnel": "247,150",
   "activePersonnelNum": 247150,
   "economy": {
@@ -24,32 +24,235 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-type-ii-brown-dominant-winter-pattern",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-f-15-eagle",
+      "branch": "Air Force",
+      "quantity": "155",
       "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
     },
     {
-      "equipmentId": "eq-mich",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-conversion-trainer",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
     },
     {
-      "equipmentId": "eq-ops-core-fast",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "47",
       "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
     },
     {
-      "equipmentId": "eq-pasgt",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-mitsubishi-f-2",
+      "branch": "Air Force",
+      "quantity": "62",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-e-767",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-2-hawkeye",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kawasaki-c-2",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-kc-767",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-kc-46-pegasus",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-kc-130",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-777",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hawker-800",
+      "branch": "Air Force",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-iv",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-british-aerospace-125",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-latitude",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60-black-hawk",
+      "branch": "Air Force",
+      "quantity": "61",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-fuji-t-7",
+      "branch": "Air Force",
+      "quantity": "49",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hawker-400",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kawasaki-t-4",
+      "branch": "Air Force",
+      "quantity": "178",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-6-texan-ii",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-4-global-hawk",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-35a",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-target-total",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-0",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-72-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-66-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-128-20",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-143-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-51-00",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-25-90",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-79-30",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
     },
     {
       "equipmentId": "eq-sig-sauer-p220",
@@ -761,34 +964,34 @@
   ],
   "suppliers": [
     {
-      "country": "Japan",
-      "share": 29
+      "country": "United States",
+      "share": 31
     },
     {
-      "country": "United States",
-      "share": 20
+      "country": "Japan",
+      "share": 23
     },
     {
       "country": "Germany",
-      "share": 16
+      "share": 11
     },
     {
-      "country": "Sweden",
-      "share": 4
+      "country": "United Kingdom",
+      "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 31
+      "share": 32
     }
   ],
   "rightTrack": {
-    "score": 78,
+    "score": 81,
     "status": "On Track",
-    "modernization": 67,
-    "forceBalance": 68,
+    "modernization": 71,
+    "forceBalance": 78,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 105 catalogued systems from 18 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 134 catalogued systems from 22 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -805,10 +1008,11 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List_of_active_Japanese_military_aircraft",
       "List_of_equipment_of_the_Japan_Ground_Self-Defense_Force",
       "List_of_active_Japan_Maritime_Self-Defense_Force_ships"
     ]

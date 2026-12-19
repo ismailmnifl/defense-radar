@@ -5,7 +5,7 @@
   "region": "Central Europe",
   "globalRank": 55,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Algerian_Navy_AW_101_%28cropped%29.jpg/250px-Algerian_Navy_AW_101_%28cropped%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Some_Bell_412EP_of_Philippine_Air_Force.jpg/500px-Some_Bell_412EP_of_Philippine_Air_Force.jpg",
   "activePersonnel": "26,600",
   "activePersonnelNum": 26600,
   "economy": {
@@ -192,21 +192,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
-      "equipmentId": "eq-ops-core-fast",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
-    },
-    {
       "equipmentId": "eq-schuberth-m100",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-mich",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -577,6 +563,20 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
+      "equipmentId": "eq-aga-40-model-85",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cz-gl",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
       "equipmentId": "eq-greek-lizard",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -592,13 +592,6 @@
     },
     {
       "equipmentId": "eq-multicam",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
-    },
-    {
-      "equipmentId": "eq-mich",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -995,16 +988,23 @@
       "quantity": "438",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-milan-i-ii",
+      "branch": "Ground Troops",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 24
+      "share": 23
     },
     {
       "country": "Romania",
-      "share": 16
+      "share": 17
     },
     {
       "country": "Germany",
@@ -1030,7 +1030,7 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

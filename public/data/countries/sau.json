@@ -5,7 +5,7 @@
   "region": "Middle East",
   "globalRank": 25,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/US_Navy_030414-N-2257R-002_Master_Chief_Petty_Officer_of_the_Navy_%28MCPON%29_Terry_D._Scott_stands_in_the_court_yard_of_a_secondary_school_for_girls%2C_while_a_Navy_Seabee_from_Naval_Reserve_Naval_Mobile_Construction_Battalion_21.jpg/250px-thumbnail.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Partner_Nations_Conduct_Training_during_Eager_Lion_2022_220914-A-XQ828-461.jpg/500px-Partner_Nations_Conduct_Training_during_Eager_Lion_2022_220914-A-XQ828-461.jpg",
   "activePersonnel": "257,000",
   "activePersonnelNum": 257000,
   "economy": {
@@ -24,21 +24,7 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-pasgt-mich-fast-otv-spc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
-    },
-    {
       "equipmentId": "eq-fast-spc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
-    },
-    {
-      "equipmentId": "eq-disruptive-pattern-material",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -442,6 +428,20 @@
       "quantity": "140",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-panhard-aml",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-m2-bradley",
+      "branch": "Ground Troops",
+      "quantity": "380",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     }
   ],
   "suppliers": [
@@ -451,7 +451,7 @@
     },
     {
       "country": "France",
-      "share": 11
+      "share": 12
     },
     {
       "country": "United Kingdom",
@@ -463,7 +463,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 45
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -490,7 +490,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:14:38.834Z",
+  "generatedAt": "2026-12-19T20:26:23.293Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
