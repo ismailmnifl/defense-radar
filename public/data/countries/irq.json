@@ -5,17 +5,22 @@
   "region": "Middle East",
   "globalRank": 44,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "193,000",
+  "activePersonnelNum": 193000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$6.4B",
+    "budgetNumericBillions": 6.4,
+    "gdpShare": "2.4% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $6.4B (2.4% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 6.4
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-webley-revolver",
@@ -908,9 +913,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of former equipment of the Iraqi Ground Forces",
       "List of current equipment of the Iraqi Ground Forces",

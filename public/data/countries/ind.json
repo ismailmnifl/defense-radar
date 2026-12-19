@@ -5,17 +5,22 @@
   "region": "South Asia",
   "globalRank": 4,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "1,475,750",
+  "activePersonnelNum": 1475750,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$92.1B",
+    "budgetNumericBillions": 92.1,
+    "gdpShare": "2.3% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $92.1B (2.3% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 92.1
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-arjun-mk-1arjun-mk-1a",
@@ -859,9 +864,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Indian Army",
       "List of countries by level of military equipment"

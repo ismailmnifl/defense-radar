@@ -5,17 +5,22 @@
   "region": "East Asia",
   "globalRank": 5,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "500,000",
+  "activePersonnelNum": 500000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$47.8B",
+    "budgetNumericBillions": 47.8,
+    "gdpShare": "2.6% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $47.8B (2.6% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 47.8
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-granite-b",
@@ -859,9 +864,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List_of_equipment_of_the_Republic_of_Korea_Army",
       "List_of_ships_of_the_Republic_of_Korea_Navy"

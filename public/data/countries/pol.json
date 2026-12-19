@@ -5,17 +5,22 @@
   "region": "Eastern Europe",
   "globalRank": 21,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "164,100",
+  "activePersonnelNum": 164100,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$46.8B",
+    "budgetNumericBillions": 46.8,
+    "gdpShare": "4.5% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $46.8B (4.5% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 46.8
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-he-m-hp-05",
@@ -670,9 +675,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List_of_equipment_of_the_Polish_Land_Forces",
       "List_of_ships_of_the_Polish_Navy"

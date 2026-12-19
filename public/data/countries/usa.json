@@ -5,17 +5,22 @@
   "region": "North America",
   "globalRank": 1,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "1,315,600",
+  "activePersonnelNum": 1315600,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$954.0B",
+    "budgetNumericBillions": 954,
+    "gdpShare": "3.1% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $954.0B (3.1% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 954
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-oa-1k-skyraider-ii",
@@ -1440,9 +1445,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List_of_active_United_States_military_aircraft",
       "List_of_equipment_of_the_United_States_Army",

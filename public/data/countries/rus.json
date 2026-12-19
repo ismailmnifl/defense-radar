@@ -5,17 +5,22 @@
   "region": "Europe / Asia",
   "globalRank": 2,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "1,134,000",
+  "activePersonnelNum": 1134000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$190.0B",
+    "budgetNumericBillions": 190,
+    "gdpShare": "7.5% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $190.0B (7.5% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 190
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-makarov-pm",
@@ -438,398 +443,335 @@
       "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-mas-36",
+      "equipmentId": "eq-pm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-karabiner-98k",
+      "equipmentId": "eq-pmm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-sks",
+      "equipmentId": "eq-mpl-lebedev",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-ak-47",
+      "equipmentId": "eq-pss",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-ak-63",
+      "equipmentId": "eq-aek-919k-kastan",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-amd-65",
+      "equipmentId": "eq-pp-19-bizon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-zastava-m70",
+      "equipmentId": "eq-ak-105",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-type-56-assault-rifle",
+      "equipmentId": "eq-ak-205",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-mpi-km",
+      "equipmentId": "eq-vss",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
+      "equipmentId": "eq-vsk-94",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-vz-58",
+      "equipmentId": "eq-svd",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-kbk-akms",
+      "equipmentId": "eq-svu",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-type-68",
+      "equipmentId": "eq-mts-116m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-bushmaster-xm-15",
+      "equipmentId": "eq-sv-98m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-m16-rifle",
+      "equipmentId": "eq-orsis-t-5000-tochnost",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-stg-44",
-      "branch": "Ground Troops",
-      "quantity": "2,200+",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-norinco-cq",
+      "equipmentId": "eq-asvk-kord",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-daewoo-k2c",
+      "equipmentId": "eq-osv-96-vzlomshchik",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g36",
+      "equipmentId": "eq-rpk-74",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-fn-fal",
+      "equipmentId": "eq-rpk-16",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-heckler-and-koch-g3",
+      "equipmentId": "eq-spp-1m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-mosin-nagant",
+      "equipmentId": "eq-aps",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-psl-fpk",
+      "equipmentId": "eq-ads",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-tabuk",
+      "equipmentId": "eq-ags-17-plamya",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-m14-ebr",
+      "equipmentId": "eq-rg-6",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-elmech-em-992",
+      "equipmentId": "eq-rgs-50m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-steyr-ssg-69",
+      "equipmentId": "eq-btr-70",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-am-50-sayyad",
+      "equipmentId": "eq-btr-80btr-82a",
+      "branch": "Ground Troops",
+      "quantity": "1,650",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-bpm-97-vystrel",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-m99",
+      "equipmentId": "eq-z-sts-akhmat-de-uk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-pk",
+      "equipmentId": "eq-vpk-3924-volk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-type-67-2",
+      "equipmentId": "eq-tigr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-type-80",
+      "equipmentId": "eq-ural-vv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-rheinmetall-mg3",
+      "equipmentId": "eq-spm-3-medved",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-m240",
+      "equipmentId": "eq-patrul-a",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-m249",
+      "equipmentId": "eq-kamaz-4350",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-rp-46",
+      "equipmentId": "eq-ural-4320",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-rpk",
+      "equipmentId": "eq-uaz-469",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-type-81",
+      "equipmentId": "eq-uaz-31519",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-browning-m1919a6",
+      "equipmentId": "eq-2s43-malva",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-kgk",
+      "equipmentId": "eq-let-l-410-turbolet",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-kpv",
+      "equipmentId": "eq-antonov-an-26",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-m2-browning",
+      "equipmentId": "eq-antonov-an-12",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-benelli-m3-citation-needed",
+      "equipmentId": "eq-yakovlev-yak-40",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-franchi-spas-12-citation-needed",
+      "equipmentId": "eq-antonov-an-72",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-double-barreled-shotgun",
+      "equipmentId": "eq-sukhoi-superjet-100",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     },
     {
-      "equipmentId": "eq-glock-17",
+      "equipmentId": "eq-tupolev-tu-134",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-glock-19",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-beretta-m1951",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-walther-p99",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-makarov-pm-pistol",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-mk-2-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-m62-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
-    },
-    {
-      "equipmentId": "eq-rgd-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Russian Ground Forces",
-      "List of military equipment of the Islamic State"
+      "List of equipment of the National Guard of Russia"
     ]
   }
 }

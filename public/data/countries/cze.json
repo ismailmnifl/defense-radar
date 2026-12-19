@@ -5,17 +5,22 @@
   "region": "Central Europe",
   "globalRank": 55,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "26,600",
+  "activePersonnelNum": 26600,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$7.1B",
+    "budgetNumericBillions": 7.1,
+    "gdpShare": "1.8% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $7.1B (1.8% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 7.1
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-heckler-koch-usp",
@@ -964,9 +969,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Estonian Defence Forces",
       "List of modern equipment of the Bulgarian Armed Forces",

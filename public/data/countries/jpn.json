@@ -5,17 +5,22 @@
   "region": "East Asia",
   "globalRank": 7,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "247,150",
+  "activePersonnelNum": 247150,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$62.2B",
+    "budgetNumericBillions": 62.2,
+    "gdpShare": "1.4% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $62.2B (1.4% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 62.2
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-type-ii-camouflage",
@@ -796,9 +801,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List_of_equipment_of_the_Japan_Ground_Self-Defense_Force",
       "List_of_active_Japan_Maritime_Self-Defense_Force_ships"

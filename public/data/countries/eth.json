@@ -5,8 +5,8 @@
   "region": "East Africa",
   "globalRank": 47,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "503,000",
+  "activePersonnelNum": 503000,
   "economy": {
     "defenseBudget": "Pending",
     "budgetNumericBillions": 0,
@@ -523,9 +523,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Ethiopian Army",
       "List of modern equipment of the Bulgarian Armed Forces"

@@ -5,17 +5,22 @@
   "region": "East Asia",
   "globalRank": 22,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "169,000",
+  "activePersonnelNum": 169000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$18.2B",
+    "budgetNumericBillions": 18.2,
+    "gdpShare": "2.1% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $18.2B (2.1% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 18.2
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-embh105",
@@ -856,233 +861,15 @@
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
-    },
-    {
-      "equipmentId": "eq-ncsist-albatross",
-      "branch": "Navy",
-      "quantity": "26",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-ncsist-albatross-ii",
-      "branch": "Navy",
-      "quantity": "36",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-ncsist-cardinal",
-      "branch": "Navy",
-      "quantity": "54",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-s-70",
-      "branch": "Navy",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-mcdonnell-douglas-md-500-defender",
-      "branch": "Navy",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-surveillance-uav",
-      "branch": "Navy",
-      "quantity": "1446",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-shipborne-uav",
-      "branch": "Navy",
-      "quantity": "16",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-tu-30vg",
-      "branch": "Navy",
-      "quantity": "96",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-shield-ai-mq-35-v-bat",
-      "branch": "Navy",
-      "quantity": "280",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-m8-motorboat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-m96-motorboat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-m109-special-operations-assault-boat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-rib",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-ncsist-kuai-chi",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-hsiung-feng-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-hsiung-feng-iii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-harpoon",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-sky-sword-i",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-sky-sword-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-rim-66-sm-1mr",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-rim-66-sm-2mr",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-fim-92-stinger",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-rim-72c-sea-chaparral",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-agm-84-harpoon",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-phalanx-ciws",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-sea-oryx",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-xtr-101-102",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-mark-46-torpedo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-mark-54-lightweight-torpedo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-mark-48-torpedo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
-      "equipmentId": "eq-sut-torpedo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Republic of China Army",
-      "List of equipment of the Republic of China Air Force",
-      "List of equipment of the Republic of China Navy"
+      "List of equipment of the Republic of China Air Force"
     ]
   }
 }

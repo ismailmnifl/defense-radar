@@ -5,17 +5,22 @@
   "region": "Eastern Europe",
   "globalRank": 52,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "69,900",
+  "activePersonnelNum": 69900,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$9.7B",
+    "budgetNumericBillions": 9.7,
+    "gdpShare": "2.3% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $9.7B (2.3% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 9.7
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-set-7k",
@@ -859,9 +864,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of Romanian military equipment of World War II",
       "List of equipment of the Romanian Armed Forces"

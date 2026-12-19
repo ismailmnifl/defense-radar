@@ -5,17 +5,22 @@
   "region": "North Africa",
   "globalRank": 56,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "195,800",
+  "activePersonnelNum": 195800,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$6.3B",
+    "budgetNumericBillions": 6.3,
+    "gdpShare": "3.5% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $6.3B (3.5% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 6.3
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-f-16-fighting-falcon",
@@ -1020,9 +1025,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "Royal_Moroccan_Air_Force",
       "List_of_equipment_of_the_Royal_Moroccan_Army",

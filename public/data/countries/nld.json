@@ -5,17 +5,22 @@
   "region": "Western Europe",
   "globalRank": 34,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "33,650",
+  "activePersonnelNum": 33650,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$28.9B",
+    "budgetNumericBillions": 28.9,
+    "gdpShare": "2.2% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $28.9B (2.2% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 28.9
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-m19-nfp-green",
@@ -233,14 +238,302 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-sabre-m-1912",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-klewang",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-fighting-knife-m-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-m-95-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-fn-model-1910",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-p35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-m-73-revolver",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-mauser-c96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-luger-p08",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-mp-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-thompson-submachine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-mannlicher-m1895",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-m1941-johnson-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-eihandgranaat-no-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-eihandgranaat-no-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-eihandgranaat-no-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-hexiet-rookhandgranaat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-gashandgranaat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-ronde-handgranaat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-geweergranaat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-veldhandgranaat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-offensieve-handgranaat-no-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-offensieve-handgranaat-no-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-lewis-gun-m-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-vickers-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-mg-08-spandau-heavy-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-schwarzlose-mg-m-07-12-heavy-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-madsen-machine-gun-geweermitrailleur",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-madsen-machine-gun-karabijnmitrailleur",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-stokes-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-krupp-7-5-cm-model-1903",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-8-cm-staal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-12-cm-lang-staal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-15cm-krupp-heavy-field-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-10-5-cm-cannon-model-1927",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-krupp-105mm-field-gun-l30-m1905",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-120-mm-krupp-howitzer-m1905",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-10-5-cm-lefh-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-bofors-12-cm-m-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-bl-6-inch-26-cwt-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
+    },
+    {
+      "equipmentId": "eq-15-cm-sfh-13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Dutch military equipment of World War II)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Royal Netherlands Army"
+      "List of equipment of the Royal Netherlands Army",
+      "List of Dutch military equipment of World War II"
     ]
   }
 }

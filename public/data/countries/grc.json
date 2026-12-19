@@ -5,445 +5,450 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "132,000",
+  "activePersonnelNum": 132000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$8.4B",
+    "budgetNumericBillions": 8.4,
+    "gdpShare": "3.0% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $8.4B (3.0% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 8.4
+    }
+  ],
   "inventory": [
     {
-      "equipmentId": "eq-km2000",
+      "equipmentId": "eq-greek-lizard",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-gak-4",
+      "equipmentId": "eq-greek-arid-lizard-m24",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-cz-p-10c-or-cz-p13",
+      "equipmentId": "eq-multicam",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-usp-heckler-koch-p8a1",
+      "equipmentId": "eq-m1-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-glock-17-gen4-glock-p9a1",
+      "equipmentId": "eq-pasgt-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-usp-heckler-koch-p12",
+      "equipmentId": "eq-mich",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-p30-heckler-koch-p30",
+      "equipmentId": "eq-estan-busch-bk-ach-hc",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-walther-pdp-p14k",
+      "equipmentId": "eq-elmon-plate-carrier-qr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-p11-heckler-koch-p11",
+      "equipmentId": "eq-defcon-5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-22-derringer-sidewinder",
+      "equipmentId": "eq-theon-argus",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp5a5",
+      "equipmentId": "eq-theon-nyx",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp5k",
+      "equipmentId": "eq-theon-mikron-bnvg",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp5sd6",
+      "equipmentId": "eq-colt-m1911",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp7a1",
+      "equipmentId": "eq-heckler-koch-usp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-437g39",
+      "equipmentId": "eq-sig-sauer-p229",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-glock-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-fn-five-seven",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ump",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m4-super-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g3a3-a4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-aor-m21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk33",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
       "equipmentId": "eq-heckler-koch-g36",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g95-g95a1-and-g95ka1",
+      "equipmentId": "eq-m4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk416-a7-g95k",
+      "equipmentId": "eq-m16a2-a3-a4-a2e",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk417-g27p",
+      "equipmentId": "eq-m1-garand",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk417-a2-g27k",
+      "equipmentId": "eq-fn-minimi",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk417-g28",
+      "equipmentId": "eq-heckler-koch-hk21",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-mr308-a6-g210-scharfsch-tzenwaffe-kurze-reichwe",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-accuracy-international-awc-g25",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-accuracy-international-awm-f-g22a2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-haenel-rs9-g29",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-barrett-m82a1-g82a1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-accuracy-international-aw50-g24",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-123-mg4a3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
       "equipmentId": "eq-rheinmetall-mg3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-121-mg5a2",
+      "equipmentId": "eq-fn-mag",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-11a1-g8a1",
+      "equipmentId": "eq-m60e4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-m2hb-browning-mg50-1",
+      "equipmentId": "eq-m2-browning",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-minigun-m134d-h-mg6",
+      "equipmentId": "eq-heckler-koch-g3a3zf",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-nexter-p20",
+      "equipmentId": "eq-m14-ebr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-remington-model-870-mehrzweckflinte-1",
+      "equipmentId": "eq-m110-sass",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-walther-p1",
+      "equipmentId": "eq-kefefs",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-mauser-karabiner-98k",
+      "equipmentId": "eq-sako-trg-m10",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-p2a1-heckler-koch-p2a1",
+      "equipmentId": "eq-steyr-ssg-08",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-h-k-fhk-notsignalger-t-19mm",
+      "equipmentId": "eq-barrett-mrad",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-dm51-hand-grenade",
+      "equipmentId": "eq-barrett-m82a1m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-rheinmetall-dm45",
+      "equipmentId": "eq-barrett-m95",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk69a1-granatpistole-ag40-1a1",
+      "equipmentId": "eq-m6c-210",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-e44-e1-ebo",
+      "branch": "Ground Troops",
+      "quantity": "690",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-e56-ebo",
+      "branch": "Ground Troops",
+      "quantity": "158",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-m19",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-mo-81-61",
+      "branch": "Ground Troops",
+      "quantity": "2,750",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-m30",
+      "branch": "Ground Troops",
+      "quantity": "624",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-m203-203pi",
+      "branch": "Ground Troops",
+      "quantity": "1,240",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-hk-gmg",
+      "branch": "Ground Troops",
+      "quantity": "633",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-m79",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-glm",
+      "equipmentId": "eq-mk-19-mod-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-ag36-granatabschussger-t-40mm",
+      "equipmentId": "eq-acl-89-strim",
+      "branch": "Ground Troops",
+      "quantity": "135",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-m2-carl-gustav",
+      "branch": "Ground Troops",
+      "quantity": "1,988",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-at4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-steyr-arms-gl40-a1",
+      "equipmentId": "eq-rpg-18-mukha",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "17,706",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-gmg-granatmaschinenwaffe-a1",
+      "equipmentId": "eq-m72-law",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "10,841",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-dm131",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-dm158",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-ffv-m2-carl-gustav-leuchtb-chse-84-mm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-rgw-60-panzerfaust-leicht-ksk",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-rgw-90-matador-wirkmittel-90",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-panzerfaust-3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-mells-spike-lr-mehrrollenf-higes-leichtes-lenkflugk-rper-sys",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-mbda-enforcer-leichtes-wirkmittel-1800",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-at2-mine",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-dm-22-parm-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-ffv-028-sn-dm-31",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-rsg60-leichtes-wirkmittel-indirektes-feuer",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-iea-mil-optics-smash-x4",
-      "branch": "Ground Troops",
-      "quantity": "Up to 500",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
-    },
-    {
-      "equipmentId": "eq-fn-herstal-fcu-1-5m-fn-feuerleitger-t-40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of modern equipment of the German Army"
+      "List of equipment of the Hellenic Army"
     ]
   }
 }

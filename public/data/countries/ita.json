@@ -5,17 +5,22 @@
   "region": "Southern Europe",
   "globalRank": 10,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "161,850",
+  "activePersonnelNum": 161850,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$48.1B",
+    "budgetNumericBillions": 48.1,
+    "gdpShare": "1.9% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $48.1B (1.9% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 48.1
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-extrema-ratio-fulcrum",
@@ -436,14 +441,428 @@
       "quantity": "3,284",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m91-38-folding-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-m91-38-standard-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-carcano-m1891",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-carcano-m1938-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-carcano-1891",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-steyr-mannlicher-m1895",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-m1870-italian-vetterli",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-fucile-armaguerra-mod-39",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-revelli-beretta-m1918",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-beretta-m1918-30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-beretta-model-38",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-fnab-43",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-ovp-1918",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-tz-45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-oto-mod-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-oto-mod-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-breda-mod-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-breda-mod-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-l-type",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-p-bomb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-breda-30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-madsen",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-breda-m37",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-fiat-revelli-modello-1914",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-fiat-revelli-modello-1935",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-fm-24-29",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-brixia-model-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-mortaio-da-81-14-modello-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-47-32-m35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-65-17-modello-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-65-17-modello-13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-koda-7-cm-k10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-skoda-75-mm-model-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-75-27-modello-06",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-75-27-modello-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-75-27-modello-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-75-18-modello-34",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-75-18-modello-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-75-34-modello-37",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-75-32-modello-37",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-77-28-modello-5-8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-100-17-modello-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-100-17-modello-16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-koda-10-cm-k10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannon-102-45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-105-28-modello-12",
+      "branch": "Ground Troops",
+      "quantity": "854",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-105-14-modello-17",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-120-21",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-149-12",
+      "branch": "Ground Troops",
+      "quantity": "1500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-149-23",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-149-12-modello-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-149-13-modello-14",
+      "branch": "Ground Troops",
+      "quantity": "490",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-149-35-a",
+      "branch": "Ground Troops",
+      "quantity": "895",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-149-40-modello-35",
+      "branch": "Ground Troops",
+      "quantity": "63+?",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-obice-da-149-19-modello-37",
+      "branch": "Ground Troops",
+      "quantity": "230",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-15-cm-50-k10-skoda",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-152-45",
+      "branch": "Ground Troops",
+      "quantity": "53",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-cannone-da-152-37",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
+    },
+    {
+      "equipmentId": "eq-190-39-skoda",
+      "branch": "Ground Troops",
+      "quantity": "29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of Italian Army equipment in World War II)."
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Italian Army"
+      "List of equipment of the Italian Army",
+      "List of Italian Army equipment in World War II"
     ]
   }
 }

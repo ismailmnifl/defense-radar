@@ -5,17 +5,22 @@
   "region": "East Asia",
   "globalRank": 3,
   "gfpRankSource": "Global Firepower 2026",
-  "activePersonnel": "Pending",
-  "activePersonnelNum": 0,
+  "activePersonnel": "2,035,000",
+  "activePersonnelNum": 2035000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
-    "gdpShare": "Pending",
+    "defenseBudget": "$336.0B",
+    "budgetNumericBillions": 336,
+    "gdpShare": "1.7% of GDP",
     "budgetTrend": "Pending",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from the World Bank."
+    "summary": "World Bank/SIPRI military expenditure for 2025: $336.0B (1.7% of GDP)."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2025",
+      "amountBillions": 336
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-chengdu-j-10",
@@ -1083,9 +1088,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "generatedAt": "2026-12-19T19:43:59.484Z",
   "sources": {
-    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List_of_active_People's_Liberation_Army_aircraft",
       "List_of_equipment_of_the_People's_Liberation_Army_Ground_Force",
