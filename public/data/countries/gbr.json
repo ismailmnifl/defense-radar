@@ -5,7 +5,7 @@
   "region": "Western Europe",
   "globalRank": 8,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/L129A1_Sharpshooter_rifle_MOD_45162213_%28L3A1_crop%29.jpg/500px-L129A1_Sharpshooter_rifle_MOD_45162213_%28L3A1_crop%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Project_Convergence_Capstone_5_AHQCPL8-OFFICIAL-20250317-018-0033_%28Gladius_crop%29.jpg/500px-Project_Convergence_Capstone_5_AHQCPL8-OFFICIAL-20250317-018-0033_%28Gladius_crop%29.jpg",
   "activePersonnel": "141,100",
   "activePersonnelNum": 141100,
   "economy": {
@@ -200,6 +200,132 @@
     },
     {
       "equipmentId": "eq-heckler-koch-gmg-l134a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l109a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l132a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l84a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-m18a1-anti-personnel-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l26a1-l26a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-gladius",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-pe7-pe8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l3a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l9a8-l17a1-l18a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l1a1-l1a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l23a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l16a2-81-mm-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-nlaw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-javelin",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-starstreak",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-martlet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-starstreak-lml",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -624,42 +750,91 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-swordfish",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-arcims",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rnmb-hebe",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-thales-usv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rnmb-abdiel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rnmb-ariadne",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-k-3-scout",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
     }
   ],
   "suppliers": [
     {
-      "country": "United States",
-      "share": 35
+      "country": "United Kingdom",
+      "share": 34
     },
     {
-      "country": "United Kingdom",
-      "share": 19
+      "country": "United States",
+      "share": 25
     },
     {
       "country": "Germany",
-      "share": 15
+      "share": 11
     },
     {
       "country": "Austria",
-      "share": 8
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 23
+      "share": 25
     }
   ],
   "rightTrack": {
-    "score": 68,
-    "status": "Mixed",
-    "modernization": 64,
-    "forceBalance": 49,
-    "supplyResilience": 74,
+    "score": 76,
+    "status": "On Track",
+    "modernization": 68,
+    "forceBalance": 60,
+    "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 86 catalogued systems from 9 supplier nations, defence spending 2.4% of GDP (~$89.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 111 catalogued systems from 14 supplier nations, defence spending 2.4% of GDP (~$89.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

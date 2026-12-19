@@ -5,7 +5,7 @@
   "region": "Middle East",
   "globalRank": 54,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg/500px-Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Yahalom-MIM-104D-Patriot--Independence-Day-2017-Tel-Nof-IZE-026.jpg/500px-Yahalom-MIM-104D-Patriot--Independence-Day-2017-Tel-Nof-IZE-026.jpg",
   "activePersonnel": "63,000",
   "activePersonnelNum": 63000,
   "economy": {
@@ -18,111 +18,6 @@
   },
   "budgetHistory": [],
   "inventory": [
-    {
-      "equipmentId": "eq-a-29-super-tucano",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-m-346-master",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-mikoyan-mig-29",
-      "branch": "Air Force",
-      "quantity": "22",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-25",
-      "branch": "Air Force",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-antonov-an-26",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-antonov-an-74",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-c-27j-spartan",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-aw109",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-aw139",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-mil-mi-17",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-mil-mi-24",
-      "branch": "Air Force",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-selex-es-falco",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-bayraktar-tb2",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-casic-wj",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
-    {
-      "equipmentId": "eq-casc-rainbow",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Turkmen Air Force)."
-    },
     {
       "equipmentId": "eq-bani-yas",
       "branch": "Navy",
@@ -617,41 +512,40 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 18
-    },
-    {
-      "country": "Russia",
-      "share": 7
+      "share": 21
     },
     {
       "country": "Germany",
-      "share": 7
+      "share": 9
     },
     {
       "country": "United Arab Emirates",
-      "share": 7
+      "share": 9
+    },
+    {
+      "country": "Russia",
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 61
+      "share": 55
     }
   ],
   "rightTrack": {
     "score": 72,
     "status": "On Track",
-    "modernization": 64,
+    "modernization": 61,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 85 catalogued systems from 38 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 70 catalogued systems from 34 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Turkmen Air Force",
       "United Arab Emirates Navy",
       "List of equipment of the United Arab Emirates Army"
     ]

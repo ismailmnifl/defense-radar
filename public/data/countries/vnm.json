@@ -5,7 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 23,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yakovlev%20Yak-%20130%20(modify).jpg?width=250",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-30MK%20of%20the%20Russian%20Air%20Force.jpg?width=250",
   "activePersonnel": "450,000",
   "activePersonnelNum": 450000,
   "economy": {
@@ -24,781 +24,1215 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-red-star-squadron",
+      "equipmentId": "eq-sukhoi-su-22",
+      "branch": "Air Force",
+      "quantity": "16 9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-27",
+      "branch": "Air Force",
+      "quantity": "5 5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-2",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-casa-c-212",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-c295",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130j-hercules",
+      "branch": "Air Force",
+      "quantity": "(+3)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "6 8 (incl 4 SAR)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-92",
+      "branch": "Air Force",
+      "quantity": "(+3)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-130",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-39-albatros",
+      "branch": "Air Force",
+      "quantity": "17 12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-t-6-texan-ii",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-52",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-m-96ct",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-su-30mk2",
+      "equipmentId": "eq-m-100ct",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-mi-8-mi-171",
+      "equipmentId": "eq-s-300",
+      "branch": "Air Force",
+      "quantity": "12 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-spyder",
+      "branch": "Air Force",
+      "quantity": "5 -10 (approx.) systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sa-2-dvina",
+      "branch": "Air Force",
+      "quantity": "~25 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-125-neva-pechora",
+      "branch": "Air Force",
+      "quantity": "51 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-9k35-strela-10",
+      "branch": "Air Force",
+      "quantity": "20 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-61-k",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-an-2-c-295m-c-212-aviocar",
+      "equipmentId": "eq-azp-s-60",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-su-27sk-ubk",
+      "equipmentId": "eq-ks-19",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-h-u-giang-squadron",
+      "equipmentId": "eq-zsu-23-4",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-hoa-l-regiment",
+      "equipmentId": "eq-el-m-2288",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-kasta-2e2",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-280th-sa-artillery",
+      "equipmentId": "eq-kolchuga",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-nebo-sv",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-nebo-u",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-p-18",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-236th-sa-missile",
+      "equipmentId": "eq-rv-01",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-250th-sa-missile",
+      "equipmentId": "eq-rv-02",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-257th-sa-missile",
+      "equipmentId": "eq-vera",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-vrs-2dm",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-64th-sa-missile",
+      "equipmentId": "eq-k-13",
+      "branch": "Air Force",
+      "quantity": "2,550",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-60",
+      "branch": "Air Force",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-27",
+      "branch": "Air Force",
+      "quantity": "320",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-73",
+      "branch": "Air Force",
+      "quantity": "375",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-77",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-293rd-radar",
+      "equipmentId": "eq-kh-59",
+      "branch": "Air Force",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-kh-29",
+      "branch": "Air Force",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-kh-31",
+      "branch": "Air Force",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-5-rocket",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-213th-sa-missile",
+      "equipmentId": "eq-s-8-rocket",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-238th-sa-missile",
+      "equipmentId": "eq-kab-500kr",
+      "branch": "Air Force",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-kab-1500l",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-285th-sa-missile",
+      "equipmentId": "eq-ofab-100-120",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-p-18m",
+      "equipmentId": "eq-p-100p-bomb",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "500",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-h-m-r-ng-regiment",
+      "equipmentId": "eq-shenyang-j-6",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-267th-sa-missile",
+      "equipmentId": "eq-shenyang-j-5",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-284th-sa-missile",
+      "equipmentId": "eq-mig-21-fishbed",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "296 (approx.)",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-291st-radar",
+      "equipmentId": "eq-mig-19-farmer",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-t-v-nh-di-n-regiment",
+      "equipmentId": "eq-mig-17-fresco",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "367",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-275th-sa-missile",
+      "equipmentId": "eq-mig-15-fagot",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-282nd-sa-missile",
+      "equipmentId": "eq-northrop-f-5",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "? (possibly 41 in 935th Fighte",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-290th-radar",
+      "equipmentId": "eq-cessna-a-37-dragonfly",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "? (likely in the 1970s and 80s",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-truong-son-regiment",
+      "equipmentId": "eq-ilyushin-il-28",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-274th-sa-missile",
-      "branch": "Air Force",
-      "quantity": "In Service",
+      "equipmentId": "eq-project-636-1",
+      "branch": "Navy",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-292nd-radar",
-      "branch": "Air Force",
-      "quantity": "In Service",
+      "equipmentId": "eq-tn-75",
+      "branch": "Navy",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-230th-sa-artillery",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-261st-sa-missile",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-263rd-sa-missile",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-276th-sa-missile",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-l-39c-and-l-39ng",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-yak-52-and-t-6c-texan-ii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-yak-130",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Vietnam Air Defence - Air Force)."
-    },
-    {
-      "equipmentId": "eq-rvns-chi-l-ng",
+      "equipmentId": "eq-pluto-plus",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-ng-a",
+      "equipmentId": "eq-project-11661e",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-tr-n-h-ng-o-quang-trung",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-v-n-ki-p",
+      "equipmentId": "eq-project-159a",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-159ae",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-pohang",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-khukri",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-bps-500",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-1241-re",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-1241-8",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-kn-750",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-tp-01",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-tt-400tp",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-1041-2",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-206",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-206m",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-205u",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-205er",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-266",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-1265",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-1258",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-lst-938",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-vdc-01",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-project-771",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-damen-stan-lander-5612",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-h-ng-v-ng",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-lcu-1466",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-lcm-8",
+      "branch": "Navy",
+      "quantity": "4-6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-st1200",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tuy-dong",
+      "equipmentId": "eq-st-2300",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tay-c-y",
+      "equipmentId": "eq-hsc-60",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-van-don",
+      "equipmentId": "eq-k-122",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-k-123",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-tr-ng-sa",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tr-n-h-ng-o",
+      "equipmentId": "eq-hq-996",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hq-905",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-st194",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tr-n-kh-nh-d",
+      "equipmentId": "eq-damen-rgs-9316",
+      "branch": "Navy",
+      "quantity": "1 (+1)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-fet-10-meter-submarine-rescue-vehicle",
+      "branch": "Navy",
+      "quantity": "1 (+1)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-perry-xlx-c-remotely-operated-vehicle",
+      "branch": "Navy",
+      "quantity": "1 (+1)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-rescue-boat-st1200cn",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hsv-6613",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-professor-gagarinsky",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-fc-624",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-hq-954",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-dhc-6-twin-otter",
+      "branch": "Navy",
+      "quantity": "3 3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec225-super-puma",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-kamov-ka-32",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-kamov-ka-27",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-insitu-scaneagle",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-orbiter-2",
+      "branch": "Navy",
+      "quantity": "5-8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
+    },
+    {
+      "equipmentId": "eq-vua-sc-3g",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tr-n-quang-kh-i",
+      "equipmentId": "eq-vrs-csx",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tr-n-nh-t-du-t",
+      "equipmentId": "eq-vrs-srx",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tr-n-b-nh-tr-ng",
+      "equipmentId": "eq-coast-watcher-100",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-tr-n-qu-c-to-n",
+      "equipmentId": "eq-score-3000",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
-      "equipmentId": "eq-rvns-ph-m-ng-l-o",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-l-th-ng-ki-t",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-ng-quy-n",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-ng-a-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-ng-c-h-i",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-van-ki-p-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-chi-l-ng-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-k-h-a",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-nh-t-t-o",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-ch-linh",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-h-h-i",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-h-m-t",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-ch-ng-d-ng",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-b-ch-ng",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-h-m-t-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-ch-ng-d-ng-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-b-ch-ng-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-150",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-151",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-152",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-153",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-154",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-155",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-156",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-157",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-158",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-159",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-160",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-rvns-hq-161",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
-    },
-    {
-      "equipmentId": "eq-pdl-samar-spectrum-random-eye-adaptation-engineering",
+      "equipmentId": "eq-ssh-68",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-alice",
+      "equipmentId": "eq-ssh-40",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-molle-style",
+      "equipmentId": "eq-mv-5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-s-a-k-t-i",
+      "equipmentId": "eq-safran-vectronix-vector-21",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-fast",
+      "equipmentId": "eq-safran-vectronix-jim-lr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-cvch",
+      "equipmentId": "eq-leica-geosystems",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-nvls-minimus",
+      "equipmentId": "eq-o-2m-o-1m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-nvls-maximus",
+      "equipmentId": "eq-vrh-911",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-pindad-p1",
+      "equipmentId": "eq-vrh-811-s",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-pindad-g2",
+      "equipmentId": "eq-vrp-811-a",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-hs2000",
+      "equipmentId": "eq-marom-dolphin-fusion-system",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-mark-23",
+      "equipmentId": "eq-k-07-woodland",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-p226",
+      "equipmentId": "eq-k-17-woodland",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-five-seven",
+      "equipmentId": "eq-k-17-multi-terrain",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-u-s-woodland",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-ghillie-suit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-itl-mars",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-meprolight-m21-rds-gl02",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-pro",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-compm4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-kbn-sn",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-kbn-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-cornershot",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-spl-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-6ch4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m7-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-jericho-941",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
       "equipmentId": "eq-glock",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-pp",
+      "equipmentId": "eq-makarov-pistol",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-m1911",
+      "equipmentId": "eq-cz-82",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-k5",
+      "equipmentId": "eq-tt-33",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-m3",
+      "equipmentId": "eq-type-64",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-benelli-m4",
+      "equipmentId": "eq-pp-19-bizon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-franchi-spas-12",
+      "equipmentId": "eq-uzi-pro",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-pindad-sg",
+      "equipmentId": "eq-micro-uzi",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-pm2",
+      "equipmentId": "eq-cz-scorpion-evo-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-mp9",
+      "equipmentId": "eq-stv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-k7",
+      "equipmentId": "eq-galil-ace",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-uzi",
+      "equipmentId": "eq-akm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-mp5",
+      "equipmentId": "eq-type-56",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-p90",
+      "equipmentId": "eq-ak-47",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
-      "equipmentId": "eq-mp7",
+      "equipmentId": "eq-iwi-tavor-tar-21",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indonesian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m16-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-cz-805-bren",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-special-operations-assault-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-fnc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tara-tm4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-remington-model-870",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-armsel-striker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     }
   ],
   "suppliers": [
     {
-      "country": "Indonesia",
-      "share": 16
+      "country": "Vietnam",
+      "share": 22
     },
     {
-      "country": "Germany",
-      "share": 16
+      "country": "Soviet Union",
+      "share": 20
+    },
+    {
+      "country": "Russia",
+      "share": 10
     },
     {
       "country": "United States",
-      "share": 8
-    },
-    {
-      "country": "Spain",
-      "share": 8
+      "share": 9
     },
     {
       "country": "Other suppliers",
-      "share": 52
+      "share": 39
     }
   ],
   "rightTrack": {
-    "score": 75,
+    "score": 85,
     "status": "On Track",
-    "modernization": 67,
-    "forceBalance": 58,
+    "modernization": 74,
+    "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 105 catalogued systems from 13 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 167 catalogued systems from 38 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Vietnam Air Defence - Air Force",
-      "List of ships of the Republic of Vietnam Navy",
-      "List of equipment of the Indonesian Army"
+      "List of equipment of the Vietnam People's Air Force",
+      "List of equipment of the Vietnam People's Navy",
+      "List of equipment of the Vietnam People's Ground Forces"
     ]
   }
 }

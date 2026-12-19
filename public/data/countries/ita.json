@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 10,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Italian_aircraft_carrier_Cavour_%28550%29_underway_in_the_Adriatic_Sea_on_2_February_2022_%28220202-N-ED646-0287%29_%28cropped%29.JPG/500px-Italian_aircraft_carrier_Cavour_%28550%29_underway_in_the_Adriatic_Sea_on_2_February_2022_%28220202-N-ED646-0287%29_%28cropped%29.JPG",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Carro_pioniere1.jpg/500px-Carro_pioniere1.jpg",
   "activePersonnel": "161,850",
   "activePersonnelNum": 161850,
   "economy": {
@@ -23,447 +23,6 @@
     }
   ],
   "inventory": [
-    {
-      "equipmentId": "eq-jet",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
-    },
-    {
-      "equipmentId": "eq-propeller",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
-    },
-    {
-      "equipmentId": "eq-rotorcraft",
-      "branch": "Air Force",
-      "quantity": "46",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sauro",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-giuliano-prini",
-      "branch": "Navy",
-      "quantity": "S 523",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-primo-longobardo",
-      "branch": "Navy",
-      "quantity": "S 524",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-gianfranco-gazzana-priaroggia",
-      "branch": "Navy",
-      "quantity": "S 525",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-todaro-type-212a",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-scir",
-      "branch": "Navy",
-      "quantity": "S 527",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-pietro-venuti",
-      "branch": "Navy",
-      "quantity": "S 528",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-romeo-romei",
-      "branch": "Navy",
-      "quantity": "S 529",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-cavour",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-trieste",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-san-giorgio",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-san-marco",
-      "branch": "Navy",
-      "quantity": "L 9893",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-san-giusto",
-      "branch": "Navy",
-      "quantity": "L 9894",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-orizzonte",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-caio-duilio",
-      "branch": "Navy",
-      "quantity": "D 554",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-bergamini",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-luigi-rizzo",
-      "branch": "Navy",
-      "quantity": "F 595",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-federico-martinengo",
-      "branch": "Navy",
-      "quantity": "F 596",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-antonio-marceglia",
-      "branch": "Navy",
-      "quantity": "F 597",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-carlo-margottini",
-      "branch": "Navy",
-      "quantity": "F 592",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-carabiniere",
-      "branch": "Navy",
-      "quantity": "F 593",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-alpino",
-      "branch": "Navy",
-      "quantity": "F 594",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-emilio-bianchi",
-      "branch": "Navy",
-      "quantity": "F 599",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-thaon-di-revel",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-francesco-morosini",
-      "branch": "Navy",
-      "quantity": "P 431",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-domenico-millelire",
-      "branch": "Navy",
-      "quantity": "p 436",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-comandanti",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-comandante-borsini",
-      "branch": "Navy",
-      "quantity": "P 491",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-comandante-bettica",
-      "branch": "Navy",
-      "quantity": "P 492",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-comandante-foscari",
-      "branch": "Navy",
-      "quantity": "P 493",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sirio",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-orione",
-      "branch": "Navy",
-      "quantity": "P 410",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-cassiopea",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-spica",
-      "branch": "Navy",
-      "quantity": "P 403",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-vega",
-      "branch": "Navy",
-      "quantity": "P 404",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-esploratore",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sentinella",
-      "branch": "Navy",
-      "quantity": "P 406",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-vedetta",
-      "branch": "Navy",
-      "quantity": "P 407",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-staffetta",
-      "branch": "Navy",
-      "quantity": "P 408",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-angelo-cabrini",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-tullio-tedeschi",
-      "branch": "Navy",
-      "quantity": "P 421",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-lerici",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-gaeta",
-      "branch": "Navy",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-termoli",
-      "branch": "Navy",
-      "quantity": "M 5555",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-alghero",
-      "branch": "Navy",
-      "quantity": "M 5556",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-numana",
-      "branch": "Navy",
-      "quantity": "M 5557",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-crotone",
-      "branch": "Navy",
-      "quantity": "M 5558",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-viareggio",
-      "branch": "Navy",
-      "quantity": "M 5559",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-chioggia",
-      "branch": "Navy",
-      "quantity": "M 5560",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-rimini",
-      "branch": "Navy",
-      "quantity": "M 5561",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-classe-elettra",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-vulcano",
-      "branch": "Navy",
-      "quantity": "2(+2 planned)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-atlante",
-      "branch": "Navy",
-      "quantity": "A 5336",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-etna",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-panarea",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-linosa",
-      "branch": "Navy",
-      "quantity": "A 5371",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-favignana",
-      "branch": "Navy",
-      "quantity": "A 5372",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-salina",
-      "branch": "Navy",
-      "quantity": "A 5373",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-simeto",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-tirso",
-      "branch": "Navy",
-      "quantity": "A 5377",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Italian Navy ships)."
-    },
     {
       "equipmentId": "eq-extrema-ratio-fulcrum",
       "branch": "Ground Troops",
@@ -690,7 +249,7 @@
     },
     {
       "equipmentId": "eq-toplite-iii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "32",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
@@ -883,38 +442,409 @@
       "quantity": "427",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-t10c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mc1-1b-c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-t10r-mirsp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-para-flite-mt-1xx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-raven-g-12",
+      "branch": "Ground Troops",
+      "quantity": "430",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-26-foot",
+      "branch": "Ground Troops",
+      "quantity": "70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-hirtenberger-m6c-210",
+      "branch": "Ground Troops",
+      "quantity": "320",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-expal-mx2-km",
+      "branch": "Ground Troops",
+      "quantity": "271",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mo-120-rt",
+      "branch": "Ground Troops",
+      "quantity": "< 139",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vbm-freccia-with-2r2m-mortar",
+      "branch": "Ground Troops",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m106",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-oto-melara-mod-56",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-fh70",
+      "branch": "Ground Troops",
+      "quantity": "90",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-panzerhaubitze-2000",
+      "branch": "Ground Troops",
+      "quantity": "64",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m270a1-mlrs-i",
+      "branch": "Ground Troops",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vulcano-ber",
+      "branch": "Ground Troops",
+      "quantity": "1,686",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vulcano-glr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-ariete-c1",
+      "branch": "Ground Troops",
+      "quantity": "110",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-ariete-c2",
+      "branch": "Ground Troops",
+      "quantity": "3 (+ 87 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-centauro",
+      "branch": "Ground Troops",
+      "quantity": "259",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-centauro-2",
+      "branch": "Ground Troops",
+      "quantity": "170",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-lynx-kf41",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vcc-dardo",
+      "branch": "Ground Troops",
+      "quantity": "198",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vbm-freccia",
+      "branch": "Ground Troops",
+      "quantity": "630",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vtlm-1-lince",
+      "branch": "Ground Troops",
+      "quantity": "1,900",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-puma",
+      "branch": "Ground Troops",
+      "quantity": "200 (6x6)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-orso-4-4",
+      "branch": "Ground Troops",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-cougar-he",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-gmv-flyer-72",
+      "branch": "Ground Troops",
+      "quantity": "27",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-bandvagn-206",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-aav7-a1",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-pionierpanzer-2-based-on-leopard-1-tank-chassis",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-bergepanzer-2-based-on-leopard-1-tank-chassis",
+      "branch": "Ground Troops",
+      "quantity": "136",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-biber-based-on-leopard-1-tank-chassis",
+      "branch": "Ground Troops",
+      "quantity": "59",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vbr-nbc",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vtmm-orso-acrt-rc",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-buffalo-mpv",
+      "branch": "Ground Troops",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-miniflail",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-telerob-teodor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-irobot-packbot-510",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-wheelbarrow-mk8-plus-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-vm90-armored-vm90",
+      "branch": "Ground Troops",
+      "quantity": "2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-jeep-wrangler-j8-nuova-autovettura-da-ricognizione",
+      "branch": "Ground Troops",
+      "quantity": "210 (+ 210 option)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-land-rover-vav90-defender-90-wmik",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-aris-ltatv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-autobus-fiat-a90-14-fiat-370",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-tekne-horton",
+      "branch": "Ground Troops",
+      "quantity": "98",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-cagiva-enduro-t4-350cc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mla-90-pozza-alpenpar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-sportsman-700muv-4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-sportsman-big-boss-6-6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mta-90-pozza",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mtc-90-fresia-f18-4-4",
+      "branch": "Ground Troops",
+      "quantity": "700",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
     }
   ],
   "suppliers": [
     {
       "country": "Italy",
-      "share": 25
+      "share": 33
     },
     {
       "country": "United States",
-      "share": 21
+      "share": 22
     },
     {
-      "country": "Israel",
-      "share": 8
-    },
-    {
-      "country": "Belgium",
+      "country": "Germany Italy",
       "share": 5
     },
     {
+      "country": "Israel",
+      "share": 4
+    },
+    {
       "country": "Other suppliers",
-      "share": 41
+      "share": 36
     }
   ],
   "rightTrack": {
-    "score": 80,
+    "score": 81,
     "status": "On Track",
-    "modernization": 70,
-    "forceBalance": 73,
+    "modernization": 68,
+    "forceBalance": 81,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 123 catalogued systems from 20 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 113 catalogued systems from 24 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -931,12 +861,10 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of aircraft of the Egyptian Air Force",
-      "List of active Italian Navy ships",
       "List of equipment of the Italian Army"
     ]
   }

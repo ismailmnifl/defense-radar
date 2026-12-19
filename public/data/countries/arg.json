@@ -19,508 +19,508 @@
   "budgetHistory": [],
   "inventory": [
     {
-      "equipmentId": "eq-ansaldo-a-1-balilla",
+      "equipmentId": "eq-aeritalia-g-222",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-queen-air-b65-80",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-casa-c-212-200-aviocar",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-cessna-grand-caravan-ex-208",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-cessna-550-citation-bravo",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-cessna-t-41d",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-cessna-u-17a",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
     },
     {
-      "equipmentId": "eq-bristol-f-2-fighter",
+      "equipmentId": "eq-de-havilland-canada-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "1 DHC-6-200 1 DHC-6-300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-diamond-da42-m",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-douglas-c-47-dc-3",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-fairchild-sa-226-merlin",
+      "branch": "Air Force",
+      "quantity": "1 Merlin IIIB 3 Merlin IVA",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-grumman-ov-1d-mohawk",
+      "branch": "Air Force",
+      "quantity": "23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-rockwell-sabreliner-75a",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-sa-315-lama",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-sa-330l-puma",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-agusta-a109a",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-bell-47g",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-bell-206-b3",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-bell-uh-1-iroquois",
+      "branch": "Air Force",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-cicar-ch-14",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as-332b-super-puma",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-fairchild-hiller-fh-1100",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-hiller-uh-12et",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Argentine Army Aviation)."
+    },
+    {
+      "equipmentId": "eq-mk-76-mod-5",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-curtiss-f11c-goshawk",
+      "equipmentId": "eq-mk-106",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-curtiss-hawk-75h",
+      "equipmentId": "eq-bk-br",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-mirage-iii",
+      "equipmentId": "eq-brp",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-dewoitine-d-21",
+      "equipmentId": "eq-fas",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-dassault-mirage-5",
+      "equipmentId": "eq-mk-82",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-dewoitine-d-25",
+      "equipmentId": "eq-gbu-12-paveway-ii",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-fiat-g-55",
+      "equipmentId": "eq-m117",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-fiat-g-59-2a",
+      "equipmentId": "eq-mk-17",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-gloster-g-41f-meteor",
+      "equipmentId": "eq-an-m65",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-iai-nesher",
+      "equipmentId": "eq-sitea-inc",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-nieuport-28",
+      "equipmentId": "eq-folding-fin-aerial-rocket",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-north-american-f-86-sabre",
+      "equipmentId": "eq-aspide",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-spad-s-vii",
+      "equipmentId": "eq-aim-9-sidewinder",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-spad-s-xiii",
+      "equipmentId": "eq-citefa-as-25k",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-airco-dh-9",
+      "equipmentId": "eq-aim-120-amraam",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-avro-lancaster",
+      "equipmentId": "eq-defa",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-avro-lincoln",
+      "equipmentId": "eq-hispano-suiza-hs-804",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-breguet-19",
+      "equipmentId": "eq-colt-mk-12",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-caproni-ca-33",
+      "equipmentId": "eq-m61a1-vulcan",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-english-electric-canberra",
+      "equipmentId": "eq-fn-browning-7-62mm",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-fiat-b-r-2",
+      "equipmentId": "eq-arm-657-mamboret",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-fma-aemb-2",
+      "equipmentId": "eq-lau-61-a",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-i-ae-24-calquin",
+      "equipmentId": "eq-lau-10-a",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-martin-model-139waa",
+      "equipmentId": "eq-lau-131",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-douglas-8a-2",
+      "equipmentId": "eq-browning-hi-power",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-douglas-a-4-skyhawk",
+      "equipmentId": "eq-fmk-3",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-lockheed-martin-a-4ar-fightinghawk",
+      "equipmentId": "eq-heckler-koch-mp5",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-ia-58-pucar",
+      "equipmentId": "eq-fn-fal",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-ansaldo-sva",
+      "equipmentId": "eq-heckler-koch-hk33",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-caudron-g-3",
+      "equipmentId": "eq-heckler-koch-g41",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-farman-f-40",
+      "equipmentId": "eq-m24",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-fma-aemo-1",
+      "equipmentId": "eq-heckler-koch-psg1",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-fma-aec-2",
+      "equipmentId": "eq-fn-mag",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-piper-pa-18",
+      "equipmentId": "eq-m2-browning",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-spad-s-xvi",
+      "equipmentId": "eq-roland-ii",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-rh-202",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-20-mm",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
+    },
+    {
+      "equipmentId": "eq-rbs-70-ng",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-aero-boero-ab-115",
+      "equipmentId": "eq-fiat-6614",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "25",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-aero-boero-ab-150",
+      "equipmentId": "eq-humvee",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "70",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-aero-boero-ab-180",
+      "equipmentId": "eq-unimog",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "150",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-airspeed-consul",
+      "equipmentId": "eq-toyota-land-cruiser",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "44",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-aero-commander-500",
+      "equipmentId": "eq-an-tps-43",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-avro-lancastrian",
+      "equipmentId": "eq-an-fps-113-90-42",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-beech-c-45-expeditor",
+      "equipmentId": "eq-rame",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
-      "equipmentId": "eq-beechcraft-king-air",
+      "equipmentId": "eq-radar-primario-argentino",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-707",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-bristol-freighter",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-bombardier-learjet-lj35a",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna-182-skylane",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna-320-skyknight",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-curtiss-c-46-commando",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-de-havilland-dove",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-de-havilland-canada-dhc-2",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-de-havilland-canada-dhc-3",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-de-havilland-canada-dhc-6",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-dewoitine-d-332",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-dinfia-ia-35",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-dinfia-ia-46",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-douglas-c-47",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Argentine Air Force)."
-    },
-    {
-      "equipmentId": "eq-ara-independencia",
-      "branch": "Navy",
-      "quantity": "V-1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-veinticinco-de-mayo",
-      "branch": "Navy",
-      "quantity": "V-2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-almirante-brown",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-libertad",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-rivadavia",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-moreno",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-el-plata",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-los-andes",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-patagonia",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-nueve-de-julio",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-buenos-aires",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
-    },
-    {
-      "equipmentId": "eq-ara-patria",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Argentine Navy)."
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-tam-tanque-argentino-mediano",
@@ -941,47 +941,607 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-br-gger-thomet-apc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-colt-9mm-smg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-bataan-71",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-mossberg-500",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fal-fm-fal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-arad-iwi-arad-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-ddm4a1-ddm4a1ea",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-aug",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fara-83-faa-83",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m16-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m249",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fap-fusil-automatico-pesado",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag-fm-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-mg-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-aa-52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-daniel-defense-dd5v3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-famtd-fal-sniper",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-ssg-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m24-sws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-cz-750-s1-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-cg-f1t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-hs-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-woodland-selva",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-multicam-alpine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-tricolor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-marpat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-ucp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-kryptek-mandrake",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-itp-itp-casco-ea",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-molle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-iotv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m949",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-niro",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-mepro-m21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-eotech",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-harris-falcon-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-gme-fmk-2-mod-0",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m67-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-1-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-3-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-5-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-1-mod-0",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-3-mod-0",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-sb-81-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-skyguard",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-44-alert-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-invap-rpa-200m",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-thales-ground-observer-80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-an-pps-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-ratras",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-rasit",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-aselsan-acar-k",
+      "branch": "Ground Troops",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-btp",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-bdt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-lcvp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-zodiac-futura-commando-470",
+      "branch": "Ground Troops",
+      "quantity": "130",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-moon-550t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-agt-t2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-igt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-lantana",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-lanre",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m4t6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-bailey-bridge",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-krupp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-urdan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-sany-stc800",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-mine-detector",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-failing-1500",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-tc-120",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m21-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 30
+      "share": 28
     },
     {
       "country": "Argentina",
-      "share": 17
+      "share": 13
     },
     {
-      "country": "United Kingdom",
-      "share": 9
-    },
-    {
-      "country": "Italy",
+      "country": "US",
       "share": 8
     },
     {
+      "country": "Germany",
+      "share": 5
+    },
+    {
       "country": "Other suppliers",
-      "share": 36
+      "share": 46
     }
   ],
   "rightTrack": {
-    "score": 73,
+    "score": 76,
     "status": "On Track",
-    "modernization": 71,
-    "forceBalance": 84,
+    "modernization": 77,
+    "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 25 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 212 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of aircraft of the Argentine Air Force",
-      "List of ships of the Argentine Navy",
+      "List of aircraft of the Argentine Army Aviation",
+      "List of equipment of the Argentine Air Force",
       "List of equipment of the Argentine Army"
     ]
   }

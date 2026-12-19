@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 39,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Some_Bell_412EP_of_Philippine_Air_Force.jpg/500px-Some_Bell_412EP_of_Philippine_Air_Force.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Panzerschnellbr%C3%BCcke_Leguan.jpg/500px-Panzerschnellbr%C3%BCcke_Leguan.jpg",
   "activePersonnel": "25,400",
   "activePersonnelNum": 25400,
   "economy": {
@@ -23,139 +23,6 @@
     }
   ],
   "inventory": [
-    {
-      "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
-      "branch": "Air Force",
-      "quantity": "44",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-p-8-poseidon",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-aw101",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sar-utility",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-bell-412",
-      "branch": "Air Force",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-mh-60-seahawk",
-      "branch": "Air Force",
-      "quantity": "0(+6 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-f-35-lightning-ii",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-saab-mfi-15-safari",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-airbus-a330-mrtt",
-      "branch": "Air Force",
-      "quantity": "10(+ 2 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-c-17-globemaster-iii",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-northrop-grumman-rq-4-global-hawk",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-asbm-1",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-asbm-2",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-norsat-3-norsat-4",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-kongsberg-n3x",
-      "branch": "Air Force",
-      "quantity": "3(+3 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-aos",
-      "branch": "Air Force",
-      "quantity": "0(+1 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-aos-p",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-tpy-4",
-      "branch": "Air Force",
-      "quantity": "11",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
-    },
     {
       "equipmentId": "eq-glock-17-p80",
       "branch": "Ground Troops",
@@ -575,12 +442,299 @@
       "quantity": "970",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-mrzr-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-sportsman-6wd-atv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-lynx-outlander-6-6-army",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-yamaha-wr450",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-brp-lynx-yeti-pro-v800",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-brp-lynx-5900",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-brp-lynx-6900",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-brp-lynx-commander-800r-e-tec",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-man-tgs",
+      "branch": "Ground Troops",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-man-tg3-mil-8-8",
+      "branch": "Ground Troops",
+      "quantity": "0 (+ 284)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-rmmv-hx2",
+      "branch": "Ground Troops",
+      "quantity": "103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-rmmv-hx2-8-8",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-scania-p93-p113-p142-nm412-nm154",
+      "branch": "Ground Troops",
+      "quantity": "~ 2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-scania-p460-4-2",
+      "branch": "Ground Troops",
+      "quantity": "0 (+ 8 and + 30)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-scania-g460-6-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-k239-gungnir",
+      "branch": "Ground Troops",
+      "quantity": "0 (+ 16 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-k9-vidar-versatile-indirect-artillery-system",
+      "branch": "Ground Troops",
+      "quantity": "28 (+ 24 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-k10",
+      "branch": "Ground Troops",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-cv90rws-multi-bk",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-l16a2-81mm-nm95",
+      "branch": "Ground Troops",
+      "quantity": "143 (2021)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-safran-moskito-ti",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-safran-jim-compact",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-p-8-poseidon",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw101",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sar-utility",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-mh-60-seahawk",
+      "branch": "Air Force",
+      "quantity": "0(+6 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-saab-mfi-15-safari",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-mrtt",
+      "branch": "Air Force",
+      "quantity": "10(+ 2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-17-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-northrop-grumman-rq-4-global-hawk",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-asbm-1",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-asbm-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-norsat-3-norsat-4",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kongsberg-n3x",
+      "branch": "Air Force",
+      "quantity": "3(+3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aos",
+      "branch": "Air Force",
+      "quantity": "0(+1 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aos-p",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
+    },
+    {
+      "equipmentId": "eq-an-tpy-4",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 23
+      "share": 18
     },
     {
       "country": "Germany",
@@ -592,30 +746,30 @@
     },
     {
       "country": "West Germany",
-      "share": 8
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 52
+      "share": 59
     }
   ],
   "rightTrack": {
-    "score": 79,
+    "score": 80,
     "status": "On Track",
-    "modernization": 63,
+    "modernization": 67,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 79 catalogued systems from 38 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 44 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Royal Norwegian Air Force",
-      "List of equipment of the Norwegian Army"
+      "List of equipment of the Norwegian Army",
+      "Royal Norwegian Air Force"
     ]
   }
 }

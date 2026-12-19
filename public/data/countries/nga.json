@@ -19,6 +19,244 @@
   "budgetHistory": [],
   "inventory": [
     {
+      "equipmentId": "eq-multicam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-u-s-woodland",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-corlon-m80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-thales-sophie-lr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-eotech-gpnvg-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-mepro-m21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-mepro-mx3-f-t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-tavor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-ak-alfa",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-beryl-m762",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-ak-103",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-fb-mini-beryl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fnc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-daewoo-k2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-ak-47",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-ukm-2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-rpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-w85-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-wkw-tor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-dan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-orsis-t-5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-truvelo-cms",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-norinco-lg3-agl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-vt-4",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-t-72",
+      "branch": "Ground Troops",
+      "quantity": "~10~31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-t-54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-vickers",
+      "branch": "Ground Troops",
+      "quantity": "~172",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
       "equipmentId": "eq-jf-17-thunder",
       "branch": "Air Force",
       "quantity": "3",
@@ -439,6 +677,27 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Air Force)."
     },
     {
+      "equipmentId": "eq-dornier-do-28",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aeritalia-g-222",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aermacchi-mb-339",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Air Force)."
+    },
+    {
       "equipmentId": "eq-meko-360-type-h1",
       "branch": "Navy",
       "quantity": "In Service",
@@ -710,145 +969,12 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Navy)."
-    },
-    {
-      "equipmentId": "eq-multicam",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-u-s-woodland",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-corlon-m80",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-fast",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-thales-sophie-lr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-eotech-gpnvg-18",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-mepro-m21",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-mepro-mx3-f-t",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-browning-hi-power",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-mp5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-iwi-tavor",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-alfa",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-beryl-m762",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-103",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-fb-mini-beryl",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-fn-fnc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-daewoo-k2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-47",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
-    },
-    {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 15
+      "share": 13
     },
     {
       "country": "China",
@@ -856,35 +982,35 @@
     },
     {
       "country": "France",
-      "share": 11
+      "share": 9
     },
     {
-      "country": "Turkey",
-      "share": 4
+      "country": "Italy",
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 58
+      "share": 60
     }
   ],
   "rightTrack": {
     "score": 74,
     "status": "On Track",
-    "modernization": 69,
+    "modernization": 71,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 118 catalogued systems from 44 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 136 catalogued systems from 51 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "List of equipment of the Nigerian Army",
       "List of equipment of the Nigerian Air Force",
-      "Nigerian Navy",
-      "List of equipment of the Nigerian Army"
+      "Nigerian Navy"
     ]
   }
 }

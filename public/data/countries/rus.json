@@ -5,7 +5,7 @@
   "region": "Europe / Asia",
   "globalRank": 2,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian%20Air%20Force%20Mikoyan-Gurevich%20MiG-29S%20Naumenko-1.jpg?width=250",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%D0%A2-90%D0%9C.jpg/500px-%D0%A2-90%D0%9C.jpg",
   "activePersonnel": "1,134,000",
   "activePersonnelNum": 1134000,
   "economy": {
@@ -24,907 +24,1558 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-mikoyan-mig-29",
-      "branch": "Air Force",
-      "quantity": "29",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-grumman-f-14-tomcat",
-      "branch": "Air Force",
-      "quantity": "32",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-30",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-hesa-saeqeh",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-hesa-kowsar",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-hesa-azarakhsh",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-chengdu-j-7",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mirage-f1",
-      "branch": "Air Force",
-      "quantity": "17",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mcdonnell-douglas-f-4-phantom-ii",
-      "branch": "Air Force",
-      "quantity": "60",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-northrop-f-5-tiger-ii",
-      "branch": "Air Force",
-      "quantity": "48",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-24",
-      "branch": "Air Force",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-p-3-orion",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-ilyushin-il-76",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-dassault-falcon-20",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-dassault-falcon-50",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-fokker-f27-friendship",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-pilatus-pc-6-porter",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-707",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-747",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-c-130-hercules",
-      "branch": "Air Force",
-      "quantity": "22",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-jetstar",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-yak-130",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-pac-mfi-17-mushshak",
-      "branch": "Air Force",
-      "quantity": "25",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-pilatus-pc-7-turbo-trainer",
-      "branch": "Air Force",
-      "quantity": "45",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-beechcraft-bonanza",
-      "branch": "Air Force",
-      "quantity": "28",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-agusta-bell-206",
-      "branch": "Air Force",
-      "quantity": "20",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-agusta-bell-212",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-ch-47-chinook",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
-    },
-    {
-      "equipmentId": "eq-delta-iv",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-667bdrm",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-borei",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-955a",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-oscar-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-949a",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sierra-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-945a",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-victor-iii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-671rtmk",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-akula",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-971i",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-971u",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-971m",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-yasen",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-885m",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kilo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-877lpmb",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-877ekm",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-877v",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-improved-kilo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-636-3",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-lada",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-velikiye-luki",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-ex-delta-iii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-ex-delta-iv",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sarov",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-almaz",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-paltus",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kashalot",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-ex-oscar-ii",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-losharik",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kirov",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-slava",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-udaloy",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Russian Navy ships)."
-    },
-    {
-      "equipmentId": "eq-arjun-mk-1arjun-mk-1a",
-      "branch": "Ground Troops",
-      "quantity": "124 (Mk 1) 2 (Mk 1A)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-t-90s-bhishma-t-90s-bhishma-mk-2-t-90-bhishma-mk-3",
+      "equipmentId": "eq-makarov-pm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-t-72m1-ajeyat-72-ajeya-mk-2-t-72-combat-improved-ajeya",
+      "equipmentId": "eq-pb",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-zorawar",
-      "branch": "Ground Troops",
-      "quantity": "59 (on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-bmp-2-sarath",
-      "branch": "Ground Troops",
-      "quantity": "2,400",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-tata-kestrel",
-      "branch": "Ground Troops",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-namica",
+      "equipmentId": "eq-stechkin-aps",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-nbc-reconnaissance-vehicle",
-      "branch": "Ground Troops",
-      "quantity": "16",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-carrier-mortar-tracked",
-      "branch": "Ground Troops",
-      "quantity": "220",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-drdo-armoured-ambulance",
-      "branch": "Ground Troops",
-      "quantity": "275",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-kalyani-m4",
-      "branch": "Ground Troops",
-      "quantity": "126",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-quick-reaction-fighting-vehicle",
-      "branch": "Ground Troops",
-      "quantity": "36",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-straton-plus",
+      "equipmentId": "eq-pss-silent-pistol",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-casspir",
-      "branch": "Ground Troops",
-      "quantity": "200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ofb-aditya",
-      "branch": "Ground Troops",
-      "quantity": "1,600",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mahindra-armado",
-      "branch": "Ground Troops",
-      "quantity": "1,300",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mahindra-airawat",
+      "equipmentId": "eq-makarov-pmm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-mahindra-marksman",
+      "equipmentId": "eq-mp-443-grach",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-mahindra-rakshak",
-      "branch": "Ground Troops",
-      "quantity": "1,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-renault-sherpa",
-      "branch": "Ground Troops",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-drdo-prahaar-510",
+      "equipmentId": "eq-gsh-18",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-force-gurkha-4-4",
+      "equipmentId": "eq-sr-1-vektor",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-tata-safari-storme",
-      "branch": "Ground Troops",
-      "quantity": "1,300",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-tata-xenon",
+      "equipmentId": "eq-sr-2-udav",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-royal-enfield-bullet",
+      "equipmentId": "eq-pp-19-vityaz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-tata-sumo",
+      "equipmentId": "eq-pp-2000",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-toyota-hilux",
+      "equipmentId": "eq-ks-23",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-mahindra-scorpio",
-      "branch": "Ground Troops",
-      "quantity": "3300",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mahindra-scorpio-pik-up",
+      "equipmentId": "eq-saiga-12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-mahindra-550",
+      "equipmentId": "eq-mosin-nagant-m1891-30",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-maruti-suzuki-gypsy",
-      "branch": "Ground Troops",
-      "quantity": "35000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-toyota-fortuner",
+      "equipmentId": "eq-aks-74u",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-mitsubishi-pajero",
+      "equipmentId": "eq-sr-3-vikhr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-ashok-leyland-short-chassis-4-2",
+      "equipmentId": "eq-aek-971",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-polaris-sportsman-6x6-atv",
+      "equipmentId": "eq-ak-74",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-polaris-ranger",
+      "equipmentId": "eq-aks-74",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-polaris-mrzr",
+      "equipmentId": "eq-an-94",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-arctic-cat-alterra-tbx-700",
+      "equipmentId": "eq-akm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-jsw-kapidhwaj",
-      "branch": "Ground Troops",
-      "quantity": "96",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-bsv10-sindhu",
+      "equipmentId": "eq-akms",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-ashok-leyland-4-4-ambulance",
-      "branch": "Ground Troops",
-      "quantity": "825",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ashok-leyland-4x4-refueling-tanker",
+      "equipmentId": "eq-as-val",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-tata-lpta-713-tc",
-      "branch": "Ground Troops",
-      "quantity": "15,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-tata-lpta-2038-hmv",
-      "branch": "Ground Troops",
-      "quantity": "1,239",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ashok-leyland-stallion",
-      "branch": "Ground Troops",
-      "quantity": "70,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-beml-tatra",
-      "branch": "Ground Troops",
-      "quantity": "10,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ashok-leyland-topchi",
+      "equipmentId": "eq-ak-74m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-ashok-leyland-fat-6-6-or-gun-towing-vehicle-6-6",
-      "branch": "Ground Troops",
-      "quantity": "450",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-scania-sba111",
-      "branch": "Ground Troops",
-      "quantity": "660",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-kraz-255",
+      "equipmentId": "eq-ak-74m-uuk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-wzt-3m",
-      "branch": "Ground Troops",
-      "quantity": "352",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-vt-72b",
+      "equipmentId": "eq-ak-12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-armoured-vehicle-tracked-light-repair",
+      "equipmentId": "eq-ak-103",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-armoured-engineer-reconnaissance-vehicle",
-      "branch": "Ground Troops",
-      "quantity": "16",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mechanical-minefield-marking-equipment-mk-ii",
+      "equipmentId": "eq-ak-15",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-hydrema",
+      "equipmentId": "eq-rpk-74m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpl-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-pkm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-pkp-pecheneg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-nsv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-kord",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-vss-vintorez",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-dragunov-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-sv-98",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-orsis-t-5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bespokegun-raptor-tactical-338-lm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-lobaev-sniper-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-asvk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-osv-96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-spg-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-gp-25-30-34-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-gm-94",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rg-6-6g30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-ags-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-ags-30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-ags-40-balkan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-26",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-27",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-29",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-28",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpg-32",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-mro-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rpo-a-shmel",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9m111m-fagot-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9m113m-konkurs-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k115-metis",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9-131-metis-m-9-131m-metis-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9m133-kornet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k34-strela-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k38-igla",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k38-igla-s",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k333-verba",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-f1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rgd-5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rgn",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rgo",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rdg-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rdg-u",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-rkg-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-mon-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-mon-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-mon-100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-mon-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-ozm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-pomz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-pmn",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tm-46",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tm-57",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tm-62",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tm-83",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tm-89",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2b14-podnos",
+      "branch": "Ground Troops",
+      "quantity": "800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s12-sani",
+      "branch": "Ground Troops",
+      "quantity": "675",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2b9-vasilek",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2b16-nona-k",
+      "branch": "Ground Troops",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s23-nona-svk",
       "branch": "Ground Troops",
       "quantity": "24",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-bridge-laying-tank-t-72",
+      "equipmentId": "eq-2s34-chosta",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s40-floks",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-pontoonova-mostova-subravia",
+      "equipmentId": "eq-2s4-tyulpan",
+      "branch": "Ground Troops",
+      "quantity": "39",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2a29-mt-12-rapira",
+      "branch": "Ground Troops",
+      "quantity": "500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2a18-d-30",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m-30",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m-46",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-d-1",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-d-20",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2a36-giatsint-b",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2a65-msta-b",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s1-gvozdika",
+      "branch": "Ground Troops",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s3-akatsiya",
+      "branch": "Ground Troops",
+      "quantity": "600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s5-giatsint-s",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s19-msta",
+      "branch": "Ground Troops",
+      "quantity": "450",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s35-koalitsiya-sv",
+      "branch": "Ground Troops",
+      "quantity": "≈8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s43-malva",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-2s7-pion",
+      "branch": "Ground Troops",
+      "quantity": "125",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bm-21-grad",
+      "branch": "Ground Troops",
+      "quantity": "650",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9a53-g-tornado-g",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bm-27-uragan",
+      "branch": "Ground Troops",
+      "quantity": "175",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tos-1a-solntsepyok",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tos-2-tosochka",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-arjun-blt",
+      "equipmentId": "eq-tos-3-drakon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
     },
     {
-      "equipmentId": "eq-kartik-blt",
+      "equipmentId": "eq-bm-30-smerch",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k515-tornado-s",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-sarma",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-uragan-1m",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-zu-23-2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-azp-s-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-zsu-23-4-shilka",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k35m3-strela-10m3-mn",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k22-tunguska",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k33-osa",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-tor-missile-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-buk-missile-system",
+      "branch": "Ground Troops",
+      "quantity": "310",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-almaz-antey-s-300-s-300v4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-fath-360",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-hwasong-11",
+      "branch": "Ground Troops",
+      "quantity": "About 50 missiles. A, B and C",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-otr-21-tochka",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9k720-iskander-m",
+      "branch": "Ground Troops",
+      "quantity": "162",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-t-54-t-55",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-t-62",
+      "branch": "Ground Troops",
+      "quantity": "600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-t-64",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-t-72",
+      "branch": "Ground Troops",
+      "quantity": "1,000 (T-72A/AV/B/BA) 470 (T-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-t-80",
+      "branch": "Ground Troops",
+      "quantity": "250 (T-80BV/U) 350 (T-80BVM)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-t-90",
+      "branch": "Ground Troops",
+      "quantity": "some (T-90A/S) 620 (T-90M)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bmp-1",
+      "branch": "Ground Troops",
+      "quantity": "750",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bmp-2",
+      "branch": "Ground Troops",
+      "quantity": "550",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bmp-3",
+      "branch": "Ground Troops",
+      "quantity": "650",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bmpt-terminator",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9p149-shturm-s-sm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9p157-2-khrizantema-s-sp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9p163m-1-kornet-t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-9p163-3-kornet-d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m-2010-atgm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Russian Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-pm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-pmm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-mpl-lebedev",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-pss",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-aek-919k-kastan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-pp-19-bizon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ak-105",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ak-205",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-vss",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-vsk-94",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-svu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-mts-116m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-sv-98m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-orsis-t-5000-tochnost",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-asvk-kord",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-osv-96-vzlomshchik",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-rpk-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-rpk-16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-spp-1m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-aps",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ads",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ags-17-plamya",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-rg-6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-rgs-50m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-btr-70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-btr-80btr-82a",
+      "branch": "Ground Troops",
+      "quantity": "1,650",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-bpm-97-vystrel",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-z-sts-akhmat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-vpk-3924-volk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-tigr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ural-vv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-spm-3-medved",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-patrul-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-kamaz-4350",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ural-4320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-uaz-469",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-uaz-31519",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-let-l-410-turbolet",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-12",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-40",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-72",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-superjet-100",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-tupolev-tu-134",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-tupolev-tu-154",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Ground Troops",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-kamov-ka-226",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as355n-cureuil-2",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-kazan-ansat",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8m",
+      "branch": "Air Force",
+      "quantity": "77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-26",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Russia)."
+    },
+    {
+      "equipmentId": "eq-ukrainian-civilians",
+      "branch": "Ground Troops",
+      "quantity": "16,874 killed, 51,273 wounded",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-russian-civilians",
+      "branch": "Ground Troops",
+      "quantity": "1,716 killed (excluding annexe",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-ukrainian-forces",
+      "branch": "Ground Troops",
+      "quantity": "103,418 killed (incl. non-comb",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-russian-forces",
+      "branch": "Ground Troops",
+      "quantity": "21,000–23,500 killed",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-2-883-killed-8-260-wounded",
+      "branch": "Ground Troops",
+      "quantity": "17 February 2022 – 22 December",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-60-000-100-000-killed-400-000-wounded",
+      "branch": "Ground Troops",
+      "quantity": "24 February 2022 – 26 November",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-55-000-killed-380-000-wounded-56-700-missing-8-000-captured",
+      "branch": "Ground Troops",
+      "quantity": "24 February 2022 – 6 March 202",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-412-576-killed",
+      "branch": "Ground Troops",
+      "quantity": "24 February 2022 – 28 August 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-539-224-656-884-killed",
+      "branch": "Ground Troops",
+      "quantity": "24 February 2022 – 30 October",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-720-000-killed",
+      "branch": "Ground Troops",
+      "quantity": "24 February 2022 – 23 November",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-1-686-822-killed-and-wounded-60-000-missing",
+      "branch": "Ground Troops",
+      "quantity": "24 February 2022 – 14 December",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
+    },
+    {
+      "equipmentId": "eq-dprk-forces",
+      "branch": "Ground Troops",
+      "quantity": "2,300 killed,2 captured",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military aid to Russia during the Russo-Ukrainian War)."
     }
   ],
   "suppliers": [
     {
-      "country": "India",
-      "share": 42
-    },
-    {
-      "country": "US",
-      "share": 12
+      "country": "Soviet Union",
+      "share": 46
     },
     {
       "country": "Russia",
-      "share": 6
+      "share": 41
     },
     {
-      "country": "France",
+      "country": "Soviet Union Russia",
       "share": 5
     },
     {
+      "country": "Soviet Union / Russia",
+      "share": 1
+    },
+    {
       "country": "Other suppliers",
-      "share": 35
+      "share": 7
     }
   ],
   "rightTrack": {
-    "score": 68,
+    "score": 66,
     "status": "Mixed",
-    "modernization": 70,
-    "forceBalance": 85,
+    "modernization": 78,
+    "forceBalance": 71,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 123 catalogued systems from 26 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 16 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of aircraft of the Iranian Air Force",
-      "List of active Russian Navy ships",
-      "List of equipment of the Indian Army"
+      "List of equipment of the Russian Ground Forces",
+      "List of equipment of the National Guard of Russia",
+      "List of military aid to Russia during the Russo-Ukrainian War"
     ]
   }
 }

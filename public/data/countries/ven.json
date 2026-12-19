@@ -19,284 +19,186 @@
   "budgetHistory": [],
   "inventory": [
     {
-      "equipmentId": "eq-f-16-fighting-falcon",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
-    },
-    {
       "equipmentId": "eq-sukhoi-su-30",
       "branch": "Air Force",
-      "quantity": "14",
+      "quantity": "21",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-fairchild-metroliner",
+      "equipmentId": "eq-general-dynamics-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
+    },
+    {
+      "equipmentId": "eq-metroliner-iv",
       "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-boeing-707",
       "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-cessna-208",
+      "equipmentId": "eq-cessna-citation-ii",
       "branch": "Air Force",
-      "quantity": "2",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-dornier-228",
+      "equipmentId": "eq-king-air",
       "branch": "Air Force",
-      "quantity": "3",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-beechcraft-super-king-air",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-lockheed-c-130",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-shaanxi-y-8",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-short-360",
       "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-enstrom-280",
+      "equipmentId": "eq-cessna-208",
       "branch": "Air Force",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-enstrom-480",
+      "equipmentId": "eq-shaanxi-y-8",
       "branch": "Air Force",
-      "quantity": "11",
+      "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
+    },
+    {
+      "equipmentId": "eq-dornier-228",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-eurocopter-as532",
       "branch": "Air Force",
       "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-mil-mi-17",
+      "equipmentId": "eq-mil-mi-28",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
+    },
+    {
+      "equipmentId": "eq-hongdu-jl-8",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-diamond-da42",
       "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-embraer-emb-312",
       "branch": "Air Force",
-      "quantity": "17",
+      "quantity": "5-8",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-general-dynamics-f-16",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-hongdu-jl-8",
-      "branch": "Air Force",
-      "quantity": "23",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-siai-marchetti-sf-260",
       "branch": "Air Force",
-      "quantity": "11",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-ghods-mohajer",
+      "equipmentId": "eq-enstrom-280",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
+    },
+    {
+      "equipmentId": "eq-enstrom-480",
       "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Military Aviation of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-type-209",
-      "branch": "Navy",
+      "equipmentId": "eq-arp-a-1",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-vas-525",
-      "branch": "Navy",
+      "equipmentId": "eq-stc-orlan-10",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-mariscal-sucre",
-      "branch": "Navy",
+      "equipmentId": "eq-qods-mohajer-6",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-guaiquer-patrol-boat",
-      "branch": "Navy",
+      "equipmentId": "eq-antonio-jos-de-sucre-100",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-guaicamacuto",
-      "branch": "Navy",
+      "equipmentId": "eq-antonio-jos-de-sucre-200",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
-      "equipmentId": "eq-constituci-n",
-      "branch": "Navy",
+      "equipmentId": "eq-zamora-v-1",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-p-galo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-peykaap-iii-missile-boat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-los-frailes",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-capana",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-ciudad-bol-var",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-punta-brava",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-bricbarc-typesim-n-bol-var",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-casa-c-212",
-      "branch": "Navy",
-      "quantity": "23",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-beechcraft-super-king-air",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-cessna-208-caravan",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-turbo-commander",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-mil-mi-17",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-bell-206",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
-    },
-    {
-      "equipmentId": "eq-bell-212",
-      "branch": "Navy",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
+      "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
     {
       "equipmentId": "eq-t-72b1",
@@ -717,48 +619,258 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-zu23-2",
+      "branch": "Ground Troops",
+      "quantity": "ε200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-tcm-20",
+      "branch": "Ground Troops",
+      "quantity": "114",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-amx-vci",
+      "branch": "Ground Troops",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-amx-pc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-amx-vctb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fiat-6614",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ur-416",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-vn4",
+      "branch": "Ground Troops",
+      "quantity": "121",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-protector",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-punta",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-rio-orinoco-ii",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beech-200c-king-air",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beech-80-queen-air",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beech-55-baron",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-da42-mpp",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cessna-u206-stationair",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cessna-402c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cessna-152-aerobat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pzl-m26-iskierka",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-fal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-mpi-kms-72",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-fn-fnc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-walther-g22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-ak-103",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-norinco-vn-4",
+      "branch": "Ground Troops",
+      "quantity": "656",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-type-63a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-bell-206-jetranger",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-pzl-106-kruk",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-pzl-m28-skytruck",
+      "branch": "Ground Troops",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
+      "equipmentId": "eq-iai-arava",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 26
+      "share": 23
     },
     {
       "country": "Russia",
-      "share": 14
+      "share": 12
     },
     {
       "country": "France",
       "share": 7
     },
     {
-      "country": "Spain",
-      "share": 5
+      "country": "1",
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 48
+      "share": 54
     }
   ],
   "rightTrack": {
-    "score": 73,
+    "score": 74,
     "status": "On Track",
-    "modernization": 67,
+    "modernization": 69,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 100 catalogued systems from 31 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 116 catalogued systems from 32 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Bolivarian Military Aviation of Venezuela",
-      "Bolivarian Navy of Venezuela",
-      "List of equipment of the Venezuelan Armed Forces"
+      "List of equipment of Bolivarian Military Aviation",
+      "List of equipment of the Venezuelan Armed Forces",
+      "List of equipment of the Venezuelan National Guard"
     ]
   }
 }

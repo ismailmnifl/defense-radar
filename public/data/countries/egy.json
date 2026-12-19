@@ -19,181 +19,6 @@
   "budgetHistory": [],
   "inventory": [
     {
-      "equipmentId": "eq-jet",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
-    },
-    {
-      "equipmentId": "eq-propeller",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
-    },
-    {
-      "equipmentId": "eq-rotorcraft",
-      "branch": "Air Force",
-      "quantity": "46",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Egyptian Air Force)."
-    },
-    {
-      "equipmentId": "eq-type-209",
-      "branch": "Navy",
-      "quantity": "4 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-type-033-submarine",
-      "branch": "Navy",
-      "quantity": "4 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-mistral",
-      "branch": "Navy",
-      "quantity": "2 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-fremm-multipurpose-frigate",
-      "branch": "Navy",
-      "quantity": "1 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-ezzat",
-      "branch": "Navy",
-      "quantity": "4 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-project-12418",
-      "branch": "Navy",
-      "quantity": "1 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-october",
-      "branch": "Navy",
-      "quantity": "6 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-osa",
-      "branch": "Navy",
-      "quantity": "235 tonnes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-ramadan",
-      "branch": "Navy",
-      "quantity": "317 tonnes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-tiger",
-      "branch": "Navy",
-      "quantity": "265 tonnes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-shanghai-ii",
-      "branch": "Navy",
-      "quantity": "4 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-hainan-submarine-chaser",
-      "branch": "Navy",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-cyclone",
-      "branch": "Navy",
-      "quantity": "3 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-type-024",
-      "branch": "Navy",
-      "quantity": "2 in reserve",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-shershen",
-      "branch": "Navy",
-      "quantity": "4 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-project-205",
-      "branch": "Navy",
-      "quantity": "4 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-kaan-20",
-      "branch": "Navy",
-      "quantity": "6 active",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-assiut",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-aswan",
-      "branch": "Navy",
-      "quantity": "569 tonnes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-dhat-al-sawari",
-      "branch": "Navy",
-      "quantity": "203 tonnes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-al-siddiq",
-      "branch": "Navy",
-      "quantity": "904 tonnes",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
-      "equipmentId": "eq-safaga",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Egyptian Navy)."
-    },
-    {
       "equipmentId": "eq-m-3e",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -612,48 +437,1216 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-dragunov-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-awm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-psg1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m40a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-ssg-3000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-pgm-h-cate-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-osv-96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m110-sass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-orsis-t-5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-riyad-sniper-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-mk19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-maadi-gl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m79",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-spg-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-b-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-8-4-cm-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sakr-105",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-32",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-milan-ii",
+      "branch": "Ground Troops",
+      "quantity": "345 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-swingfire",
+      "branch": "Ground Troops",
+      "quantity": "260+ units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-bgm-71d-tow-ii",
+      "branch": "Ground Troops",
+      "quantity": "500+ 450 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-agm-114-hellfire",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-9m14-malyutka",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-9m113-konkurs",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-9k115-2-metis-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-skif",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-akeron-mp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-at-1k-raybolt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-hj-8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-hj-73",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-fgm-148-javelin",
+      "branch": "Ground Troops",
+      "quantity": "FGM-148F",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sakr-eye",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-9k34-strela-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-9k38-igla",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m1943",
+      "branch": "Ground Troops",
+      "quantity": "1800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m-43",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-2b11-sani",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-helwan-uk-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m224-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-helwan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m1938",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-2b14-podnos",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m1a1-abrams",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m60a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-t-62",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-t-54-t-55",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-ramses-ii-tank",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-t-80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-commando-scout",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-brdm-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-ypr-765",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-bmp-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sena-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m113-ypr-765",
+      "branch": "Ground Troops",
+      "quantity": "2,700",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-btr-50",
+      "branch": "Ground Troops",
+      "quantity": "500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-ot-62-topas",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-bmr-600",
+      "branch": "Ground Troops",
+      "quantity": "250",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-fahd",
+      "branch": "Ground Troops",
+      "quantity": "410",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-btr-60",
+      "branch": "Ground Troops",
+      "quantity": "250",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-walid",
+      "branch": "Ground Troops",
+      "quantity": "650",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-caiman",
+      "branch": "Ground Troops",
+      "quantity": "535",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-reva",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-rg-33",
+      "branch": "Ground Troops",
+      "quantity": "449",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-st-500",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-temsah-armoured-personnel-carrier",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-panthera-t6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-panthera-f9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sherpa",
+      "branch": "Ground Troops",
+      "quantity": "173",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-st-100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m901",
+      "branch": "Ground Troops",
+      "quantity": "52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-dms-k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-type-63-multiple-rocket-launcher",
+      "branch": "Ground Troops",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-ats-59",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-bm-21",
+      "branch": "Ground Troops",
+      "quantity": "256",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-raad-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-k-136-kooryong",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m270",
+      "branch": "Ground Troops",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-sp-122",
+      "branch": "Ground Troops",
+      "quantity": "38",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m-46",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-m109",
+      "branch": "Ground Troops",
+      "quantity": "325",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-meteor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mica",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-77",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-7-sparrow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-550-magic",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-530",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-super-530",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-igla-v",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-73",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-r-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-aasm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-as-30l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-advanced-precision-kill-weapon-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-storm-shadow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-akd-10",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-martel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-armat",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kh-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kh-38",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hot",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kh-31",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-84-harpoon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-exocet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-88-harm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-65-maverick",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-114-hellfire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-9k121-vikhr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-9m120-ataka",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mbda-apache",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-bgm-71-tow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hj-8",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-155-lr-gpk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-122-gpk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mk82",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mk83",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mk84",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kab-500s-e",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kab-500kr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kab-500l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kab-1500l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kab-1500s-e",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-ls-pgb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-joint-direct-attack-munition",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gwd-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-10",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-12",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-15",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-16",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-24",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-31",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-32",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-89-gator",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cbu-87",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-cbu-100",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-blu-109",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-al-tariq",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-matra-durandal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mark-46-torpedo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mark-50-torpedo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-nasr-9000-bomb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-nasr-1000-bomb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-nasr-400-bomb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-nasr-250-bomb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-egb-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kaakaa-500",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kaakaa-250",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kaakaa-100-105",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-kaakaa-120",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hafez",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-hydra-70",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sneb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-5-rocket",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-8-rocket",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-25-rocket",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of munitions used by the Egyptian Air Force)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 16
+      "share": 23
     },
     {
       "country": "Soviet Union",
-      "share": 12
+      "share": 17
+    },
+    {
+      "country": "Egypt",
+      "share": 11
     },
     {
       "country": "Russia",
       "share": 8
     },
     {
-      "country": "Germany",
-      "share": 6
-    },
-    {
       "country": "Other suppliers",
-      "share": 58
+      "share": 41
     }
   ],
   "rightTrack": {
-    "score": 72,
+    "score": 76,
     "status": "On Track",
-    "modernization": 64,
+    "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 85 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 227 catalogued systems from 54 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of aircraft of the Egyptian Air Force",
-      "List of ships of the Egyptian Navy",
-      "List of equipment of the Egyptian Army"
+      "List of equipment of the Egyptian Army",
+      "List of munitions used by the Egyptian Air Force"
     ]
   }
 }

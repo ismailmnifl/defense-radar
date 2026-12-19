@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 48,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tornio_S%C3%A4rk%C3%A4nsalmi_1_%28cropped%29.JPG/500px-Tornio_S%C3%A4rk%C3%A4nsalmi_1_%28cropped%29.JPG",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_093_Patria_AMV_XA-360_Ps_645-250.JPG/500px-Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_093_Patria_AMV_XA-360_Ps_645-250.JPG",
   "activePersonnel": "23,850",
   "activePersonnelNum": 23850,
   "economy": {
@@ -23,748 +23,6 @@
     }
   ],
   "inventory": [
-    {
-      "equipmentId": "eq-boeing-f-a-18-hornet",
-      "branch": "Air Force",
-      "quantity": "53",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-f-35-lightning-ii",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-airbus-c295",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-learjet-35",
-      "branch": "Air Force",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-cessna-citation-ascend",
-      "branch": "Air Force",
-      "quantity": "(+2 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-pilatus-pc-12",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-boeing-f-a-18",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-bae-hawk",
-      "branch": "Air Force",
-      "quantity": "34",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-grob-g-115e",
-      "branch": "Air Force",
-      "quantity": "28",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-m61-vulcan",
-      "branch": "Air Force",
-      "quantity": "60",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gau-22-a",
-      "branch": "Air Force",
-      "quantity": "12 (+ 52 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-9-sidewinder",
-      "branch": "Air Force",
-      "quantity": "370",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-9x",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-9x-ii",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-120-amraam",
-      "branch": "Air Force",
-      "quantity": "445",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-120c-7",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-aim-120d-3",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-158-jassm",
-      "branch": "Air Force",
-      "quantity": "70",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-158b-2-jassm-er",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-88-harm",
-      "branch": "Air Force",
-      "quantity": "0 (+ 150 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-154-jsow-joint-standoff-weapon",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-agm-154c-1",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gbu-39-b-small-diameter-bomb",
-      "branch": "Air Force",
-      "quantity": "0 (on order; quantity not disc",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gbu-53-b-stormbreaker",
-      "branch": "Air Force",
-      "quantity": "0 (+ 500 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gbu-31-jdam-joint-direct-attack-munition",
-      "branch": "Air Force",
-      "quantity": "Part of 114 (+ 120 on order fo",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gbu-32-jdam-joint-direct-attack-munition",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gbu-38-jdam-joint-direct-attack-munition",
-      "branch": "Air Force",
-      "quantity": "? (+ 150 KMU-572 kits and + 15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-gbu-54-jdam-laser-jdam-ljdam-joint-direct-attack-munition",
-      "branch": "Air Force",
-      "quantity": "0 (included in the GBU-38/54 p",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-thales-groundmaster-403",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-thompson-trs-2215d",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-saab-giraffe-100-aaa",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-carl-seber",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-torsten-aminoff",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-sixtus-hjelmmann",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-arne-somersalo",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-v-in-vuori",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-jarl-lundqvist",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-frans-helminen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-reino-artola",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-fjalar-seeve",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-reino-turkki",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-eero-salmela",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-rauno-meri",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-pertti-jokinen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-heikki-nikunen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-matti-ahola",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-jouni-pystynen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-heikki-lyytinen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-jarmo-lindberg",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-lauri-puranen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-kim-j-meri",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-sampo-eskelinen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-pasi-jokinen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-juha-pekka-ker-nen",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Finnish Air Force)."
-    },
-    {
-      "equipmentId": "eq-hamina",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-tornio",
-      "branch": "Navy",
-      "quantity": "81",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hanko",
-      "branch": "Navy",
-      "quantity": "82",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-pori",
-      "branch": "Navy",
-      "quantity": "83",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-rauma",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-raahe",
-      "branch": "Navy",
-      "quantity": "71",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-finnyards",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-naantali",
-      "branch": "Navy",
-      "quantity": "73",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-h-meenmaa",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-6th-surface-warfare-squadron-pansio",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-pansio",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-7th-surface-warfare-squadron-upinniemi",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-porkkala",
-      "branch": "Navy",
-      "quantity": "91",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-katanp",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-purunp",
-      "branch": "Navy",
-      "quantity": "41",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-vahterp",
-      "branch": "Navy",
-      "quantity": "42",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kuha",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kuha-23",
-      "branch": "Navy",
-      "quantity": "23",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kuha-24",
-      "branch": "Navy",
-      "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kuha-26",
-      "branch": "Navy",
-      "quantity": "26",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kiiski",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kiiski-3",
-      "branch": "Navy",
-      "quantity": "523",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kiiski-4",
-      "branch": "Navy",
-      "quantity": "524",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kiiski-5",
-      "branch": "Navy",
-      "quantity": "525",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kiiski-6",
-      "branch": "Navy",
-      "quantity": "526",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kiiski-7",
-      "branch": "Navy",
-      "quantity": "527",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-jehu",
-      "branch": "Navy",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-jurmo",
-      "branch": "Navy",
-      "quantity": "38",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-uisko",
-      "branch": "Navy",
-      "quantity": "> 24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-g",
-      "branch": "Navy",
-      "quantity": "37",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-l",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-louhi",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-halli",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hylje",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hila",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-haruna",
-      "branch": "Navy",
-      "quantity": "238",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-h-st",
-      "branch": "Navy",
-      "quantity": "739",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-h-gs-ra",
-      "branch": "Navy",
-      "quantity": "830",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-ut",
-      "branch": "Navy",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sy-ksy",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-raju",
-      "branch": "Navy",
-      "quantity": "512",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-vinha",
-      "branch": "Navy",
-      "quantity": "541",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-isku",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-k410",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-k411",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-haukip",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-kallanp",
-      "branch": "Navy",
-      "quantity": "831",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-fabian-wrede",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-wilhelm-carpelan",
-      "branch": "Navy",
-      "quantity": "691",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-lokki",
-      "branch": "Navy",
-      "quantity": "56",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-pohjanmaa",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-lokki-replacement",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Finnish Navy ships)."
-    },
     {
       "equipmentId": "eq-leopard-2a6",
       "branch": "Ground Troops",
@@ -1135,38 +393,1501 @@
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-krhpsajon-xa-361-amos",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-psh-74",
+      "branch": "Ground Troops",
+      "quantity": "74(-38)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-psh-k9",
+      "branch": "Ground Troops",
+      "quantity": "96 (+112 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-rakh-89-m1",
+      "branch": "Ground Troops",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-298-rsrakh-06",
+      "branch": "Ground Troops",
+      "quantity": "41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bmp-1-tj",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bmp-1-tjj",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-tytka-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-pt-76pt-a",
+      "branch": "Ground Troops",
+      "quantity": "12 units8 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-72m1t-72m1kt-72m1k1",
+      "branch": "Ground Troops",
+      "quantity": "157 units3 units2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-55-after-modernization-t-55mt-55k-after-modernization-t-55",
+      "branch": "Ground Troops",
+      "quantity": "64 units10 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-54",
+      "branch": "Ground Troops",
+      "quantity": "43 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-comet-mk-i-model-b",
+      "branch": "Ground Troops",
+      "quantity": "41 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-charioteer-mk-vii-model-b",
+      "branch": "Ground Troops",
+      "quantity": "38 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-mtu-20",
+      "branch": "Ground Troops",
+      "quantity": "4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-isu-152isu-152v",
+      "branch": "Ground Troops",
+      "quantity": "1 unit1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-panzerkampfwagen-iv-ausf-j",
+      "branch": "Ground Troops",
+      "quantity": "15 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sturmgesch-tz-40g-sturmgesch-tz-iii-ausf-g",
+      "branch": "Ground Troops",
+      "quantity": "30 units29 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-kv-1e-m-1941kv-1-m-1942",
+      "branch": "Ground Troops",
+      "quantity": "1 unit1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-50",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-34-76t-34-85",
+      "branch": "Ground Troops",
+      "quantity": "9 units9 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bt-42",
+      "branch": "Ground Troops",
+      "quantity": "18 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bt-43",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bt-2bt-5bt-7",
+      "branch": "Ground Troops",
+      "quantity": "15 units62 units53 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-28-later-modified-to-t-28e-standardt-28et-28v",
+      "branch": "Ground Troops",
+      "quantity": "6 units1 unit1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-20-m-1937-t-20-m-1938-1939",
+      "branch": "Ground Troops",
+      "quantity": "33 units184 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-38-and-t-38m-2t-38-34t-38-kv",
+      "branch": "Ground Troops",
+      "quantity": "19 units11 units4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-t-37a-tank",
+      "branch": "Ground Troops",
+      "quantity": "29 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-vickers-6-ton",
+      "branch": "Ground Troops",
+      "quantity": "32 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-vickers-carden-lloyd-model-1933vickers-carden-lloyd-mk-vi",
+      "branch": "Ground Troops",
+      "quantity": "1 unit1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-saint-charmond-mod-le-1921",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-renault-ft-17",
+      "branch": "Ground Troops",
+      "quantity": "34 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bmp-1bmp-1tjbmp-k1bmp-psbmp-1k",
+      "branch": "Ground Troops",
+      "quantity": "195 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-btr-60btr-60pabtr-60pbbtr-60pumbtr-60-r-145bmbtr-60pbk",
+      "branch": "Ground Troops",
+      "quantity": "?1 unit83 unitsFewFewFew",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-btr-80",
+      "branch": "Ground Troops",
+      "quantity": "2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-valmet-1912-6",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-vk",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-ba-10ba-10n",
+      "branch": "Ground Troops",
+      "quantity": "24 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-ba-6ba-3",
+      "branch": "Ground Troops",
+      "quantity": "10 units1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-fai-mba-20ba-20m",
+      "branch": "Ground Troops",
+      "quantity": "18 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-fai",
+      "branch": "Ground Troops",
+      "quantity": "3 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-d-8",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-landsverk-182",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-fiat-armored-car",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-austin-model-1917",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-peerless",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-daf-yad-4442daf-yas-4442",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-nasu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-bandvagn-202",
+      "branch": "Ground Troops",
+      "quantity": "15 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-lynx-glx-5900",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-maz-537g",
+      "branch": "Ground Troops",
+      "quantity": "6 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-gt-sm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-ats-59",
+      "branch": "Ground Troops",
+      "quantity": "28 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-at-s",
+      "branch": "Ground Troops",
+      "quantity": "50 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-raupenschlepper-ost",
+      "branch": "Ground Troops",
+      "quantity": "20 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-kb-45",
+      "branch": "Ground Troops",
+      "quantity": "83 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-a-45",
+      "branch": "Ground Troops",
+      "quantity": "About 500 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-karhu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-kontio",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-sa-110-sammakko",
+      "branch": "Ground Troops",
+      "quantity": "6 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-sa-130-masi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-sk-250",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sisu-sl171",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-vanaja-vaks",
+      "branch": "Ground Troops",
+      "quantity": "155 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-vanaja-ns-47",
+      "branch": "Ground Troops",
+      "quantity": "38 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-sd-kfz-9",
+      "branch": "Ground Troops",
+      "quantity": "2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-b-ssing-nag-4500-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-m2-half-track-car",
+      "branch": "Ground Troops",
+      "quantity": "213 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-mccormick-td-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-ford-thames",
+      "branch": "Ground Troops",
+      "quantity": "115 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-zil-157",
+      "branch": "Ground Troops",
+      "quantity": "86 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-kraz-255b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-zil-131",
+      "branch": "Ground Troops",
+      "quantity": "About 400 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-uaz-452",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-uaz-469uaz-315126",
+      "branch": "Ground Troops",
+      "quantity": "250+ units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-gaz-51",
+      "branch": "Ground Troops",
+      "quantity": "100 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-gaz-66",
+      "branch": "Ground Troops",
+      "quantity": "440 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-gaz-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-unimog-d",
+      "branch": "Ground Troops",
+      "quantity": "99 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-unimog-g",
+      "branch": "Ground Troops",
+      "quantity": "69 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-valmet-702",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-fabrique-nationale-as-24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-armored-train",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-84-k-18",
+      "branch": "Ground Troops",
+      "quantity": "30 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-77-k-96",
+      "branch": "Ground Troops",
+      "quantity": "8 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-42",
+      "branch": "Ground Troops",
+      "quantity": "12 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-39",
+      "branch": "Ground Troops",
+      "quantity": "9 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-vk-38",
+      "branch": "Ground Troops",
+      "quantity": "9 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-36",
+      "branch": "Ground Troops",
+      "quantity": "76 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-rekk-35-or-76-k-drp",
+      "branch": "Ground Troops",
+      "quantity": "2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-23",
+      "branch": "Ground Troops",
+      "quantity": "4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-vk-09",
+      "branch": "Ground Troops",
+      "quantity": "18 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-vk-04",
+      "branch": "Ground Troops",
+      "quantity": "11 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-02-38",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-02",
+      "branch": "Ground Troops",
+      "quantity": "249 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-02-30",
+      "branch": "Ground Troops",
+      "quantity": "93 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-02-30-40",
+      "branch": "Ground Troops",
+      "quantity": "14 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-02-34",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-76-k-00",
+      "branch": "Ground Troops",
+      "quantity": "34 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-40-a-later-76-k-37",
+      "branch": "Ground Troops",
+      "quantity": "8 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-36",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-17",
+      "branch": "Ground Troops",
+      "quantity": "200 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-vk-l14",
+      "branch": "Ground Troops",
+      "quantity": "12 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-11",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-02",
+      "branch": "Ground Troops",
+      "quantity": "36 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-01",
+      "branch": "Ground Troops",
+      "quantity": "12 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-vk-98",
+      "branch": "Ground Troops",
+      "quantity": "44 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-75-k-97",
+      "branch": "Ground Troops",
+      "quantity": "48 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-63-k-84",
+      "branch": "Ground Troops",
+      "quantity": "4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-k-60",
+      "branch": "Ground Troops",
+      "quantity": "15 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-k-31",
+      "branch": "Ground Troops",
+      "quantity": "29 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-120-k-78-31",
+      "branch": "Ground Troops",
+      "quantity": "24 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-120-k-78-16",
+      "branch": "Ground Troops",
+      "quantity": "72 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-107-k-13",
+      "branch": "Ground Troops",
+      "quantity": "2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-107-k-10",
+      "branch": "Ground Troops",
+      "quantity": "9 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-kh-36",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-k-34",
+      "branch": "Ground Troops",
+      "quantity": "12 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-k-29",
+      "branch": "Ground Troops",
+      "quantity": "54 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-k-13",
+      "branch": "Ground Troops",
+      "quantity": "22 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-k-10",
+      "branch": "Ground Troops",
+      "quantity": "4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-k",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-k-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-k-68",
+      "branch": "Ground Troops",
+      "quantity": "13 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-k-17",
+      "branch": "Ground Troops",
+      "quantity": "12 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-kh-x-67",
+      "branch": "Ground Troops",
+      "quantity": "2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-130-k-90-60",
+      "branch": "Ground Troops",
+      "quantity": "15 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-130-k-54",
+      "branch": "Ground Troops",
+      "quantity": "322 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-h-38",
+      "branch": "Ground Troops",
+      "quantity": "41 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-h-10-30",
+      "branch": "Ground Troops",
+      "quantity": "247 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-h-10later-modernized-to-122-h-10-40",
+      "branch": "Ground Troops",
+      "quantity": "39 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-h-09-30",
+      "branch": "Ground Troops",
+      "quantity": "25 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-122-h-09later-modernized-to-122-h-09-40",
+      "branch": "Ground Troops",
+      "quantity": "31 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-120-h-13",
+      "branch": "Ground Troops",
+      "quantity": "13 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-120-h-05",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-120-mh-01",
+      "branch": "Ground Troops",
+      "quantity": "2 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-114-h-18",
+      "branch": "Ground Troops",
+      "quantity": "54 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-h-41-18",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-h-41",
+      "branch": "Ground Troops",
+      "quantity": "27 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-h-37",
+      "branch": "Ground Troops",
+      "quantity": "134 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-h-33-40",
+      "branch": "Ground Troops",
+      "quantity": "8 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-h-33",
+      "branch": "Ground Troops",
+      "quantity": "53 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-h-36-09",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-105-vh-10",
+      "branch": "Ground Troops",
+      "quantity": "4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-h-17-12-units-later-modified-to-152-h-15-17",
+      "branch": "Ground Troops",
+      "quantity": "151 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-155-h-15",
+      "branch": "Ground Troops",
+      "quantity": "24 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-88-40",
+      "branch": "Ground Troops",
+      "quantity": "42 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-88-37",
+      "branch": "Ground Troops",
+      "quantity": "64 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-88-31",
+      "branch": "Ground Troops",
+      "quantity": "21 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-55",
+      "branch": "Ground Troops",
+      "quantity": "126 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-38",
+      "branch": "Ground Troops",
+      "quantity": "102 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-37-31-check",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-37",
+      "branch": "Ground Troops",
+      "quantity": "66 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-30",
+      "branch": "Ground Troops",
+      "quantity": "1 unit",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-17",
+      "branch": "Ground Troops",
+      "quantity": "8 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-15",
+      "branch": "Ground Troops",
+      "quantity": "4 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-09-30",
+      "branch": "Ground Troops",
+      "quantity": "109 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-152-h-10",
+      "branch": "Ground Troops",
+      "quantity": "9 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-150-h-40",
+      "branch": "Ground Troops",
+      "quantity": "48 units",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Finnish Army)."
+    },
+    {
+      "equipmentId": "eq-pohjanmaa-corvette",
+      "branch": "Navy",
+      "quantity": "0 (+ 4 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-hamina-missile-boat",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-rauma-missile-boat",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-h-meenmaa-minelayer",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-pansio-minelayer",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-katanp-mine-countermeasure-vessel",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-kuha-minesweeper",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-kiiski-minesweeper",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-jehu-landing-craft",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-jurmo-landing-craft",
+      "branch": "Navy",
+      "quantity": "55 (+18 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-uisko-landing-craft",
+      "branch": "Navy",
+      "quantity": ">24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-g-landing-craft",
+      "branch": "Navy",
+      "quantity": "37",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-l-landing-craft",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-louhi-pollution-control-vessel",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-halli-pollution-control-vessel",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-hylje-pollution-control-vessel",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-hila-transport-vessel",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-sy-ksy-command-support-vessel",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-isku-research-vessel",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-k410-cable-layer",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-haukip-tugboat",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-fabian-wrede-training-ship",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-torped-45",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-slwt-saab-lightweight-torpedo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-rim-162-essm-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-umkhonto-mk2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-gabriel-v",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-rbs-15-sf-iii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-bofors-57-mk-1",
+      "branch": "Navy",
+      "quantity": "2 (1 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-bofors-57-mk-3",
+      "branch": "Navy",
+      "quantity": "4 (1 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-bofors-40-mk-2",
+      "branch": "Navy",
+      "quantity": "7 (1 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-bofors-40-mk-4",
+      "branch": "Navy",
+      "quantity": "4 (1 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-sako-23-mm-87",
+      "branch": "Navy",
+      "quantity": "4 (1 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-saab-trackfire",
+      "branch": "Navy",
+      "quantity": "8 (2 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-elma-asw-601",
+      "branch": "Navy",
+      "quantity": "8 (2 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-rbu-1200-asroc",
+      "branch": "Navy",
+      "quantity": "4 (2 × per ship)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-stonefish",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-pm-85r",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-pm-85e",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-merimiina-2000",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-blocker",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-double-eagle-mk-iii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-seafox-combat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-seafox-i",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-rbs-15-sf-iii-command-post",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-tampella-130tk",
+      "branch": "Navy",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-rta-2776",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-atmos-2000-8-8",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-spike-er",
+      "branch": "Navy",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-spike-er2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
+    },
+    {
+      "equipmentId": "eq-bor-a-550",
+      "branch": "Navy",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Finnish Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "Finland",
-      "share": 35
+      "share": 25
     },
     {
-      "country": "United States",
-      "share": 17
-    },
-    {
-      "country": "Germany",
-      "share": 5
+      "country": "Soviet Union",
+      "share": 23
     },
     {
       "country": "Sweden",
-      "share": 5
+      "share": 9
+    },
+    {
+      "country": "Germany",
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 38
+      "share": 36
     }
   ],
   "rightTrack": {
-    "score": 84,
+    "score": 86,
     "status": "On Track",
-    "modernization": 73,
+    "modernization": 80,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 159 catalogued systems from 33 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 262 catalogued systems from 42 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1183,13 +1904,13 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Finnish Air Force",
-      "List of active Finnish Navy ships",
-      "List of equipment of the Finnish Army"
+      "List of equipment of the Finnish Army",
+      "List of former equipment of the Finnish Army",
+      "List of equipment of the Finnish Navy"
     ]
   }
 }

@@ -5,7 +5,7 @@
   "region": "Eastern Europe",
   "globalRank": 21,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CGKilogram.jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/IVER_001.jpg/500px-IVER_001.jpg",
   "activePersonnel": "164,100",
   "activePersonnelNum": 164100,
   "economy": {
@@ -244,6 +244,62 @@
       "equipmentId": "eq-tpds-llt",
       "branch": "Ground Troops",
       "quantity": "33",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-6h4-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "~100,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-military-knife-wz-92",
+      "branch": "Ground Troops",
+      "quantity": "~3000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-military-knife-wz-98",
+      "branch": "Ground Troops",
+      "quantity": "~500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-wist-94",
+      "branch": "Ground Troops",
+      "quantity": "20,210",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-p99",
+      "branch": "Ground Troops",
+      "quantity": "~500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fb-vis-100",
+      "branch": "Ground Troops",
+      "quantity": "29,600/48,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-wz-78",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-pm-84-glauberyt",
+      "branch": "Ground Troops",
+      "quantity": "~15,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
     },
@@ -666,12 +722,117 @@
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-b208",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-wodnik",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-iskra",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-grom",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-s-dermanland",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-blekinge",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-wicher-frigatearrowhead-140",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-burza",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-huragan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-rybitwa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-czajka",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-jerzy-r-ycki",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-henryk-zygalski",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-108",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-876",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "Poland",
-      "share": 56
+      "share": 54
     },
     {
       "country": "2020",
@@ -687,17 +848,17 @@
     },
     {
       "country": "Other suppliers",
-      "share": 37
+      "share": 39
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 77,
     "status": "On Track",
-    "modernization": 65,
+    "modernization": 69,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 60,
-    "analysis": "Algorithmic baseline from open-source data: 92 catalogued systems from 34 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 115 catalogued systems from 45 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -714,7 +875,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -444,6 +444,174 @@
       "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
     },
     {
+      "equipmentId": "eq-samp-t",
+      "branch": "Air Force",
+      "quantity": "12 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-rafael-spyder",
+      "branch": "Air Force",
+      "quantity": "12 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-mim-23-hawk",
+      "branch": "Air Force",
+      "quantity": "4 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-mechanised-igla",
+      "branch": "Air Force",
+      "quantity": "300 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-mbda-mistral",
+      "branch": "Air Force",
+      "quantity": "600 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-rbs-70",
+      "branch": "Air Force",
+      "quantity": "500 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-9k38-igla",
+      "branch": "Air Force",
+      "quantity": "350 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-35-mm-twin-cannon",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-an-fps-117",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-p-star",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-thales-raytheon-groundmaster-200",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-ericsson-giraffe-s-amb",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-elta-systems-el-m-2084",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-tethered-aerostat-radar-system",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-changi-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-chong-pang-camp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-murai-camp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-paya-lebar-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-sembawang-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-seletar-airport",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-tengah-air-base",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-bukit-gombak-camp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-lim-chu-kang-camp-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
+      "equipmentId": "eq-choa-chu-kang-camp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic of Singapore Air Force)."
+    },
+    {
       "equipmentId": "eq-archer-former-v-sterg-tland",
       "branch": "Navy",
       "quantity": "2",
@@ -1166,14 +1334,14 @@
     },
     {
       "equipmentId": "eq-st-aerospace-skyblade-iii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "80",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
     },
     {
       "equipmentId": "eq-st-aerospace-veloce-15",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
@@ -1261,42 +1429,154 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-br-gger-thomet-apr308",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-awm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-pgm-mini-hecate",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-ultimax-100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-colt-iar6940",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-stk-50mg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-sfg-87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-stk-40-agl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-matador",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-spike",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-multicam-arid",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-multicam-black",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-multicam-tropic",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 20
+      "share": 22
     },
     {
       "country": "Singapore",
-      "share": 16
+      "share": 15
     },
     {
       "country": "Israel",
-      "share": 7
+      "share": 8
     },
     {
       "country": "Germany",
-      "share": 7
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 50
+      "share": 49
     }
   ],
   "rightTrack": {
-    "score": 83,
+    "score": 84,
     "status": "On Track",
-    "modernization": 75,
+    "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 78,
-    "analysis": "Algorithmic baseline from open-source data: 177 catalogued systems from 49 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 217 catalogued systems from 56 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 26,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/K32_HMS_Helsingborg_Anchored-of-Gotska-Sandoen_cropped_%28cropped%29.jpg/500px-K32_HMS_Helsingborg_Anchored-of-Gotska-Sandoen_cropped_%28cropped%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Archerside_commons.jpg/500px-Archerside_commons.jpg",
   "activePersonnel": "14,850",
   "activePersonnelNum": 14850,
   "economy": {
@@ -24,648 +24,690 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-f-16-fighting-falcon",
-      "branch": "Air Force",
-      "quantity": "34",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-f-16c-dm-40-50",
-      "branch": "Air Force",
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-f-16c-d-50",
-      "branch": "Air Force",
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-f-16c-d-70",
-      "branch": "Air Force",
+      "equipmentId": "eq-heckler-koch-mp5a3",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-eurofighter-typhoon",
-      "branch": "Air Force",
-      "quantity": "24 planned",
+      "equipmentId": "eq-heckler-koch-mp5sd6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp7a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp7a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-fnc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ak-5d-automatkarbin-5d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sako-m23",
+      "branch": "Ground Troops",
+      "quantity": "7,500(+15,000 on order)",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-tranche-4",
-      "branch": "Air Force",
+      "equipmentId": "eq-ak-24bautomatkarbin-24b",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-f-4-phantom-ii",
-      "branch": "Air Force",
-      "quantity": "30",
+      "equipmentId": "eq-colt-m4a1",
+      "branch": "Ground Troops",
+      "quantity": "15,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-kaan",
-      "branch": "Air Force",
-      "quantity": "20 on order",
+      "equipmentId": "eq-lwrc-m6-ic",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36c-and-g36k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi-para",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi-modernised-para",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ksp-58ckulspruta-58c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mg3a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-m2-hb-qcb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-dillon-aero-m134d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g3a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-l96a1-aw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-psg-90bprickskyttegev-r-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-m10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-m107",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-remington-870",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-remington-model-11-87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-colt-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-mk-19-mod3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-saab-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bofors-bill",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-nlaw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-akeron-mp",
+      "branch": "Ground Troops",
+      "quantity": "0(on order)",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-e-7-peace-eagle",
-      "branch": "Air Force",
-      "quantity": "4",
+      "equipmentId": "eq-strv-122stridsvagn-122",
+      "branch": "Ground Troops",
+      "quantity": "99",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-cn-235",
-      "branch": "Air Force",
-      "quantity": "2",
+      "equipmentId": "eq-strv-122b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-global-express",
-      "branch": "Air Force",
-      "quantity": "4 on order",
+      "equipmentId": "eq-strv-123stridsvagn-123",
+      "branch": "Ground Troops",
+      "quantity": "1(+ 109 ordered)",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-kc-135-stratotanker",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "equipmentId": "eq-leopard-2a8",
+      "branch": "Ground Troops",
+      "quantity": "0(+44 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-a400m-atlas",
-      "branch": "Air Force",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-c-130-hercules",
-      "branch": "Air Force",
-      "quantity": "17",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-c-130j-super-hercules",
-      "branch": "Air Force",
+      "equipmentId": "eq-elbit-m322",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-as532-cougar",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
-    },
-    {
-      "equipmentId": "eq-sar",
-      "branch": "Air Force",
+      "equipmentId": "eq-elbit-m339",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-uh-1-iroquois",
-      "branch": "Air Force",
-      "quantity": "56",
+      "equipmentId": "eq-knds-deutschland-leopard-2a8-simulator",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 18 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cv9040-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "304",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-s-70-black-hawk",
-      "branch": "Air Force",
+      "equipmentId": "eq-cv9035-mkiiic",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 50 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cv9035-mk-iv-nordic-edition",
+      "branch": "Ground Troops",
+      "quantity": "0/60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-knds-deutschland-cv90-simulator",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-patria-amv",
+      "branch": "Ground Troops",
+      "quantity": "79",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-stripatgb-360stridslednings-pansarterr-ngbil-360",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-t625-g-kbey",
-      "branch": "Air Force",
+      "equipmentId": "eq-sjtppatgb-360sjukv-rdstrans-portpansarterr-ngbil-360",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-szd-50-puchacz",
-      "branch": "Air Force",
+      "equipmentId": "eq-patria-6-6",
+      "branch": "Ground Troops",
       "quantity": "20",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-sf-260",
-      "branch": "Air Force",
+      "equipmentId": "eq-ptgb-300pansarterr-ngbil-300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-patria-pasi-xa-180s",
+      "branch": "Ground Troops",
       "quantity": "34",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-mfi-395-super-mushshak",
-      "branch": "Air Force",
+      "equipmentId": "eq-patria-pasi-xa-202s",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-kt-1-woongbi",
-      "branch": "Air Force",
-      "quantity": "40",
+      "equipmentId": "eq-patria-pasi-xa-203s",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-tai-h-rku",
-      "branch": "Air Force",
-      "quantity": "55 ordered in total. The first",
+      "equipmentId": "eq-sisu-gtp",
+      "branch": "Ground Troops",
+      "quantity": "10 (+ unknown quantity ordered",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-t-38-talon",
-      "branch": "Air Force",
-      "quantity": "68",
+      "equipmentId": "eq-mrap-imv4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-cf-5a-b-freedom-fighter",
-      "branch": "Air Force",
-      "quantity": "18",
+      "equipmentId": "eq-mrap-cbrn-reconnaissance4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-tai-h-rjet",
-      "branch": "Air Force",
-      "quantity": "16 on order",
+      "equipmentId": "eq-rg-32m-scout",
+      "branch": "Ground Troops",
+      "quantity": "380",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-acmat-bastion",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cv90",
+      "branch": "Ground Troops",
+      "quantity": "53",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bv-206s",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bv-309",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bvs10",
+      "branch": "Ground Troops",
+      "quantity": "317(+ 236 on order)",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-bayraktar-k-z-lelma",
-      "branch": "Air Force",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "equipmentId": "eq-m142-himars",
+      "branch": "Ground Troops",
+      "quantity": "0(+20 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-tai-anka",
-      "branch": "Air Force",
+      "equipmentId": "eq-m30a2",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 35 pods on order)(210 miss",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m31a2-aw",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 35 pods on order)(210 miss",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-saab-glsdb",
+      "branch": "Ground Troops",
+      "quantity": "0(+ unknown quantity on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m57-atacms",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 20 pods on order) (20 miss",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-international-field-artillery-tactical-data-systems",
+      "branch": "Ground Troops",
+      "quantity": "0(+24 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-l3-harris-an-prc-158",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-bayraktar-akinci",
-      "branch": "Air Force",
+      "equipmentId": "eq-l3-harris-an-prc-160",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-tai-aksungur",
-      "branch": "Air Force",
-      "quantity": "In Service",
+      "equipmentId": "eq-bae-archer-volvo-a30d",
+      "branch": "Ground Troops",
+      "quantity": "24",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of Turkish Air Force aircraft)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-s-dermanland-projekt-a17",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-bae-archer-rmmv-hx2",
+      "branch": "Ground Troops",
+      "quantity": "4(+44 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-gotland-projekt-a19",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-w5-solutions-knds-deutschland-archer-exiting-simulator",
+      "branch": "Ground Troops",
+      "quantity": "0(+1 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-hswms-halland",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-uppland",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-urf-ub-tsr-ddningsfarkost",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-auv62-at-asw",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-visby",
-      "branch": "Navy",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-helsingborg",
-      "branch": "Navy",
-      "quantity": "K32",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-h-rn-sand",
-      "branch": "Navy",
-      "quantity": "K33",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-nyk-ping",
-      "branch": "Navy",
-      "quantity": "K34",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-karlstad",
-      "branch": "Navy",
-      "quantity": "K35",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-g-vle",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-sundsvall",
-      "branch": "Navy",
-      "quantity": "K24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-stockholm",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-malm",
-      "branch": "Navy",
-      "quantity": "P12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-tapper",
-      "branch": "Navy",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-dristig",
-      "branch": "Navy",
-      "quantity": "83",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-h-ndig",
-      "branch": "Navy",
-      "quantity": "84",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-trygg",
-      "branch": "Navy",
-      "quantity": "85",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-modig",
-      "branch": "Navy",
-      "quantity": "86",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-hurtig",
-      "branch": "Navy",
-      "quantity": "87",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-stolt",
-      "branch": "Navy",
-      "quantity": "89",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-rlig",
-      "branch": "Navy",
-      "quantity": "90",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-munter",
-      "branch": "Navy",
-      "quantity": "91",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-or-dd",
-      "branch": "Navy",
-      "quantity": "92",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-artemis-classprojekt-b104",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-orion",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-koster",
-      "branch": "Navy",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-kullen",
-      "branch": "Navy",
-      "quantity": "M74",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-vinga",
-      "branch": "Navy",
-      "quantity": "M75",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-ven",
-      "branch": "Navy",
-      "quantity": "M76",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-ulv-n",
-      "branch": "Navy",
-      "quantity": "M77",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sp-r",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-sturk",
-      "branch": "Navy",
-      "quantity": "M14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-sv-vare-2000",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-gruppb-t",
-      "branch": "Navy",
+      "equipmentId": "eq-cv90-mj-lner",
+      "branch": "Ground Troops",
       "quantity": "80",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-stridsb-t-90h",
-      "branch": "Navy",
-      "quantity": "43",
+      "equipmentId": "eq-120-krh-40",
+      "branch": "Ground Troops",
+      "quantity": "80",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-stridsb-t-90hs",
-      "branch": "Navy",
-      "quantity": "27",
+      "equipmentId": "eq-grk-m-84",
+      "branch": "Ground Troops",
+      "quantity": "108",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-stridsb-t-90hsm",
-      "branch": "Navy",
-      "quantity": "28(+ 22 on order)",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-stridsb-t-90e",
-      "branch": "Navy",
-      "quantity": "5",
+      "equipmentId": "eq-epbv-90celdledningspansar-bandvagn-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-l-tt-trossb-t",
-      "branch": "Navy",
-      "quantity": "16",
+      "equipmentId": "eq-safran-moskito-ti",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-trossb-t-600",
-      "branch": "Navy",
+      "equipmentId": "eq-safran-jim-compact",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-safran-sterna",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-aev-3-kodiak",
+      "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-akademik-shuleykin",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-cv90-aev",
+      "branch": "Ground Troops",
+      "quantity": "1 (+29 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-styrs",
-      "branch": "Navy",
-      "quantity": "1",
+      "equipmentId": "eq-b-ffel-arv",
+      "branch": "Ground Troops",
+      "quantity": "14",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-ledningsb-t-2000",
-      "branch": "Navy",
-      "quantity": "2",
+      "equipmentId": "eq-scania-p124-6-6-98",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-furusund",
-      "branch": "Navy",
-      "quantity": "1",
+      "equipmentId": "eq-scania-p124",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-damen-asd-tug-3010-ice",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-scania-r520-xt",
+      "branch": "Ground Troops",
+      "quantity": "0(+45 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-hswms-hercules",
-      "branch": "Navy",
-      "quantity": "A255",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-cv90-arv",
+      "branch": "Ground Troops",
+      "quantity": "0 (+20 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-stan-tug-1606-ice",
-      "branch": "Navy",
-      "quantity": "4",
+      "equipmentId": "eq-leopard-2-leguan",
+      "branch": "Ground Troops",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-hswms-hera",
-      "branch": "Navy",
-      "quantity": "A762",
+      "equipmentId": "eq-gdels-improved-ribbon-bridge",
+      "branch": "Ground Troops",
+      "quantity": "4 × 200 m",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-hswms-hebe",
-      "branch": "Navy",
-      "quantity": "A763",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-gdels-m3-amphibious-rig",
+      "branch": "Ground Troops",
+      "quantity": "1(+ 33 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-hswms-heros",
-      "branch": "Navy",
-      "quantity": "A764",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-buvi-scandinavia-ab-evologic-sonobot-5",
+      "branch": "Ground Troops",
+      "quantity": "0(+ unknown quantity on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-bastransportb-t-700",
-      "branch": "Navy",
-      "quantity": "3",
+      "equipmentId": "eq-gdels-mamba",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
-      "equipmentId": "eq-hswms-ran",
-      "branch": "Navy",
-      "quantity": "753",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-eir",
-      "branch": "Navy",
-      "quantity": "755",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-altair",
-      "branch": "Navy",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-antares",
-      "branch": "Navy",
-      "quantity": "A502",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-arcturus",
-      "branch": "Navy",
-      "quantity": "A503",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-argo",
-      "branch": "Navy",
-      "quantity": "A504",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
-    },
-    {
-      "equipmentId": "eq-hswms-astrea",
-      "branch": "Navy",
-      "quantity": "A505",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Swedish Navy ships)."
+      "equipmentId": "eq-skorpion-2-mine-laying-system",
+      "branch": "Ground Troops",
+      "quantity": "0(+unknown quantity on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
       "equipmentId": "eq-tele-hj-lm-9",
@@ -813,38 +855,1046 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-prick-skytte-gev-r-08",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-prick-skytte-gev-r-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-automat-gev-r-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-hagel-gev-r-686",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-f-rst-rknings-gev-r-870-c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-hagel-gev-r-11-87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-kul-spruta-39",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-kul-spruta-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-kul-spruta-88",
+      "branch": "Ground Troops",
+      "quantity": "Primarily used on Terrängbil 1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-kul-spruta-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-kul-spruta-94",
+      "branch": "Ground Troops",
+      "quantity": "Mounted on Stridsvagn 122, can",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-granat-spruta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-strids-vagn-122a",
+      "branch": "Ground Troops",
+      "quantity": "96 (-96 to leave service)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-strids-vagn-122b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-strids-vagn-123a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-strids-vagn-123b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-bandvagn-206",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sprinter-316-4-4",
+      "branch": "Ground Troops",
+      "quantity": "260 to 400 (unclear quantity",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-pb-8-personbil-8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-ford-ranger-xl-2024-double-cab",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-scania-p-310-b4-2na",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-scania-124c-360-scania-124c-420",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-husqvarna-model-258",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-ktm-400-ls-e-mil",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-bmw-f800-gs",
+      "branch": "Ground Troops",
+      "quantity": "100 (for entire military)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-storebro-sb90e",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-watercat-m8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-bertin-exensor-flexnet-ugs-unattended-ground-sensors",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-sepura-stp8000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-sepura-srg3900",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-motorola-gm3688",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-parrot-anafi-usa-gov",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-f-ltbyxa-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-v-rmejacka-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-sn-kl-der-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-regnst-ll-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-marschk-nga-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-vinterk-nga-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-gummist-vel-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-f-ltskjorta-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-t-shirt-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-tr-ja-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-carinthia",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-mess-kit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-termos",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-k-sa",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-matbestick",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-optimus-crux",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-3m-peltor-comtac-xp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-iveco-muv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Home Guard)."
+    },
+    {
+      "equipmentId": "eq-m-1952",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1954",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1958",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1959",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1921",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1926",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1937",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-1990",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pistol-m-39",
+      "branch": "Ground Troops",
+      "quantity": "1,500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pistol-m-40",
+      "branch": "Ground Troops",
+      "quantity": "100,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulsprutepistol-m-37",
+      "branch": "Ground Troops",
+      "quantity": "35,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulsprutepistol-m-39",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-mp-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kpist-m-45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-gev-r-m-96",
+      "branch": "Ground Troops",
+      "quantity": "127,000535,00088,0005,3005,300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-gev-r-m-39gev-r-m-40",
+      "branch": "Ground Troops",
+      "quantity": "5,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-automatgev-r-m-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-automatkarbin-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-automatkarbin-5",
+      "branch": "Ground Troops",
+      "quantity": "UnknownUnknownUnknown40,000Unk",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulsprutegev-r-m-21-kg-m-37-kg-m-21-37",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulsprutegev-r-m-40",
+      "branch": "Ground Troops",
+      "quantity": "5,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulspruta-m-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulspruta-m-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulspruta-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulspruta-95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulspruta-m-36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-kulspruta-m-39",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-tung-kulspruta-12-7-mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-granatspruta40-mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-granatgev-r-m-48",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-raketgev-r-46",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pansarskott-m-68",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-robotsystem-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-robotsystem",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pltgb-903",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-terr-ngbil-11",
+      "branch": "Ground Troops",
+      "quantity": "Roughly 6,500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-bv-202",
+      "branch": "Ground Troops",
+      "quantity": "5,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-bv-206",
+      "branch": "Ground Troops",
+      "quantity": "4,500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pbil-m-39",
+      "branch": "Ground Troops",
+      "quantity": "1530",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pbil-m-41",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-tgbil-m-42-kp",
+      "branch": "Ground Troops",
+      "quantity": "262100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pbv-301",
+      "branch": "Ground Troops",
+      "quantity": "185",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pbv-302",
+      "branch": "Ground Troops",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-patria-pasi",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-ikv-91",
+      "branch": "Ground Troops",
+      "quantity": "212",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-strv-m-37",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-strv-l-60",
+      "branch": "Ground Troops",
+      "quantity": "1520?10080",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-strv-m-41",
+      "branch": "Ground Troops",
+      "quantity": "238",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-strv-m-42",
+      "branch": "Ground Troops",
+      "quantity": "342 total",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-strv-74",
+      "branch": "Ground Troops",
+      "quantity": "659",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-centurion-tank",
+      "branch": "Ground Troops",
+      "quantity": "350 total",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-strv-103",
+      "branch": "Ground Troops",
+      "quantity": "290",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-m-41d",
+      "branch": "Ground Troops",
+      "quantity": "219",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-haubits-fh77",
+      "branch": "Ground Troops",
+      "quantity": "220",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pvbv-2062",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-pvbv-2063",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-bkan-1",
+      "branch": "Ground Troops",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-bofors-40-mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-mim-23-hawk",
+      "branch": "Ground Troops",
+      "quantity": "8 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-lvrbv-701",
+      "branch": "Ground Troops",
+      "quantity": "49",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-gotland",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-dristigheten",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-clas-fleming",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-fylgia",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-tre-kronor",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-ehrensk-ld",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-g-teborg",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-halland",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-hugin",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-klas",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-mode",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-romulus",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-psilander",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-vidar",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-visby",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-wrangel",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-land",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-sterg-tland",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-9",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-11",
+      "branch": "Ground Troops",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-21",
+      "branch": "Ground Troops",
+      "quantity": "541241320",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-21r",
+      "branch": "Ground Troops",
+      "quantity": "64",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-22",
+      "branch": "Ground Troops",
+      "quantity": "14355",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-26",
+      "branch": "Ground Troops",
+      "quantity": "252",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-28",
+      "branch": "Ground Troops",
+      "quantity": "7031057",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-saab-29-tunnan",
+      "branch": "Ground Troops",
+      "quantity": "4224332?76129308",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-s-31",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-saab-32-lansen",
+      "branch": "Ground Troops",
+      "quantity": "2871204561400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-j-34",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-saab-35-draken",
+      "branch": "Ground Troops",
+      "quantity": "9073251206023066",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
+    },
+    {
+      "equipmentId": "eq-saab-37-viggen",
+      "branch": "Ground Troops",
+      "quantity": "329 total",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military equipment of Sweden during the Cold War)."
     }
   ],
   "suppliers": [
     {
       "country": "Sweden",
-      "share": 27
+      "share": 37
     },
     {
       "country": "United States",
-      "share": 7
+      "share": 11
     },
     {
-      "country": "Turkey",
-      "share": 6
+      "country": "Germany",
+      "share": 8
     },
     {
-      "country": "1994",
-      "share": 3
+      "country": "Finland",
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 57
+      "share": 40
     }
   ],
   "rightTrack": {
-    "score": 83,
+    "score": 86,
     "status": "On Track",
-    "modernization": 68,
+    "modernization": 80,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 84,
-    "analysis": "Algorithmic baseline from open-source data: 113 catalogued systems from 57 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 263 catalogued systems from 53 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -861,13 +1911,14 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of Turkish Air Force aircraft",
-      "List of active Swedish Navy ships",
-      "List of equipment of the Swedish Army"
+      "List of equipment of the Swedish Armed Forces",
+      "List of equipment of the Swedish Army",
+      "List of equipment of the Swedish Home Guard",
+      "Military equipment of Sweden during the Cold War"
     ]
   }
 }

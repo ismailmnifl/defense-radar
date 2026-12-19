@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 49,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aviogenex%20b737-200%20yu-anp%20arp.jpg?width=500",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F-35%20Demo%20Team%20%26%20Thunderbirds%20-%20Aviation%20Nation%202019.jpg?width=250",
   "activePersonnel": "68,500",
   "activePersonnelNum": 68500,
   "economy": {
@@ -19,172 +19,312 @@
   "budgetHistory": [],
   "inventory": [
     {
+      "equipmentId": "eq-f-35a-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
       "equipmentId": "eq-northrop-f-5",
       "branch": "Air Force",
       "quantity": "8 3",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-f-16-fighting-falcon",
       "branch": "Air Force",
       "quantity": "10 36",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-e-3-sentry",
       "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-cessna-l-19",
       "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-cessna-o-2-skymaster",
       "branch": "Air Force",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-kc-135-stratotanker",
       "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-kc-130-hercules",
       "branch": "Air Force",
-      "quantity": "3",
+      "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-dhc-6-twin-otter",
       "branch": "Air Force",
       "quantity": "13",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-c-130-hercules",
       "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-c-212-aviocar",
       "branch": "Air Force",
       "quantity": "2 1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-boeing-737",
       "branch": "Air Force",
       "quantity": "1 1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-cessna-citationjet",
       "branch": "Air Force",
-      "quantity": "4",
+      "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-gulfstream-g-iv",
       "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-boeing-767",
       "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-uh-1-iroquois",
       "branch": "Air Force",
-      "quantity": "13",
+      "quantity": "14",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-bell-206",
       "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-uh-60-black-hawk",
       "branch": "Air Force",
       "quantity": "1 6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-bell-412",
       "branch": "Air Force",
-      "quantity": "16",
+      "quantity": "17",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-t-35-pill-n",
       "branch": "Air Force",
       "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-a-29-super-tucano",
       "branch": "Air Force",
       "quantity": "22",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-cirrus-sr22",
       "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-gb1-gamebird",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-hermes-900",
       "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-deltaquad-evo",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-matrice-350-rtk",
+      "branch": "Air Force",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-mantis",
       "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (Chilean Air Force)."
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-emb-110-bandeirante",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-p-3-orion",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-295-persuader",
+      "branch": "Air Force",
+      "quantity": "1 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-partenavia-p-68",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bo-105-b-lkow",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-as332-super-puma",
+      "branch": "Air Force",
+      "quantity": "5 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-as365-dauphin",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-as350-h125-cureuil",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7-turbo-trainer",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cn-235",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-208-caravan",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-c-680-sovereign",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-sa330-puma",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-md-500-defender",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-as355-cureuil-2",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-as532-h215m-cougar",
+      "branch": "Air Force",
+      "quantity": "8 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-172",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
     {
       "equipmentId": "eq-unknown",
@@ -607,22 +747,596 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
+      "equipmentId": "eq-foudre",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-batral",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-chacabuco",
+      "branch": "Navy",
+      "quantity": "LST-95",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-orompello",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-henry-j-kaiser",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-veritas",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-meteoro",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-juan-sebasti-n-de-elcano",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-manutara",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-clase-escotill-n-iv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-rapa-nui",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-zodiac",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-pumar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-skua",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-sdv-havas-mk-8",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-btr-sea-doo-sar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-btr-sea-doo-wake-pro-230",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-ne590",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-python",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-derby",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-agm-65-maverick",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mark-82",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mark-83",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mark-84",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-10-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-12-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-24-paveway-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-jdam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-ljdam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-spice",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-harpoon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mygale",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-nasams",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-m163-vads",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-m167-vads",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-gm400",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-fasat-charlie",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-fasat-delta",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-m113-m163-vads",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-ypr-765",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-peugeot-p4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-honda-xr250-tornado",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-m1113-hmmwv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-kia-km-420",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-atv-polaris-defense-mrzr-d2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-daf-1700",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-daf-yfz-2300-yth-2300",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-daf-ya-4440-4442",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-acmat-vlra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-unimog-1300l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-lak-1113",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-lak-1418",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-freightliner-fl-80",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-chevrolet-3500-sei",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-ford-f-550-hazmat",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-zetros-2733",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-scania-p-340d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-xcmg-qy70k-i",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-beiben-1634",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-beiben-4840",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-ford-super-duty-f-350",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-hyundai-mighty-ex8",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-kia-km-451",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-colt-45-caliber",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-walther-ppq-m2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-imi-galil",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-imi-galil-sniper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82a1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-ax50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-mini-uzi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk21",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-milkor-mgl-mk1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-fn-mk13-eglm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
+      "equipmentId": "eq-instalaza-c90",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
+    },
+    {
       "equipmentId": "eq-l-scar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
       "equipmentId": "eq-spylite",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
       "equipmentId": "eq-dji-inspire-1-v2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
@@ -664,21 +1378,21 @@
     },
     {
       "equipmentId": "eq-airbus-helicopters",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
       "equipmentId": "eq-as-355-ecureuil-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
       "equipmentId": "eq-mcdonnell-douglas-md-500-defender",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
@@ -983,20 +1697,132 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-milkor-mgl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-gl-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-cis-40-agl-mk-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m40a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-spike-lr-spike-er",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m109a3-cl-m109a5-cl",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-mistral-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m163",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m167",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-35-mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-skyguard-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 24
+      "share": 22
     },
     {
-      "country": "2",
-      "share": 4
+      "country": "US",
+      "share": 6
     },
     {
-      "country": "Chile",
-      "share": 4
+      "country": "France",
+      "share": 6
     },
     {
       "country": "Israel",
@@ -1004,26 +1830,27 @@
     },
     {
       "country": "Other suppliers",
-      "share": 64
+      "share": 62
     }
   ],
   "rightTrack": {
-    "score": 74,
+    "score": 76,
     "status": "On Track",
-    "modernization": 71,
+    "modernization": 80,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 138 catalogued systems from 48 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 256 catalogued systems from 74 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:26:23.293Z",
+  "generatedAt": "2026-12-19T20:39:41.901Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Chilean Air Force",
+      "List of active Chile military aircraft",
       "List of active ships of the Chilean Navy",
+      "List of current equipment of the Chilean Air Force",
       "List of current equipment of the Chilean Army"
     ]
   }
