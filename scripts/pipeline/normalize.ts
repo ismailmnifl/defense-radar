@@ -5,15 +5,28 @@
 
 import type { EquipmentCategory, MilitaryBranch } from '../../src/types/defense';
 
-/** Guess a broad equipment category from the name/role text. */
+/** Guess a broad equipment category from the name/role/section text. */
 export function classifyEquipmentCategory(
   name: string,
   role: string,
-  branch: MilitaryBranch
+  branch: MilitaryBranch,
+  section = ''
 ): EquipmentCategory {
   const text = `${name} ${role}`.toLowerCase();
+  const sectionLower = section.toLowerCase();
+
+  // A section heading from the source list is the strongest signal: gear in
+  // "Small arms" or "Infantry equipment" is never a vehicle.
   if (
-    /(rifle|machine gun|submachine|pistol|shotgun|grenade|sniper|manpads|rocket launcher|\brpg\b|anti-tank missile|mortar)/.test(
+    /(small arms|infantry (equipment|weapons)|personal equipment|individual equipment|optics|protective equipment)/.test(
+      sectionLower
+    ) &&
+    !/(vehicle|armou?r|artillery|aircraft|helicopter|naval|ship)/.test(sectionLower)
+  )
+    return 'Small Arms';
+
+  if (
+    /(rifle|machine gun|submachine|pistol|shotgun|grenade|sniper|manpads|rocket launcher|\brpg\b|anti-tank missile|mortar|optic|sight|scope|red dot|holographic|eotech|aimpoint|trijicon|leupold|\bacog\b|night vision|\bnvg\b|\bpvs-|helmet|gallet|camouflage|webbing|holster|bayonet|binocular|goggles?)/.test(
       text
     )
   )
@@ -26,13 +39,13 @@ export function classifyEquipmentCategory(
   )
     return 'Helicopters';
   if (/(drone|\buav\b|unmanned aerial)/.test(text)) return 'Drones';
-  if (branch === 'Air Force') return 'Combat Aircraft';
+  if (/(air defen[cs]e|\bsam\b|surface-to-air)/.test(text)) return 'Air Defense';
+  if (/missile/.test(text)) return 'Missiles';
   if (/(tank|armou?red|\bifv\b|\bapc\b|\bmrap\b|infantry fighting)/.test(text))
     return 'Armor';
   if (/(artillery|howitzer|\bmlrs\b|rocket artillery|gun\b)/.test(text))
     return 'Artillery';
-  if (/(air defen[cs]e|\bsam\b|surface-to-air)/.test(text)) return 'Air Defense';
-  if (/missile/.test(text)) return 'Missiles';
+  if (branch === 'Air Force') return 'Combat Aircraft';
   return 'Support';
 }
 

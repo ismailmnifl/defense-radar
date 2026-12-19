@@ -46,7 +46,7 @@ const TABS: { id: DossierTab; label: string; icon: React.ReactNode }[] = [
   { id: 'Air Force', label: 'Air Force', icon: <Plane className="w-3.5 h-3.5" /> },
   { id: 'Ground Troops', label: 'Ground Troops', icon: <Shield className="w-3.5 h-3.5" /> },
   { id: 'Navy', label: 'Navy', icon: <Anchor className="w-3.5 h-3.5" /> },
-  { id: 'Small Arms', label: 'Small Arms', icon: <Crosshair className="w-3.5 h-3.5" /> },
+  { id: 'Small Arms', label: 'Small Arms & Systems', icon: <Crosshair className="w-3.5 h-3.5" /> },
   { id: 'In Talks', label: 'In Talks & Rumors', icon: <Radio className="w-3.5 h-3.5" /> },
   { id: 'Deals', label: 'Active Deals', icon: <TrendingUp className="w-3.5 h-3.5" /> },
 ];

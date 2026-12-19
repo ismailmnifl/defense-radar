@@ -229,7 +229,12 @@ async function main() {
     const inventory = new Map<string, GeneratedInventory>();
     for (const row of rowsByCountry[country.id] ?? []) {
       const equipmentId = equipmentIdFromName(row.name);
-      const category = classifyEquipmentCategory(row.name, row.role, row.branch);
+      const category = classifyEquipmentCategory(
+        row.name,
+        row.role,
+        row.branch,
+        row.section
+      );
       const branch = branchForCategory(category) ?? row.branch;
 
       if (!equipmentCatalog.has(equipmentId)) {

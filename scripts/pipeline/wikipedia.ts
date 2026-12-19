@@ -11,6 +11,7 @@ export interface WikiEquipmentRow {
   quantity: string;
   imageUrl?: string;
   wikiTitle?: string;
+  section?: string;
   page: string;
 }
 
@@ -20,7 +21,7 @@ const MIN_INTERVAL_MS = 1100;
 
 /** Gear that is not a military platform/weapon - kept out of the catalog. */
 const EXCLUDED_NAME_PATTERN =
-  /(helmet|camouflage|uniform|boots?\b|vest\b|body armor|armor system|plate carrier|sights?\b|scope\b|red dot|binocular|goggles?\b|mask\b|patch\b|insignia|beret|badge|\bpvs-|\bpattern\b|\bpasgt\b|\bmich\b|ops-core)/i;
+  /(uniform|\bboots?\b|\bpatch\b|insignia|\bberet\b|\bbadge\b|\brank\b)/i;
 
 let lastRequestAt = 0;
 
@@ -273,6 +274,7 @@ function parseTables(
             quantity: qtyRaw && /\d/.test(qtyRaw) ? qtyRaw : 'In Service',
             imageUrl: imgSrc ? normalizeWikiThumb(imgSrc) : undefined,
             wikiTitle,
+            section: heading,
             page,
           });
         });

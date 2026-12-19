@@ -19,6 +19,10 @@ const BRANCHES: ('All' | MilitaryBranch)[] = [
   'Navy',
 ];
 
+const CATEGORY_LABELS: Record<string, string> = {
+  'Small Arms': 'Small Arms & Systems',
+};
+
 export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
   equipmentList,
   onSelectEquipment,
@@ -118,7 +122,9 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                     : 'bg-white/60 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 border-white/80 dark:border-white/10 hover:bg-white dark:hover:bg-white/10'
                 }`}
               >
-                {category === 'All' ? 'All Categories' : category}
+                {category === 'All'
+                  ? 'All Categories'
+                  : CATEGORY_LABELS[category] ?? category}
               </button>
             )
           )}
