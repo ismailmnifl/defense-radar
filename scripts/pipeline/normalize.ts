@@ -19,7 +19,12 @@ export function classifyEquipmentCategory(
   )
     return 'Small Arms';
   if (branch === 'Navy') return 'Naval';
-  if (/(helicopter|rotorcraft)/.test(text)) return 'Helicopters';
+  if (
+    /(helicopter|rotorcraft|apache|black hawk|chinook|osprey|seahawk|cobra|hind|\bmi-\d|\buh-\d|\bah-\d|\bch-\d|\bsh-\d|\bka-\d)/.test(
+      text
+    )
+  )
+    return 'Helicopters';
   if (/(drone|\buav\b|unmanned aerial)/.test(text)) return 'Drones';
   if (branch === 'Air Force') return 'Combat Aircraft';
   if (/(tank|armou?red|\bifv\b|\bapc\b|\bmrap\b|infantry fighting)/.test(text))

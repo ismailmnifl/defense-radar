@@ -74,16 +74,30 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   const getEquipment = (id: string) =>
     equipmentList.find((e) => e.id === id);
 
+  /**
+   * Exclusive display group per inventory item: an item appears in exactly one
+   * tab. Equipment type wins over the source page's service so helicopters land
+   * in Air Force and rifles in Small Arms.
+   */
+  const groupOf = (item: CountryDossierType['inventory'][number]): DossierTab => {
+    const category = getEquipment(item.equipmentId)?.category;
+    if (category === 'Small Arms') return 'Small Arms';
+    if (
+      category === 'Combat Aircraft' ||
+      category === 'Helicopters' ||
+      category === 'Drones'
+    )
+      return 'Air Force';
+    if (category === 'Naval') return 'Navy';
+    return item.branch;
+  };
+
   const filteredInventory =
     activeTab === 'All'
       ? country.inventory
       : activeTab === 'Deals' || activeTab === 'In Talks'
       ? []
-      : activeTab === 'Small Arms'
-      ? country.inventory.filter(
-          (item) => getEquipment(item.equipmentId)?.category === 'Small Arms'
-        )
-      : country.inventory.filter((item) => item.branch === activeTab);
+      : country.inventory.filter((item) => groupOf(item) === activeTab);
 
   const rumorDeals = country.deals.filter(
     (deal) => deal.stage === 'Rumor' || deal.stage === 'In Talks'
@@ -93,11 +107,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
     if (tab === 'All') return country.inventory.length;
     if (tab === 'Deals') return country.deals.length;
     if (tab === 'In Talks') return rumorDeals.length;
-    if (tab === 'Small Arms')
-      return country.inventory.filter(
-        (item) => getEquipment(item.equipmentId)?.category === 'Small Arms'
-      ).length;
-    return country.inventory.filter((item) => item.branch === tab).length;
+    return country.inventory.filter((item) => groupOf(item) === tab).length;
   };
 
   // Keyed by country + tab so switching country resets the visible page.
