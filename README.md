@@ -68,6 +68,6 @@ frontend is fully static (Cloudflare static hosting / GitHub Pages friendly).
 ## Roadmap
 
 - [x] **Phase 1** – 56-country registry, Command Deck switcher, SVG flags, In Talks pipeline, small arms.
-- [ ] **Phase 2** – GitHub Actions data pipeline → normalized JSON.
-- [ ] **Phase 3** – Static-data frontend, inventory search/pagination, full 56-country dossiers.
+- [x] **Phase 2** – GitHub Actions data pipeline → normalized JSON (equipment from Wikipedia, budgets/personnel from SIPRI-based lists, RSS news).
+- [x] **Phase 3 (in progress)** – Static-data frontend, inventory pagination, searchable compare picker.
 - [ ] **Phase 4** – Polish: source links, attribution, map data-driven, PWA tuning.

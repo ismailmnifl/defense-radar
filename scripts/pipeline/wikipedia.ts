@@ -17,6 +17,10 @@ const WIKI_API = 'https://en.wikipedia.org/w/api.php';
 const MAX_ROWS_PER_PAGE = 60;
 const MIN_INTERVAL_MS = 1100;
 
+/** Gear that is not a military platform/weapon - kept out of the catalog. */
+const EXCLUDED_NAME_PATTERN =
+  /(helmet|camouflage|uniform|boots?\b|vest\b|body armor|armor system|plate carrier|sights?\b|scope\b|red dot|binocular|goggles?\b|mask\b|patch\b|insignia|beret|badge|\bpvs-)/i;
+
 let lastRequestAt = 0;
 
 /** Sequential polite fetch: Wikipedia asks for <= 1 request/second. */
@@ -117,6 +121,8 @@ function parseTables(
             !rawName ||
             rawName.length < 2 ||
             rawName.length > 65 ||
+            /^\d+$/.test(rawName) ||
+            EXCLUDED_NAME_PATTERN.test(rawName) ||
             /^(total|notes?|image|name|model|unknown|various|n\/a|see also)/i.test(rawName)
           ) {
             return;
@@ -149,7 +155,9 @@ function parseTables(
 
           const qtyRaw =
             qtyCol >= 0 && qtyCol < cells.length
-              ? cleanText($(cells[qtyCol]).text()).slice(0, 30)
+              ? cleanText($(cells[qtyCol]).text())
+                  .slice(0, 30)
+                  .replace(/[^a-z0-9)]+$/i, '')
               : '';
 
           rows.push({

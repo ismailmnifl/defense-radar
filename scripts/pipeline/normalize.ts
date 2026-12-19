@@ -26,7 +26,7 @@ export function equipmentIdFromName(name: string): string {
 
 export function cleanText(input: string): string {
   return input
-    .replace(/\[[0-9a-z]+\]/gi, ' ')
+    .replace(/\[[^\]]*\]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
