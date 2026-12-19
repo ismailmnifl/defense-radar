@@ -1,0 +1,807 @@
+{
+  "id": "per",
+  "name": "Peru",
+  "iso2": "PE",
+  "region": "South America",
+  "globalRank": 50,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-unipat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-amapat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-multicam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-ach-helmet-scalable-plate-carrier",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-taurus-pt92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-winchester-1300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-type-68",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mpi-km-72",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-f2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-galil-ace",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-galil-mar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-galil-sar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-tavor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-m16a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-soar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-sar-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-zastava-m21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-l96a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fal-50-00fal-50-41-falo",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fal-50-62",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mcmillan-tac-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mpt-76mh",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-sr-25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-sr-99-galatz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-ssg-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-star-model-z-45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-milkor-bxp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fmk-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-ultimax-100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mini-ss",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-browning-m1919a4browning-m1919a4a6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk21e",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-rpd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-pkpkm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-rpk-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-browning-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-m134-minigun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7v",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-alcot-n-100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-panzerfaust-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1632",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-310",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-348",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-221",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-920",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-180",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-517",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-91",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-469",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-215",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-270",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-78",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-41",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-174",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-44",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-55",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-5340",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-680",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-222",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-235",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-295",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1365",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-208",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-4664",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-313",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1996",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-848",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1370",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-518",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-188",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-2501",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-368",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-204",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-31",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-48",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-420",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-916",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-186",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-147",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-317",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-117",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-2537",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-808",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Peruvian Army",
+      "List of countries by level of military equipment"
+    ]
+  }
+}

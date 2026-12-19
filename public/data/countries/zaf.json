@@ -1,0 +1,183 @@
+{
+  "id": "zaf",
+  "name": "South Africa",
+  "iso2": "ZA",
+  "region": "Southern Africa",
+  "globalRank": 40,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-vektor-z88",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-vektor-sp1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-vektor-r4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-vektor-r5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-vektor-r1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-vektor-r2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-truvelo-cms",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-denel-ntw-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-kale-kmr-762",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-vektor-ss-77",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-mg4-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-stoeger-sp312",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-milkor-mgl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-denel-y3-agl-mk1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-denel-ft5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    },
+    {
+      "equipmentId": "eq-starstreak",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the South African Army"
+    ]
+  }
+}

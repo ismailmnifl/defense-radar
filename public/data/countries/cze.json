@@ -1,0 +1,976 @@
+{
+  "id": "cze",
+  "name": "Czechia",
+  "iso2": "CZ",
+  "region": "Central Europe",
+  "globalRank": 55,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-heckler-koch-usp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5-a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-lmt-r-20-rahe",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-imi-galil",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416a7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-ak-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-lmt-rahe-r-20-l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-imi-galil-sniper",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m14-tp2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-v-pensmia-nm149",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-sako-trg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-pgm-h-cate-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-negev",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mg4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-ksp-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mg-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-benelli-m3t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-br-gger-thomet-gl06",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-glm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-79n",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-instalaza-c90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-carl-gustav",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-javelin",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-spike",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-dm61",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-splhgr-85-a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m252",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m-41d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-cv9035ee",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-support-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-patria-pasi",
+      "branch": "Ground Troops",
+      "quantity": "136",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-otokar-arma-6-6",
+      "branch": "Ground Troops",
+      "quantity": "130",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-nurol-makina-nms-4-4",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-k9est-k-u",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-caesar-mk-1",
+      "branch": "Ground Troops",
+      "quantity": "12 (+12 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-m142-himars",
+      "branch": "Ground Troops",
+      "quantity": "6 (+3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-k239-chunmoo",
+      "branch": "Ground Troops",
+      "quantity": "0(+9 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-can-am-outlander",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-gasgas-ec-350f",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-daf-4440-4442",
+      "branch": "Ground Troops",
+      "quantity": "~500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-man-kat1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-man-tga",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-1017",
+      "branch": "Ground Troops",
+      "quantity": "~100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-arocs-3945-8-8",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-atego-1018a-4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-axor-1829a-4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-unimog-435",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-scania-g360",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-scania-g410",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-sisu-e13tp",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-volvo-fmx-6-6",
+      "branch": "Ground Troops",
+      "quantity": "52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Estonian Defence Forces)."
+    },
+    {
+      "equipmentId": "eq-6h2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m1895-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bulgarian-land-forces-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bulgarian-military-police-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-multicam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bulgarian-air-force-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pf-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-om-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pmk-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pde-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pmg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ach-bts",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sps-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-eod-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-diana-m40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-diana-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-diana-tt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-makarov",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-sp2022",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m2017",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-stimpex-st-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-stimpex-sti-hc22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-or-201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-schuberth-m100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-stimpex-vst-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-stimpex-vst-pc22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ior-mvn-1x",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ior-ovn-c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-6h3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-6h4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pistol-model-2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pistol-md-1995",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cz-p-10-c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-ump9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig516-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pa-md-86",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pm-md-63-65-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m5-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-steyr-aug",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-551-lb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-553",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pm-md-64",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pm-md-93",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m249-light-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-mitraliera-md-66",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-vektor-ss-77",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m240-medium-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-dillon-aero-m134d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-browning-m2hb-qcb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-psl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m110",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-armalite-ar-10-supersass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-br-gger-thomet-apr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-psg1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-ssg-3000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sks-m56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-mossberg-m500",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-f-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-rg-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-rkg-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-gmm-multirole-hand-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Estonian Defence Forces",
+      "List of modern equipment of the Bulgarian Armed Forces",
+      "List of equipment of the Romanian Armed Forces"
+    ]
+  }
+}

@@ -1,0 +1,1453 @@
+{
+  "id": "usa",
+  "name": "United States",
+  "iso2": "US",
+  "region": "North America",
+  "globalRank": 1,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-oa-1k-skyraider-ii",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-10c-thunderbolt-ii",
+      "branch": "Air Force",
+      "quantity": "162",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-29c-super-tucano",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ea-37b-compass-call",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-b-1-lancer",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-b-2-spirit",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-b-21-raider",
+      "branch": "Air Force",
+      "quantity": "3[citation needed ]",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-b-52h-stratofortress",
+      "branch": "Air Force",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-5m-super-galaxy",
+      "branch": "Air Force",
+      "quantity": "52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-12c-d-f-j-huron",
+      "branch": "Air Force",
+      "quantity": "29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-17a-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "219",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-21a-learjet-35",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-vc-25a",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-32a-b-air-force-two",
+      "branch": "Air Force",
+      "quantity": "4/2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-37a-b-gulfstream-v",
+      "branch": "Air Force",
+      "quantity": "9/7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-40b-c",
+      "branch": "Air Force",
+      "quantity": "4/7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kc-46a-pegasus",
+      "branch": "Air Force",
+      "quantity": "77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130h-hercules",
+      "branch": "Air Force",
+      "quantity": "126",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lc-130h-hercules",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules-j-30-super-hercules",
+      "branch": "Air Force",
+      "quantity": "151",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ac-130j-ghostrider",
+      "branch": "Air Force",
+      "quantity": "31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hc-130j-combat-king-ii",
+      "branch": "Air Force",
+      "quantity": "39",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mc-130j-commando-ii",
+      "branch": "Air Force",
+      "quantity": "57",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-wc-130j-hercules",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-wc-135r-constant-phoenix",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kc-135r-t-stratotanker",
+      "branch": "Air Force",
+      "quantity": "376",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tc-135s-w",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rc-135s-u-v-w-cobra-ball-combat-sent-rivet-joint",
+      "branch": "Air Force",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-146a-wolfhound",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-c-147a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-3b-g-sentry",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-4b",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-9a-widget",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-e-11a",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-15c-d-eagle",
+      "branch": "Air Force",
+      "quantity": "108",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-15e-strike-eagle",
+      "branch": "Air Force",
+      "quantity": "218",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-15ex-eagle-ii",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-qf-16a-c",
+      "branch": "Air Force",
+      "quantity": "73",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-16c-d-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "762",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-22a-raptor",
+      "branch": "Air Force",
+      "quantity": "183",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-35a-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "302",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-117-nighthawk",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tg-15a",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tg-15b",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tg-16a",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tg-17a",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-th-1h-iroquois",
+      "branch": "Air Force",
+      "quantity": "28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-uh-1n-twin-huey-uh-1n-operational-support-airlift",
+      "branch": "Air Force",
+      "quantity": "63",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hh-60g-u-pave-hawk",
+      "branch": "Air Force",
+      "quantity": "64",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hh-60w-jolly-green-ii",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mh-139a-grey-wolf",
+      "branch": "Air Force",
+      "quantity": "7[citation needed ]",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-p-9a-pale-ale",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-4b-global-hawk",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-9a-reaper",
+      "branch": "Air Force",
+      "quantity": "135",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-20-puma",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-170-sentinel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-1a-jayhawk",
+      "branch": "Air Force",
+      "quantity": "127",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-6a-texan-ii",
+      "branch": "Air Force",
+      "quantity": "442",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-7-red-hawk",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-38a-c-at-38b-talon",
+      "branch": "Air Force",
+      "quantity": "495",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-m17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-b-t-apc9-pro-k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-mpx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-xm8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m4a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-17-mod-0",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-mcx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m26-mass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m590",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m250",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m249",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m2a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m110-sass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m110a1-sdmr-csass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m2010-esr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-20-ssr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-21-psr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-22-asr-psr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m82-m107-lrsr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-47-striker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-13-eglm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m67",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m111-offensive-hand-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-scalable-offensive-hand-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m84",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m136-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m141",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m3-maaws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-bgm-71-tow",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-fgm-148-javelin",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m109a6-paladin",
+      "branch": "Ground Troops",
+      "quantity": "370",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m109a7",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m992a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m119",
+      "branch": "Ground Troops",
+      "quantity": "821 : 37",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m777",
+      "branch": "Ground Troops",
+      "quantity": "1,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m142-himars",
+      "branch": "Ground Troops",
+      "quantity": "368",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m270",
+      "branch": "Ground Troops",
+      "quantity": "991",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-lrhw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-typhon-missile-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-cardom",
+      "branch": "Ground Troops",
+      "quantity": "441 (345 M1129, 96 M1252)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m1287-mortar-carrier-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "386 planned",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-xm905-advanced-mortar-protection-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m224",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m252",
+      "branch": "Ground Troops",
+      "quantity": "990",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-m120",
+      "branch": "Ground Troops",
+      "quantity": "1,076",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-centurion",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-uss-abraham-lincoln",
+      "branch": "Navy",
+      "quantity": "CVN-72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-alabama",
+      "branch": "Navy",
+      "quantity": "SSBN-731",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-alaska",
+      "branch": "Navy",
+      "quantity": "SSBN-732",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-albany",
+      "branch": "Navy",
+      "quantity": "SSN-753",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-america",
+      "branch": "Navy",
+      "quantity": "LHA-6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-anchorage",
+      "branch": "Navy",
+      "quantity": "LPD-23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-annapolis",
+      "branch": "Navy",
+      "quantity": "SSN-760",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-arleigh-burke",
+      "branch": "Navy",
+      "quantity": "DDG-51",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-arlington",
+      "branch": "Navy",
+      "quantity": "LPD-24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-asheville",
+      "branch": "Navy",
+      "quantity": "SSN-758",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ashland",
+      "branch": "Navy",
+      "quantity": "LSD-48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-augusta",
+      "branch": "Navy",
+      "quantity": "LCS-34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-bainbridge",
+      "branch": "Navy",
+      "quantity": "DDG-96",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-barry",
+      "branch": "Navy",
+      "quantity": "DDG-52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-bataan",
+      "branch": "Navy",
+      "quantity": "LHD-5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-beloit",
+      "branch": "Navy",
+      "quantity": "LCS-29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-benfold",
+      "branch": "Navy",
+      "quantity": "DDG-65",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-billings",
+      "branch": "Navy",
+      "quantity": "LCS-15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-blue-ridge",
+      "branch": "Navy",
+      "quantity": "LCC-19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-boxer",
+      "branch": "Navy",
+      "quantity": "LHD-4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-bulkeley",
+      "branch": "Navy",
+      "quantity": "DDG-84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-california",
+      "branch": "Navy",
+      "quantity": "SSN-781",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-canberra",
+      "branch": "Navy",
+      "quantity": "LCS-30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-cape-st-george",
+      "branch": "Navy",
+      "quantity": "CG-71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-carl-m-levin",
+      "branch": "Navy",
+      "quantity": "DDG-120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-carl-vinson",
+      "branch": "Navy",
+      "quantity": "CVN-70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-carney",
+      "branch": "Navy",
+      "quantity": "DDG-64",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-carter-hall",
+      "branch": "Navy",
+      "quantity": "LSD-50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-chafee",
+      "branch": "Navy",
+      "quantity": "DDG-90",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-charleston",
+      "branch": "Navy",
+      "quantity": "LCS-18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-charlotte",
+      "branch": "Navy",
+      "quantity": "SSN-766",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-cheyenne",
+      "branch": "Navy",
+      "quantity": "SSN-773",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-chief",
+      "branch": "Navy",
+      "quantity": "MCM-14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-chosin",
+      "branch": "Navy",
+      "quantity": "CG-65",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-chung-hoon",
+      "branch": "Navy",
+      "quantity": "DDG-93",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-cincinnati",
+      "branch": "Navy",
+      "quantity": "LCS-20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-cleveland",
+      "branch": "Navy",
+      "quantity": "LCS-31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-cole",
+      "branch": "Navy",
+      "quantity": "DDG-67",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-colorado",
+      "branch": "Navy",
+      "quantity": "SSN-788",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-columbia",
+      "branch": "Navy",
+      "quantity": "SSN-771",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-columbus",
+      "branch": "Navy",
+      "quantity": "SSN-762",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-comstock",
+      "branch": "Navy",
+      "quantity": "LSD-45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-connecticut",
+      "branch": "Navy",
+      "quantity": "SSN-22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-constitution",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-cooperstown",
+      "branch": "Navy",
+      "quantity": "LCS-23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-curtis-wilbur",
+      "branch": "Navy",
+      "quantity": "DDG-54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-daniel-inouye",
+      "branch": "Navy",
+      "quantity": "DDG-118",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-decatur",
+      "branch": "Navy",
+      "quantity": "DDG-73",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-delaware",
+      "branch": "Navy",
+      "quantity": "SSN-791",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-delbert-d-black",
+      "branch": "Navy",
+      "quantity": "DDG-119",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-dewey",
+      "branch": "Navy",
+      "quantity": "DDG-105",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-donald-cook",
+      "branch": "Navy",
+      "quantity": "DDG-75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-dwight-d-eisenhower",
+      "branch": "Navy",
+      "quantity": "CVN-69",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-emory-s-land",
+      "branch": "Navy",
+      "quantity": "AS-39",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-essex",
+      "branch": "Navy",
+      "quantity": "LHD-2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-farragut",
+      "branch": "Navy",
+      "quantity": "DDG-99",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-fitzgerald",
+      "branch": "Navy",
+      "quantity": "DDG-62",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-florida",
+      "branch": "Navy",
+      "quantity": "SSGN-728",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-forrest-sherman",
+      "branch": "Navy",
+      "quantity": "DDG-98",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-fort-lauderdale",
+      "branch": "Navy",
+      "quantity": "LPD-28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-acv",
+      "branch": "Marines",
+      "quantity": "352 ACV-P 29 ACV-C",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-lav-25",
+      "branch": "Marines",
+      "quantity": "488",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-command-and-control",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-logistics-cargo-carrier",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-electronic-warfare",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-recovery",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-anti-tank",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-self-propelled-mortar",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-light-nuclear-biological-and-chemical-reconnaissance",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-m142-himars",
+      "branch": "Marines",
+      "quantity": "47 (as of 2022) 10 batteries (",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-nmesis",
+      "branch": "Marines",
+      "quantity": "261 by 2033",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-mtvr",
+      "branch": "Marines",
+      "quantity": "11,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-lvsr",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-cougar",
+      "branch": "Marines",
+      "quantity": "1,725",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-jltv",
+      "branch": "Marines",
+      "quantity": "3,700",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-m-atv",
+      "branch": "Marines",
+      "quantity": "704",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-m1161-growler",
+      "branch": "Marines",
+      "quantity": "~1,600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-mrzr",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-hmmwv",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-buffalo",
+      "branch": "Marines",
+      "quantity": "38",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-husky",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-m9-ace",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    },
+    {
+      "equipmentId": "eq-p-19r-arff",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_vehicles_of_the_United_States_Marine_Corps)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_active_United_States_military_aircraft",
+      "List_of_equipment_of_the_United_States_Army",
+      "List_of_current_ships_of_the_United_States_Navy",
+      "List_of_vehicles_of_the_United_States_Marine_Corps"
+    ]
+  }
+}

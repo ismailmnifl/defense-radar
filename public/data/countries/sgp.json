@@ -1,0 +1,520 @@
+{
+  "id": "sgp",
+  "name": "Singapore",
+  "iso2": "SG",
+  "region": "Southeast Asia",
+  "globalRank": 29,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-leopard-2sg",
+      "branch": "Ground Troops",
+      "quantity": "170+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-hunter-afv",
+      "branch": "Ground Troops",
+      "quantity": "140",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bionix-ii",
+      "branch": "Ground Troops",
+      "quantity": "800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m113a2-ultra-ifv-m113a2-ultra-ows",
+      "branch": "Ground Troops",
+      "quantity": "> 750",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-terrex-av-81",
+      "branch": "Ground Troops",
+      "quantity": "435",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bronco-all-terrain-tracked-carrier",
+      "branch": "Ground Troops",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bandvagn-206",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-peacekeeper-prv",
+      "branch": "Ground Troops",
+      "quantity": "110",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-international-maxxpro-dash",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-uro-vamtac",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-belrex",
+      "branch": "Ground Troops",
+      "quantity": "122",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-light-strike-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-mobile-adjustable-ramp-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-ford-everest-ops-utility-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bergepanzer-b-ffel",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-hunter-recovery-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bionix-arv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-wheeled-recovery-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-aev-3-kodiak",
+      "branch": "Ground Troops",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-fv180-tractor",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bionix-trailblazer-aardvark-jsfu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-panzerschnellbr-cke-leguan",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-man-kat1-leguan-mlc270",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bionix-blb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m60-avlb",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-sm1-avlb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m3-amphibious-rig",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-belrex-battalion-casualty-station",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-mobile-swab-station",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-agilis-light-utility-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-man-tg-mil-digitised-trunk-communication-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m142-himars",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-ssph-1-primus",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-sigma",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-slwh-pegasus",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-fh-2000",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-ordnance-qf-25-pounder",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-bronco-mtcst-engineering-srams",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-belrex-pcsvst-engineering-srams-mk2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-m-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-belrex-pcsv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-an-tpq-36-firefinder",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-an-tpq-37-firefinder",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-an-tpq-53-weapon-locating-radar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-elta-systems-elm-2311-safari",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-arthur",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-st-aerospace-skyblade-iii",
+      "branch": "Ground Troops",
+      "quantity": "80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-st-aerospace-veloce-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-p30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-fn-five-seven",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-sar-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-br18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-m16s1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-kac-m110-semi-automatic-sniper-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-boeing-insitu-scaneagle",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-aster",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-mica",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-barak-1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-harpoon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-blue-spear-ssm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-a244-s",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-black-shark",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    },
+    {
+      "equipmentId": "eq-tp617",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Singapore Navy)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Singapore Army",
+      "List of equipment of the Republic of Singapore Navy"
+    ]
+  }
+}

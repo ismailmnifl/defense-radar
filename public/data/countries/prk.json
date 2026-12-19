@@ -1,0 +1,828 @@
+{
+  "id": "prk",
+  "name": "North Korea",
+  "iso2": "KP",
+  "region": "East Asia",
+  "globalRank": 31,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-granite-b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-rokpat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-woodland",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-arid-woodland",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-dessert-battle-dress-uniform-chocolate-chip",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-mp-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-khb-2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-khb-type-iii-kci-105",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-kh-80a1-cvch",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-multipurpose-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-type-2-combat-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-type-3-combat-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-kflc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt-style",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-jericho-941fl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-glock",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-s-w-model-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m1911a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-h-k-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-x95-9mm-smg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-ppsh-41",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k1a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k2c1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-kac-sr-16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m16a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-ak-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-ak-47",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-type-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-ssg-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-awsm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-mrad",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k6-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m1-garand",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m14-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k400",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-k413",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-km67",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-km40a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-panzerfaust-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-9k115-1-metis-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-hyungung-at-1k-raybolt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Republic of Korea Army)."
+    },
+    {
+      "equipmentId": "eq-ssh-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-fast-style-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-ushanka",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-field-cap-beret",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-peaked-cap",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-chicom",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-army-officer-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-granite-b-style",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-multicam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-emr-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-64",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-makarov-pm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-baek-du-san",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-cz-82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-fn-baby-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-inglis-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-pps-43",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-vz-61",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-98-submachine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-sterling",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-ks-23",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-vepr-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-98-assault-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-98",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-68",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-88",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-ak-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-88-bullpup",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-unnamed-oicw-type-weapon-type-88-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-norinco-cq",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-jeogyeok-bochong-type-78",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-dragunov-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-rpd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-rpk-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-73",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-gun-2-minigun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-dshkm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-nsv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-kpv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-gp-25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-ags-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-roks-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-zm-87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-mosin-nagant",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-t-54-55",
+      "branch": "Ground Troops",
+      "quantity": "1,000 −1,600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-type-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-t-62",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-chonma-ho",
+      "branch": "Ground Troops",
+      "quantity": "Locally produced T-62.",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-pokpung-ho",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-songun-915",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Republic of Korea Army",
+      "List of equipment of the Korean People's Army Ground Force"
+    ]
+  }
+}

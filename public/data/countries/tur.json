@@ -1,0 +1,449 @@
+{
+  "id": "tur",
+  "name": "Türkiye",
+  "iso2": "TR",
+  "region": "Middle East / Europe",
+  "globalRank": 9,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-sars-lmaz-sar-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-canik-tp9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-glock",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-usp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-cornershot",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sars-lmaz-m212",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sars-lmaz-m204",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mka-1919",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-armsan-rs-s1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-armsan-armtac-a2-a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-benelli-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sar-109t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-b-t-apc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-mp7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mke-mpt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kale-kcr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hk-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hk33e",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-steyr-aug",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-tavor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mkek-jng-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-knt-76-sass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-msg90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ssg-3000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m110",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sr-25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m14-ebr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-orsis-t5000m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kale-kn-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-remington-msr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-arctic-warfare",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-cadex-cdx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sako-trg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-i-stiklal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-ax50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mcmillan-tac-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-cheytac-intervention",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mkek-mmt-76",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mkek-pmt-76",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mg-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m134-minigun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kale-kmg-556",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-pkm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-canik-m2-qcb",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kpv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bozok",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_equipment_of_the_Turkish_Land_Forces"
+    ]
+  }
+}

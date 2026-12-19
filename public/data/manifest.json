@@ -1,0 +1,516 @@
+{
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "rankSource": "Global Firepower 2026",
+  "maxTrackedRank": 56,
+  "counts": {
+    "countries": 56,
+    "equipment": 3904,
+    "radarItems": 35
+  },
+  "countries": [
+    {
+      "id": "usa",
+      "iso2": "US",
+      "name": "United States",
+      "region": "North America",
+      "gfpRank": 1,
+      "pinned": false,
+      "file": "countries/usa.json"
+    },
+    {
+      "id": "rus",
+      "iso2": "RU",
+      "name": "Russia",
+      "region": "Europe / Asia",
+      "gfpRank": 2,
+      "pinned": false,
+      "file": "countries/rus.json"
+    },
+    {
+      "id": "chn",
+      "iso2": "CN",
+      "name": "China",
+      "region": "East Asia",
+      "gfpRank": 3,
+      "pinned": false,
+      "file": "countries/chn.json"
+    },
+    {
+      "id": "ind",
+      "iso2": "IN",
+      "name": "India",
+      "region": "South Asia",
+      "gfpRank": 4,
+      "pinned": false,
+      "file": "countries/ind.json"
+    },
+    {
+      "id": "kor",
+      "iso2": "KR",
+      "name": "South Korea",
+      "region": "East Asia",
+      "gfpRank": 5,
+      "pinned": false,
+      "file": "countries/kor.json"
+    },
+    {
+      "id": "fra",
+      "iso2": "FR",
+      "name": "France",
+      "region": "Western Europe",
+      "gfpRank": 6,
+      "pinned": false,
+      "file": "countries/fra.json"
+    },
+    {
+      "id": "jpn",
+      "iso2": "JP",
+      "name": "Japan",
+      "region": "East Asia",
+      "gfpRank": 7,
+      "pinned": false,
+      "file": "countries/jpn.json"
+    },
+    {
+      "id": "gbr",
+      "iso2": "GB",
+      "name": "United Kingdom",
+      "region": "Western Europe",
+      "gfpRank": 8,
+      "pinned": false,
+      "file": "countries/gbr.json"
+    },
+    {
+      "id": "tur",
+      "iso2": "TR",
+      "name": "Türkiye",
+      "region": "Middle East / Europe",
+      "gfpRank": 9,
+      "pinned": false,
+      "file": "countries/tur.json"
+    },
+    {
+      "id": "ita",
+      "iso2": "IT",
+      "name": "Italy",
+      "region": "Southern Europe",
+      "gfpRank": 10,
+      "pinned": false,
+      "file": "countries/ita.json"
+    },
+    {
+      "id": "bra",
+      "iso2": "BR",
+      "name": "Brazil",
+      "region": "South America",
+      "gfpRank": 11,
+      "pinned": false,
+      "file": "countries/bra.json"
+    },
+    {
+      "id": "deu",
+      "iso2": "DE",
+      "name": "Germany",
+      "region": "Western Europe",
+      "gfpRank": 12,
+      "pinned": false,
+      "file": "countries/deu.json"
+    },
+    {
+      "id": "idn",
+      "iso2": "ID",
+      "name": "Indonesia",
+      "region": "Southeast Asia",
+      "gfpRank": 13,
+      "pinned": false,
+      "file": "countries/idn.json"
+    },
+    {
+      "id": "pak",
+      "iso2": "PK",
+      "name": "Pakistan",
+      "region": "South Asia",
+      "gfpRank": 14,
+      "pinned": false,
+      "file": "countries/pak.json"
+    },
+    {
+      "id": "isr",
+      "iso2": "IL",
+      "name": "Israel",
+      "region": "Middle East",
+      "gfpRank": 15,
+      "pinned": false,
+      "file": "countries/isr.json"
+    },
+    {
+      "id": "irn",
+      "iso2": "IR",
+      "name": "Iran",
+      "region": "Middle East",
+      "gfpRank": 16,
+      "pinned": false,
+      "file": "countries/irn.json"
+    },
+    {
+      "id": "aus",
+      "iso2": "AU",
+      "name": "Australia",
+      "region": "Oceania",
+      "gfpRank": 17,
+      "pinned": false,
+      "file": "countries/aus.json"
+    },
+    {
+      "id": "esp",
+      "iso2": "ES",
+      "name": "Spain",
+      "region": "Southern Europe",
+      "gfpRank": 18,
+      "pinned": false,
+      "file": "countries/esp.json"
+    },
+    {
+      "id": "egy",
+      "iso2": "EG",
+      "name": "Egypt",
+      "region": "North Africa",
+      "gfpRank": 19,
+      "pinned": false,
+      "file": "countries/egy.json"
+    },
+    {
+      "id": "ukr",
+      "iso2": "UA",
+      "name": "Ukraine",
+      "region": "Eastern Europe",
+      "gfpRank": 20,
+      "pinned": false,
+      "file": "countries/ukr.json"
+    },
+    {
+      "id": "pol",
+      "iso2": "PL",
+      "name": "Poland",
+      "region": "Eastern Europe",
+      "gfpRank": 21,
+      "pinned": false,
+      "file": "countries/pol.json"
+    },
+    {
+      "id": "twn",
+      "iso2": "TW",
+      "name": "Taiwan",
+      "region": "East Asia",
+      "gfpRank": 22,
+      "pinned": false,
+      "file": "countries/twn.json"
+    },
+    {
+      "id": "vnm",
+      "iso2": "VN",
+      "name": "Vietnam",
+      "region": "Southeast Asia",
+      "gfpRank": 23,
+      "pinned": false,
+      "file": "countries/vnm.json"
+    },
+    {
+      "id": "tha",
+      "iso2": "TH",
+      "name": "Thailand",
+      "region": "Southeast Asia",
+      "gfpRank": 24,
+      "pinned": false,
+      "file": "countries/tha.json"
+    },
+    {
+      "id": "sau",
+      "iso2": "SA",
+      "name": "Saudi Arabia",
+      "region": "Middle East",
+      "gfpRank": 25,
+      "pinned": false,
+      "file": "countries/sau.json"
+    },
+    {
+      "id": "swe",
+      "iso2": "SE",
+      "name": "Sweden",
+      "region": "Northern Europe",
+      "gfpRank": 26,
+      "pinned": false,
+      "file": "countries/swe.json"
+    },
+    {
+      "id": "dza",
+      "iso2": "DZ",
+      "name": "Algeria",
+      "region": "North Africa",
+      "gfpRank": 27,
+      "pinned": false,
+      "file": "countries/dza.json"
+    },
+    {
+      "id": "can",
+      "iso2": "CA",
+      "name": "Canada",
+      "region": "North America",
+      "gfpRank": 28,
+      "pinned": false,
+      "file": "countries/can.json"
+    },
+    {
+      "id": "sgp",
+      "iso2": "SG",
+      "name": "Singapore",
+      "region": "Southeast Asia",
+      "gfpRank": 29,
+      "pinned": false,
+      "file": "countries/sgp.json"
+    },
+    {
+      "id": "grc",
+      "iso2": "GR",
+      "name": "Greece",
+      "region": "Southern Europe",
+      "gfpRank": 30,
+      "pinned": false,
+      "file": "countries/grc.json"
+    },
+    {
+      "id": "prk",
+      "iso2": "KP",
+      "name": "North Korea",
+      "region": "East Asia",
+      "gfpRank": 31,
+      "pinned": false,
+      "file": "countries/prk.json"
+    },
+    {
+      "id": "arg",
+      "iso2": "AR",
+      "name": "Argentina",
+      "region": "South America",
+      "gfpRank": 32,
+      "pinned": false,
+      "file": "countries/arg.json"
+    },
+    {
+      "id": "nga",
+      "iso2": "NG",
+      "name": "Nigeria",
+      "region": "West Africa",
+      "gfpRank": 33,
+      "pinned": false,
+      "file": "countries/nga.json"
+    },
+    {
+      "id": "nld",
+      "iso2": "NL",
+      "name": "Netherlands",
+      "region": "Western Europe",
+      "gfpRank": 34,
+      "pinned": false,
+      "file": "countries/nld.json"
+    },
+    {
+      "id": "mmr",
+      "iso2": "MM",
+      "name": "Myanmar",
+      "region": "Southeast Asia",
+      "gfpRank": 35,
+      "pinned": false,
+      "file": "countries/mmr.json"
+    },
+    {
+      "id": "mex",
+      "iso2": "MX",
+      "name": "Mexico",
+      "region": "North America",
+      "gfpRank": 36,
+      "pinned": false,
+      "file": "countries/mex.json"
+    },
+    {
+      "id": "bgd",
+      "iso2": "BD",
+      "name": "Bangladesh",
+      "region": "South Asia",
+      "gfpRank": 37,
+      "pinned": false,
+      "file": "countries/bgd.json"
+    },
+    {
+      "id": "prt",
+      "iso2": "PT",
+      "name": "Portugal",
+      "region": "Southern Europe",
+      "gfpRank": 38,
+      "pinned": false,
+      "file": "countries/prt.json"
+    },
+    {
+      "id": "nor",
+      "iso2": "NO",
+      "name": "Norway",
+      "region": "Northern Europe",
+      "gfpRank": 39,
+      "pinned": false,
+      "file": "countries/nor.json"
+    },
+    {
+      "id": "zaf",
+      "iso2": "ZA",
+      "name": "South Africa",
+      "region": "Southern Africa",
+      "gfpRank": 40,
+      "pinned": false,
+      "file": "countries/zaf.json"
+    },
+    {
+      "id": "phl",
+      "iso2": "PH",
+      "name": "Philippines",
+      "region": "Southeast Asia",
+      "gfpRank": 41,
+      "pinned": false,
+      "file": "countries/phl.json"
+    },
+    {
+      "id": "mys",
+      "iso2": "MY",
+      "name": "Malaysia",
+      "region": "Southeast Asia",
+      "gfpRank": 42,
+      "pinned": false,
+      "file": "countries/mys.json"
+    },
+    {
+      "id": "col",
+      "iso2": "CO",
+      "name": "Colombia",
+      "region": "South America",
+      "gfpRank": 43,
+      "pinned": false,
+      "file": "countries/col.json"
+    },
+    {
+      "id": "irq",
+      "iso2": "IQ",
+      "name": "Iraq",
+      "region": "Middle East",
+      "gfpRank": 44,
+      "pinned": false,
+      "file": "countries/irq.json"
+    },
+    {
+      "id": "dnk",
+      "iso2": "DK",
+      "name": "Denmark",
+      "region": "Northern Europe",
+      "gfpRank": 45,
+      "pinned": false,
+      "file": "countries/dnk.json"
+    },
+    {
+      "id": "che",
+      "iso2": "CH",
+      "name": "Switzerland",
+      "region": "Central Europe",
+      "gfpRank": 46,
+      "pinned": false,
+      "file": "countries/che.json"
+    },
+    {
+      "id": "eth",
+      "iso2": "ET",
+      "name": "Ethiopia",
+      "region": "East Africa",
+      "gfpRank": 47,
+      "pinned": false,
+      "file": "countries/eth.json"
+    },
+    {
+      "id": "fin",
+      "iso2": "FI",
+      "name": "Finland",
+      "region": "Northern Europe",
+      "gfpRank": 48,
+      "pinned": false,
+      "file": "countries/fin.json"
+    },
+    {
+      "id": "chl",
+      "iso2": "CL",
+      "name": "Chile",
+      "region": "South America",
+      "gfpRank": 49,
+      "pinned": false,
+      "file": "countries/chl.json"
+    },
+    {
+      "id": "per",
+      "iso2": "PE",
+      "name": "Peru",
+      "region": "South America",
+      "gfpRank": 50,
+      "pinned": false,
+      "file": "countries/per.json"
+    },
+    {
+      "id": "ven",
+      "iso2": "VE",
+      "name": "Venezuela",
+      "region": "South America",
+      "gfpRank": 51,
+      "pinned": false,
+      "file": "countries/ven.json"
+    },
+    {
+      "id": "rou",
+      "iso2": "RO",
+      "name": "Romania",
+      "region": "Eastern Europe",
+      "gfpRank": 52,
+      "pinned": false,
+      "file": "countries/rou.json"
+    },
+    {
+      "id": "uzb",
+      "iso2": "UZ",
+      "name": "Uzbekistan",
+      "region": "Central Asia",
+      "gfpRank": 53,
+      "pinned": false,
+      "file": "countries/uzb.json"
+    },
+    {
+      "id": "are",
+      "iso2": "AE",
+      "name": "United Arab Emirates",
+      "region": "Middle East",
+      "gfpRank": 54,
+      "pinned": false,
+      "file": "countries/are.json"
+    },
+    {
+      "id": "cze",
+      "iso2": "CZ",
+      "name": "Czechia",
+      "region": "Central Europe",
+      "gfpRank": 55,
+      "pinned": false,
+      "file": "countries/cze.json"
+    },
+    {
+      "id": "mar",
+      "iso2": "MA",
+      "name": "Morocco",
+      "region": "North Africa",
+      "gfpRank": 56,
+      "pinned": true,
+      "file": "countries/mar.json"
+    }
+  ]
+}

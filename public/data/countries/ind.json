@@ -1,0 +1,870 @@
+{
+  "id": "ind",
+  "name": "India",
+  "iso2": "IN",
+  "region": "South Asia",
+  "globalRank": 4,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-arjun-mk-1arjun-mk-1a",
+      "branch": "Ground Troops",
+      "quantity": "124 (Mk 1) 2 (Mk 1A)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-t-90s-bhishma-t-90s-bhishma-mk-2-t-90-bhishma-mk-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-t-72m1-ajeyat-72-ajeya-mk-2-t-72-combat-improved-ajeya",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-zorawar",
+      "branch": "Ground Troops",
+      "quantity": "59 (on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-bmp-2-sarath",
+      "branch": "Ground Troops",
+      "quantity": "2,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-kestrel",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-namica",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-nbc-reconnaissance-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-carrier-mortar-tracked",
+      "branch": "Ground Troops",
+      "quantity": "220",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-drdo-armoured-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "275",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-kalyani-m4",
+      "branch": "Ground Troops",
+      "quantity": "126",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-quick-reaction-fighting-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-straton-plus",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-casspir",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ofb-aditya",
+      "branch": "Ground Troops",
+      "quantity": "1,600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-armado",
+      "branch": "Ground Troops",
+      "quantity": "1,300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-airawat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-marksman",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-rakshak",
+      "branch": "Ground Troops",
+      "quantity": "1,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-renault-sherpa",
+      "branch": "Ground Troops",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-drdo-prahaar-510",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-force-gurkha-4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-safari-storme",
+      "branch": "Ground Troops",
+      "quantity": "1,300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-xenon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-royal-enfield-bullet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-sumo",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-hilux",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-scorpio",
+      "branch": "Ground Troops",
+      "quantity": "3300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-scorpio-pik-up",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mahindra-550",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-maruti-suzuki-gypsy",
+      "branch": "Ground Troops",
+      "quantity": "35000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-fortuner",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-pajero",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-short-chassis-4-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-sportsman-6x6-atv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-ranger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-mrzr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-arctic-cat-alterra-tbx-700",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-jsw-kapidhwaj",
+      "branch": "Ground Troops",
+      "quantity": "96",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-bsv10-sindhu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-4-4-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "825",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-4x4-refueling-tanker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-lpta-713-tc",
+      "branch": "Ground Troops",
+      "quantity": "15,000+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-lpta-2038-hmv",
+      "branch": "Ground Troops",
+      "quantity": "1,239+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-stallion",
+      "branch": "Ground Troops",
+      "quantity": "70,000+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-beml-tatra",
+      "branch": "Ground Troops",
+      "quantity": "10,000+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-topchi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-ashok-leyland-fat-6-6-or-gun-towing-vehicle-6-6",
+      "branch": "Ground Troops",
+      "quantity": "450+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-scania-sba111",
+      "branch": "Ground Troops",
+      "quantity": "660",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-kraz-255",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-wzt-3m",
+      "branch": "Ground Troops",
+      "quantity": "352",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-vt-72b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-armoured-vehicle-tracked-light-repair",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-armoured-engineer-reconnaissance-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-mechanical-minefield-marking-equipment-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-hydrema",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-bridge-laying-tank-t-72",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-pontoonova-mostova-subravia",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-arjun-blt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-kartik-blt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1632",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-310",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-348",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-221",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-920",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-180",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-517",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-91",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-469",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-215",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-270",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-78",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-41",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-174",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-44",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-55",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-5340",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-680",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-222",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-235",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-295",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1365",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-208",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-4664",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-313",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1996",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-848",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1370",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-518",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-188",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-2501",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-368",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-204",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-31",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-48",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-420",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-916",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-186",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-147",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-317",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-117",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-2537",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-808",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Indian Army",
+      "List of countries by level of military equipment"
+    ]
+  }
+}

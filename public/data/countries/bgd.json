@@ -1,0 +1,709 @@
+{
+  "id": "bgd",
+  "name": "Bangladesh",
+  "iso2": "BD",
+  "region": "South Asia",
+  "globalRank": 37,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-battle-dress-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-codan-2110m",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-vhf-90m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-sta-r-173",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-prc-2080",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-prc-2090",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-radio-relay-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-motorola-vxr-9000u",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-leonardo-mh-313x",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-cd-115e",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-r-149ma3",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-cf98",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-type-54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bersa-thunder-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-kriss-vector-gen-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bd-08",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-zastava-m59-66",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bd-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-rpd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-arsenal-mg-1ms",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-type-80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-zastava-m87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-cyclone-hsr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-ax308",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-sc-76-thunderbolt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-rpa-rangemaster",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-dragunov-sniper-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-arges-84-bd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-stk-40-agl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-milkor-mgl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-m60-rifle-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-t-59-g",
+      "branch": "Ground Troops",
+      "quantity": "174",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-t-69-ii-g",
+      "branch": "Ground Troops",
+      "quantity": "58",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-mbt-2000",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-vt-5",
+      "branch": "Ground Troops",
+      "quantity": "44+ upto 88 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-btr-80",
+      "branch": "Ground Troops",
+      "quantity": "645 plus/minus (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-maxxpro",
+      "branch": "Ground Troops",
+      "quantity": "81-141 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-tata-mrap",
+      "branch": "Ground Troops",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-otokar-cobra-ii",
+      "branch": "Ground Troops",
+      "quantity": "152-213 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-otokar-cobra",
+      "branch": "Ground Troops",
+      "quantity": "36-44 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bov-m11",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-type-85-afv",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-slc-2",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-skyguard-3",
+      "branch": "Ground Troops",
+      "quantity": "4-8 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-fm-90-s-radar",
+      "branch": "Ground Troops",
+      "quantity": "6-12 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-fw-2",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-type-84",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bozena-5",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-thwaites-dumper-2722e",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-tcm-fd-50-t-8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-d4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-d6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-d7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-d8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-doosan-solar-210-w-v",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-f-7",
+      "branch": "Air Force",
+      "quantity": "~32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-130",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-10",
+      "branch": "Air Force",
+      "quantity": "0 (20–24 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurofighter-typhoon",
+      "branch": "Air Force",
+      "quantity": "0 (12+4 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-35",
+      "branch": "Air Force",
+      "quantity": "0 (40–48 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-jf-17-thunder",
+      "branch": "Air Force",
+      "quantity": "0 (16 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-32",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-let-l-410-turbolet",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bell-uh-1n-twin-huey",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw139",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-129-atak",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-grob-g-115",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-nanchang-cj-6",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-grob-g-120",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-hongdu-jl-8",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-ft-7",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bell-206",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw119",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-selex-es-falco",
+      "branch": "Air Force",
+      "quantity": "2 (Unconfirmed Status)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-selex-es-falco-evo",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-selex-es-falco-astore",
+      "branch": "Air Force",
+      "quantity": "2-3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-208",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-152-aerobat",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-casa-c-295",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-diamond-da40",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bell-407",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as365",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60-black-hawk",
+      "branch": "Air Force",
+      "quantity": "4-6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-baykar-bayraktar-tb2",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bramor-c4eye",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-12b-wasp-ae",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-dornier-228",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw109",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Bangladesh Army",
+      "List of active Bangladesh military aircraft"
+    ]
+  }
+}

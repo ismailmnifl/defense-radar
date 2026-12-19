@@ -1,0 +1,870 @@
+{
+  "id": "uzb",
+  "name": "Uzbekistan",
+  "iso2": "UZ",
+  "region": "Central Asia",
+  "globalRank": 53,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-makarov-pm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-psm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-fort-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-ak-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-aks-74u",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-rpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-rpk-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-pk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-nsv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-m141-bunker-defeat-munition",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-9m14-malyutka",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-9k111-fagot",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-t-80",
+      "branch": "Ground Troops",
+      "quantity": "100+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-t-72",
+      "branch": "Ground Troops",
+      "quantity": "100+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-t-64",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-t-62",
+      "branch": "Ground Troops",
+      "quantity": "170",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-brdm-2",
+      "branch": "Ground Troops",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-brm-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-bmp-2",
+      "branch": "Ground Troops",
+      "quantity": "270",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-btr-82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-bmp-1",
+      "branch": "Ground Troops",
+      "quantity": "180",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-bmd-2",
+      "branch": "Ground Troops",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-bmd-1",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-oshkosh-m-atv",
+      "branch": "Ground Troops",
+      "quantity": "308",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-international-maxxpro",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-cougar",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-typhoon-k",
+      "branch": "Ground Troops",
+      "quantity": "100+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-ejder-yalcin-4x4",
+      "branch": "Ground Troops",
+      "quantity": "24 (1000)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-tarlon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-tigr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-qalqon",
+      "branch": "Ground Troops",
+      "quantity": "The Qalqon-1 and Qalqon-2 vari",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-aksum-armored-cars",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-btr-80",
+      "branch": "Ground Troops",
+      "quantity": "210",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-btr-70",
+      "branch": "Ground Troops",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-btr-60",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-btr-d",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-arslon-8x8",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-arslon-6x6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-maxxpro",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-bm-21-grad",
+      "branch": "Ground Troops",
+      "quantity": "113",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-bm-27-uragan",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-hq-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-hq-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-hq-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2s1-gvozdika",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2s3-akatsiya",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2s5-giatsint-s",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2s7-pion",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2s9-nona",
+      "branch": "Ground Troops",
+      "quantity": "54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-to-fon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2a18",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-2a36-giatsint-b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-mt-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-mig-29",
+      "branch": "Ground Troops",
+      "quantity": "38+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-27",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of the Republic of Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1632",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-310",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-348",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-221",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-920",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-180",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-517",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-91",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-469",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-215",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-270",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-78",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-41",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-174",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-44",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-55",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-5340",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-680",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-222",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-235",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-295",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1365",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-208",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-4664",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-313",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1996",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-848",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-1370",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-518",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-188",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-2501",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-368",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-204",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-31",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-48",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-420",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-916",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-186",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-147",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-317",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-117",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-2537",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    },
+    {
+      "equipmentId": "eq-808",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of countries by level of military equipment)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Armed Forces of the Republic of Uzbekistan",
+      "List of countries by level of military equipment"
+    ]
+  }
+}

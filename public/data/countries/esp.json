@@ -1,0 +1,449 @@
+{
+  "id": "esp",
+  "name": "Spain",
+  "iso2": "ES",
+  "region": "Southern Europe",
+  "globalRank": 18,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-kcb-77-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-usp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-glock-43",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-h-k-usp-sd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ump-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ump-45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36e",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-arctic-warfare",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mg4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mg5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mg3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-m-60-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-browning-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ag-36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-sb-lag-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-mk-19-mod3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-instalaza-c90-cr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-instalaza-alcot-n-100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-spike",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-tow-2a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-2e",
+      "branch": "Ground Troops",
+      "quantity": "219",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-2a4",
+      "branch": "Ground Troops",
+      "quantity": "55",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-centauro",
+      "branch": "Ground Troops",
+      "quantity": "84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-vec-m1",
+      "branch": "Ground Troops",
+      "quantity": "135",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-pizarro",
+      "branch": "Ground Troops",
+      "quantity": "204",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-vcpc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-bandvagn-206",
+      "branch": "Ground Troops",
+      "quantity": "47 20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-m113",
+      "branch": "Ground Troops",
+      "quantity": "800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-tracked-support-vehicle-vac",
+      "branch": "Ground Troops",
+      "quantity": "36/394",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-pegaso-bmr",
+      "branch": "Ground Troops",
+      "quantity": "648",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-vcr-8x8-dragon",
+      "branch": "Ground Troops",
+      "quantity": "121/348",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-rg-31-nyala",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-lmv",
+      "branch": "Ground Troops",
+      "quantity": "346",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-uro-vamtac",
+      "branch": "Ground Troops",
+      "quantity": "+3000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-santana-anibal",
+      "branch": "Ground Troops",
+      "quantity": "1000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-quatripol-q-150d",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-einsa-mm-1a-mk-2-falcata",
+      "branch": "Ground Troops",
+      "quantity": "29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-einsa-net-n",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-nissan",
+      "branch": "Ground Troops",
+      "quantity": "1200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-iturri-vmtt-landtrek",
+      "branch": "Ground Troops",
+      "quantity": "600/4500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-ford-ranger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-citro-n-jumpy",
+      "branch": "Ground Troops",
+      "quantity": "68",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-uro",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-eurocargo",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-pegaso",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-trakker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-renault-trucks",
+      "branch": "Ground Troops",
+      "quantity": "50/293",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-iveco",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-m-548",
+      "branch": "Ground Troops",
+      "quantity": "158",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-cz-10-25e",
+      "branch": "Ground Troops",
+      "quantity": "38",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-pizarro-cev",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-rec",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-m47er3",
+      "branch": "Ground Troops",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-bmr-m1-vcz",
+      "branch": "Ground Troops",
+      "quantity": "33",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-centauro-rec",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Spanish Army"
+    ]
+  }
+}

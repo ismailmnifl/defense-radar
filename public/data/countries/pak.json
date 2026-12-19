@@ -1,0 +1,870 @@
+{
+  "id": "pak",
+  "name": "Pakistan",
+  "iso2": "PK",
+  "region": "South Asia",
+  "globalRank": 14,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-oto-melara-76-mm-gun",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-pj-26",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-85",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-90",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-55",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-gokdeniz",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-phalanx",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-730b",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-1130-golden-shield",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-h-pj-13",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-smash-200-25-stop",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-smash-200-30",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-stamp",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-am-39",
+      "branch": "Navy",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-agm-84",
+      "branch": "Navy",
+      "quantity": "~50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-taimoor",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-cm-501ga",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-camm-er",
+      "branch": "Navy",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-fm-90n",
+      "branch": "Navy",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-ly-60n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-ly-80n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-anza",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Navy",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-babur-3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-harbah",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-cm-302",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-c-802a",
+      "branch": "Navy",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-yj-18e",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-cm-708unb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-sm-39",
+      "branch": "Navy",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-rgm-84",
+      "branch": "Navy",
+      "quantity": "~50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-ugm-84l",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-rim-66-standard",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-c-602",
+      "branch": "Navy",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-zarb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-p282-smash",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-87-240-mm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-rdc-32",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-a244-s",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-f-17p-mod-2",
+      "branch": "Navy",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-dm2a4",
+      "branch": "Navy",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-yu-7",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-mark-46",
+      "branch": "Navy",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-mark-32",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-eghraaq",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-starfish",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-stonefish",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-hk-g3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-sig-516",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-sig-sg-552",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-steyr-aug",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-cw39",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mg3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-m249-saw",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-pk-16",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-svd-dragunov",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-gids-light-weight-combat-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-bh-a-140-150",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-sbh-400",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-ach",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-bk-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-pak-10-s10-nbc-respirator",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-mf-11-fmj-05",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-khaki",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-semi-pixelated-arid-desert-pattern",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-woodland",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-universal-camouflage-pattern",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-six-color-desert-battle-dress-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-nij-level-iiia",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-level-iii-iv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-tarsier",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-skua-lr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-avs-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-advanced-combat-optical-gunsight",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-eotech",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-compm2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-compm4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-peq-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-an-peq-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-elcan-specter",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-schmidt-bender-pm-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hensoldt-zeiss-4x24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-pso-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p229",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-usp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-p30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-p9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-p11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-glock-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-glock-26",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-pof-eye",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-fn-five-seven",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-p7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5sd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-colt-m635",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-hk-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-type-81",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    },
+    {
+      "equipmentId": "eq-fn-f2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Pakistan Navy",
+      "List of equipment of the Pakistan Army"
+    ]
+  }
+}

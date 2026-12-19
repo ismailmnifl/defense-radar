@@ -1,0 +1,449 @@
+{
+  "id": "isr",
+  "name": "Israel",
+  "iso2": "IL",
+  "region": "Middle East",
+  "globalRank": 15,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-jericho-941",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-beretta-m1951",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-p11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-imi-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-ingram-mac-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-x95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-suppressed-ruger-10-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-tavor-x95-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-tavor-tar-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m4a1-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m16a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m16a2-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-car-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-imi-galil",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-imi-micro-galil-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-ak-47",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-imi-negev",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-negev-ux",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m1919-browning-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-negev-ng7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-pkm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m60-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-browning-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-armsel-striker-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m4a1-kala-sa-ar-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-sr-25-mk-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-tavor-x-95l-micro-tavor-kala-im-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m24-sws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-idf-modernized-m24-sws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-mauser-86sr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-barak-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-mcmillan-tac-50-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-mrad",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-barrett-rec10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-iwi-dan-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m26a2-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-idf-m48-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-b-300-shipon-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m72-law-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m141-bdm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-matador-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-m320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-mk-47-striker-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-spike-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-bgm-71-tow-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-lahat-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-mapats-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-nimrod-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-merkava-mark-4m",
+      "branch": "Ground Troops",
+      "quantity": "~400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    },
+    {
+      "equipmentId": "eq-merkava-mark-iv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Israel Defense Forces)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Israel Defense Forces"
+    ]
+  }
+}

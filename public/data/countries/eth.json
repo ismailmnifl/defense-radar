@@ -1,0 +1,534 @@
+{
+  "id": "eth",
+  "name": "Ethiopia",
+  "iso2": "ET",
+  "region": "East Africa",
+  "globalRank": 47,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-mich-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-iotv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-ethiopian-battle-dress-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-m81-woodland",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-dress-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-pm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-cz-52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-mab-38",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-pps-43",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-schermuly-multi-purpose-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-et-97-1-1-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-et-97-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-kl-133",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-vz-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-gafat-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-tavor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-car-816",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-bm-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-model-1949",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-vz-52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-sks",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-browning-m1918fn-mle-30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-rp-46",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-rpd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-rpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-pkm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-kpv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-psl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-m79",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-qlz-87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-9m14-malyutka",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-9k111-fagot",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-9m133-kornet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-bgm-71-tow",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-b-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-b-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-t-72",
+      "branch": "Ground Troops",
+      "quantity": "221",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-t-54-t-55",
+      "branch": "Ground Troops",
+      "quantity": "240",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-t-62",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-cadillac-v-150",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-ze-ev",
+      "branch": "Ground Troops",
+      "quantity": "369",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-6h2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-m1895-bayonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bulgarian-land-forces-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bulgarian-military-police-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-multicam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bulgarian-air-force-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pf-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-om-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pmk-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pde-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-pmg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ach-bts",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sps-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-eod-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-diana-m40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-diana-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-diana-tt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-makarov",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-sp2022",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Bulgarian Armed Forces)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Ethiopian Army",
+      "List of modern equipment of the Bulgarian Armed Forces"
+    ]
+  }
+}

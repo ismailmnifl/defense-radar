@@ -1,0 +1,449 @@
+{
+  "id": "deu",
+  "name": "Germany",
+  "iso2": "DE",
+  "region": "Western Europe",
+  "globalRank": 12,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-type-212a-u-boot-klasse-212-a",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-u-32",
+      "branch": "Navy",
+      "quantity": "S182",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-u-33",
+      "branch": "Navy",
+      "quantity": "S183",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-u-34",
+      "branch": "Navy",
+      "quantity": "S184",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-u-35",
+      "branch": "Navy",
+      "quantity": "S185",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-u-36",
+      "branch": "Navy",
+      "quantity": "S186",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-brandenburg-type-f123",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-schleswig-holstein",
+      "branch": "Navy",
+      "quantity": "F216",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bayern",
+      "branch": "Navy",
+      "quantity": "F217",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mecklenburg-vorpommern",
+      "branch": "Navy",
+      "quantity": "F218",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sachsen-classtype-f124",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hamburg",
+      "branch": "Navy",
+      "quantity": "F220",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hessen",
+      "branch": "Navy",
+      "quantity": "F221",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-baden-w-rttemberg-classtype-f125",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nordrhein-westfalen",
+      "branch": "Navy",
+      "quantity": "F223",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sachsen-anhalt",
+      "branch": "Navy",
+      "quantity": "F224",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rheinland-pfalz",
+      "branch": "Navy",
+      "quantity": "F225",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-braunschweig-classtype-k130-batch-1",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-magdeburg",
+      "branch": "Navy",
+      "quantity": "F261",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-erfurt",
+      "branch": "Navy",
+      "quantity": "F262",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-oldenburg",
+      "branch": "Navy",
+      "quantity": "F263",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ludwigshafen-am-rhein",
+      "branch": "Navy",
+      "quantity": "F264",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-braunschweig-classtype-k130-batch-2",
+      "branch": "Navy",
+      "quantity": "1 (+4 under construction)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ensdorf-classtype-352",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-siegburg",
+      "branch": "Navy",
+      "quantity": "M1098",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-frankenthal-classtype-332",
+      "branch": "Navy",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-weilheim",
+      "branch": "Navy",
+      "quantity": "M1059",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rottweil",
+      "branch": "Navy",
+      "quantity": "M1061",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sulzbach-rosenberg",
+      "branch": "Navy",
+      "quantity": "M1062",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bad-bevensen",
+      "branch": "Navy",
+      "quantity": "M1063",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-gr-mitz",
+      "branch": "Navy",
+      "quantity": "M1064",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dillingen",
+      "branch": "Navy",
+      "quantity": "M1065",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bad-rappenau",
+      "branch": "Navy",
+      "quantity": "M1067",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-datteln",
+      "branch": "Navy",
+      "quantity": "M1068",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-homburg",
+      "branch": "Navy",
+      "quantity": "M1069",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-oste-type-423",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-oker",
+      "branch": "Navy",
+      "quantity": "A53",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-alster",
+      "branch": "Navy",
+      "quantity": "A50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-boomeranger-speedboat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-fassmer-sfb-10-1-special-force-boat",
+      "branch": "Navy",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-zodiac-hurricane-h1010",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-11m-nswrib-naval-special-warfare-rigid-inflatable-boat",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-berlin-type-702",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-frankfurt-am-main",
+      "branch": "Navy",
+      "quantity": "A1412",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bonn",
+      "branch": "Navy",
+      "quantity": "A1413",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rh-n-type-704",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-spessart",
+      "branch": "Navy",
+      "quantity": "A1442",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-elbe-type-404",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mosel",
+      "branch": "Navy",
+      "quantity": "A512",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rhein",
+      "branch": "Navy",
+      "quantity": "A513",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-werra",
+      "branch": "Navy",
+      "quantity": "A514",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-main",
+      "branch": "Navy",
+      "quantity": "A515",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-donau",
+      "branch": "Navy",
+      "quantity": "A516",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ut722l",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-abs",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nordstrand-type-725a",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-langeness",
+      "branch": "Navy",
+      "quantity": "Y819",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-vogelsand",
+      "branch": "Navy",
+      "quantity": "Y816",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nordstrand-classtype-725b",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-scharh-rn",
+      "branch": "Navy",
+      "quantity": "Y815",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_active_German_Navy_ships"
+    ]
+  }
+}

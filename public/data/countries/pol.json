@@ -1,0 +1,681 @@
+{
+  "id": "pol",
+  "name": "Poland",
+  "iso2": "PL",
+  "region": "Eastern Europe",
+  "globalRank": 21,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-he-m-hp-05",
+      "branch": "Ground Troops",
+      "quantity": "50,000/93,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-he-m-hbt-02",
+      "branch": "Ground Troops",
+      "quantity": "20,000/~300,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-he-m-hb-04",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-he-m-wz-2005",
+      "branch": "Ground Troops",
+      "quantity": "?/84,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-he-m-ha-03",
+      "branch": "Ground Troops",
+      "quantity": "+2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hc-98",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-acvc-h",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-wz-93-pantera",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-wz-93-pantera-pustynna",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-k-03-ry",
+      "branch": "Ground Troops",
+      "quantity": "7500 by 2027 ~220,000 by 2029",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-olv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kwm-01",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kwm-02",
+      "branch": "Ground Troops",
+      "quantity": "39,700",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-plate-carrier-gryf",
+      "branch": "Ground Troops",
+      "quantity": "?/45,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kkz-01",
+      "branch": "Ground Troops",
+      "quantity": "?/40,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-wz-939-mon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-wz-933-mon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-maska-mp-5",
+      "branch": "Ground Troops",
+      "quantity": "~110,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-maska-mp-6",
+      "branch": "Ground Troops",
+      "quantity": "~28,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-foo-1",
+      "branch": "Ground Troops",
+      "quantity": "~25,500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mu-3m",
+      "branch": "Ground Troops",
+      "quantity": "~128",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mu-3am",
+      "branch": "Ground Troops",
+      "quantity": "~554",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mu-3adm",
+      "branch": "Ground Troops",
+      "quantity": "~673",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-pcs-5m",
+      "branch": "Ground Troops",
+      "quantity": "~125",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-npl-1m",
+      "branch": "Ground Troops",
+      "quantity": "~140",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sct-rubin",
+      "branch": "Ground Troops",
+      "quantity": "~45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fonet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-topaz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hms-c3is-ja-min",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bms-sitaware-frontline",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ad-2000",
+      "branch": "Ground Troops",
+      "quantity": "N/A 1200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ad-95-dedal",
+      "branch": "Ground Troops",
+      "quantity": "3800 N/A N/A N/A",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-tpds-llt",
+      "branch": "Ground Troops",
+      "quantity": "33",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kilo",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-oliver-hazard-perry",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-todd-pacific-shipyards-los-angeles-division",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-kaszub",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-gawron-classmeko-a100pl",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orkan",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-piorun",
+      "branch": "Navy",
+      "quantity": "422",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-grom",
+      "branch": "Navy",
+      "quantity": "423",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-kontradmiral-xawery-czernicki",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-kormoran-2",
+      "branch": "Navy",
+      "quantity": "3(+ 3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-albatros",
+      "branch": "Navy",
+      "quantity": "602",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-mewa",
+      "branch": "Navy",
+      "quantity": "603",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-gardno",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-bukowo",
+      "branch": "Navy",
+      "quantity": "632",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-d-bie",
+      "branch": "Navy",
+      "quantity": "633",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-jamno",
+      "branch": "Navy",
+      "quantity": "634",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-mielno",
+      "branch": "Navy",
+      "quantity": "635",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-wicko",
+      "branch": "Navy",
+      "quantity": "636",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-resko",
+      "branch": "Navy",
+      "quantity": "637",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-sarbsko",
+      "branch": "Navy",
+      "quantity": "638",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-necko",
+      "branch": "Navy",
+      "quantity": "639",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-nak-o",
+      "branch": "Navy",
+      "quantity": "640",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-dru-no",
+      "branch": "Navy",
+      "quantity": "641",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-ha-cza",
+      "branch": "Navy",
+      "quantity": "642",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-mamry",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-wigry",
+      "branch": "Navy",
+      "quantity": "644",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-niardwy",
+      "branch": "Navy",
+      "quantity": "645",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-wdzydze",
+      "branch": "Navy",
+      "quantity": "646",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-lublin",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-gniezno",
+      "branch": "Navy",
+      "quantity": "822",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-krak-w",
+      "branch": "Navy",
+      "quantity": "823",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-pozna",
+      "branch": "Navy",
+      "quantity": "824",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-toru",
+      "branch": "Navy",
+      "quantity": "825",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-716",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-ktr-12",
+      "branch": "Navy",
+      "quantity": "852",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-ktr-13",
+      "branch": "Navy",
+      "quantity": "853",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-piast",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-lech",
+      "branch": "Navy",
+      "quantity": "282",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-zbyszko",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-ma-ko",
+      "branch": "Navy",
+      "quantity": "R-15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-nawigator",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-hydrograf",
+      "branch": "Navy",
+      "quantity": "263",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-ba-tyk",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-b199",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-heweliusz",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-arctowski",
+      "branch": "Navy",
+      "quantity": "266",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-b860",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-semko",
+      "branch": "Navy",
+      "quantity": "H-12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-przemko",
+      "branch": "Navy",
+      "quantity": "H-13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-gniewko",
+      "branch": "Navy",
+      "quantity": "H-1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-mieszko",
+      "branch": "Navy",
+      "quantity": "H-2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-orp-leszko",
+      "branch": "Navy",
+      "quantity": "H-3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-h-900-ii",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-h-960",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-b820",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-wildcat-40",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-4234",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-4142",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-m35-mw",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    },
+    {
+      "equipmentId": "eq-kormoran",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Polish_Navy)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_equipment_of_the_Polish_Land_Forces",
+      "List_of_ships_of_the_Polish_Navy"
+    ]
+  }
+}

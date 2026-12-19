@@ -1,0 +1,415 @@
+{
+  "id": "bra",
+  "name": "Brazil",
+  "iso2": "BR",
+  "region": "South America",
+  "globalRank": 11,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-imbel-m973",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-taurus-m975",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-imbel-md1-gc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-taurus-m972",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-taurus-smt-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5sd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ump",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-fuzil-7-62-mm-m964",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-fuzil-7-62mm-m964-a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-mosquet-o-7-62-mm-m968",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-imbel-ia2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-colt-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-mossberg-590a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-boito",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-cbc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-browning-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-fuzil-metralhadora-7-62-m964-fap",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-m971-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-mg3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-imbel-aglc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-remington-m40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-remington-msr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-m110-semi-automatic-sniper-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-m79",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-condor-am-600",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-st-engineering-40gl-mk1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-at4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-taurus-pt92af",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-taurus-pt-24-7g2",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-taurus-mt-9a",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5sd",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5ka4",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-imi-mini-uzi",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-mauser-1908",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-safn-49",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-m1-garand",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-fn-fal",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-colt-m16a2",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-colt-m4",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-mossberg-590",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-fuzil-autom-tico-pesado",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-browning-m2hb",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-parker-hale-m85",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-pgm-ultima-ratio",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-pgm-hecate-ii",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-sb-lag-40",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Marines",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of modern equipment of the Brazilian Army",
+      "List of equipment of the Brazilian Marine Corps"
+    ]
+  }
+}

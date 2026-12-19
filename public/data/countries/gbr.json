@@ -1,0 +1,633 @@
+{
+  "id": "gbr",
+  "name": "United Kingdom",
+  "iso2": "GB",
+  "region": "Western Europe",
+  "globalRank": 8,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-jet",
+      "branch": "Air Force",
+      "quantity": "111",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-propeller",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rotorcraft",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-glider",
+      "branch": "Air Force",
+      "quantity": "52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-uav",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-helicopter",
+      "branch": "Air Force",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rotorcraft-uav",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-high-altitude-pseudo-satellite",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-glock-17-l131a1-glock-19-l137a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-sa80-l85a2-l85a3-l22a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-lmt-mws-mars-h-l129a1-l129a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-colt-c8-l119a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-colt-c8-iur-l119a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-ks-1-rifle-l403a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-l3a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-kukri",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-awm-l115a3-l115a4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-as50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82-l135a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5-l92a1-l91a1-l80a1-l90a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag-l7a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning-qcb-l1a2-l111a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m4-super-90-l128a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-remington-model-870-l74a1-l74a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ag36-l123a2-l123a3-heckler-koch-ag-c-eglm-l17a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-gmg-l134a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
+    },
+    {
+      "equipmentId": "eq-vanguard",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-victorious",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-vigilant",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-vengeance",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-astute",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-ambush",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-artful",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-audacious",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-anson",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-agamemnon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-queen-elizabeth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-prince-of-wales",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-type-45-destroyer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dauntless",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-diamond",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dragon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-defender",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-duncan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-type-23-frigate",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-sutherland",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-kent",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-portland",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-st-albans",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-river",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-severn",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-mersey",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-forth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-medway",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-trent",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-tamar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-spey",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hunt",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-cattistock",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-brocklesby",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-middleton",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-hurworth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sandown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-archer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-biter",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-smiter",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-pursuer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-blazer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dasher",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-puncher",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-charger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-ranger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-trumpeter",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-express",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-example",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-explorer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-exploit",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-tracker",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-raider",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-cutlass",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hms-dagger",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-scott",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sea",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-aln-139",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-buccaneer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sea-vixen",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Navy_ships)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_active_United_Kingdom_military_aircraft",
+      "List_of_equipment_of_the_British_Army",
+      "List_of_active_Royal_Navy_ships"
+    ]
+  }
+}

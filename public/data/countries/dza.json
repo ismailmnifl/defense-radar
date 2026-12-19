@@ -1,0 +1,870 @@
+{
+  "id": "dza",
+  "name": "Algeria",
+  "iso2": "DZ",
+  "region": "North Africa",
+  "globalRank": 27,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-t-90sa",
+      "branch": "Ground Troops",
+      "quantity": "600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-t-72m1",
+      "branch": "Ground Troops",
+      "quantity": "325",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-t-62",
+      "branch": "Ground Troops",
+      "quantity": "290",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-t-55amv",
+      "branch": "Ground Troops",
+      "quantity": "270",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bmp-2m",
+      "branch": "Ground Troops",
+      "quantity": "760",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bmp-2",
+      "branch": "Ground Troops",
+      "quantity": "220",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bmpt-72-terminator-2",
+      "branch": "Ground Troops",
+      "quantity": "26+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bmpt-62",
+      "branch": "Ground Troops",
+      "quantity": "13+ shown in the Algerian Mili",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-kornet-em",
+      "branch": "Ground Troops",
+      "quantity": "28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-brdm-2",
+      "branch": "Ground Troops",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-panhard-aml-60",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-tpz-fuchs-2",
+      "branch": "Ground Troops",
+      "quantity": "1034",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-nimr-ii",
+      "branch": "Ground Troops",
+      "quantity": "3000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-panhard-m3",
+      "branch": "Ground Troops",
+      "quantity": "55",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-btr-80",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-btr-60",
+      "branch": "Ground Troops",
+      "quantity": "250",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-ot-64-skot",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bcl-m5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-maxxpro-mrap",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-humvee",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sprinter",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-unimog",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-axor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-zetros",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-actros",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-snvi-m120",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-snvi-m230",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-snvi-m350",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mtu-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-imr-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-brem-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-m58-miclic",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-liebherr-g-bkf",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-plz-45",
+      "branch": "Ground Troops",
+      "quantity": "~54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-2s1-gvozdika",
+      "branch": "Ground Troops",
+      "quantity": "140",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-2s3-akatsiya",
+      "branch": "Ground Troops",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-d-44",
+      "branch": "Ground Troops",
+      "quantity": "80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mt-12",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-d-30",
+      "branch": "Ground Troops",
+      "quantity": "160",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-m-30",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-m-1931-37",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-d-74",
+      "branch": "Ground Troops",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-m-46",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-ml-20",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-wa-021",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-m-37",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-w86",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-sm-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-120-pm-43-mortar",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-160mm-mortar-m1943",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-iskander-e",
+      "branch": "Ground Troops",
+      "quantity": "48 Launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-tos-1a",
+      "branch": "Ground Troops",
+      "quantity": "52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-sr-5",
+      "branch": "Ground Troops",
+      "quantity": "70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bm-30-smerch",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-bm-21-grad",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-pantsir-s1-sm",
+      "branch": "Ground Troops",
+      "quantity": "108",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-zpu-2-4",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-zu-23-2",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-zsu-23-4-shilka",
+      "branch": "Ground Troops",
+      "quantity": "~225",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-mas-36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-karabiner-98k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-sks",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-47",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-74m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-103",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-amd-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-zastava-m70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-56-assault-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-mpi-km",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-vz-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-kbk-akms",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-68",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-bushmaster-xm-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m16-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-stg-44",
+      "branch": "Ground Troops",
+      "quantity": "2,200+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-norinco-cq",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-daewoo-k2c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-fn-fal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-heckler-and-koch-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-mosin-nagant",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-dragunov-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-psl-fpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-tabuk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m14-ebr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-elmech-em-992",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-steyr-ssg-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-am-50-sayyad",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m99",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-pk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-67-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mg3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m249",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rp-46",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-81",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-browning-m1919a6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-kgk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-kpv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-benelli-m3-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-franchi-spas-12-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-double-barreled-shotgun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-beretta-m9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-beretta-m1951",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-walther-p99",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-makarov-pm-pistol",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-mk-2-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m62-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rgd-5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Algerian Land Forces",
+      "List of military equipment of the Islamic State"
+    ]
+  }
+}

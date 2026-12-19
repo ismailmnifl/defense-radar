@@ -1,0 +1,723 @@
+{
+  "id": "fra",
+  "name": "France",
+  "iso2": "FR",
+  "region": "Western Europe",
+  "globalRank": 6,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-bariolage-multi-environnement",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-camouflage-bte",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-camouflage-bzd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-camouflage-bze",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-com-fst-specific-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-casque-tc-f-nvg-v2casque-tc-3001-3002",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-ops-core-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-casque-f-lincasque-balistique-f3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-structure-modulaire-balistique",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-com-fst-specific-ballistic-vests",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-haix-centre-europe",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-meindl-desert-defence",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-vector-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-jim-lr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-jim-compact",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-moskito-ti",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-thales-jvn-o-nyx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-thales-jvn-bonie-hp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-f-lin-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-pamas-g1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-hk-usp-compact-tactical",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp5-a5hk-mp5-sd3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-hk-mp7-a1hk-mp7-a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-famas-f1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-hk416-f-hk416-d14-5rshk416-a5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-mcx-virtus",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sg-553",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-ak-47",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-h-pr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-hk-417",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-pgm-ultima-ratio",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-cadex-cdx-40-shadow",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-pgm-h-cate-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m107",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi-para",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-evolys",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-mag-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-m134-minigun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-triomphant",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-le-t-m-raire",
+      "branch": "Navy",
+      "quantity": "S617",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-le-vigilant",
+      "branch": "Navy",
+      "quantity": "S618",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dcn-dcns",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rubis",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-suffren",
+      "branch": "Navy",
+      "quantity": "4(+2 to be delivered)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-duguay-trouin",
+      "branch": "Navy",
+      "quantity": "S636",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tourville",
+      "branch": "Navy",
+      "quantity": "S637",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-de-grasse",
+      "branch": "Navy",
+      "quantity": "S638",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tonnerre",
+      "branch": "Navy",
+      "quantity": "L9014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dixmude",
+      "branch": "Navy",
+      "quantity": "L9015",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-e-dar",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-eda-s",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-arquebuse",
+      "branch": "Navy",
+      "quantity": "L9101",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bombarde",
+      "branch": "Navy",
+      "quantity": "L9102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-javeline",
+      "branch": "Navy",
+      "quantity": "L9103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-pertuisane",
+      "branch": "Navy",
+      "quantity": "L9104",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-glaive",
+      "branch": "Navy",
+      "quantity": "L9105",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rapi-re",
+      "branch": "Navy",
+      "quantity": "L9112",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hallebarde",
+      "branch": "Navy",
+      "quantity": "L9113",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-horizon",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-chevalier-paul",
+      "branch": "Navy",
+      "quantity": "D621",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-aquitaine",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-lorraine",
+      "branch": "Navy",
+      "quantity": "D657",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-normandie",
+      "branch": "Navy",
+      "quantity": "D651",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-provence",
+      "branch": "Navy",
+      "quantity": "D652",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-languedoc",
+      "branch": "Navy",
+      "quantity": "D653",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-auvergne",
+      "branch": "Navy",
+      "quantity": "D654",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bretagne",
+      "branch": "Navy",
+      "quantity": "D655",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-amiral-ronarc-h",
+      "branch": "Navy",
+      "quantity": "0(+5 to be delivered)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-la-fayette",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-courbet",
+      "branch": "Navy",
+      "quantity": "F712",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-aconit",
+      "branch": "Navy",
+      "quantity": "F713",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-3-700-tonnes",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-gu-pratte",
+      "branch": "Navy",
+      "quantity": "F714",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-flor-al",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-prairial",
+      "branch": "Navy",
+      "quantity": "F731",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-niv-se",
+      "branch": "Navy",
+      "quantity": "F732",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-vent-se",
+      "branch": "Navy",
+      "quantity": "F733",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-vend-miaire",
+      "branch": "Navy",
+      "quantity": "F734",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-germinal",
+      "branch": "Navy",
+      "quantity": "F735",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-d-estienne-d-orves",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-confiance",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-la-r-solue",
+      "branch": "Navy",
+      "quantity": "P734",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-la-combattante",
+      "branch": "Navy",
+      "quantity": "P735",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-f-lix-bou",
+      "branch": "Navy",
+      "quantity": "4(+2 to be delivered)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-teriieroo-a-teriierooiterai",
+      "branch": "Navy",
+      "quantity": "P780",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-auguste-techer",
+      "branch": "Navy",
+      "quantity": "P781",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-jean-tranape",
+      "branch": "Navy",
+      "quantity": "P782",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-philippe-bernardino",
+      "branch": "Navy",
+      "quantity": "P783",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-flamant",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-cormoran",
+      "branch": "Navy",
+      "quantity": "P677",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-pluvier",
+      "branch": "Navy",
+      "quantity": "P678",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-pcg-ng",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-lap-rouse",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_equipment_of_the_French_Army",
+      "List_of_active_French_Navy_ships"
+    ]
+  }
+}

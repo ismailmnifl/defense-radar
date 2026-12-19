@@ -1,0 +1,870 @@
+{
+  "id": "che",
+  "name": "Switzerland",
+  "iso2": "CH",
+  "region": "Central Europe",
+  "globalRank": 46,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-soldatenmesser-08",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-bajonett-mod-1990",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig-p-220pistol-75",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig-pro-spc-2009pistol-03",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17-gen-4pistol-12-15-standard",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-glock-26pistol-12-kurz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5maschinenpistole",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-b-t-mp9-nmaschinenpistole-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig550sturmgewehr-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig552sturmgewehr-04",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig553sturmgewehr-07",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-lmt-mars-lsturmgewehr-25-sturmgewehr-25-kurz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimileichtes-maschinengewehr-05",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-w-f-mg-51-71maschinengewehr-51",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-w-f-mg-51-00maschinengewehr-51",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browningmaschinengewehr-63-93",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browningmaschinengewehr-07",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig-550sturmgewehr-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig751-sapr-sig-751-sapr-zielfernrohr-sturmgewehr-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-lmt-mws-mars-hzielfernrohr-sturmgewehr-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-42scharfsch-tzengewehr-04",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-42-a1scharfsch-tzengewehr-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-pgm-h-cate-iipr-zisions-sch-tzengewehr-04",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-remington-model-870mehrzweckgewehr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-p2a1raketenpistole-78hk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-ruag-hg-85",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-sig-gl-5040gewehraufsatz-97",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-b-t-gl06mehrzweckwerfer-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law-mk-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-panzerfaust-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-rgw-90-hh",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-nlaw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-bgm-71-tow-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-richtladung-96-light",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-richtladung-96-heavy",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-hpd-2-minepanzerabwehrmine-88",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-schuberth-gefechtshelm-m92schutzhelm-04",
+      "branch": "Ground Troops",
+      "quantity": "2006",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-schuberth-gefechtshelm-m100",
+      "branch": "Ground Troops",
+      "quantity": "2024",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-modular-ballistic-protectionballistischer-k-rperschutz-18",
+      "branch": "Ground Troops",
+      "quantity": "2022",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-paul-boy-technologiesabc-einsatzanz-ge-21",
+      "branch": "Ground Troops",
+      "quantity": "2023",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-paul-boy-technologiesabc-ausbildungsanz-ge",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-combat-clothing-2006kampfbekleidung-90-06",
+      "branch": "Ground Troops",
+      "quantity": "2006",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-med-eng",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-aku-tactical-kampfstiefel-schwer-19",
+      "branch": "Ground Troops",
+      "quantity": "2021",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-aku-tactical-kampfstiefel-schwer-14-gtx",
+      "branch": "Ground Troops",
+      "quantity": "2016",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-meindlkampfstiefel-schwer-08-agfa",
+      "branch": "Ground Troops",
+      "quantity": "2010",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-m-109-kawest-we",
+      "branch": "Ground Troops",
+      "quantity": "2009",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-smart-155",
+      "branch": "Ground Troops",
+      "quantity": "2004-05",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-laptopintaff-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-saph-simulator-m-109-kawest-we",
+      "branch": "Ground Troops",
+      "quantity": "1999",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-bofors-strix12-cm-minenwerfer-intelligentes-geschoss-96-stri",
+      "branch": "Ground Troops",
+      "quantity": "1998",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-expal-mx2-km-81-mm8-1cm-m-rser-19",
+      "branch": "Ground Troops",
+      "quantity": "2021",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-saab-bofors-dynamics-switzerland-mapam-81mmwurfgranaten-94",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-saab-bofors-dynamics-switzerland-81mmexplosiv-bungsgranaten-",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-expal-cargo-illumination",
+      "branch": "Ground Troops",
+      "quantity": "2025",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-expal-cargo-ir-illumination",
+      "branch": "Ground Troops",
+      "quantity": "2025",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-expal-cargo-smoke",
+      "branch": "Ground Troops",
+      "quantity": "2025",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-panasonic-cf-20-toughpad-taranis-sms-scouts",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-panasonic-fz-m1-toughpadtaranis-sms-ballistic",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
+      "equipmentId": "eq-mas-36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-karabiner-98k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-sks",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-47",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-74m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-103",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-ak-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-amd-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-zastava-m70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-56-assault-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-mpi-km",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-vz-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-kbk-akms",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-68",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-bushmaster-xm-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m16-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-stg-44",
+      "branch": "Ground Troops",
+      "quantity": "2,200+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-norinco-cq",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-daewoo-k2c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-fn-fal",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-heckler-and-koch-g3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-mosin-nagant",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-dragunov-svd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-psl-fpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-tabuk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m14-ebr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-elmech-em-992",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-steyr-ssg-69",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-am-50-sayyad",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m99",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-pk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-67-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-80",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mg3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m249",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rp-46",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rpk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-type-81",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-browning-m1919a6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-kgk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-dshk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-kpv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-benelli-m3-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-franchi-spas-12-citation-needed",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-double-barreled-shotgun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-glock-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-beretta-m9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-beretta-m1951",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-walther-p99",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-makarov-pm-pistol",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-mk-2-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-m62-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    },
+    {
+      "equipmentId": "eq-rgd-5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of military equipment of the Islamic State)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Swiss Army",
+      "List of military equipment of the Islamic State"
+    ]
+  }
+}

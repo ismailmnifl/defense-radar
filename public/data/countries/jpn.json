@@ -1,0 +1,807 @@
+{
+  "id": "jpn",
+  "name": "Japan",
+  "iso2": "JP",
+  "region": "East Asia",
+  "globalRank": 7,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-type-ii-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-ii-brown-dominant-winter-pattern",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-iii-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-jgsdf-desert-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m1-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "> 22,942",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p220",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-h-k-sfp9-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-minebea-pm-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-howa-type-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-howa-type-89",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-howa-type-64",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi-mk3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-sumitomo-type-62",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-sumitomo-type-74",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m24-a2-sniper-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417-g28e2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m67-fragmentation-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-beretta-glx-160",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-howa-type-96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-m4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-panzerfaust-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-79-jyu-mat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-87-chu-mat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-01-lmat",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m18-claymore-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-h-k-usp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-h-k-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-h-k-mp7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-hk417",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m203-grenade-launcher",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-milkor-mgl-m32a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-deon-march-f-compact-1x-8x24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-m5b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-eotech-exps3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-hirtenberger-m6c-640t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-l16-81mm-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-mo-120-rt",
+      "branch": "Ground Troops",
+      "quantity": "504",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-ctwv-mortar-carrier",
+      "branch": "Ground Troops",
+      "quantity": "0(+ 24 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-fh-70",
+      "branch": "Ground Troops",
+      "quantity": "480",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-oyashio",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kuroshio",
+      "branch": "Navy",
+      "quantity": "SS-596",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-takashio",
+      "branch": "Navy",
+      "quantity": "SS-597",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-yaeshio",
+      "branch": "Navy",
+      "quantity": "SS-598",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-setoshio",
+      "branch": "Navy",
+      "quantity": "SS-599",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-mochishio",
+      "branch": "Navy",
+      "quantity": "SS-600",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-s-ry",
+      "branch": "Navy",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-unry",
+      "branch": "Navy",
+      "quantity": "SS-502",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-hakury",
+      "branch": "Navy",
+      "quantity": "SS-503",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kenry",
+      "branch": "Navy",
+      "quantity": "SS-504",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-zuiry",
+      "branch": "Navy",
+      "quantity": "SS-505",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kokury",
+      "branch": "Navy",
+      "quantity": "SS-506",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-jinry",
+      "branch": "Navy",
+      "quantity": "SS-507",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-sekiry",
+      "branch": "Navy",
+      "quantity": "SS-508",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-seiry",
+      "branch": "Navy",
+      "quantity": "SS-509",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-sh-ry",
+      "branch": "Navy",
+      "quantity": "SS-510",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-t-ry",
+      "branch": "Navy",
+      "quantity": "SS-512",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-taigei",
+      "branch": "Navy",
+      "quantity": "5 (+3 being built)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-hakugei",
+      "branch": "Navy",
+      "quantity": "SS-514",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-jingei",
+      "branch": "Navy",
+      "quantity": "SS-515",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-raigei",
+      "branch": "Navy",
+      "quantity": "SS-516",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-chogei",
+      "branch": "Navy",
+      "quantity": "SS-517",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-izumo",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kaga",
+      "branch": "Navy",
+      "quantity": "CVM-184",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-hy-ga",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-ise",
+      "branch": "Navy",
+      "quantity": "DDH-182",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-sumi",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-shimokita",
+      "branch": "Navy",
+      "quantity": "LST 4002",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kunisaki",
+      "branch": "Navy",
+      "quantity": "LST 4003",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-1-go",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-yl-09",
+      "branch": "Navy",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-lcu-2001",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-yl-119",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-kong",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kirishima",
+      "branch": "Navy",
+      "quantity": "DDG-174",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-my-k",
+      "branch": "Navy",
+      "quantity": "DDG-175",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-ch-kai",
+      "branch": "Navy",
+      "quantity": "DDG-176",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-atago",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-ashigara",
+      "branch": "Navy",
+      "quantity": "DDG-178",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-maya",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-haguro",
+      "branch": "Navy",
+      "quantity": "DDG-180",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-asagiri",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-amagiri",
+      "branch": "Navy",
+      "quantity": "DD-154",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-hamagiri",
+      "branch": "Navy",
+      "quantity": "DD-155",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-setogiri",
+      "branch": "Navy",
+      "quantity": "DD-156",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-sawagiri",
+      "branch": "Navy",
+      "quantity": "DD-157",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-umigiri",
+      "branch": "Navy",
+      "quantity": "DD-158",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-murasame",
+      "branch": "Navy",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-harusame",
+      "branch": "Navy",
+      "quantity": "DD-102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-y-dachi",
+      "branch": "Navy",
+      "quantity": "DD-103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-kirisame",
+      "branch": "Navy",
+      "quantity": "DD-104",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-inazuma",
+      "branch": "Navy",
+      "quantity": "DD-105",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-samidare",
+      "branch": "Navy",
+      "quantity": "DD-106",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-ikazuchi",
+      "branch": "Navy",
+      "quantity": "DD-107",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-akebono",
+      "branch": "Navy",
+      "quantity": "DD-108",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-ariake",
+      "branch": "Navy",
+      "quantity": "DD-109",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-takanami",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-onami",
+      "branch": "Navy",
+      "quantity": "DD-111",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-makinami",
+      "branch": "Navy",
+      "quantity": "DD-112",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-sazanami",
+      "branch": "Navy",
+      "quantity": "DD-113",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_equipment_of_the_Japan_Ground_Self-Defense_Force",
+      "List_of_active_Japan_Maritime_Self-Defense_Force_ships"
+    ]
+  }
+}

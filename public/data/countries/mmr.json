@@ -1,0 +1,758 @@
+{
+  "id": "mmr",
+  "name": "Myanmar",
+  "iso2": "MM",
+  "region": "Southeast Asia",
+  "globalRank": 35,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-browning-hi-power",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-5-mkii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-p226",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-5-mkiii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-93",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-94",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-13-mkii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m1-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-72",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m16a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-1-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-1-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-1-mk-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-4-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-4-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-4-mk-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-norinco-cq",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-qbz-97",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma2-a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-64",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-2-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-2-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mas-1-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mas-1-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-stk-50mg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-kpv-heavy-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mm-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mm-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-r-2-bar-yer",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m40-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "1000+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m20-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-8-4cm-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "1000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-84",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-84-mkii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-69-rpg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ubm-52",
+      "branch": "Ground Troops",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-k6",
+      "branch": "Ground Troops",
+      "quantity": "80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-m-65",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-53",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-55",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-67-mortar",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m29-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-kilo",
+      "branch": "Navy",
+      "quantity": "UMS Min Ye Theinkhathu (71)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-type-035b-ming",
+      "branch": "Navy",
+      "quantity": "UMS Min Ye Kyaw Htin (72)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-makassar",
+      "branch": "Navy",
+      "quantity": "UMS Moattama (1501)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-thalun",
+      "branch": "Navy",
+      "quantity": "19 (UMS KING THALUN)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-aung-zeya",
+      "branch": "Navy",
+      "quantity": "F11 (UMS Aung Zeya)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-kyan-sittha",
+      "branch": "Navy",
+      "quantity": "F12 (UMS Kyansitta)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-type-053h1",
+      "branch": "Navy",
+      "quantity": "F22 (UMS Mahar Bandoola)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-anawrahta",
+      "branch": "Navy",
+      "quantity": "771 (UMS Anawratha)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-49m-stealth",
+      "branch": "Navy",
+      "quantity": "491",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-5",
+      "branch": "Navy",
+      "quantity": "556",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-557",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-558",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-562",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-houxin",
+      "branch": "Navy",
+      "quantity": "471(MarGa)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-472",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-473",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-474",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-475",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-476",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-552",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-553",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-554",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-555",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-560",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-564",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-565",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-566",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-567",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-568",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-569",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-570",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-yan-nyein-aung",
+      "branch": "Navy",
+      "quantity": "443 (Yan Nyein Aung)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-446",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-445",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-450",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-hainan",
+      "branch": "Navy",
+      "quantity": "441 (Yan Sit Aung)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-442",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-444",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-447",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-448",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-449",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-osprey-50",
+      "branch": "Navy",
+      "quantity": "55 (Indaw)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-57",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-inlay",
+      "branch": "Navy",
+      "quantity": "54 (Inlay)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    },
+    {
+      "equipmentId": "eq-53",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment in the Myanmar Navy)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Myanmar Army",
+      "List of equipment in the Myanmar Navy"
+    ]
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "id": "ita",
+  "name": "Italy",
+  "iso2": "IT",
+  "region": "Southern Europe",
+  "globalRank": 10,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-extrema-ratio-fulcrum",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-92fs",
+      "branch": "Ground Troops",
+      "quantity": "24,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-apx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-glock-19x",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-five-seven",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-pm12s",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-pmx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-p90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-70-90",
+      "branch": "Ground Troops",
+      "quantity": "120,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-arx160",
+      "branch": "Ground Troops",
+      "quantity": "> 25,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-narp",
+      "branch": "Ground Troops",
+      "quantity": "7,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-arx200-patrol",
+      "branch": "Ground Troops",
+      "quantity": "1,170",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m4-sopmod",
+      "branch": "Ground Troops",
+      "quantity": "~ 2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-arx200",
+      "branch": "Ground Troops",
+      "quantity": "130",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m110-a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-victrix-pugio",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-sako-trg-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-victrix-scorpio",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-awm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-arctic-warfare",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi-5-56",
+      "branch": "Ground Troops",
+      "quantity": "3,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi-7-62",
+      "branch": "Ground Troops",
+      "quantity": "130",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mg-3-beretta-mg-42-59",
+      "branch": "Ground Troops",
+      "quantity": "30,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m3-super-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-benelli-m4-super-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-rs202",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-franchi-spas-15",
+      "branch": "Ground Troops",
+      "quantity": "2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mf2000",
+      "branch": "Ground Troops",
+      "quantity": "100,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-srcm-mod-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-glx-160",
+      "branch": "Ground Troops",
+      "quantity": "2,726(minimum)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-hero-30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-spike-iclu",
+      "branch": "Ground Troops",
+      "quantity": "210",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-spike-clu",
+      "branch": "Ground Troops",
+      "quantity": "53",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-spike-mr",
+      "branch": "Ground Troops",
+      "quantity": "Order: 165 in 2004",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-spike-lr",
+      "branch": "Ground Troops",
+      "quantity": "Orders: 345 in 2004 870 in 200",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-spike-lr2",
+      "branch": "Ground Troops",
+      "quantity": "800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-toplite-iii",
+      "branch": "Ground Troops",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-spike-er",
+      "branch": "Ground Troops",
+      "quantity": "800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-panzerfaust-3",
+      "branch": "Ground Troops",
+      "quantity": "2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-instalaza-c90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-icws-individual-combat-weapon-system",
+      "branch": "Ground Troops",
+      "quantity": "20,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-compm2-acies",
+      "branch": "Ground Troops",
+      "quantity": "20,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-elcan-specter-dr-1-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-elcan-specter-dr-1-5-6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-an-pas-13b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-steiner-ics-innovative-combat-sight",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-simrad-kn250f",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-21",
+      "branch": "Ground Troops",
+      "quantity": "2,860",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-18-m983",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-15-m983",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-7b-d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    },
+    {
+      "equipmentId": "eq-tm-nvg-tactical-mobility-night-vision-goggle",
+      "branch": "Ground Troops",
+      "quantity": "3,284",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Italian Army)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of equipment of the Italian Army"
+    ]
+  }
+}

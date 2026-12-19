@@ -1,0 +1,449 @@
+{
+  "id": "grc",
+  "name": "Greece",
+  "iso2": "GR",
+  "region": "Southern Europe",
+  "globalRank": 30,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-km2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-gak-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-cz-p-10c-or-cz-p13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-usp-heckler-koch-p8a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17-gen4-glock-p9a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-usp-heckler-koch-p12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-p30-heckler-koch-p30",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-walther-pdp-p14k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-p11-heckler-koch-p11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-22-derringer-sidewinder",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5a5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5sd6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp7a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-437g39",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g36",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-g95-g95a1-and-g95ka1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416-a7-g95k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417-g27p",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417-a2-g27k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk417-g28",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mr308-a6-g210-scharfsch-tzenwaffe-kurze-reichwe",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-awc-g25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-awm-f-g22a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-haenel-rs9-g29",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82a1-g82a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-accuracy-international-aw50-g24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-123-mg4a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mg3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-121-mg5a2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-11a1-g8a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-m2hb-browning-mg50-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-minigun-m134d-h-mg6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-nexter-p20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-remington-model-870-mehrzweckflinte-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-walther-p1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-mauser-karabiner-98k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-p2a1-heckler-koch-p2a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-h-k-fhk-notsignalger-t-19mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-dm51-hand-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-dm45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk69a1-granatpistole-ag40-1a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-glm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-ag36-granatabschussger-t-40mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-arms-gl40-a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-gmg-granatmaschinenwaffe-a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-dm131",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-dm158",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-ffv-m2-carl-gustav-leuchtb-chse-84-mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rgw-60-panzerfaust-leicht-ksk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rgw-90-matador-wirkmittel-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-panzerfaust-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-mells-spike-lr-mehrrollenf-higes-leichtes-lenkflugk-rper-sys",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-mbda-enforcer-leichtes-wirkmittel-1800",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-at2-mine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-dm-22-parm-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-ffv-028-sn-dm-31",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-rsg60-leichtes-wirkmittel-indirektes-feuer",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-iea-mil-optics-smash-x4",
+      "branch": "Ground Troops",
+      "quantity": "Up to 500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    },
+    {
+      "equipmentId": "eq-fn-herstal-fcu-1-5m-fn-feuerleitger-t-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the German Army)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List of modern equipment of the German Army"
+    ]
+  }
+}

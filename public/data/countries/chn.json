@@ -1,0 +1,1095 @@
+{
+  "id": "chn",
+  "name": "China",
+  "iso2": "CN",
+  "region": "East Asia",
+  "globalRank": 3,
+  "gfpRankSource": "Global Firepower 2026",
+  "activePersonnel": "Pending",
+  "activePersonnelNum": 0,
+  "economy": {
+    "defenseBudget": "Pending",
+    "budgetNumericBillions": 0,
+    "gdpShare": "Pending",
+    "budgetTrend": "Pending",
+    "economicHealth": "Stable",
+    "summary": "Budget data pending from the World Bank."
+  },
+  "budgetHistory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-chengdu-j-10",
+      "branch": "Air Force",
+      "quantity": "236",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-j-10s",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-j-10b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-j-10c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-20",
+      "branch": "Air Force",
+      "quantity": "500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-8",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-11",
+      "branch": "Air Force",
+      "quantity": "245",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-16",
+      "branch": "Air Force",
+      "quantity": "330 -450",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-35",
+      "branch": "Air Force",
+      "quantity": "57+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-27",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "97",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-35",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-xian-h-6",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-h-6g-gmod",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-h-6j",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-h-6h-m",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-h-6k",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-h-6n",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-xian-jh-7",
+      "branch": "Air Force",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-737",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kj-2000",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shaanxi-kj-200",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shaanxi-kj-500",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shaanxi-y-8",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-jz-8",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shaanxi-y-9",
+      "branch": "Air Force",
+      "quantity": "8+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-elint",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tupolev-tu-154",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-78",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-xian-y-20",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a319",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shijiazhuang-y-5",
+      "branch": "Air Force",
+      "quantity": "70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-xian-y-7",
+      "branch": "Air Force",
+      "quantity": "41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-changhe-z-8",
+      "branch": "Air Force",
+      "quantity": "18+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as332",
+      "branch": "Air Force",
+      "quantity": "6+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec225",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-harbin-z-9",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-harbin-z-20",
+      "branch": "Air Force",
+      "quantity": "30+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-7",
+      "branch": "Air Force",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-guizhou-jl-9",
+      "branch": "Air Force",
+      "quantity": "45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hongdu-jl-8",
+      "branch": "Air Force",
+      "quantity": "350",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hongdu-jl-10",
+      "branch": "Air Force",
+      "quantity": "50+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-nanchang-cj-6",
+      "branch": "Air Force",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-xian-hyj-7",
+      "branch": "Air Force",
+      "quantity": "12+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-avic-wz-8",
+      "branch": "Air Force",
+      "quantity": "2+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-gj-1",
+      "branch": "Air Force",
+      "quantity": "12+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-gj-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-chengdu-wz-10",
+      "branch": "Air Force",
+      "quantity": "8+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-guizhou-wz-7",
+      "branch": "Air Force",
+      "quantity": "24+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hongdu-gj-11",
+      "branch": "Air Force",
+      "quantity": "2+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-wz-9",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-shenyang-j-15",
+      "branch": "Air Force",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-j-15t",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-aew",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-xi-an-kj-600",
+      "branch": "Air Force",
+      "quantity": "3+",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bombardier-crj200",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bombardier-crj700",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tactical-transport",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-type-21-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-19-combat-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-19-backpack",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-19-individual-carrying-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-17-combat-boots",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-15-heavy-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-07-uniform",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-06-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qgf-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qgf-03",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-individual-combat-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qnl-95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-20-bedding-gears",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-19-military-gears",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-17-individual-tent",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-fzd-04-a-b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-bbg011a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qsz-92a-b-193",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qsz-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qsw-06",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qsz-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-hd-66",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-cf-06",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qcq-171",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qcw-05",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qcq-05",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-79",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-191",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qts-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-95-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbs-06",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-03",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-81",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-192",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-95b-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbz-95b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-56-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qba-221",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbs-09",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-97",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-191",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-88",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-202",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-141",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-cs-lr4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbu-99",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-amr-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjs-161-qjb-201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qbb-95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjy-88",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-81-lmg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjy-201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjz-171",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjg-02",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjz-89",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qjc-88",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-094-submarine",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-032-submarine",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-096",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-093b",
+      "branch": "Navy",
+      "quantity": "6-8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-093a",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-093",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-091",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-095",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-039c",
+      "branch": "Navy",
+      "quantity": "≥1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-039b",
+      "branch": "Navy",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-039a",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-636m",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-636",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-039-039g",
+      "branch": "Navy",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-035b",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-035g",
+      "branch": "Navy",
+      "quantity": "Up to 10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-003",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-002",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-001",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-004",
+      "branch": "Navy",
+      "quantity": "≥1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-075",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-076",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-071",
+      "branch": "Navy",
+      "quantity": "8, 5 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-055",
+      "branch": "Navy",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-052d",
+      "branch": "Navy",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-052c",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-051c",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-956em",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-project-956e",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-052b",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-051b",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    },
+    {
+      "equipmentId": "eq-type-052",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
+    }
+  ],
+  "dataStatus": "generated",
+  "generatedAt": "2026-12-19T19:31:34.487Z",
+  "sources": {
+    "budget": "World Bank (SIPRI military expenditure indicators)",
+    "equipment": [
+      "List_of_active_People's_Liberation_Army_aircraft",
+      "List_of_equipment_of_the_People's_Liberation_Army_Ground_Force",
+      "List_of_ships_of_the_People's_Liberation_Army_Navy"
+    ]
+  }
+}
