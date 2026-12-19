@@ -128,8 +128,8 @@ export interface CountryDossier {
   rightTrack: RightTrackAssessment;
   inventory: CountryInventoryItem[];
   deals: ProcurementDeal[];
-  /** 'pending' = registry stub, awaiting automated source sync. */
-  dataStatus?: 'curated' | 'pending';
+  /** 'pending' = registry stub, 'generated' = filled by the data pipeline. */
+  dataStatus?: 'curated' | 'pending' | 'generated';
 }
 
 export interface RadarItem {
