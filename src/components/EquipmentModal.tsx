@@ -96,8 +96,12 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                     Overall Score
                   </p>
                   <p className="text-2xl font-bold font-mono text-white">
-                    {equipment.ratings.overall.toFixed(1)}
-                    <span className="text-xs text-slate-300">/10</span>
+                    {equipment.ratings.overall > 0
+                      ? equipment.ratings.overall.toFixed(1)
+                      : '–'}
+                    <span className="text-xs text-slate-300">
+                      {equipment.ratings.overall > 0 ? '/10' : ' Unrated'}
+                    </span>
                   </p>
                 </div>
               </div>

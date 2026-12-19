@@ -61,6 +61,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   isSyncingArsenal,
 }) => {
   const [activeTab, setActiveTab] = useState<DossierTab>('All');
+  const [expandedInventory, setExpandedInventory] = useState<Record<string, number>>({});
 
   const country =
     countries.find((c) => c.id === selectedCountryId) ?? countries[0];
@@ -80,6 +81,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   const rumorDeals = country.deals.filter(
     (deal) => deal.stage === 'Rumor' || deal.stage === 'In Talks'
   );
+
+  // Keyed by country + tab so switching country resets the visible page.
+  const inventoryKey = `${country.id}:${activeTab}`;
+  const visibleInventory = expandedInventory[inventoryKey] ?? 24;
 
   // Circular gauge math
   const radius = 38;
@@ -541,8 +546,9 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filteredInventory.map((item, idx) => {
+        <div className="space-y-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {filteredInventory.slice(0, visibleInventory).map((item, idx) => {
             const eq = getEquipment(item.equipmentId);
             if (!eq) return null;
 
@@ -581,7 +587,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                   </div>
 
                   <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/20 border border-white/25 backdrop-blur-md text-xs font-mono font-bold text-white">
-                    {eq.ratings.overall.toFixed(1)}
+                    {eq.ratings.overall > 0 ? eq.ratings.overall.toFixed(1) : 'NR'}
                   </div>
                 </div>
 
@@ -610,7 +616,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                         <div className="flex justify-between text-[9px] font-mono text-slate-500 dark:text-slate-400">
                           <span>{b.k}</span>
                           <span className="font-bold text-slate-800 dark:text-slate-200">
-                            {b.v.toFixed(0)}
+                            {b.v > 0 ? b.v.toFixed(0) : '–'}
                           </span>
                         </div>
                         <div className="h-1 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
@@ -644,6 +650,23 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               </div>
             );
           })}
+          </div>
+
+          {filteredInventory.length > visibleInventory && (
+            <div className="text-center">
+              <button
+                onClick={() =>
+                  setExpandedInventory((prev) => ({
+                    ...prev,
+                    [inventoryKey]: visibleInventory + 24,
+                  }))
+                }
+                className="px-5 py-2.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shadow-md hover:opacity-90 transition cursor-pointer"
+              >
+                Show more ({filteredInventory.length - visibleInventory} remaining)
+              </button>
+            </div>
+          )}
         </div>
       )}
     </div>

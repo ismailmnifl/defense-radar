@@ -38,9 +38,18 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
   onSelect,
 }) => {
   const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState('');
   const containerRef = useRef<HTMLDivElement>(null);
 
   const selected = options.find((o) => o.id === selectedId) ?? options[0];
+
+  const filteredOptions = query.trim()
+    ? options.filter((option) =>
+        `${option.label} ${option.sublabel}`
+          .toLowerCase()
+          .includes(query.toLowerCase())
+      )
+    : options;
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -59,7 +68,10 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
     <div ref={containerRef} className="relative">
       <button
         type="button"
-        onClick={() => setOpen((prev) => !prev)}
+        onClick={() => {
+          setOpen((prev) => !prev);
+          setQuery('');
+        }}
         className="w-full glass-card rounded-2xl px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-white/80 dark:hover:bg-white/[0.08] transition cursor-pointer"
       >
         <div className="flex items-center gap-2.5 min-w-0">
@@ -89,7 +101,18 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
 
       {open && (
         <div className="absolute left-0 right-0 mt-2 z-30 glass-shell rounded-2xl p-1.5 shadow-2xl max-h-64 overflow-y-auto">
-          {options.map((opt) => {
+          {options.length > 12 && (
+            <div className="sticky top-0 z-10 pb-1.5">
+              <input
+                autoFocus
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search..."
+                className="w-full rounded-xl bg-white/90 dark:bg-[#111a2e] border border-white dark:border-white/10 px-3 py-2 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-indigo-400"
+              />
+            </div>
+          )}
+          {filteredOptions.map((opt) => {
             const isActive = opt.id === selectedId;
             return (
               <button
@@ -98,6 +121,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
                 onClick={() => {
                   onSelect(opt.id);
                   setOpen(false);
+                  setQuery('');
                 }}
                 className={`w-full flex items-center justify-between gap-3 px-3 py-2.5 rounded-xl text-left transition cursor-pointer ${
                   isActive
@@ -127,6 +151,11 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
               </button>
             );
           })}
+          {filteredOptions.length === 0 && (
+            <p className="text-[11px] font-mono text-slate-500 text-center py-3">
+              No matching option.
+            </p>
+          )}
         </div>
       )}
     </div>
@@ -165,7 +194,9 @@ export const CompareView: React.FC<CompareViewProps> = ({
   const equipmentOptions: DropdownOption[] = equipmentList.map((eq) => ({
     id: eq.id,
     label: eq.name,
-    sublabel: `${eq.branch} · ${eq.manufacturer} · ${eq.ratings.overall.toFixed(1)}/10`,
+    sublabel: `${eq.branch} · ${eq.manufacturer} · ${
+      eq.ratings.overall > 0 ? `${eq.ratings.overall.toFixed(1)}/10` : 'Unrated'
+    }`,
   }));
 
   const toggleCoalitionMember = (

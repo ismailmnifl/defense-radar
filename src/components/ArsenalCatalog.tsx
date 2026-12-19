@@ -29,6 +29,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
     'All' | EquipmentCategory
   >('All');
   const [query, setQuery] = useState('');
+  const [visibleByKey, setVisibleByKey] = useState<Record<string, number>>({});
 
   const categories = useMemo(
     () =>
@@ -55,6 +56,12 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
       eq.role.toLowerCase().includes(query.toLowerCase());
     return matchesBranch && matchesCategory && matchesQuery;
   });
+
+  // Keep the DOM light when the catalog holds thousands of systems. The limit
+  // is keyed by the active filters so changing a filter resets it naturally.
+  const filterKey = `${selectedBranch}|${selectedCategory}|${query}`;
+  const visibleCount = visibleByKey[filterKey] ?? 36;
+  const visible = filtered.slice(0, visibleCount);
 
   return (
     <div className="space-y-6">
@@ -121,7 +128,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
 
       {/* Equipment Telemetry Photo Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {filtered.map((eq) => {
+        {visible.map((eq) => {
           const miniBars = [
             { k: 'CAP', v: eq.ratings.capability },
             { k: 'REL', v: eq.ratings.reliability },
@@ -148,7 +155,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 </span>
 
                 <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/20 border border-white/25 backdrop-blur-md text-xs font-mono font-bold text-white">
-                  {eq.ratings.overall.toFixed(1)}
+                  {eq.ratings.overall > 0 ? eq.ratings.overall.toFixed(1) : 'NR'}
                 </div>
               </div>
 
@@ -205,6 +212,22 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
           );
         })}
       </div>
+
+      {filtered.length > visibleCount && (
+        <div className="text-center">
+          <button
+            onClick={() =>
+              setVisibleByKey((prev) => ({
+                ...prev,
+                [filterKey]: visibleCount + 36,
+              }))
+            }
+            className="px-5 py-2.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shadow-md hover:opacity-90 transition cursor-pointer"
+          >
+            Load more ({filtered.length - visibleCount} remaining)
+          </button>
+        </div>
+      )}
 
       {filtered.length === 0 && (
         <div className="glass-card rounded-3xl p-10 text-center">
