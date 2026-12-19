@@ -23,118 +23,6 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-webley-revolver",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m1a1-thompson",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-sterling-l2a3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-lee-enfield",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-bren-light-machine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-lewis-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-boys-anti-tank-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m20-super-bazooka",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-l3-35",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m-13-40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-cruiser-a15-crusader-mk-i",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-light-tank-mk-vi",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m24-chaffee",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-churchill-mk-vii",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-centurion-mk-5-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-15-cm-sfh-13-1-gesch-tzwagen-lorraine-schlepper",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
       "equipmentId": "eq-glock-17",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -555,6 +443,118 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
+      "equipmentId": "eq-webley-revolver",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m1a1-thompson",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-sterling-l2a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-lee-enfield",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-bren-light-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-lewis-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-boys-anti-tank-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m20-super-bazooka",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-l3-35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m-13-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-cruiser-a15-crusader-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-light-tank-mk-vi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m24-chaffee",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-churchill-mk-vii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-centurion-mk-5-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-15-cm-sfh-13-1-gesch-tzwagen-lorraine-schlepper",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
+    },
+    {
       "equipmentId": "eq-mas-36",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -913,12 +913,12 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:50:31.368Z",
+  "generatedAt": "2026-12-19T19:56:57.942Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of former equipment of the Iraqi Ground Forces",
       "List of current equipment of the Iraqi Ground Forces",
+      "List of former equipment of the Iraqi Ground Forces",
       "List of military equipment of the Islamic State"
     ]
   }

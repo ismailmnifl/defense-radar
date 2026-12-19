@@ -21,11 +21,189 @@
       "amountBillions": 10.5
     }
   ],
-  "inventory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-sukhoi-su-22",
+      "branch": "Air Force",
+      "quantity": "16 9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-27",
+      "branch": "Air Force",
+      "quantity": "5 5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30",
+      "branch": "Air Force",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-2",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-casa-c-212",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-c295",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130j-hercules",
+      "branch": "Air Force",
+      "quantity": "(+3)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "6 8 (incl 4 SAR)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-92",
+      "branch": "Air Force",
+      "quantity": "(+3)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-130",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-39-albatros",
+      "branch": "Air Force",
+      "quantity": "17 12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-t-6-texan-ii",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-52",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-m-96ct",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-m-100ct",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-300",
+      "branch": "Air Force",
+      "quantity": "12 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-spyder",
+      "branch": "Air Force",
+      "quantity": "5 -10 (approx.) systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sa-2-dvina",
+      "branch": "Air Force",
+      "quantity": "~25 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-s-125-neva-pechora",
+      "branch": "Air Force",
+      "quantity": "51 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-9k35-strela-10",
+      "branch": "Air Force",
+      "quantity": "20 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-61-k",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-azp-s-60",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-ks-19",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-zsu-23-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:50:31.368Z",
+  "generatedAt": "2026-12-19T19:56:57.942Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
-    "equipment": []
+    "equipment": [
+      "List of equipment of the Vietnam People's Air Force"
+    ]
   }
 }

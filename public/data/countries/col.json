@@ -21,11 +21,449 @@
       "amountBillions": 14.5
     }
   ],
-  "inventory": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-lav-iii",
+      "branch": "Ground Troops",
+      "quantity": "82",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-ee-9-cascavel",
+      "branch": "Ground Troops",
+      "quantity": "121",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m-113a2",
+      "branch": "Ground Troops",
+      "quantity": "28 (+ up to 60 in storage)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-ee-11-urutu",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m1117",
+      "branch": "Ground Troops",
+      "quantity": "87",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-humvee",
+      "branch": "Ground Troops",
+      "quantity": "800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-plasan-sand-cat",
+      "branch": "Ground Troops",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-rg-31-nyala",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-isbi-meteoro",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-hunter-tr-12",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m35-2-1-2-ton-cargo-truck",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-ail-abir",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m151-mutt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-ford-super-duty",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-bae-land-systems-santa-b-rbara-sistemas-155-52-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-giat-nexter-lg-1-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m101-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m-4-commando-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m30-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-mortier-120mm-ray-tract-mod-le-f1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-nimrod",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m116-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-joya-saa-1",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m-8-tow-aa",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m-462-abir-nimrod-anti-aircraft-system",
+      "branch": "Ground Troops",
+      "quantity": "500",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-nimrod-anti-aircraft-system",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-anti-aircraft-batteries-eagle-eye",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-dual-gun-system",
+      "branch": "Ground Troops",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-bofors-m1",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m8-m-55-aaa",
+      "branch": "Ground Troops",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-mbda-mistral",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-c-rdova",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m1911-pistol",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-iwi-jericho-941",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-galil",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-iwi-tavor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-galil-ace",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m16-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m4-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-iwi-negev",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-daewoo-precision-industries-k3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m249-light-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m2-browning-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m60-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m1919-browning-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-armalite-ar-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-barrett-m95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-imi-galatz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m24-sws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-remington-msr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-mk-19-grenade-launcher",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m79-grenade-launcher",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-m203-grenade-launcher",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-mgl-mk-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-rpg-22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-military",
+      "branch": "Ground Troops",
+      "quantity": "246,325",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military Forces of Colombia)."
+    },
+    {
+      "equipmentId": "eq-public",
+      "branch": "Ground Troops",
+      "quantity": "176,557",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Military Forces of Colombia)."
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T19:50:31.368Z",
+  "generatedAt": "2026-12-19T19:56:57.942Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
-    "equipment": []
+    "equipment": [
+      "List of equipment of the National Army of Colombia",
+      "Military Forces of Colombia"
+    ]
   }
 }
