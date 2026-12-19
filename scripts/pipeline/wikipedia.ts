@@ -111,6 +111,8 @@ function parseTables(
         /(in service|quantity|number|active|total|inventory)/.test(h)
       );
 
+      let lastRowImage: string | undefined;
+
       $(table)
         .find('tr')
         .slice(1)
@@ -141,7 +143,7 @@ function parseTables(
           if (seen.has(key)) return;
           seen.add(key);
 
-          const imgSrc = $(tr)
+          const rowImages = $(tr)
             .find('img')
             .map((___, img) => $(img).attr('src') ?? '')
             .get()
@@ -149,7 +151,13 @@ function parseTables(
               (src) =>
                 src &&
                 !/(Flag_of|Roundel|Emblem|COA|Coat_of_arms|Icon|Blank|Symbol)/i.test(src)
-            )[0];
+            );
+          if (rowImages[0]) lastRowImage = rowImages[0];
+          // Variant rows grouped under a rowspan image have fewer cells:
+          // reuse the image from the group's first row.
+          const imgSrc =
+            rowImages[0] ??
+            (cells.length < headerCells.length ? lastRowImage : undefined);
 
           const origin =
             originCol >= 0 && originCol < cells.length

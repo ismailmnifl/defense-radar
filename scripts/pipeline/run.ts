@@ -8,6 +8,7 @@ import { collectCountryEquipment, type WikiEquipmentRow } from './wikipedia';
 import { fetchCountryStats, type CountryStats } from './wikiStats';
 import { collectRssItems, type RadarNewsItem } from './rss';
 import { equipmentIdFromName, classifyEquipmentCategory } from './normalize';
+import { enrichMissingImages, type ImageCache } from './wikidata';
 import {
   GeneratedCountrySchema,
   ManifestSchema,
@@ -40,15 +41,15 @@ function assessRightTrack(
   budgetBillions: number | null
 ) {
   const modernization = clamp(Math.round(10 * Math.log2(inventoryCount + 1)), 10, 100);
-  const supplyResilience = clamp(25 + originCount * 12, 25, 95);
+  const supplyResilience = clamp(20 + originCount * 6, 20, 90);
   const sustainability =
     gdpShare === null
       ? 45
-      : clamp(Math.round(100 - Math.max(0, gdpShare - 2) * 15), 25, 90);
+      : clamp(Math.round(90 - Math.max(0, gdpShare - 2) * 12), 25, 85);
   const forceBalance = clamp(
-    Math.round(30 + Math.min(40, inventoryCount / 20) + originCount * 3),
+    Math.round(25 + Math.min(35, inventoryCount / 15) + originCount * 2),
     20,
-    95
+    90
   );
   const score = Math.round(
     (modernization + supplyResilience + sustainability + forceBalance) / 4
@@ -188,6 +189,44 @@ async function main() {
     inventoryByCountry[country.id] = [...inventory.values()];
   }
 
+  // 3b) Enrich missing images from Wikidata/Commons (cached across runs)
+  console.log('→ Wikidata/Commons image enrichment...');
+  const cacheDir = path.resolve('scripts/pipeline/cache');
+  const cachePath = path.join(cacheDir, 'wikidata-images.json');
+  let imageCache: ImageCache = {};
+  try {
+    imageCache = JSON.parse(await readFile(cachePath, 'utf8')) as ImageCache;
+  } catch {
+    // First run: empty cache.
+  }
+  const imageLimitArg = args.find((arg) => arg.startsWith('--image-limit='));
+  const imageLimit = imageLimitArg
+    ? Number(imageLimitArg.split('=')[1]) || 0
+    : 150;
+  const { images, cache } = await enrichMissingImages(
+    [...equipmentCatalog.values()].map((entry) => ({
+      id: entry.id,
+      name: entry.name,
+      imageUrl: entry.imageUrl,
+    })),
+    imageCache,
+    imageLimit
+  );
+  let enrichedCount = 0;
+  for (const entry of equipmentCatalog.values()) {
+    if (!entry.imageUrl && images[entry.id]) {
+      entry.imageUrl = images[entry.id];
+      enrichedCount++;
+    }
+  }
+  console.log(
+    `  ${enrichedCount} images added (${Object.keys(cache).length} cached lookups)`
+  );
+  if (!DRY_RUN) {
+    await mkdir(cacheDir, { recursive: true });
+    await writeFile(cachePath, JSON.stringify(cache, null, 2));
+  }
+
   // 4) News from RSS, merged with what we already had
   console.log('→ RSS news...');
   let freshNews: RadarNewsItem[] = [];
@@ -252,6 +291,10 @@ async function main() {
         country: name,
         share: Math.round((count / originTotal) * 100),
       }));
+    const coveredShare = suppliers.reduce((sum, s) => sum + s.share, 0);
+    if (Object.keys(originCounts).length > suppliers.length && coveredShare < 100) {
+      suppliers.push({ country: 'Other suppliers', share: 100 - coveredShare });
+    }
 
     const heroImageUrl =
       inventory
