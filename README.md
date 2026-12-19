@@ -1,32 +1,73 @@
-# React + TypeScript + Vite
+# AEGIS // Defense & Economy Intelligence
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An open-source defense intelligence dashboard: military news radar, country dossiers,
+equipment catalog and side-by-side comparisons for **56 tracked nations** (Global
+Firepower 2026 ranks 1–56, with Morocco as the pinned "primary" country at #56).
 
-Currently, two official plugins are available:
+> Informational OSINT only. Not affiliated with any government or armed force.
+> Rumors and "in talks" items are explicitly labeled unverified.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Radar** – defense news briefings, saved stories, and a procurement deal pipeline
+  (`Rumor → In Talks → Signed → Delivering → Operational`).
+- **Map** – vector world map (Natural Earth / d3-geo) with watchlist pins and arms-supply arcs.
+- **Countries** – "Command Deck" switcher (prev/next, flag ribbon, searchable grid,
+  keyboard/swipe), dossier with budget history, "Right Track" assessment, arsenal by branch,
+  and an **In Talks & Rumors** tab with confidence labels.
+- **Arsenal** – equipment catalog filtered by branch and category (armor, air defense,
+  small arms, naval...), with ratings and spec sheets.
+- **Compare** – 1v1 nations, coalition builder, and equipment duels.
+- Shareable URLs (`#/countries/mar`), dark/light theme, PWA offline support.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the Oxlint configuration
+| Layer | Tech |
+| --- | --- |
+| Frontend | React 19, TypeScript, Vite 8, Tailwind CSS 4, lucide-react |
+| Map | d3-geo, topojson-client, world-atlas |
+| PWA | vite-plugin-pwa |
+| Legacy backend | Cloudflare Worker (Hono) + D1 – being replaced by static JSON |
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Getting started
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev        # UI at http://localhost:5173 (falls back to local baseline data)
+npm run build      # type-check + production build
+npm run preview    # preview the build
+npm run lint       # oxlint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Full-stack (legacy Worker + local D1):
+
+```bash
+npx wrangler dev   # http://localhost:8787
+```
+
+## Architecture
+
+```
+src/data/countryRegistry.ts   ← single source of truth for tracked countries
+src/data/mockData.ts         ← curated dossiers, equipment, radar items (+ registry stubs)
+src/components/              ← UI (Command Deck, map, dossier, arsenal, compare)
+worker/index.ts              ← legacy API (bootstrap, RSS sync, Wikipedia arsenal sync)
+```
+
+Planned data pipeline (Phase 2): GitHub Actions fetches RSS + Wikipedia on a schedule,
+normalizes equipment, validates JSON (Zod) and publishes per-country JSON files so the
+frontend is fully static (Cloudflare static hosting / GitHub Pages friendly).
+
+## Data & attribution
+
+- Country ranks: [Global Firepower 2026](https://www.globalfirepower.com/).
+- Equipment and images: Wikipedia / Wikimedia Commons (CC BY-SA where applicable).
+- News: publisher RSS feeds; every item belongs to its original source.
+- Sample dossiers are hand-curated illustrative data and may contain estimates.
+
+## Roadmap
+
+- [x] **Phase 1** – 56-country registry, Command Deck switcher, SVG flags, In Talks pipeline, small arms.
+- [ ] **Phase 2** – GitHub Actions data pipeline → normalized JSON.
+- [ ] **Phase 3** – Static-data frontend, inventory search/pagination, full 56-country dossiers.
+- [ ] **Phase 4** – Polish: source links, attribution, map data-driven, PWA tuning.
