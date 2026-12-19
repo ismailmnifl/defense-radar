@@ -1,0 +1,152 @@
+export type MilitaryBranch = 'Air Force' | 'Ground Troops' | 'Navy' | 'Marines';
+
+export type InventoryStatus = 'Active' | 'On Order' | 'Rumored' | 'Retiring';
+
+export type DealStage = 'Rumor' | 'In Talks' | 'Signed' | 'Delivering' | 'Operational';
+
+export type DealConfidence = 'Confirmed' | 'Likely' | 'Unverified';
+
+export type EquipmentCategory =
+  | 'Combat Aircraft'
+  | 'Helicopters'
+  | 'Armor'
+  | 'Artillery'
+  | 'Air Defense'
+  | 'Missiles'
+  | 'Small Arms'
+  | 'Naval'
+  | 'Drones'
+  | 'Support';
+
+export type RadarCategory = 'Purchase' | 'Rumor' | 'Movement' | 'Economy';
+
+export type VerdictLabel = 'Excellent' | 'Good' | 'Mixed' | 'Outdated';
+
+export type SourceTier =
+  | 'Tier 1 · Official/Sat'
+  | 'Tier 2 · Defense Press'
+  | 'Tier 3 · OSINT Rumor';
+
+export interface EquipmentRatings {
+  capability: number;
+  reliability: number;
+  costEfficiency: number;
+  combatProven: number;
+  overall: number;
+}
+
+export interface EquipmentSpec {
+  label: string;
+  value: string;
+}
+
+export interface Equipment {
+  id: string;
+  name: string;
+  role: string;
+  branch: MilitaryBranch;
+  category?: EquipmentCategory;
+  manufacturer: string;
+  originCountry: string;
+  unitCost: string;
+  imageUrl: string;
+  verdict: VerdictLabel;
+  ratings: EquipmentRatings;
+  summary: string;
+  strengths: string[];
+  weaknesses: string[];
+  specs: EquipmentSpec[];
+}
+
+export interface CountryInventoryItem {
+  equipmentId: string;
+  branch: MilitaryBranch;
+  quantity: string;
+  status: InventoryStatus;
+  note?: string;
+}
+
+export interface ProcurementDeal {
+  id: string;
+  title: string;
+  supplier: string;
+  stage: DealStage;
+  value: string;
+  branch: MilitaryBranch;
+  date: string;
+  summary: string;
+  /** How solid the reporting is. Missing = treated as Confirmed for legacy data. */
+  confidence?: DealConfidence;
+  /** Where the claim comes from (analyst note, outlet, official statement). */
+  source?: string;
+}
+
+export interface BudgetPoint {
+  year: string;
+  amountBillions: number;
+}
+
+export interface ArmsSupplier {
+  country: string;
+  share: number;
+}
+
+export interface CountryEconomy {
+  defenseBudget: string;
+  budgetNumericBillions: number;
+  gdpShare: string;
+  budgetTrend: string;
+  economicHealth: 'Strong' | 'Stable' | 'Strained';
+  summary: string;
+}
+
+export interface RightTrackAssessment {
+  score: number;
+  status: 'On Track' | 'Accelerating' | 'Mixed' | 'At Risk' | 'Awaiting Data';
+  modernization: number;
+  forceBalance: number;
+  supplyResilience: number;
+  sustainability: number;
+  analysis: string;
+}
+
+export interface CountryDossier {
+  id: string;
+  name: string;
+  code: string;
+  flag: string;
+  region: string;
+  globalRank: number;
+  powerTrend: 'Up' | 'Stable' | 'Down';
+  mapCoords: { x: number; y: number };
+  heroImageUrl: string;
+  activePersonnel: string;
+  activePersonnelNum: number;
+  economy: CountryEconomy;
+  budgetHistory: BudgetPoint[];
+  suppliers: ArmsSupplier[];
+  rightTrack: RightTrackAssessment;
+  inventory: CountryInventoryItem[];
+  deals: ProcurementDeal[];
+  /** 'pending' = registry stub, awaiting automated source sync. */
+  dataStatus?: 'curated' | 'pending';
+}
+
+export interface RadarItem {
+  id: string;
+  title: string;
+  category: RadarCategory;
+  countryId: string;
+  countryName: string;
+  countryFlag: string;
+  company?: string;
+  source: string;
+  sourceTier: SourceTier;
+  timestamp: string;
+  confidence: 'Confirmed' | 'Likely' | 'Unverified';
+  impact: 'High' | 'Medium' | 'Low';
+  summary: string;
+  imageUrl?: string;
+}
+
+export type ActiveTab = 'radar' | 'map' | 'countries' | 'arsenal' | 'compare';

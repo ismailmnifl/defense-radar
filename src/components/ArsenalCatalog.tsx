@@ -1,0 +1,219 @@
+import React, { useMemo, useState } from 'react';
+import { Crosshair, Search, ChevronRight } from 'lucide-react';
+import type {
+  Equipment,
+  EquipmentCategory,
+  MilitaryBranch,
+} from '../types/defense';
+import { SafeImage } from './SafeImage';
+
+interface ArsenalCatalogProps {
+  equipmentList: Equipment[];
+  onSelectEquipment: (equipment: Equipment) => void;
+}
+
+const BRANCHES: ('All' | MilitaryBranch)[] = [
+  'All',
+  'Air Force',
+  'Ground Troops',
+  'Navy',
+  'Marines',
+];
+
+export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
+  equipmentList,
+  onSelectEquipment,
+}) => {
+  const [selectedBranch, setSelectedBranch] = useState<'All' | MilitaryBranch>('All');
+  const [selectedCategory, setSelectedCategory] = useState<
+    'All' | EquipmentCategory
+  >('All');
+  const [query, setQuery] = useState('');
+
+  const categories = useMemo(
+    () =>
+      Array.from(
+        new Set(
+          equipmentList
+            .map((eq) => eq.category)
+            .filter((category): category is EquipmentCategory =>
+              Boolean(category)
+            )
+        )
+      ),
+    [equipmentList]
+  );
+
+  const filtered = equipmentList.filter((eq) => {
+    const matchesBranch =
+      selectedBranch === 'All' || eq.branch === selectedBranch;
+    const matchesCategory =
+      selectedCategory === 'All' || eq.category === selectedCategory;
+    const matchesQuery =
+      eq.name.toLowerCase().includes(query.toLowerCase()) ||
+      eq.manufacturer.toLowerCase().includes(query.toLowerCase()) ||
+      eq.role.toLowerCase().includes(query.toLowerCase());
+    return matchesBranch && matchesCategory && matchesQuery;
+  });
+
+  return (
+    <div className="space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <Crosshair className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+            Global Defense Arsenal
+          </h1>
+          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
+            Tap any platform for specs, telemetry radar, and &ldquo;Good vs. Bad&rdquo; ratings.
+          </p>
+        </div>
+
+        <div className="relative w-full sm:w-72">
+          <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+          <input
+            type="text"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Filter by system or company..."
+            className="w-full rounded-full bg-white/80 dark:bg-white/[0.05] border border-white dark:border-white/10 pl-10 pr-4 py-2.5 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-indigo-400 shadow-xs"
+          />
+        </div>
+      </div>
+
+      {/* Branch Filter Pills */}
+      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        {BRANCHES.map((branch) => (
+          <button
+            key={branch}
+            onClick={() => setSelectedBranch(branch)}
+            className={`px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap border transition cursor-pointer ${
+              selectedBranch === branch
+                ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-transparent shadow-sm'
+                : 'glass-card text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10'
+            }`}
+          >
+            {branch}
+          </button>
+        ))}
+      </div>
+
+      {/* Category Filter Pills (Armor, Air Defense, Small Arms, ...) */}
+      {categories.length > 0 && (
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          {(['All', ...categories] as ('All' | EquipmentCategory)[]).map(
+            (category) => (
+              <button
+                key={category}
+                onClick={() => setSelectedCategory(category)}
+                className={`px-3.5 py-1 rounded-full text-[11px] font-mono whitespace-nowrap border transition cursor-pointer ${
+                  selectedCategory === category
+                    ? 'bg-indigo-600 text-white border-transparent shadow-sm'
+                    : 'bg-white/60 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 border-white/80 dark:border-white/10 hover:bg-white dark:hover:bg-white/10'
+                }`}
+              >
+                {category === 'All' ? 'All Categories' : category}
+              </button>
+            )
+          )}
+        </div>
+      )}
+
+      {/* Equipment Telemetry Photo Grid */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {filtered.map((eq) => {
+          const miniBars = [
+            { k: 'CAP', v: eq.ratings.capability },
+            { k: 'REL', v: eq.ratings.reliability },
+            { k: 'CST', v: eq.ratings.costEfficiency },
+            { k: 'CMB', v: eq.ratings.combatProven },
+          ];
+
+          return (
+            <div
+              key={eq.id}
+              onClick={() => onSelectEquipment(eq)}
+              className="group glass-card rounded-3xl overflow-hidden flex flex-col cursor-pointer hover:shadow-xl transition"
+            >
+              <div className="relative h-48 overflow-hidden">
+                <SafeImage
+                  src={eq.imageUrl}
+                  alt={eq.name}
+                  className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
+
+                <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
+                  {eq.branch}
+                </span>
+
+                <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/20 border border-white/25 backdrop-blur-md text-xs font-mono font-bold text-white">
+                  {eq.ratings.overall.toFixed(1)}
+                </div>
+              </div>
+
+              <div className="p-4 flex-1 flex flex-col justify-between gap-3">
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+                    <span>{eq.manufacturer}</span>
+                    <span>{eq.originCountry}</span>
+                  </div>
+                  <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition mt-1">
+                    {eq.name}
+                  </h3>
+                  <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                    {eq.role}
+                  </p>
+                </div>
+
+                {/* Mini 4-Bar Telemetry Strip */}
+                <div className="grid grid-cols-4 gap-2 pt-2 border-t border-slate-200/60 dark:border-white/10">
+                  {miniBars.map((b) => (
+                    <div key={b.k} className="space-y-1">
+                      <div className="flex justify-between text-[9px] font-mono text-slate-500 dark:text-slate-400">
+                        <span>{b.k}</span>
+                        <span className="font-bold text-slate-800 dark:text-slate-200">
+                          {b.v.toFixed(0)}
+                        </span>
+                      </div>
+                      <div className="h-1 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
+                        <div
+                          className={`h-full rounded-full ${
+                            b.v >= 8.5
+                              ? 'bg-emerald-500'
+                              : b.v >= 7.5
+                              ? 'bg-indigo-500'
+                              : 'bg-amber-500'
+                          }`}
+                          style={{ width: `${b.v * 10}%` }}
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="pt-2 border-t border-slate-200/60 dark:border-white/10 flex items-center justify-between text-xs">
+                  <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">
+                    {eq.unitCost}
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-indigo-600 dark:text-indigo-400 font-medium">
+                    Ratings &amp; Specs <ChevronRight className="w-3.5 h-3.5" />
+                  </span>
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {filtered.length === 0 && (
+        <div className="glass-card rounded-3xl p-10 text-center">
+          <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
+            No system matches these filters. Try another branch, category or
+            search term.
+          </p>
+        </div>
+      )}
+    </div>
+  );
+};
