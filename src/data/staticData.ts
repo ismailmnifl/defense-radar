@@ -63,35 +63,44 @@ function mergeDossier(
   base: CountryDossier,
   generated: GeneratedCountryFile
 ): CountryDossier {
-  // Hand-curated dossiers keep their editorial content; only fill empty gaps.
-  if (base.dataStatus !== 'pending') {
-    const hasBudget = base.budgetHistory.length > 0;
-    return {
-      ...base,
-      activePersonnel:
-        base.activePersonnelNum > 0
-          ? base.activePersonnel
-          : generated.activePersonnel,
-      activePersonnelNum:
-        base.activePersonnelNum || generated.activePersonnelNum,
-      budgetHistory: hasBudget ? base.budgetHistory : generated.budgetHistory,
-      economy: hasBudget ? base.economy : generated.economy,
-    };
-  }
+  // Inventory and deals are additive: keep curated entries and append the
+  // generated ones (deduplicated).
+  const inventory = [
+    ...base.inventory,
+    ...(generated.inventory ?? []),
+  ].filter(
+    (item, index, all) =>
+      all.findIndex(
+        (other) =>
+          other.equipmentId === item.equipmentId && other.branch === item.branch
+      ) === index
+  );
+
+  const deals = [...base.deals, ...(generated.deals ?? [])].filter(
+    (deal, index, all) => all.findIndex((other) => other.id === deal.id) === index
+  );
+
+  const hasBudget = base.budgetHistory.length > 0;
 
   return {
     ...base,
-    globalRank: generated.globalRank || base.globalRank,
-    heroImageUrl: generated.heroImageUrl || base.heroImageUrl,
-    activePersonnel: generated.activePersonnel,
-    activePersonnelNum: generated.activePersonnelNum,
-    economy: generated.economy,
-    budgetHistory: generated.budgetHistory,
-    inventory: generated.inventory ?? [],
-    suppliers: generated.suppliers ?? [],
-    rightTrack: generated.rightTrack ?? base.rightTrack,
-    deals: generated.deals ?? [],
-    dataStatus: 'generated',
+    activePersonnel:
+      base.activePersonnelNum > 0
+        ? base.activePersonnel
+        : generated.activePersonnel,
+    activePersonnelNum: base.activePersonnelNum || generated.activePersonnelNum,
+    budgetHistory: hasBudget ? base.budgetHistory : generated.budgetHistory,
+    economy: hasBudget ? base.economy : generated.economy,
+    suppliers:
+      base.suppliers.length > 0 ? base.suppliers : generated.suppliers ?? [],
+    rightTrack:
+      base.rightTrack.score > 0
+        ? base.rightTrack
+        : generated.rightTrack ?? base.rightTrack,
+    heroImageUrl: base.heroImageUrl || generated.heroImageUrl,
+    inventory,
+    deals,
+    dataStatus: base.dataStatus === 'pending' ? 'generated' : base.dataStatus,
   };
 }
 

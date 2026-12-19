@@ -102,7 +102,7 @@ async function categoryPages(countryName: string): Promise<string[]> {
 
 /** Search one likely Wikipedia page per service branch. */
 const BRANCH_SEARCHES: { branch: MilitaryBranch; query: (name: string) => string }[] = [
-  { branch: 'Air Force', query: (name) => `${name} Air Force aircraft inventory` },
+  { branch: 'Air Force', query: (name) => `${name} Air Force aircraft list` },
   { branch: 'Navy', query: (name) => `${name} Navy ships list` },
   { branch: 'Ground Troops', query: (name) => `${name} Army equipment list` },
 ];
