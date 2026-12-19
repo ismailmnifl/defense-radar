@@ -255,6 +255,69 @@
       "note": "Synced from Wikipedia (List_of_active_Japanese_military_aircraft)."
     },
     {
+      "equipmentId": "eq-type-ii-camouflage-ja",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-ii-brown-dominant-winter-pattern-ja",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-type-iii-camouflage-ja",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-jgsdf-desert-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-m1-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "> 22,942",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
       "equipmentId": "eq-sig-sauer-p220",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -347,6 +410,13 @@
     },
     {
       "equipmentId": "eq-m67-fragmentation-grenade",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Japan_Ground_Self-Defense_Force)."
+    },
+    {
+      "equipmentId": "eq-beretta-glx-160",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1434,33 +1504,33 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 33
+      "share": 30
     },
     {
       "country": "Japan",
-      "share": 23
+      "share": 27
     },
     {
       "country": "Germany",
-      "share": 10
+      "share": 9
     },
     {
       "country": "United States / Japan",
-      "share": 3
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 31
+      "share": 30
     }
   ],
   "rightTrack": {
-    "score": 84,
+    "score": 85,
     "status": "On Track",
     "modernization": 77,
-    "forceBalance": 84,
+    "forceBalance": 89,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 23 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 211 catalogued systems from 25 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1477,7 +1547,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

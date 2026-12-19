@@ -87,6 +87,20 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
+      "equipmentId": "eq-advanced-combat-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
       "equipmentId": "eq-fast",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -94,7 +108,35 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
+      "equipmentId": "eq-m1-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
       "equipmentId": "eq-molle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
+      "equipmentId": "eq-ephod-combat-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
+      "equipmentId": "eq-c-50-gas-mask",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
+      "equipmentId": "eq-m74-gas-mask",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -137,6 +179,13 @@
     },
     {
       "equipmentId": "eq-tondar-tondar-light",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-m12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1025,55 +1074,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
-      "equipmentId": "eq-2s1-gvozdika",
-      "branch": "Ground Troops",
-      "quantity": "60",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
-      "equipmentId": "eq-raad-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
-      "equipmentId": "eq-m109a1",
-      "branch": "Ground Troops",
-      "quantity": "150",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
-      "equipmentId": "eq-m-1978",
-      "branch": "Ground Troops",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
-      "equipmentId": "eq-m107",
-      "branch": "Ground Troops",
-      "quantity": "22",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
-      "equipmentId": "eq-m110",
-      "branch": "Ground Troops",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
-      "equipmentId": "eq-m101a1",
-      "branch": "Ground Troops",
-      "quantity": "130",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
-    },
-    {
       "equipmentId": "eq-arman",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1332,12 +1332,12 @@
       "share": 44
     },
     {
-      "country": "United States",
-      "share": 9
+      "country": "Soviet Union",
+      "share": 8
     },
     {
-      "country": "Soviet Union",
-      "share": 9
+      "country": "United States",
+      "share": 7
     },
     {
       "country": "Iran / Soviet Union",
@@ -1345,7 +1345,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 33
+      "share": 36
     }
   ],
   "rightTrack": {
@@ -1355,11 +1355,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 186 catalogued systems from 37 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 186 catalogued systems from 41 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

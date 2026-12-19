@@ -115,6 +115,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
     },
     {
+      "equipmentId": "eq-plate-carrier-gryf",
+      "branch": "Ground Troops",
+      "quantity": "?/45,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Polish_Land_Forces)."
+    },
+    {
       "equipmentId": "eq-kkz-01",
       "branch": "Ground Troops",
       "quantity": "?/40,000",
@@ -858,7 +865,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 60,
-    "analysis": "Algorithmic baseline from open-source data: 115 catalogued systems from 45 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 116 catalogued systems from 45 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -875,7 +882,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

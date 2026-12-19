@@ -47,6 +47,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     },
     {
+      "equipmentId": "eq-bk-3-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-mars-armor-modular-tactical-vest-model-58",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-defcon-5-bav-13-plate-carrier",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
       "equipmentId": "eq-egyptian-integrated-soldier-system",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -201,6 +236,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     },
     {
+      "equipmentId": "eq-beretta-ar70-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
       "equipmentId": "eq-sks",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -335,6 +377,13 @@
     },
     {
       "equipmentId": "eq-cz-807",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-arx-160",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1020,55 +1069,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
     },
     {
-      "equipmentId": "eq-bm-21",
-      "branch": "Ground Troops",
-      "quantity": "256",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-raad-200",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-k-136-kooryong",
-      "branch": "Ground Troops",
-      "quantity": "36",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-m270",
-      "branch": "Ground Troops",
-      "quantity": "26",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-sp-122",
-      "branch": "Ground Troops",
-      "quantity": "38",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-m-46",
-      "branch": "Ground Troops",
-      "quantity": "100",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
-      "equipmentId": "eq-m109",
-      "branch": "Ground Troops",
-      "quantity": "325",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
-    },
-    {
       "equipmentId": "eq-meteor",
       "branch": "Air Force",
       "quantity": "In Service",
@@ -1615,7 +1615,7 @@
     },
     {
       "country": "Soviet Union",
-      "share": 17
+      "share": 16
     },
     {
       "country": "Egypt",
@@ -1627,7 +1627,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 41
+      "share": 42
     }
   ],
   "rightTrack": {
@@ -1637,11 +1637,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 227 catalogued systems from 53 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 227 catalogued systems from 54 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

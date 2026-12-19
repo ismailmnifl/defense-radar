@@ -451,6 +451,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
     },
     {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
       "equipmentId": "eq-glock-17-18",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -466,6 +473,13 @@
     },
     {
       "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-beretta-m12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -494,6 +508,20 @@
     },
     {
       "equipmentId": "eq-steyr-aug",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-beretta-arx160",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
+    },
+    {
+      "equipmentId": "eq-beretta-bm-59",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1413,7 +1441,7 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 26
+      "share": 25
     },
     {
       "country": "Russia",
@@ -1429,21 +1457,21 @@
     },
     {
       "country": "Other suppliers",
-      "share": 44
+      "share": 45
     }
   ],
   "rightTrack": {
-    "score": 70,
+    "score": 71,
     "status": "On Track",
-    "modernization": 76,
+    "modernization": 77,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 198 catalogued systems from 55 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 202 catalogued systems from 56 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

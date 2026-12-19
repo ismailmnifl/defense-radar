@@ -241,6 +241,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
     },
     {
+      "equipmentId": "eq-beretta-silver-pigeon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Armed Forces)."
+    },
+    {
       "equipmentId": "eq-colt-m203",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -739,6 +746,20 @@
     },
     {
       "equipmentId": "eq-hj-lm-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-skydds-mask-fm54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swedish Army)."
+    },
+    {
+      "equipmentId": "eq-skydds-mask-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1879,7 +1900,7 @@
       "share": 8
     },
     {
-      "country": "Finland",
+      "country": "United Kingdom",
       "share": 4
     },
     {
@@ -1890,11 +1911,11 @@
   "rightTrack": {
     "score": 86,
     "status": "On Track",
-    "modernization": 80,
+    "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 84,
-    "analysis": "Algorithmic baseline from open-source data: 263 catalogued systems from 51 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 266 catalogued systems from 51 supplier nations, defence spending 2.5% of GDP (~$16.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1911,7 +1932,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

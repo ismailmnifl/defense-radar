@@ -52,6 +52,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
+      "equipmentId": "eq-fragmentation-protective-vest",
+      "branch": "Ground Troops",
+      "quantity": "31,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
+    },
+    {
       "equipmentId": "eq-sniper-body-armour-system",
       "branch": "Ground Troops",
       "quantity": "319",
@@ -60,6 +67,27 @@
     },
     {
       "equipmentId": "eq-military-police-body-armour",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-tactical-vest",
+      "branch": "Ground Troops",
+      "quantity": "50,246",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-c5-cbrn-low-burden-mask",
+      "branch": "Ground Troops",
+      "quantity": "77,800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-c4-cbrn-mask",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -676,7 +704,7 @@
     },
     {
       "equipmentId": "eq-eca-cobra-mk2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
@@ -1518,11 +1546,11 @@
   "suppliers": [
     {
       "country": "Canada",
-      "share": 28
+      "share": 30
     },
     {
       "country": "United States",
-      "share": 23
+      "share": 22
     },
     {
       "country": "Germany",
@@ -1530,7 +1558,7 @@
     },
     {
       "country": "United Kingdom",
-      "share": 7
+      "share": 6
     },
     {
       "country": "Other suppliers",
@@ -1540,11 +1568,11 @@
   "rightTrack": {
     "score": 86,
     "status": "On Track",
-    "modernization": 77,
+    "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 213 catalogued systems from 28 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 217 catalogued systems from 28 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1561,7 +1589,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

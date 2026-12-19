@@ -94,6 +94,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
+      "equipmentId": "eq-beretta-m9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+    },
+    {
       "equipmentId": "eq-kimber-r7-mako",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -396,6 +403,13 @@
     },
     {
       "equipmentId": "eq-famas",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
+    },
+    {
+      "equipmentId": "eq-beretta-ar70-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1060,20 +1074,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
-      "equipmentId": "eq-panzerfaust-3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
-    },
-    {
-      "equipmentId": "eq-m72-law",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
-    },
-    {
       "equipmentId": "eq-tt-33",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1243,6 +1243,13 @@
     },
     {
       "equipmentId": "eq-psrl-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1677,14 +1684,14 @@
     },
     {
       "equipmentId": "eq-mil-mi-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
     {
       "equipmentId": "eq-mil-mi-8",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
@@ -2223,7 +2230,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 310 catalogued systems from 117 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 311 catalogued systems from 117 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -2300,7 +2307,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

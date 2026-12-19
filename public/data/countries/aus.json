@@ -2075,6 +2075,13 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
+      "equipmentId": "eq-tiered-combat-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
+    },
+    {
       "equipmentId": "eq-ef88-austeyr",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -2334,7 +2341,7 @@
     },
     {
       "country": "United States",
-      "share": 33
+      "share": 34
     },
     {
       "country": "France",
@@ -2346,7 +2353,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 18
+      "share": 17
     }
   ],
   "rightTrack": {
@@ -2356,11 +2363,11 @@
     "forceBalance": 85,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 329 catalogued systems from 19 supplier nations, defence spending 1.9% of GDP (~$35.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 330 catalogued systems from 19 supplier nations, defence spending 1.9% of GDP (~$35.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

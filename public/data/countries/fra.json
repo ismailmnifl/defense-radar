@@ -465,7 +465,42 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
     },
     {
+      "equipmentId": "eq-camouflage-bte",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-camouflage-bzd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-camouflage-bze",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-com-fst-specific-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
       "equipmentId": "eq-casque-tc-f-nvg-v2-casque-tc-3001-3002",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
+    },
+    {
+      "equipmentId": "eq-ops-core-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1690,7 +1725,7 @@
     },
     {
       "country": "United States",
-      "share": 8
+      "share": 9
     },
     {
       "country": "Germany",
@@ -1702,7 +1737,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 50
+      "share": 49
     }
   ],
   "rightTrack": {
@@ -1712,7 +1747,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 237 catalogued systems from 72 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 242 catalogued systems from 72 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1729,7 +1764,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

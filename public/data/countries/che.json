@@ -283,6 +283,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
     },
     {
+      "equipmentId": "eq-ops-core-fast-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+    },
+    {
       "equipmentId": "eq-schuberth-gefechtshelm-m100",
       "branch": "Ground Troops",
       "quantity": "2024",
@@ -1189,11 +1196,11 @@
   "suppliers": [
     {
       "country": "Switzerland",
-      "share": 42
+      "share": 41
     },
     {
       "country": "United States",
-      "share": 5
+      "share": 6
     },
     {
       "country": "Germany",
@@ -1215,11 +1222,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 166 catalogued systems from 44 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 167 catalogued systems from 44 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

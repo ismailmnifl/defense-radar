@@ -843,6 +843,41 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
     {
+      "equipmentId": "eq-modular-integrated-communications-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-high-cut-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-pasgt-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-type-a2-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-vietnamese-pith-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
       "equipmentId": "eq-ssh-68",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -851,6 +886,13 @@
     },
     {
       "equipmentId": "eq-ssh-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-m1-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -892,6 +934,20 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
     {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
       "equipmentId": "eq-vrh-911",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -907,6 +963,13 @@
     },
     {
       "equipmentId": "eq-vrp-811-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-k23-load-bearing-vest",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -935,6 +998,20 @@
     },
     {
       "equipmentId": "eq-k-17-multi-terrain",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-k20-pattern",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-modified-duck-hunter-pattern",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -991,6 +1068,13 @@
     },
     {
       "equipmentId": "eq-kbn-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
+    },
+    {
+      "equipmentId": "eq-advanced-combat-optical-gunsight",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1196,37 +1280,37 @@
   "suppliers": [
     {
       "country": "Vietnam",
-      "share": 22
+      "share": 23
     },
     {
       "country": "Soviet Union",
-      "share": 16
-    },
-    {
-      "country": "Russia",
-      "share": 9
+      "share": 14
     },
     {
       "country": "United States",
       "share": 9
     },
     {
+      "country": "Russia",
+      "share": 8
+    },
+    {
       "country": "Other suppliers",
-      "share": 44
+      "share": 46
     }
   ],
   "rightTrack": {
     "score": 85,
     "status": "On Track",
-    "modernization": 74,
+    "modernization": 75,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 167 catalogued systems from 43 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 179 catalogued systems from 46 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

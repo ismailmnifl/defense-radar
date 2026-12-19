@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CH-47%20Chinook%20-%20RIAT%202015%20(20820630144).jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Desfile_da_Independ%C3%AAncia_do_brasil_2018_%2844642958341%29.jpg/500px-Desfile_da_Independ%C3%AAncia_do_brasil_2018_%2844642958341%29.jpg",
   "activePersonnel": "132,000",
   "activePersonnelNum": 132000,
   "economy": {
@@ -45,7 +45,35 @@
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     },
     {
+      "equipmentId": "eq-m1-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
       "equipmentId": "eq-estan-busch-bk-ach-hc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-elmon-plate-carrier-qr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1044,40 +1072,12 @@
       "quantity": "2674",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
-    },
-    {
-      "equipmentId": "eq-bell-206",
-      "branch": "Air Force",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
-    },
-    {
-      "equipmentId": "eq-bell-212",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
-    },
-    {
-      "equipmentId": "eq-schweizer-s300",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
-    },
-    {
-      "equipmentId": "eq-beechcraft-c-12-huron",
-      "branch": "Ground Troops",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 31
+      "share": 30
     },
     {
       "country": "Germany",
@@ -1085,7 +1085,7 @@
     },
     {
       "country": "Greece",
-      "share": 8
+      "share": 9
     },
     {
       "country": "Germany / Greece",
@@ -1120,7 +1120,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

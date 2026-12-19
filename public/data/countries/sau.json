@@ -24,7 +24,28 @@
   ],
   "inventory": [
     {
+      "equipmentId": "eq-m1-helmet-all-purpose-lightweight-individual-carrying-equipm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt-mich-fast-otv-spc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
       "equipmentId": "eq-fast-spc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
+    },
+    {
+      "equipmentId": "eq-disruptive-pattern-material",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -480,7 +501,7 @@
     },
     {
       "equipmentId": "eq-otokar-cobra-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
@@ -697,7 +718,7 @@
     },
     {
       "equipmentId": "eq-boeing-ah-64-apache",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "47",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
@@ -711,14 +732,14 @@
     },
     {
       "equipmentId": "eq-sikorsky-uh-60-black-hawk",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     },
     {
       "equipmentId": "eq-boeing-ch-47-chinook",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "48",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
@@ -984,7 +1005,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 36,
-    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 48 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 136 catalogued systems from 48 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1001,7 +1022,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

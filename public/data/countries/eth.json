@@ -19,6 +19,20 @@
   "budgetHistory": [],
   "inventory": [
     {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-mich-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
       "equipmentId": "eq-m1",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -139,6 +153,13 @@
     },
     {
       "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-bm-59",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -449,7 +470,7 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 26
+      "share": 25
     },
     {
       "country": "China",
@@ -457,15 +478,15 @@
     },
     {
       "country": "United States",
-      "share": 6
+      "share": 5
     },
     {
-      "country": "Soviet Union / Ethiopia",
+      "country": "Italy",
       "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 55
+      "share": 57
     }
   ],
   "rightTrack": {
@@ -475,11 +496,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 61 catalogued systems from 32 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 64 catalogued systems from 33 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

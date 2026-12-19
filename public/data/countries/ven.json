@@ -489,14 +489,14 @@
     },
     {
       "equipmentId": "eq-mi-35m2-hind",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
       "equipmentId": "eq-mi-17v-5-hip-h",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "19",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
@@ -517,7 +517,7 @@
     },
     {
       "equipmentId": "eq-mi-26t2-halo",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
@@ -754,6 +754,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
+      "equipmentId": "eq-beretta-px4-storm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan National Guard)."
+    },
+    {
       "equipmentId": "eq-fn-fal",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -834,7 +841,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 22
+      "share": 21
     },
     {
       "country": "Russia",
@@ -850,7 +857,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 55
+      "share": 56
     }
   ],
   "rightTrack": {
@@ -860,11 +867,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 116 catalogued systems from 35 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 117 catalogued systems from 36 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

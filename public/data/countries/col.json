@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 43,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Afghan%20Mi-17.jpg?width=500",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aviogenex%20b737-200%20yu-anp%20arp.jpg?width=500",
   "activePersonnel": "269,000",
   "activePersonnelNum": 269000,
   "economy": {
@@ -249,6 +249,13 @@
     },
     {
       "equipmentId": "eq-c-rdova",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
+    },
+    {
+      "equipmentId": "eq-beretta-m9",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -704,14 +711,14 @@
     },
     {
       "equipmentId": "eq-bell-uh-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "52",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-sikorsky-uh-60",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -1161,7 +1168,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 44
+      "share": 45
     },
     {
       "country": "Israel",
@@ -1177,17 +1184,17 @@
     },
     {
       "country": "Other suppliers",
-      "share": 38
+      "share": 37
     }
   ],
   "rightTrack": {
-    "score": 82,
+    "score": 83,
     "status": "On Track",
-    "modernization": 73,
+    "modernization": 74,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 76,
-    "analysis": "Algorithmic baseline from open-source data: 162 catalogued systems from 37 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 37 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1204,7 +1211,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

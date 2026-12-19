@@ -33,6 +33,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+    },
+    {
       "equipmentId": "eq-browning-hi-power",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -335,6 +342,13 @@
     },
     {
       "equipmentId": "eq-rec-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beretta-arx-200",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1059,14 +1073,14 @@
       "branch": "Ground Troops",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-mercedes-benz-actros-hgms",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-man-tmss",
@@ -1664,6 +1678,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
+      "equipmentId": "eq-beretta-pmx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
+    },
+    {
       "equipmentId": "eq-heckler-koch-mp5",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1739,20 +1760,6 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
-    },
-    {
-      "equipmentId": "eq-accuracy-international-ax",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
-    },
-    {
-      "equipmentId": "eq-barrett-rec-10",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     }
   ],
   "suppliers": [
@@ -1784,11 +1791,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 248 catalogued systems from 51 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 249 catalogued systems from 52 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

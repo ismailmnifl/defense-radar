@@ -130,28 +130,28 @@
     },
     {
       "equipmentId": "eq-mahindra-armado",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1,300",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
       "equipmentId": "eq-mahindra-airawat",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
       "equipmentId": "eq-mahindra-marksman",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
       "equipmentId": "eq-mahindra-rakshak",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
@@ -214,21 +214,21 @@
     },
     {
       "equipmentId": "eq-mahindra-scorpio",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "3300",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
       "equipmentId": "eq-mahindra-scorpio-pik-up",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
       "equipmentId": "eq-mahindra-550",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
@@ -864,6 +864,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
     },
     {
+      "equipmentId": "eq-indian-army-snow-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
       "equipmentId": "eq-new-coat-combat",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -881,6 +888,20 @@
       "equipmentId": "eq-bhabha-kavach",
       "branch": "Ground Troops",
       "quantity": "<30,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-smpp-vest",
+      "branch": "Ground Troops",
+      "quantity": "2,36,138 (236,138)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-360-ballistic-vest",
+      "branch": "Ground Troops",
+      "quantity": "62,500",
       "status": "Active",
       "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
     },
@@ -920,7 +941,28 @@
       "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
     },
     {
+      "equipmentId": "eq-smpp-ballistic-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-tata-advanced-combat-helmet",
+      "branch": "Ground Troops",
+      "quantity": "10,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
       "equipmentId": "eq-or-201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-exfil-high-cut-ballistic-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -977,6 +1019,13 @@
     },
     {
       "equipmentId": "eq-glock",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-px4-storm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1187,6 +1236,13 @@
     },
     {
       "equipmentId": "eq-sako-trg-42",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-scorpio-tgt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1602,7 +1658,7 @@
   "suppliers": [
     {
       "country": "India",
-      "share": 47
+      "share": 48
     },
     {
       "country": "United States",
@@ -1618,21 +1674,21 @@
     },
     {
       "country": "Other suppliers",
-      "share": 42
+      "share": 41
     }
   ],
   "rightTrack": {
     "score": 86,
     "status": "On Track",
-    "modernization": 78,
+    "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 225 catalogued systems from 70 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 233 catalogued systems from 71 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -59,7 +59,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     },
     {
+      "equipmentId": "eq-ops-core-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
       "equipmentId": "eq-schuberth-m100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-mich",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -81,6 +95,13 @@
     },
     {
       "equipmentId": "eq-eod-9",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -599,7 +620,7 @@
     },
     {
       "equipmentId": "eq-otokar-cobra-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "378/1059",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
@@ -1051,27 +1072,6 @@
       "quantity": "202",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-m1981",
-      "branch": "Ground Troops",
-      "quantity": "320",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-m1985",
-      "branch": "Ground Troops",
-      "quantity": "116",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-k9-tunet",
-      "branch": "Ground Troops",
-      "quantity": "5/54",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
     }
   ],
   "suppliers": [
@@ -1081,7 +1081,7 @@
     },
     {
       "country": "United States",
-      "share": 20
+      "share": 21
     },
     {
       "country": "Germany",
@@ -1093,7 +1093,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 32
+      "share": 31
     }
   ],
   "rightTrack": {
@@ -1103,7 +1103,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 150 catalogued systems from 37 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 150 catalogued systems from 36 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1120,7 +1120,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

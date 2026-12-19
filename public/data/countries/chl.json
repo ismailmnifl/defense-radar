@@ -1440,6 +1440,13 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
+      "equipmentId": "eq-beretta-px4-storm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
       "equipmentId": "eq-famae-saf-200",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1840,11 +1847,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 256 catalogued systems from 79 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 257 catalogued systems from 79 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

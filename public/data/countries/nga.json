@@ -19,6 +19,13 @@
   "budgetHistory": [],
   "inventory": [
     {
+      "equipmentId": "eq-m14-pattern-camouflage",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
       "equipmentId": "eq-multicam",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -40,7 +47,28 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
       "equipmentId": "eq-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-soldier-plate-carrier-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-modular-tactical-vest",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -61,6 +89,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
+      "equipmentId": "eq-an-pvs-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
       "equipmentId": "eq-mepro-m21",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -75,6 +110,20 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-m1951",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
       "equipmentId": "eq-browning-hi-power",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -83,6 +132,13 @@
     },
     {
       "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-m12",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -131,6 +187,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
+      "equipmentId": "eq-beretta-ar70-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
       "equipmentId": "eq-daewoo-k2",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -146,6 +209,13 @@
     },
     {
       "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-bm-59",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -637,16 +707,16 @@
   ],
   "suppliers": [
     {
-      "country": "France",
-      "share": 11
-    },
-    {
-      "country": "China",
+      "country": "Nigeria",
       "share": 10
     },
     {
-      "country": "Nigeria",
-      "share": 7
+      "country": "France",
+      "share": 10
+    },
+    {
+      "country": "China",
+      "share": 9
     },
     {
       "country": "United States",
@@ -654,21 +724,21 @@
     },
     {
       "country": "Other suppliers",
-      "share": 66
+      "share": 65
     }
   ],
   "rightTrack": {
     "score": 73,
     "status": "On Track",
-    "modernization": 65,
+    "modernization": 66,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 88 catalogued systems from 39 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 98 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

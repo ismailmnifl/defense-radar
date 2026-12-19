@@ -521,6 +521,20 @@
       "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
     },
     {
+      "equipmentId": "eq-personnel-armor-system-for-ground-troops",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-advanced-combat-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
       "equipmentId": "eq-coral-cr",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -529,6 +543,13 @@
     },
     {
       "equipmentId": "eq-loris",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-7-bravo",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -552,11 +573,11 @@
   "suppliers": [
     {
       "country": "Brazil",
-      "share": 36
+      "share": 37
     },
     {
       "country": "United States",
-      "share": 23
+      "share": 24
     },
     {
       "country": "Germany",
@@ -568,17 +589,17 @@
     },
     {
       "country": "Other suppliers",
-      "share": 23
+      "share": 21
     }
   ],
   "rightTrack": {
     "score": 74,
     "status": "On Track",
-    "modernization": 62,
+    "modernization": 63,
     "forceBalance": 58,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 75 catalogued systems from 14 supplier nations, defence spending 1.1% of GDP (~$23.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 78 catalogued systems from 14 supplier nations, defence spending 1.1% of GDP (~$23.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -595,7 +616,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

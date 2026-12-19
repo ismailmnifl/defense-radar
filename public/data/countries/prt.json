@@ -1076,9 +1076,23 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
+      "equipmentId": "eq-pasgtpersonnel-armor-system-for-ground-troops",
+      "branch": "Ground Troops",
+      "quantity": "> 30,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
       "equipmentId": "eq-special-forces-gears",
       "branch": "Ground Troops",
       "quantity": "> 1,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-snow-camouflage-suit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
@@ -1121,6 +1135,20 @@
       "equipmentId": "eq-jenoptik-nyxus-bird-long-range",
       "branch": "Ground Troops",
       "quantity": "214",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
@@ -1794,7 +1822,7 @@
     },
     {
       "country": "UK",
-      "share": 12
+      "share": 11
     },
     {
       "country": "Germany",
@@ -1802,7 +1830,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 50
     }
   ],
   "rightTrack": {
@@ -1812,11 +1840,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 252 catalogued systems from 50 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 256 catalogued systems from 53 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

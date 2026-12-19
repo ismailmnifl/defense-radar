@@ -449,6 +449,20 @@
       "quantity": "2023",
       "status": "Active",
       "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+    },
+    {
+      "equipmentId": "eq-fragmentationsvest-m-2000",
+      "branch": "Ground Troops",
+      "quantity": "2012",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+    },
+    {
+      "equipmentId": "eq-kamp-vest-m-05",
+      "branch": "Ground Troops",
+      "quantity": "2012",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
     }
   ],
   "suppliers": [
@@ -480,11 +494,11 @@
     "forceBalance": 79,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 61 catalogued systems from 25 supplier nations, defence spending 3.3% of GDP (~$14.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 63 catalogued systems from 25 supplier nations, defence spending 3.3% of GDP (~$14.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

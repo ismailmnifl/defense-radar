@@ -1522,6 +1522,20 @@
       "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
     },
     {
+      "equipmentId": "eq-fast-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Singapore Army)."
+    },
+    {
       "equipmentId": "eq-multicam-arid",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1550,19 +1564,19 @@
     },
     {
       "country": "Singapore",
-      "share": 15
+      "share": 16
     },
     {
       "country": "Israel",
-      "share": 7
+      "share": 6
     },
     {
       "country": "Germany",
-      "share": 7
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 50
     }
   ],
   "rightTrack": {
@@ -1572,11 +1586,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 78,
-    "analysis": "Algorithmic baseline from open-source data: 217 catalogued systems from 54 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 219 catalogued systems from 55 supplier nations, defence spending 3.0% of GDP (~$17.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

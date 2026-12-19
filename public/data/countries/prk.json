@@ -26,6 +26,20 @@
       "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
     },
     {
+      "equipmentId": "eq-pasgt-style",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-fast-style-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
       "equipmentId": "eq-ushanka",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -62,6 +76,13 @@
     },
     {
       "equipmentId": "eq-multicam",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-emr-camouflage",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1898,23 +1919,23 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 35
+      "share": 34
     },
     {
       "country": "North Korea",
-      "share": 24
+      "share": 23
     },
     {
       "country": "China",
-      "share": 7
+      "share": 6
     },
     {
       "country": "Russia",
-      "share": 4
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 30
+      "share": 32
     }
   ],
   "rightTrack": {
@@ -1924,11 +1945,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 268 catalogued systems from 29 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 271 catalogued systems from 29 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

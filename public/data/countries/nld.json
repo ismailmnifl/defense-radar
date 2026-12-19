@@ -81,21 +81,21 @@
     },
     {
       "equipmentId": "eq-ah-64-apache",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "28",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-ch-47-chinook",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-nhindustries-nh90",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "19 (+ 5 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
@@ -629,6 +629,13 @@
       "equipmentId": "eq-arie-visser-nl",
       "branch": "Navy",
       "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-aluboot-b-v",
+      "branch": "Navy",
+      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
@@ -1186,13 +1193,6 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-aswf-anti-submarine-warfare-frigate",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
-    },
-    {
       "equipmentId": "eq-m19-nfp-multitone",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1228,9 +1228,23 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
     {
+      "equipmentId": "eq-protectievest",
+      "branch": "Ground Troops",
+      "quantity": "7,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
       "equipmentId": "eq-tyr-tactical-female-enhanced-ep-ic-integrated-carrier",
       "branch": "Ground Troops",
       "quantity": "1,530(+ 7,000 option)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-draagvest-b",
+      "branch": "Ground Troops",
+      "quantity": "7,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
@@ -1259,6 +1273,13 @@
       "equipmentId": "eq-dpm-hazmat-suit-level-4",
       "branch": "Ground Troops",
       "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-draagvest-a",
+      "branch": "Ground Troops",
+      "quantity": "7,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
@@ -1476,7 +1497,7 @@
   "suppliers": [
     {
       "country": "Netherlands",
-      "share": 32
+      "share": 33
     },
     {
       "country": "United States",
@@ -1492,7 +1513,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 53
+      "share": 52
     }
   ],
   "rightTrack": {
@@ -1502,11 +1523,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 207 catalogued systems from 61 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 210 catalogued systems from 61 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

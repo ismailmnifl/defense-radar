@@ -52,6 +52,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
+      "equipmentId": "eq-mp-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
       "equipmentId": "eq-m80",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -87,7 +94,35 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
+      "equipmentId": "eq-multipurpose-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-type-2-combat-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-type-3-combat-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
       "equipmentId": "eq-kflc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pasgt-style",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -102,6 +137,13 @@
     },
     {
       "equipmentId": "eq-jericho-941fl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-92",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -885,6 +927,48 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
+      "equipmentId": "eq-pvs-98k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pvs-01k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pvs-02k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pvs-04k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pvs-05k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pvs-11k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
       "equipmentId": "eq-dcl-120",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1588,11 +1672,11 @@
   "suppliers": [
     {
       "country": "South Korea",
-      "share": 30
+      "share": 32
     },
     {
       "country": "United States",
-      "share": 7
+      "share": 6
     },
     {
       "country": "Daewoo Precision Industries",
@@ -1600,7 +1684,7 @@
     },
     {
       "country": "SNT Motiv",
-      "share": 4
+      "share": 3
     },
     {
       "country": "Other suppliers",
@@ -1608,13 +1692,13 @@
     }
   ],
   "rightTrack": {
-    "score": 85,
+    "score": 86,
     "status": "On Track",
-    "modernization": 78,
+    "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 223 catalogued systems from 66 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 235 catalogued systems from 67 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1631,7 +1715,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -262,6 +262,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
       "equipmentId": "eq-glock",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1018,6 +1025,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
+      "equipmentId": "eq-bk-4-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
       "equipmentId": "eq-type-iii-and-type-iiia-ballistic-vests",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1025,7 +1039,21 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
+      "equipmentId": "eq-scalable-plate-carrier",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
       "equipmentId": "eq-nbc-ket-project",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-nefes-cbrn-gas-mask",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -2099,7 +2127,7 @@
   "suppliers": [
     {
       "country": "Turkey",
-      "share": 17
+      "share": 16
     },
     {
       "country": "United States",
@@ -2115,7 +2143,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 65
+      "share": 66
     }
   ],
   "rightTrack": {
@@ -2125,11 +2153,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 296 catalogued systems from 79 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 300 catalogued systems from 83 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

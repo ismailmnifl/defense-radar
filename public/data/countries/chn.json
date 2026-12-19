@@ -640,6 +640,20 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
     },
     {
+      "equipmentId": "eq-type-15-heavy-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-type-06-bulletproof-vest",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
       "equipmentId": "eq-qgf-11",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1662,20 +1676,6 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
     },
     {
-      "equipmentId": "eq-plb-625",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
-    },
-    {
-      "equipmentId": "eq-pgl-12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
-    },
-    {
       "equipmentId": "eq-type-094-submarine",
       "branch": "Navy",
       "quantity": "6",
@@ -2063,7 +2063,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

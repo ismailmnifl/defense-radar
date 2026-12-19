@@ -1202,6 +1202,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     },
     {
+      "equipmentId": "eq-mich",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
       "equipmentId": "eq-itp-itp-casco-ea",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1216,7 +1223,28 @@
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     },
     {
+      "equipmentId": "eq-pasgt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-m1-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
       "equipmentId": "eq-molle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-plate-carrier",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1230,7 +1258,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     },
     {
+      "equipmentId": "eq-an-pvs-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
       "equipmentId": "eq-m949",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-an-pvs-5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1506,7 +1548,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 28
+      "share": 29
     },
     {
       "country": "Argentina",
@@ -1522,21 +1564,21 @@
     },
     {
       "country": "Other suppliers",
-      "share": 47
+      "share": 46
     }
   ],
   "rightTrack": {
     "score": 76,
     "status": "On Track",
-    "modernization": 77,
+    "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 212 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 218 catalogued systems from 41 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:59:33.512Z",
+  "generatedAt": "2026-12-19T21:12:17.347Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
