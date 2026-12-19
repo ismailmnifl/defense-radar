@@ -516,7 +516,7 @@ export const EQUIPMENT: Equipment[] = [
     id: 'aav7',
     name: 'AAV-7A1 / ACV Amphibious Assault',
     role: 'Armored Amphibious Troop Carrier',
-    branch: 'Marines',
+    branch: 'Navy',
     manufacturer: 'BAE Systems / Iveco',
     originCountry: 'USA / Italy',
     unitCost: '$5.5M (ACV)',
@@ -1064,7 +1064,7 @@ export const COUNTRIES: CountryDossier[] = [
       },
       {
         equipmentId: 'aav7',
-        branch: 'Marines',
+        branch: 'Navy',
         quantity: '200+ ACV / Legacy AAV',
         status: 'Active',
       },
@@ -1708,7 +1708,7 @@ export const COUNTRIES: CountryDossier[] = [
       },
       {
         equipmentId: 'aav7',
-        branch: 'Marines',
+        branch: 'Navy',
         quantity: '27x ZAHA Amphibious Vehicles',
         status: 'Active',
         note: 'Indigenous equivalent operating from TCG Anadolu.',

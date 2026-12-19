@@ -57,12 +57,19 @@ export async function fetchParsedHtml(page: string): Promise<string | null> {
 
 function branchForPage(title: string): MilitaryBranch {
   const lower = title.toLowerCase();
-  if (/marine|amphibious/.test(lower)) return 'Marines';
-  if (/(navy|naval|ships?|fleet|maritime|submarine)/.test(lower)) return 'Navy';
+  if (/(navy|naval|ships?|fleet|maritime|submarine|marine|amphibious)/.test(lower))
+    return 'Navy';
   if (/(air force|aircraft|aviation|helicopter|drone|uav)/.test(lower))
     return 'Air Force';
   return 'Ground Troops';
 }
+
+/** Search one likely Wikipedia page per service branch. */
+const BRANCH_SEARCHES: { branch: MilitaryBranch; query: (name: string) => string }[] = [
+  { branch: 'Air Force', query: (name) => `${name} Air Force aircraft inventory` },
+  { branch: 'Navy', query: (name) => `${name} Navy ships list` },
+  { branch: 'Ground Troops', query: (name) => `${name} Army equipment list` },
+];
 
 function normalizeWikiThumb(src: string): string {
   let url = src.startsWith('//') ? `https:${src}` : src;
@@ -182,11 +189,15 @@ export async function collectCountryEquipment(
   countryName: string
 ): Promise<WikiEquipmentRow[]> {
   const overrides = WIKI_PAGE_OVERRIDES[countryId];
-  const targets: { page: string; branch?: MilitaryBranch }[] = overrides
-    ? [...overrides]
-    : (await searchPages(`${countryName} military equipment list`, 3)).map(
-        (page) => ({ page })
-      );
+  const targets: { page: string; branch?: MilitaryBranch }[] = [];
+  if (overrides) {
+    targets.push(...overrides);
+  } else {
+    for (const search of BRANCH_SEARCHES) {
+      const [page] = await searchPages(search.query(countryName), 1);
+      if (page) targets.push({ page, branch: search.branch });
+    }
+  }
 
   const results: WikiEquipmentRow[] = [];
   for (const target of targets.slice(0, 4)) {

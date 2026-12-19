@@ -13,11 +13,15 @@ interface GeneratedCountryFile {
   iso2: string;
   region: string;
   globalRank: number;
+  heroImageUrl: string;
   activePersonnel: string;
   activePersonnelNum: number;
   economy: CountryDossier['economy'];
   budgetHistory: CountryDossier['budgetHistory'];
   inventory: CountryDossier['inventory'];
+  suppliers: CountryDossier['suppliers'];
+  rightTrack: CountryDossier['rightTrack'];
+  deals: CountryDossier['deals'];
 }
 
 interface GeneratedEquipmentFile {
@@ -25,6 +29,7 @@ interface GeneratedEquipmentFile {
   name: string;
   role: string;
   branch: Equipment['branch'];
+  category?: Equipment['category'];
   manufacturer: string;
   originCountry: string;
   imageUrl: string | null;
@@ -76,11 +81,15 @@ function mergeDossier(
   return {
     ...base,
     globalRank: generated.globalRank || base.globalRank,
+    heroImageUrl: generated.heroImageUrl || base.heroImageUrl,
     activePersonnel: generated.activePersonnel,
     activePersonnelNum: generated.activePersonnelNum,
     economy: generated.economy,
     budgetHistory: generated.budgetHistory,
     inventory: generated.inventory ?? [],
+    suppliers: generated.suppliers ?? [],
+    rightTrack: generated.rightTrack ?? base.rightTrack,
+    deals: generated.deals ?? [],
     dataStatus: 'generated',
   };
 }
@@ -120,6 +129,7 @@ async function loadEquipment(): Promise<Equipment[] | null> {
     name: eq.name,
     role: eq.role,
     branch: eq.branch,
+    category: eq.category,
     manufacturer: eq.manufacturer || 'Unknown',
     originCountry: eq.originCountry || 'Unknown',
     unitCost: 'Unlisted',

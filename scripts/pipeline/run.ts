@@ -7,7 +7,7 @@ import {
 import { collectCountryEquipment, type WikiEquipmentRow } from './wikipedia';
 import { fetchCountryStats, type CountryStats } from './wikiStats';
 import { collectRssItems, type RadarNewsItem } from './rss';
-import { equipmentIdFromName } from './normalize';
+import { equipmentIdFromName, classifyEquipmentCategory } from './normalize';
 import {
   GeneratedCountrySchema,
   ManifestSchema,
@@ -24,6 +24,86 @@ const LIMIT = limitArg
 const DRY_RUN = args.includes('--dry');
 const OUT_DIR = path.resolve('public/data');
 const generatedAt = new Date().toISOString();
+
+function clamp(value: number, min: number, max: number): number {
+  return Math.min(max, Math.max(min, value));
+}
+
+/**
+ * Transparent, data-driven baseline assessment. Clearly labeled as
+ * algorithmic so it never reads like an analyst verdict.
+ */
+function assessRightTrack(
+  inventoryCount: number,
+  originCount: number,
+  gdpShare: number | null,
+  budgetBillions: number | null
+) {
+  const modernization = clamp(Math.round(10 * Math.log2(inventoryCount + 1)), 10, 100);
+  const supplyResilience = clamp(25 + originCount * 12, 25, 95);
+  const sustainability =
+    gdpShare === null
+      ? 45
+      : clamp(Math.round(100 - Math.max(0, gdpShare - 2) * 15), 25, 90);
+  const forceBalance = clamp(
+    Math.round(30 + Math.min(40, inventoryCount / 20) + originCount * 3),
+    20,
+    95
+  );
+  const score = Math.round(
+    (modernization + supplyResilience + sustainability + forceBalance) / 4
+  );
+  const status = score >= 70 ? 'On Track' : score >= 50 ? 'Mixed' : 'At Risk';
+  const analysis = `Algorithmic baseline from open-source data: ${inventoryCount} catalogued systems from ${originCount} supplier nation${
+    originCount === 1 ? '' : 's'
+  }, defence spending ${
+    gdpShare ? `${gdpShare.toFixed(1)}% of GDP` : 'unreported'
+  }${
+    budgetBillions ? ` (~$${budgetBillions.toFixed(1)}B)` : ''
+  }. This is a computed indicator, not an analyst assessment.`;
+  return {
+    score,
+    status,
+    modernization,
+    forceBalance,
+    supplyResilience,
+    sustainability,
+    analysis,
+  };
+}
+
+/** Turn matched news into deal-pipeline entries for generated countries. */
+function dealsFromRadar(countryId: string, items: RadarNewsItem[]) {
+  return items
+    .filter(
+      (item) =>
+        item.countryId === countryId &&
+        item.category !== 'Movement' &&
+        item.category !== 'Economy'
+    )
+    .slice(0, 12)
+    .map((item) => ({
+      id: `news-${item.id}`,
+      title: item.title,
+      supplier: item.company ?? item.source,
+      stage:
+        item.category === 'Rumor'
+          ? ('In Talks' as const)
+          : /(contract|signed|award|order|purchase|approv)/i.test(item.title)
+          ? ('Signed' as const)
+          : ('In Talks' as const),
+      value: 'Undisclosed',
+      branch: /air|jet|aircraft|helicopter|drone|uav/i.test(item.title)
+        ? ('Air Force' as const)
+        : /navy|ship|frigate|submarine|vessel/i.test(item.title)
+        ? ('Navy' as const)
+        : ('Ground Troops' as const),
+      date: item.publishedAt.slice(0, 10),
+      summary: item.summary || item.title,
+      confidence: item.confidence,
+      source: item.source,
+    }));
+}
 
 async function main() {
   const countries = COUNTRY_REGISTRY.slice(0, LIMIT);
@@ -85,6 +165,7 @@ async function main() {
           name: row.name,
           role: row.role,
           branch: row.branch,
+          category: classifyEquipmentCategory(row.name, row.role, row.branch),
           manufacturer: row.origin,
           originCountry: row.origin,
           imageUrl: row.imageUrl ?? null,
@@ -152,6 +233,31 @@ async function main() {
           ).toFixed(1)}% YoY`
         : 'Pending';
 
+    const inventory = inventoryByCountry[country.id] ?? [];
+
+    // Supplier dependency from the origin countries of fielded equipment.
+    const originCounts: Record<string, number> = {};
+    for (const entry of inventory) {
+      const origin =
+        equipmentCatalog.get(entry.equipmentId)?.originCountry ?? 'Unknown';
+      if (origin && origin !== 'Unknown') {
+        originCounts[origin] = (originCounts[origin] ?? 0) + 1;
+      }
+    }
+    const originTotal = Object.values(originCounts).reduce((a, b) => a + b, 0);
+    const suppliers = Object.entries(originCounts)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 4)
+      .map(([name, count]) => ({
+        country: name,
+        share: Math.round((count / originTotal) * 100),
+      }));
+
+    const heroImageUrl =
+      inventory
+        .map((entry) => equipmentCatalog.get(entry.equipmentId)?.imageUrl)
+        .find((url): url is string => Boolean(url)) ?? '';
+
     return GeneratedCountrySchema.parse({
       id: country.id,
       name: country.name,
@@ -159,6 +265,7 @@ async function main() {
       region: country.region,
       globalRank: country.gfpRank,
       gfpRankSource: 'Global Firepower 2026' as const,
+      heroImageUrl,
       activePersonnel: stats.personnel
         ? Math.round(stats.personnel).toLocaleString('en-US')
         : 'Pending',
@@ -172,13 +279,21 @@ async function main() {
         budgetTrend: trend,
         economicHealth: 'Stable' as const,
         summary: latest
-          ? `World Bank/SIPRI military expenditure for ${latest.year}: $${latest.amountBillions.toFixed(
+          ? `SIPRI military expenditure for ${latest.year}: $${latest.amountBillions.toFixed(
               1
             )}B${stats.gdpShare ? ` (${stats.gdpShare.toFixed(1)}% of GDP)` : ''}.`
-          : 'Budget data pending from the World Bank.',
+          : 'Budget data pending from SIPRI-based sources.',
       },
       budgetHistory: history,
-      inventory: inventoryByCountry[country.id] ?? [],
+      inventory,
+      suppliers,
+      rightTrack: assessRightTrack(
+        inventory.length,
+        Object.keys(originCounts).length,
+        stats.gdpShare,
+        latest?.amountBillions ?? null
+      ),
+      deals: dealsFromRadar(country.id, mergedNews),
       dataStatus: 'generated' as const,
       generatedAt,
       sources: {

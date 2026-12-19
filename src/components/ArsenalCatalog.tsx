@@ -17,7 +17,6 @@ const BRANCHES: ('All' | MilitaryBranch)[] = [
   'Air Force',
   'Ground Troops',
   'Navy',
-  'Marines',
 ];
 
 export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
@@ -150,9 +149,16 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
 
-                <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
-                  {eq.branch}
-                </span>
+                <div className="absolute top-3 left-3 flex items-center gap-1.5">
+                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
+                    {eq.branch}
+                  </span>
+                  {eq.category && (
+                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-indigo-500/30 text-indigo-100 border border-indigo-300/30 backdrop-blur-md">
+                      {eq.category}
+                    </span>
+                  )}
+                </div>
 
                 <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/20 border border-white/25 backdrop-blur-md text-xs font-mono font-bold text-white">
                   {eq.ratings.overall > 0 ? eq.ratings.overall.toFixed(1) : 'NR'}

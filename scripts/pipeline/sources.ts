@@ -55,7 +55,7 @@ export const WIKI_PAGE_OVERRIDES: Record<
     { branch: 'Air Force', page: 'List_of_active_United_States_military_aircraft' },
     { branch: 'Ground Troops', page: 'List_of_equipment_of_the_United_States_Army' },
     { branch: 'Navy', page: 'List_of_current_ships_of_the_United_States_Navy' },
-    { branch: 'Marines', page: 'List_of_vehicles_of_the_United_States_Marine_Corps' },
+    { branch: 'Navy', page: 'List_of_vehicles_of_the_United_States_Marine_Corps' },
   ],
   chn: [
     { branch: 'Air Force', page: "List_of_active_People's_Liberation_Army_aircraft" },

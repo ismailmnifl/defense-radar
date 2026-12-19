@@ -1,10 +1,18 @@
 import { z } from 'zod';
 
-export const BranchSchema = z.enum([
-  'Air Force',
-  'Ground Troops',
-  'Navy',
-  'Marines',
+export const BranchSchema = z.enum(['Air Force', 'Ground Troops', 'Navy']);
+
+export const CategorySchema = z.enum([
+  'Combat Aircraft',
+  'Helicopters',
+  'Armor',
+  'Artillery',
+  'Air Defense',
+  'Missiles',
+  'Small Arms',
+  'Naval',
+  'Drones',
+  'Support',
 ]);
 
 export const GeneratedEquipmentSchema = z.object({
@@ -12,6 +20,7 @@ export const GeneratedEquipmentSchema = z.object({
   name: z.string().min(2),
   role: z.string(),
   branch: BranchSchema,
+  category: CategorySchema,
   manufacturer: z.string(),
   originCountry: z.string(),
   imageUrl: z.string().nullable(),
@@ -26,6 +35,19 @@ export const GeneratedInventorySchema = z.object({
   note: z.string().optional(),
 });
 
+export const GeneratedDealSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  supplier: z.string(),
+  stage: z.enum(['Rumor', 'In Talks', 'Signed', 'Delivering', 'Operational']),
+  value: z.string(),
+  branch: BranchSchema,
+  date: z.string(),
+  summary: z.string(),
+  confidence: z.enum(['Confirmed', 'Likely', 'Unverified']).optional(),
+  source: z.string().optional(),
+});
+
 export const GeneratedCountrySchema = z.object({
   id: z.string().length(3),
   name: z.string(),
@@ -33,6 +55,7 @@ export const GeneratedCountrySchema = z.object({
   region: z.string(),
   globalRank: z.number().int().positive(),
   gfpRankSource: z.literal('Global Firepower 2026'),
+  heroImageUrl: z.string(),
   activePersonnel: z.string(),
   activePersonnelNum: z.number().nonnegative(),
   economy: z.object({
@@ -50,6 +73,28 @@ export const GeneratedCountrySchema = z.object({
     })
   ),
   inventory: z.array(GeneratedInventorySchema),
+  suppliers: z.array(
+    z.object({
+      country: z.string(),
+      share: z.number().min(0).max(100),
+    })
+  ),
+  rightTrack: z.object({
+    score: z.number().min(0).max(100),
+    status: z.enum([
+      'On Track',
+      'Accelerating',
+      'Mixed',
+      'At Risk',
+      'Awaiting Data',
+    ]),
+    modernization: z.number(),
+    forceBalance: z.number(),
+    supplyResilience: z.number(),
+    sustainability: z.number(),
+    analysis: z.string(),
+  }),
+  deals: z.array(GeneratedDealSchema),
   dataStatus: z.literal('generated'),
   generatedAt: z.string(),
   sources: z.object({

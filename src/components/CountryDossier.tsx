@@ -3,7 +3,7 @@ import {
   Plane,
   Shield,
   Anchor,
-  Compass,
+  Crosshair,
   TrendingUp,
   Coins,
   Users,
@@ -37,14 +37,14 @@ interface CountryDossierProps {
   isSyncingArsenal: boolean;
 }
 
-type DossierTab = 'All' | MilitaryBranch | 'Deals' | 'In Talks';
+type DossierTab = 'All' | MilitaryBranch | 'Deals' | 'In Talks' | 'Small Arms';
 
 const TABS: { id: DossierTab; label: string; icon: React.ReactNode }[] = [
   { id: 'All', label: 'All Branches', icon: <Layers className="w-3.5 h-3.5" /> },
   { id: 'Air Force', label: 'Air Force', icon: <Plane className="w-3.5 h-3.5" /> },
   { id: 'Ground Troops', label: 'Ground Troops', icon: <Shield className="w-3.5 h-3.5" /> },
   { id: 'Navy', label: 'Navy', icon: <Anchor className="w-3.5 h-3.5" /> },
-  { id: 'Marines', label: 'Marines', icon: <Compass className="w-3.5 h-3.5" /> },
+  { id: 'Small Arms', label: 'Small Arms', icon: <Crosshair className="w-3.5 h-3.5" /> },
   { id: 'In Talks', label: 'In Talks & Rumors', icon: <Radio className="w-3.5 h-3.5" /> },
   { id: 'Deals', label: 'Active Deals', icon: <TrendingUp className="w-3.5 h-3.5" /> },
 ];
@@ -76,6 +76,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
       ? country.inventory
       : activeTab === 'Deals' || activeTab === 'In Talks'
       ? []
+      : activeTab === 'Small Arms'
+      ? country.inventory.filter(
+          (item) => getEquipment(item.equipmentId)?.category === 'Small Arms'
+        )
       : country.inventory.filter((item) => item.branch === activeTab);
 
   const rumorDeals = country.deals.filter(
@@ -491,20 +495,22 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           })}
         </div>
 
-        <button
-          onClick={() => onSyncArsenal(country.id)}
-          disabled={isSyncingArsenal}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-500/20 transition cursor-pointer disabled:opacity-50 self-start sm:self-auto shrink-0"
-        >
-          <RefreshCw
-            className={`w-3.5 h-3.5 ${isSyncingArsenal ? 'animate-spin' : ''}`}
-          />
-          <span>
-            {isSyncingArsenal
-              ? `Pulling ${country.name} Arsenal...`
-              : `Sync Full ${country.name} Arsenal (${country.inventory.length})`}
-          </span>
-        </button>
+        {country.dataStatus !== 'generated' && (
+          <button
+            onClick={() => onSyncArsenal(country.id)}
+            disabled={isSyncingArsenal}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-500/20 transition cursor-pointer disabled:opacity-50 self-start sm:self-auto shrink-0"
+          >
+            <RefreshCw
+              className={`w-3.5 h-3.5 ${isSyncingArsenal ? 'animate-spin' : ''}`}
+            />
+            <span>
+              {isSyncingArsenal
+                ? `Pulling ${country.name} Arsenal...`
+                : `Sync Full ${country.name} Arsenal (${country.inventory.length})`}
+            </span>
+          </button>
+        )}
       </div>
 
       {/* Content Area */}
@@ -599,6 +605,19 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                     <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition mt-0.5">
                       {eq.name}
                     </h3>
+                    <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5 line-clamp-1">
+                      {eq.role}
+                    </p>
+                    <div className="flex flex-wrap gap-1 mt-1.5">
+                      {eq.category && (
+                        <span className="px-2 py-0.5 rounded-full text-[9px] font-mono uppercase bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 border border-indigo-500/25">
+                          {eq.category}
+                        </span>
+                      )}
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-mono uppercase bg-white/70 dark:bg-white/[0.06] text-slate-600 dark:text-slate-300 border border-white dark:border-white/10">
+                        {item.branch}
+                      </span>
+                    </div>
                     <p className="text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-400 mt-1">
                       Qty: {item.quantity}
                     </p>

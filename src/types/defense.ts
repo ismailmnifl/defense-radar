@@ -1,4 +1,4 @@
-export type MilitaryBranch = 'Air Force' | 'Ground Troops' | 'Navy' | 'Marines';
+export type MilitaryBranch = 'Air Force' | 'Ground Troops' | 'Navy';
 
 export type InventoryStatus = 'Active' | 'On Order' | 'Rumored' | 'Retiring';
 
