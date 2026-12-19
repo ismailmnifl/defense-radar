@@ -18,7 +18,7 @@ export function classifyEquipmentCategory(
   // A section heading from the source list is the strongest signal: gear in
   // "Small arms" or "Infantry equipment" is never a vehicle.
   if (
-    /(small arms|infantry (equipment|weapons)|personal equipment|individual equipment|optics|protective equipment)/.test(
+    /(small arms|infantry (equipment|weapons)|personal equipment|individual equipment|optics|protective equipment|camouflage|uniforms?|clothing|apparel|personal gear)/.test(
       sectionLower
     ) &&
     !/(vehicle|armou?r|artillery|aircraft|helicopter|naval|ship)/.test(sectionLower)
@@ -26,7 +26,7 @@ export function classifyEquipmentCategory(
     return 'Small Arms';
 
   if (
-    /(rifle|machine gun|submachine|pistol|shotgun|grenade|sniper|manpads|rocket launcher|\brpg\b|anti-tank missile|mortar|optic|sight|scope|red dot|holographic|eotech|aimpoint|trijicon|leupold|\bacog\b|night vision|\bnvg\b|\bpvs-|helmet|gallet|camouflage|webbing|holster|bayonet|binocular|goggles?)/.test(
+    /(rifle|machine gun|submachine|pistol|shotgun|grenade|sniper|manpads|rocket launcher|\brpg\b|anti-tank missile|mortar|optic|sight|scope|red dot|holographic|eotech|aimpoint|trijicon|leupold|\bacog\b|night vision|\bnvg\b|\bpvs-|helmet|gallet|camouflage|webbing|holster|bayonet|binocular|goggles?|\bmich\b|pasgt|ops-core|\botv\b|\bspc\b)/.test(
       text
     )
   )
