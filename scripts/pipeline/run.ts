@@ -5,7 +5,7 @@ import {
   MAX_TRACKED_RANK,
 } from '../../src/data/countryRegistry';
 import { collectCountryEquipment, type WikiEquipmentRow } from './wikipedia';
-import { fetchWorldBankStats, type WorldBankStats } from './worldbank';
+import { fetchCountryStats, type CountryStats } from './wikiStats';
 import { collectRssItems, type RadarNewsItem } from './rss';
 import { equipmentIdFromName } from './normalize';
 import {
@@ -33,15 +33,22 @@ async function main() {
     }`
   );
 
-  // 1) Budget & personnel (one batched set of World Bank calls)
-  console.log('→ World Bank budget/personnel...');
-  let worldBank: Record<string, WorldBankStats> = {};
+  // 1) Budget & personnel (SIPRI figures via Wikipedia lists)
+  console.log('→ Budget/personnel (SIPRI via Wikipedia)...');
+  let statsById: Record<string, CountryStats> = {};
   try {
-    worldBank = await fetchWorldBankStats(countries.map((c) => c.iso2));
-    const withBudget = Object.values(worldBank).filter((s) => s.budgetHistory.length).length;
-    console.log(`  ${withBudget}/${countries.length} countries returned budget history`);
+    statsById = await fetchCountryStats();
+    const withBudget = countries.filter(
+      (c) => statsById[c.id]?.latestBudgetBillions
+    ).length;
+    const withPersonnel = countries.filter(
+      (c) => statsById[c.id]?.personnel
+    ).length;
+    console.log(
+      `  budget: ${withBudget}/${countries.length} · personnel: ${withPersonnel}/${countries.length}`
+    );
   } catch (error) {
-    console.warn('  World Bank failed:', (error as Error).message);
+    console.warn('  Budget source failed:', (error as Error).message);
   }
 
   // 2) Equipment from Wikipedia (sequential, polite)
@@ -127,9 +134,9 @@ async function main() {
 
   // 5) Build & validate country files
   const countryFiles = countries.map((country) => {
-    const stats = worldBank[country.iso2] ?? {
+    const stats = statsById[country.id] ?? {
       budgetHistory: [],
-      latestBudgetUsd: null,
+      latestBudgetBillions: null,
       gdpShare: null,
       personnel: null,
     };
@@ -175,7 +182,7 @@ async function main() {
       dataStatus: 'generated' as const,
       generatedAt,
       sources: {
-        budget: 'World Bank (SIPRI military expenditure indicators)',
+        budget: 'SIPRI via Wikipedia military expenditure lists',
         equipment: [
           ...new Set((rowsByCountry[country.id] ?? []).map((row) => row.page)),
         ],

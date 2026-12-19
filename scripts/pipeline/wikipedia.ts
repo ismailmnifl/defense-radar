@@ -41,7 +41,7 @@ async function searchPages(query: string, limit = 3): Promise<string[]> {
   return (json.query?.search ?? []).map((entry) => entry.title);
 }
 
-async function fetchParsedHtml(page: string): Promise<string | null> {
+export async function fetchParsedHtml(page: string): Promise<string | null> {
   const url = `${WIKI_API}?action=parse&page=${encodeURIComponent(
     page
   )}&prop=text&format=json&formatversion=2`;
