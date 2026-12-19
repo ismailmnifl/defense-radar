@@ -5,7 +5,7 @@
   "region": "North America",
   "globalRank": 28,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/MRAPs_Arrive_in_Kuwait_DVIDS67332.jpg/250px-MRAPs_Arrive_in_Kuwait_DVIDS67332.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F-35%20Demo%20Team%20%26%20Thunderbirds%20-%20Aviation%20Nation%202019.jpg?width=250",
   "activePersonnel": "62,300",
   "activePersonnelNum": 62300,
   "economy": {
@@ -24,424 +24,249 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-trans-maldivian-airways",
+      "equipmentId": "eq-cf-18-hornet",
       "branch": "Air Force",
-      "quantity": "84",
+      "quantity": "85",
       "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
     },
     {
-      "equipmentId": "eq-kenn-borek-air",
+      "equipmentId": "eq-f-a-18a-b-hornet",
       "branch": "Air Force",
-      "quantity": "15",
+      "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
     },
     {
-      "equipmentId": "eq-grand-canyon-airlines",
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "2/88",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cp-140-aurora",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cp-8a-poseidon",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ce-145c-vigilance",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-138-twin-otter",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-144-challenger",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-150-polaris",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-330-husky",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-295-kingfisher",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-cc-177-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ch-139-jetranger",
       "branch": "Air Force",
       "quantity": "13",
       "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
     },
     {
-      "equipmentId": "eq-maldivian",
+      "equipmentId": "eq-ch-146-griffon",
+      "branch": "Air Force",
+      "quantity": "81",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ch-147f-chinook",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ch-148-cyclone",
+      "branch": "Air Force",
+      "quantity": "27",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ch-149-cormorant",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-142-dash-8",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-145-c-90b-king-air",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-156-harvard-ii",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-dornier-alpha-jet",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-grob-g-120",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ums-skeldar-v-200",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-21-blackjack",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-f-35a-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "88",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-p-8a",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-express",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-145e-expeditor-ii",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-153-juno",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-142q-citadel",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-102b-astra-ii",
+      "branch": "Air Force",
+      "quantity": "23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-ct-157-siskin-ii",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-9b-skyguardian",
       "branch": "Air Force",
       "quantity": "11",
       "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-transwest-air",
-      "branch": "Air Force",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-zimex-aviation",
-      "branch": "Air Force",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-aerogeo",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-air-borealis",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-air-adelphi",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-air-inuit",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-lade",
-      "branch": "Air Force",
-      "quantity": "7",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-airfast-indonesia",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-aviastar-mandiri",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-manta-air",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-airborneo",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-merpati",
-      "branch": "Air Force",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-23-november-1968",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-29-june-1972",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-5-january-1975",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-9-january-1975",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-30-september-1975",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-3-may-1976",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-12-december-1976",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-14-january-1977",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-18-january-1978",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-2-september-1978",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-18-november-1978",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-4-december-1978",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-30-may-1979",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-17-june-1979",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-24-july-1981",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-31-july-1981",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-21-february-1982",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-11-march-1982",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-14-june-1986",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-18-june-1986",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-4-august-1986",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-28-october-1989",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-12-april-1990",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-22-april-1992",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-27-october-1993",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-17-december-1994",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-10-january-1995",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-30-november-1996",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-7-january-1997",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-27-july-2000",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-24-march-2001",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-22-august-2002",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-26-may-2006",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-21-june-2006",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-9-august-2007",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-6-may-2007",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-8-october-2008",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-2-august-2009",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-11-august-2009",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-15-december-2010",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-20-january-2011",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-22-september-2011",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-23-january-2013",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
-    },
-    {
-      "equipmentId": "eq-10-october-2013",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (De Havilland Canada DHC-6 Twin Otter)."
+      "note": "Synced from Wikipedia (List of active Canadian military aircraft)."
     },
     {
       "equipmentId": "eq-builder",
@@ -1140,29 +965,33 @@
   "suppliers": [
     {
       "country": "Canada",
-      "share": 27
+      "share": 30
     },
     {
       "country": "United States",
-      "share": 20
+      "share": 29
     },
     {
-      "country": "Indonesia",
+      "country": "Germany",
+      "share": 5
+    },
+    {
+      "country": "United States Canada",
       "share": 4
     },
     {
-      "country": "Nepal",
-      "share": 4
+      "country": "Other suppliers",
+      "share": 32
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 84,
     "status": "On Track",
-    "modernization": 73,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
-    "analysis": "Algorithmic baseline from open-source data: 159 catalogued systems from 42 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
+    "modernization": 71,
+    "forceBalance": 88,
+    "supplyResilience": 90,
+    "sustainability": 85,
+    "analysis": "Algorithmic baseline from open-source data: 134 catalogued systems from 27 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1179,11 +1008,11 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "De Havilland Canada DHC-6 Twin Otter",
+      "List of active Canadian military aircraft",
       "List of current ships of the Royal Canadian Navy",
       "List of equipment of the Canadian Armed Forces"
     ]

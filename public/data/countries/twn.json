@@ -964,15 +964,19 @@
     {
       "country": "Austria",
       "share": 5
+    },
+    {
+      "country": "Other suppliers",
+      "share": 47
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 84,
     "status": "On Track",
     "modernization": 71,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 35 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -990,7 +994,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

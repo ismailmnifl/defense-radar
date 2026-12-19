@@ -630,20 +630,24 @@
     {
       "country": "Germany",
       "share": 6
+    },
+    {
+      "country": "Other suppliers",
+      "share": 58
     }
   ],
   "rightTrack": {
-    "score": 75,
+    "score": 72,
     "status": "On Track",
     "modernization": 64,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 45,
     "analysis": "Algorithmic baseline from open-source data: 85 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

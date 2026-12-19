@@ -1104,15 +1104,19 @@
     {
       "country": "Israel",
       "share": 5
+    },
+    {
+      "country": "Other suppliers",
+      "share": 56
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 85,
     "status": "On Track",
     "modernization": 73,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 152 catalogued systems from 40 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -1130,7 +1134,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -5,7 +5,7 @@
   "region": "East Asia",
   "globalRank": 31,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gangneung_sub_8990.jpg/250px-Gangneung_sub_8990.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/In%20flight%20air-to-air%20left%20front%20view%20of%20a%20PRC%20F-7II%20fighter%20aircraft%20-%20DPLA.jpg?width=250",
   "activePersonnel": "1,280,000",
   "activePersonnelNum": 1280000,
   "economy": {
@@ -1057,20 +1057,24 @@
     {
       "country": "Daewoo Precision Industries",
       "share": 7
+    },
+    {
+      "country": "Other suppliers",
+      "share": 39
     }
   ],
   "rightTrack": {
-    "score": 77,
+    "score": 74,
     "status": "On Track",
     "modernization": 72,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 45,
     "analysis": "Algorithmic baseline from open-source data: 146 catalogued systems from 34 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

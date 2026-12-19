@@ -5,7 +5,7 @@
   "region": "Eastern Europe",
   "globalRank": 20,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AIM_9L_Sidewinder_%28modified%29_copy.jpg/250px-AIM_9L_Sidewinder_%28modified%29_copy.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian%20Air%20Force%20Mikoyan-Gurevich%20MiG-29S%20Naumenko-1.jpg?width=250",
   "activePersonnel": "730,000",
   "activePersonnelNum": 730000,
   "economy": {
@@ -1298,16 +1298,20 @@
       "share": 12
     },
     {
-      "country": "France",
+      "country": "Russia",
       "share": 3
+    },
+    {
+      "country": "Other suppliers",
+      "share": 32
     }
   ],
   "rightTrack": {
-    "score": 73,
+    "score": 70,
     "status": "On Track",
     "modernization": 75,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 25,
     "analysis": "Algorithmic baseline from open-source data: 180 catalogued systems from 32 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
   },
@@ -1386,7 +1390,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

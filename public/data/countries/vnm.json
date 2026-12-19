@@ -5,7 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 23,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Vietnamese_Su-22M4_with_Kh-25s.jpg/250px-Vietnamese_Su-22M4_with_Kh-25s.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yakovlev%20Yak-%20130%20(modify).jpg?width=250",
   "activePersonnel": "450,000",
   "activePersonnelNum": 450000,
   "economy": {
@@ -556,217 +556,459 @@
       "note": "Synced from Wikipedia (List of ships of the Republic of Vietnam Navy)."
     },
     {
-      "equipmentId": "eq-sukhoi-su-22",
-      "branch": "Ground Troops",
-      "quantity": "16 9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-27",
-      "branch": "Ground Troops",
-      "quantity": "5 5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-30",
-      "branch": "Ground Troops",
-      "quantity": "35",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-antonov-an-2",
-      "branch": "Ground Troops",
-      "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-casa-c-212",
-      "branch": "Ground Troops",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-airbus-c295",
-      "branch": "Ground Troops",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-lockheed-c-130j-hercules",
-      "branch": "Ground Troops",
-      "quantity": "(+3)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-mil-mi-8",
-      "branch": "Ground Troops",
-      "quantity": "16",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-mil-mi-17",
-      "branch": "Ground Troops",
-      "quantity": "6 8 (incl 4 SAR)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-s-92",
-      "branch": "Ground Troops",
-      "quantity": "(+3)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-yakovlev-yak-130",
-      "branch": "Ground Troops",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-aero-l-39-albatros",
-      "branch": "Ground Troops",
-      "quantity": "17 12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-beechcraft-t-6-texan-ii",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-yakovlev-yak-52",
-      "branch": "Ground Troops",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-m-96ct",
+      "equipmentId": "eq-browning-hi-power",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     },
     {
-      "equipmentId": "eq-m-100ct",
+      "equipmentId": "eq-ma-5-mkii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     },
     {
-      "equipmentId": "eq-s-300",
-      "branch": "Ground Troops",
-      "quantity": "12 launchers",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-spyder",
-      "branch": "Ground Troops",
-      "quantity": "5 -10 (approx.) systems",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-sa-2-dvina",
-      "branch": "Ground Troops",
-      "quantity": "~25 launchers",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-s-125-neva-pechora",
-      "branch": "Ground Troops",
-      "quantity": "51 launchers",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-9k35-strela-10",
-      "branch": "Ground Troops",
-      "quantity": "20 launchers",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-61-k",
+      "equipmentId": "eq-sig-sauer-p226",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     },
     {
-      "equipmentId": "eq-azp-s-60",
+      "equipmentId": "eq-ma-5-mkiii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     },
     {
-      "equipmentId": "eq-ks-19",
+      "equipmentId": "eq-ba-93",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     },
     {
-      "equipmentId": "eq-zsu-23-4",
+      "equipmentId": "eq-ba-94",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-13-mkii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m1-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m203",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-72",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m16a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-1-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-1-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-1-mk-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-4-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-4-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-4-mk-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-norinco-cq",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-qbz-97",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-56",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma2-a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba-64",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-2-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-2-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ba100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mas-1-mk-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mas-1-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-stk-50mg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-kpv-heavy-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mm-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-mm-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-59",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-r-2-bar-yer",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m40-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "1000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m20-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-carl-gustaf-8-4cm-recoilless-rifle",
+      "branch": "Ground Troops",
+      "quantity": "1000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-84",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-84-mkii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-69-rpg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ma-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-ubm-52",
+      "branch": "Ground Troops",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-k6",
+      "branch": "Ground Troops",
+      "quantity": "80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-m-65",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-53",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-55",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-type-67-mortar",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
+    },
+    {
+      "equipmentId": "eq-m29-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Myanmar Army)."
     }
   ],
   "suppliers": [
     {
-      "country": "Soviet Union",
-      "share": 25
-    },
-    {
-      "country": "Russia",
-      "share": 17
-    },
-    {
-      "country": "USSR",
-      "share": 17
+      "country": "Israel Socialist Republic of the Union o",
+      "share": 10
     },
     {
       "country": "United States",
-      "share": 13
+      "share": 10
+    },
+    {
+      "country": "China",
+      "share": 10
+    },
+    {
+      "country": "West Germany Socialist Republic of the U",
+      "share": 8
+    },
+    {
+      "country": "Other suppliers",
+      "share": 62
     }
   ],
   "rightTrack": {
-    "score": 80,
+    "score": 84,
     "status": "On Track",
-    "modernization": 67,
-    "forceBalance": 68,
-    "supplyResilience": 95,
-    "sustainability": 90,
-    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 11 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
+    "modernization": 71,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 85,
+    "analysis": "Algorithmic baseline from open-source data: 135 catalogued systems from 35 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "Vietnam Air Defence - Air Force",
       "List of ships of the Republic of Vietnam Navy",
-      "List of equipment of the Vietnam People's Air Force"
+      "List of equipment of the Myanmar Army"
     ]
   }
 }

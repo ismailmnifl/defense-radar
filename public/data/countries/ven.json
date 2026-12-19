@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 51,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Swiss_Air_Force_R-711_%28cropped%29.jpg/250px-Swiss_Air_Force_R-711_%28cropped%29.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-30MK%20of%20the%20Russian%20Air%20Force.jpg?width=250",
   "activePersonnel": "123,000",
   "activePersonnelNum": 123000,
   "economy": {
@@ -722,7 +722,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 28
+      "share": 26
     },
     {
       "country": "Russia",
@@ -733,22 +733,26 @@
       "share": 7
     },
     {
-      "country": "1",
-      "share": 4
+      "country": "Spain",
+      "share": 5
+    },
+    {
+      "country": "Other suppliers",
+      "share": 48
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 73,
     "status": "On Track",
     "modernization": 67,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 100 catalogued systems from 30 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 100 catalogued systems from 31 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -5,7 +5,7 @@
   "region": "Middle East",
   "globalRank": 15,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Arjun_MK1_Republic_day_parade_2023.jpg/250px-Arjun_MK1_Republic_day_parade_2023.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian%20Air%20Force%20Mikoyan-Gurevich%20MiG-29S%20Naumenko-1.jpg?width=250",
   "activePersonnel": "169,500",
   "activePersonnelNum": 169500,
   "economy": {
@@ -1067,29 +1067,33 @@
     },
     {
       "country": "US",
-      "share": 11
+      "share": 12
+    },
+    {
+      "country": "Russia",
+      "share": 6
     },
     {
       "country": "France",
       "share": 5
     },
     {
-      "country": "Iran",
-      "share": 4
+      "country": "Other suppliers",
+      "share": 35
     }
   ],
   "rightTrack": {
-    "score": 72,
-    "status": "On Track",
+    "score": 69,
+    "status": "Mixed",
     "modernization": 72,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 87,
+    "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 148 catalogued systems from 27 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 148 catalogued systems from 26 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

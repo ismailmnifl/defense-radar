@@ -5,7 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 35,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pakistan_JF-17_%28modified%29.jpg/250px-Pakistan_JF-17_%28modified%29.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-30MK%20of%20the%20Russian%20Air%20Force.jpg?width=250",
   "activePersonnel": "134,000",
   "activePersonnelNum": 134000,
   "economy": {
@@ -863,25 +863,29 @@
     },
     {
       "country": "Russia",
-      "share": 5
+      "share": 6
     },
     {
       "country": "Israel Socialist Republic of the Union o",
       "share": 5
+    },
+    {
+      "country": "Other suppliers",
+      "share": 63
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 74,
     "status": "On Track",
     "modernization": 69,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 56 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 57 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

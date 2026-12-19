@@ -460,15 +460,19 @@
     {
       "country": "2013",
       "share": 7
+    },
+    {
+      "country": "Other suppliers",
+      "share": 53
     }
   ],
   "rightTrack": {
-    "score": 85,
+    "score": 80,
     "status": "On Track",
     "modernization": 59,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 87,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 60 catalogued systems from 29 supplier nations, defence spending 2.3% of GDP (~$114.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -498,7 +502,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

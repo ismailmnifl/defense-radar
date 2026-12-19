@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 48,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/VPAF%27s_Airbus_C295.jpg/250px-VPAF%27s_Airbus_C295.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/HB-FOG_Pilatus_PC12M_Eagle_PC12_-_armasuisse_%2828913843494%29_%28cropped%29.jpg/250px-HB-FOG_Pilatus_PC12M_Eagle_PC12_-_armasuisse_%2828913843494%29_%28cropped%29.jpg",
   "activePersonnel": "23,850",
   "activePersonnelNum": 23850,
   "economy": {
@@ -1153,15 +1153,19 @@
     {
       "country": "Sweden",
       "share": 5
+    },
+    {
+      "country": "Other suppliers",
+      "share": 38
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 84,
     "status": "On Track",
     "modernization": 73,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 83,
     "analysis": "Algorithmic baseline from open-source data: 159 catalogued systems from 33 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -1179,7 +1183,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

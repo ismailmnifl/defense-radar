@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Beechcraft_b200_superkingair_zk453_arp.jpg/250px-Beechcraft_b200_superkingair_zk453_arp.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20030129-N-0226M-002%20P-3C%20Orion.jpg?width=250",
   "activePersonnel": "132,000",
   "activePersonnelNum": 132000,
   "economy": {
@@ -909,7 +909,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 25
+      "share": 24
     },
     {
       "country": "Greece",
@@ -917,21 +917,25 @@
     },
     {
       "country": "France",
-      "share": 6
+      "share": 7
     },
     {
       "country": "Italy",
       "share": 6
+    },
+    {
+      "country": "Other suppliers",
+      "share": 52
     }
   ],
   "rightTrack": {
-    "score": 86,
+    "score": 82,
     "status": "On Track",
     "modernization": 70,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 126 catalogued systems from 42 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 78,
+    "analysis": "Algorithmic baseline from open-source data: 126 catalogued systems from 41 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -948,7 +952,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

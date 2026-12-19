@@ -460,20 +460,24 @@
     {
       "country": "Used by the Special Forces Command.",
       "share": 6
+    },
+    {
+      "country": "Other suppliers",
+      "share": 63
     }
   ],
   "rightTrack": {
-    "score": 85,
+    "score": 81,
     "status": "On Track",
     "modernization": 59,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 60 catalogued systems from 33 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

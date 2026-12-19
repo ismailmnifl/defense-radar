@@ -5,7 +5,7 @@
   "region": "Middle East",
   "globalRank": 16,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Velayat_94_-_Last_day_%2874%29.jpg/250px-Velayat_94_-_Last_day_%2874%29.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian%20Air%20Force%20Mikoyan-Gurevich%20MiG-29S%20Naumenko-1.jpg?width=250",
   "activePersonnel": "610,000",
   "activePersonnelNum": 610000,
   "economy": {
@@ -895,33 +895,37 @@
   "suppliers": [
     {
       "country": "Iran",
-      "share": 33
+      "share": 32
     },
     {
       "country": "US",
-      "share": 9
+      "share": 10
+    },
+    {
+      "country": "Russia",
+      "share": 5
     },
     {
       "country": "United States",
-      "share": 6
+      "share": 5
     },
     {
-      "country": "Iran Soviet Union",
-      "share": 5
+      "country": "Other suppliers",
+      "share": 48
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 84,
     "status": "On Track",
     "modernization": 70,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 124 catalogued systems from 37 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

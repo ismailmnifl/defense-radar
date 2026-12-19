@@ -593,20 +593,24 @@
     {
       "country": "West Germany",
       "share": 8
+    },
+    {
+      "country": "Other suppliers",
+      "share": 52
     }
   ],
   "rightTrack": {
-    "score": 84,
+    "score": 79,
     "status": "On Track",
     "modernization": 63,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 81,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 74,
     "analysis": "Algorithmic baseline from open-source data: 79 catalogued systems from 38 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

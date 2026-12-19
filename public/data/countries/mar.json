@@ -5,7 +5,7 @@
   "region": "North Africa",
   "globalRank": 56,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2010-07-21_G550_NetJets_CS-DKE_EDDF_01.jpg/250px-2010-07-21_G550_NetJets_CS-DKE_EDDF_01.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecuadorian%20Air%20Force%20Dassault%20Mirage%20F1E.jpg?width=250",
   "activePersonnel": "195,800",
   "activePersonnelNum": 195800,
   "economy": {
@@ -894,20 +894,24 @@
     {
       "country": "Spain",
       "share": 4
+    },
+    {
+      "country": "Other suppliers",
+      "share": 47
     }
   ],
   "rightTrack": {
-    "score": 84,
+    "score": 80,
     "status": "On Track",
     "modernization": 69,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 77,
-    "analysis": "Algorithmic baseline from open-source data: 122 catalogued systems from 43 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 72,
+    "analysis": "Algorithmic baseline from open-source data: 122 catalogued systems from 42 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

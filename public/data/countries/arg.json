@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 32,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/ARA_Independencia.jpg/250px-ARA_Independencia.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecuatoriana%20Boeing%20707-321C%20Hoppe.jpg?width=250",
   "activePersonnel": "72,100",
   "activePersonnelNum": 72100,
   "economy": {
@@ -946,7 +946,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 31
+      "share": 30
     },
     {
       "country": "Argentina",
@@ -959,20 +959,24 @@
     {
       "country": "Italy",
       "share": 8
+    },
+    {
+      "country": "Other suppliers",
+      "share": 36
     }
   ],
   "rightTrack": {
-    "score": 77,
+    "score": 72,
     "status": "On Track",
     "modernization": 71,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 82,
+    "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 23 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 132 catalogued systems from 24 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

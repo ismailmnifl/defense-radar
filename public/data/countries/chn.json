@@ -5,7 +5,7 @@
   "region": "East Asia",
   "globalRank": 3,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/PLA-TACSHOOTER2021.png/250px-PLA-TACSHOOTER2021.png",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-30MK%20of%20the%20Russian%20Air%20Force.jpg?width=250",
   "activePersonnel": "2,035,000",
   "activePersonnelNum": 2035000,
   "economy": {
@@ -1099,20 +1099,24 @@
     },
     {
       "country": "Russia",
-      "share": 2
+      "share": 3
     },
     {
       "country": "France",
       "share": 2
+    },
+    {
+      "country": "Other suppliers",
+      "share": 13
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 81,
     "status": "On Track",
     "modernization": 73,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 75,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 152 catalogued systems from 20 supplier nations, defence spending 1.7% of GDP (~$336.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -1142,7 +1146,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

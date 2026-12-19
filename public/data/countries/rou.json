@@ -1042,7 +1042,7 @@
   "suppliers": [
     {
       "country": "Romania",
-      "share": 29
+      "share": 31
     },
     {
       "country": "United States",
@@ -1050,20 +1050,24 @@
     },
     {
       "country": "Soviet Union",
-      "share": 11
+      "share": 9
     },
     {
       "country": "Germany",
       "share": 8
+    },
+    {
+      "country": "Other suppliers",
+      "share": 34
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 83,
     "status": "On Track",
     "modernization": 72,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 90,
+    "forceBalance": 83,
+    "supplyResilience": 90,
+    "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 145 catalogued systems from 24 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -1081,7 +1085,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

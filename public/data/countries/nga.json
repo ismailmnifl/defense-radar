@@ -855,33 +855,37 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 16
+      "share": 15
+    },
+    {
+      "country": "France",
+      "share": 13
     },
     {
       "country": "China",
       "share": 12
     },
     {
-      "country": "France",
-      "share": 12
-    },
-    {
       "country": "Turkey",
       "share": 5
+    },
+    {
+      "country": "Other suppliers",
+      "share": 55
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 74,
     "status": "On Track",
     "modernization": 69,
-    "forceBalance": 95,
-    "supplyResilience": 95,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 43 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 119 catalogued systems from 44 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

@@ -958,29 +958,33 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 34
+      "share": 35
     },
     {
       "country": "Israel",
       "share": 11
     },
     {
+      "country": "France",
+      "share": 5
+    },
+    {
       "country": "Colombia",
       "share": 4
     },
     {
-      "country": "France",
-      "share": 4
+      "country": "Other suppliers",
+      "share": 45
     }
   ],
   "rightTrack": {
-    "score": 86,
+    "score": 82,
     "status": "On Track",
     "modernization": 71,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 82,
-    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 36 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 76,
+    "analysis": "Algorithmic baseline from open-source data: 133 catalogued systems from 35 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -997,7 +1001,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

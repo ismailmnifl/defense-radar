@@ -5,7 +5,7 @@
   "region": "North America",
   "globalRank": 1,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/XM17-XM18_Modular_Handgun.jpg/250px-XM17-XM18_Modular_Handgun.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S.%20Air%20Force%20OA-1K%20Skyraider%20II.jpg?width=250",
   "activePersonnel": "1,315,600",
   "activePersonnelNum": 1315600,
   "economy": {
@@ -1461,15 +1461,19 @@
     {
       "country": "Belgium United States",
       "share": 4
+    },
+    {
+      "country": "Other suppliers",
+      "share": 39
     }
   ],
   "rightTrack": {
-    "score": 88,
+    "score": 84,
     "status": "On Track",
     "modernization": 77,
-    "forceBalance": 95,
-    "supplyResilience": 95,
-    "sustainability": 84,
+    "forceBalance": 90,
+    "supplyResilience": 90,
+    "sustainability": 77,
     "analysis": "Algorithmic baseline from open-source data: 203 catalogued systems from 42 supplier nations, defence spending 3.1% of GDP (~$954.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
@@ -1535,7 +1539,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

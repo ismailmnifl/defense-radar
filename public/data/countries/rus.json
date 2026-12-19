@@ -5,7 +5,7 @@
   "region": "Europe / Asia",
   "globalRank": 2,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Arjun_MK1_Republic_day_parade_2023.jpg/250px-Arjun_MK1_Republic_day_parade_2023.jpg",
+  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian%20Air%20Force%20Mikoyan-Gurevich%20MiG-29S%20Naumenko-1.jpg?width=250",
   "activePersonnel": "1,134,000",
   "activePersonnelNum": 1134000,
   "economy": {
@@ -24,333 +24,200 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-general-pyotr-deynekin",
+      "equipmentId": "eq-mikoyan-mig-29",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "29",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-general-anatoly-kornukov",
+      "equipmentId": "eq-grumman-f-14-tomcat",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "32",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-general-vladimir-mikhaylov",
+      "equipmentId": "eq-sukhoi-su-30",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "12",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-colonel-general-aleksandr-zelin",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-colonel-general-viktor-bondarev",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lieutenant-general-andrey-yudin",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lieutenant-general-sergey-dronov",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-lieutenant-general-sergey-kobylash",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-140-100",
-      "branch": "Air Force",
-      "quantity": "9",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-an-148-100e",
-      "branch": "Air Force",
-      "quantity": "15",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-a-100",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-diamond-da42t",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-il-76md-90a",
+      "equipmentId": "eq-hesa-saeqeh",
       "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-l-410uvp",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mig-29kr-kubr",
-      "branch": "Air Force",
-      "quantity": "20/4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mig29smt-ubt",
-      "branch": "Air Force",
-      "quantity": "42/8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mig-35s-ub",
-      "branch": "Air Force",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-su-27sm3",
-      "branch": "Air Force",
-      "quantity": "22",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-su-30m2",
-      "branch": "Air Force",
-      "quantity": "20",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-su-30sm",
-      "branch": "Air Force",
-      "quantity": "120",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-su-34",
-      "branch": "Air Force",
-      "quantity": "135",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-su-35s",
-      "branch": "Air Force",
-      "quantity": "103",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-su-57",
+      "equipmentId": "eq-hesa-kowsar",
       "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-tu-154m",
+      "equipmentId": "eq-hesa-azarakhsh",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-chengdu-j-7",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-f1",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-f-4-phantom-ii",
+      "branch": "Air Force",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-northrop-f-5-tiger-ii",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-24",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3-orion",
       "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-tu-214r-on-pu-sbus",
+      "equipmentId": "eq-ilyushin-il-76",
       "branch": "Air Force",
-      "quantity": "2/2/2",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-20",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-50",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-fokker-f27-friendship",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-6-porter",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-707",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-747",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-jetstar",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
       "equipmentId": "eq-yak-130",
       "branch": "Air Force",
-      "quantity": "115",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-ansat-u",
+      "equipmentId": "eq-pac-mfi-17-mushshak",
       "branch": "Air Force",
-      "quantity": "50",
+      "quantity": "25",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-ka-31",
+      "equipmentId": "eq-pilatus-pc-7-turbo-trainer",
       "branch": "Air Force",
-      "quantity": "1–2",
+      "quantity": "45",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-ka-52",
+      "equipmentId": "eq-beechcraft-bonanza",
       "branch": "Air Force",
-      "quantity": "66",
+      "quantity": "28",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-ka-226",
+      "equipmentId": "eq-agusta-bell-206",
       "branch": "Air Force",
-      "quantity": "10–11",
+      "quantity": "20",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-mi-8-mi-17",
+      "equipmentId": "eq-agusta-bell-212",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
-      "equipmentId": "eq-mi-26t",
+      "equipmentId": "eq-boeing-ch-47-chinook",
       "branch": "Air Force",
-      "quantity": "23",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mi-28n-ub-nm",
-      "branch": "Air Force",
-      "quantity": "66–69",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mi-24-mi-35m",
-      "branch": "Air Force",
-      "quantity": "70–89",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-su-75",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-ilyushin-il-276",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-beriev-a-100",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-ilyushin-il-78md-90a",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-ilyushin-il-212",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-ilyushin-il-100-pak-vta",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-kamov-ka-60-62",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mikoyan-mig-41",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-mil-mi-38t",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-sukhoi-okhotnik",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-tupolev-pak-da",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-tupolev-tu-160m2",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
-    },
-    {
-      "equipmentId": "eq-yakovlev-yak-152",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Russian Air Force)."
+      "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
       "equipmentId": "eq-delta-iv",
@@ -1021,37 +888,41 @@
   "suppliers": [
     {
       "country": "India",
-      "share": 51
+      "share": 42
+    },
+    {
+      "country": "US",
+      "share": 12
     },
     {
       "country": "Russia",
-      "share": 18
+      "share": 6
     },
     {
-      "country": "India Japan",
-      "share": 3
+      "country": "France",
+      "share": 5
     },
     {
-      "country": "India United States",
-      "share": 3
+      "country": "Other suppliers",
+      "share": 35
     }
   ],
   "rightTrack": {
-    "score": 72,
-    "status": "On Track",
-    "modernization": 72,
-    "forceBalance": 94,
-    "supplyResilience": 95,
+    "score": 68,
+    "status": "Mixed",
+    "modernization": 70,
+    "forceBalance": 85,
+    "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 142 catalogued systems from 19 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 123 catalogued systems from 26 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T20:04:33.904Z",
+  "generatedAt": "2026-12-19T20:14:38.834Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "Russian Air Force",
+      "List of aircraft of the Iranian Air Force",
       "List of active Russian Navy ships",
       "List of equipment of the Indian Army"
     ]
