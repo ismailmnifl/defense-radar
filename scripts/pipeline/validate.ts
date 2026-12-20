@@ -1,6 +1,8 @@
 import { access, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { COUNTRY_REGISTRY } from '../../src/data/countryRegistry';
+import type { EquipmentCategory } from '../../src/types/defense';
+import { verifyEquipmentCategory } from './normalize';
 import {
   CountryFileSchema as AppCountryFileSchema,
   EquipmentIndexFileSchema as AppEquipmentIndexFileSchema,
@@ -24,7 +26,13 @@ const OUT_DIR = path.resolve('public/data');
 const REPORT_PATH = path.resolve('data-quality.md');
 
 interface EquipmentFile {
-  equipment?: { id: string; name: string; imageUrl: string | null }[];
+  equipment?: {
+    id: string;
+    name: string;
+    role: string;
+    category?: string;
+    imageUrl: string | null;
+  }[];
 }
 
 async function readJson(filePath: string): Promise<unknown> {
@@ -61,12 +69,17 @@ async function main() {
   );
 
   let equipmentIds = new Set<string>();
+  const equipmentById = new Map<
+    string,
+    { name: string; role: string; category?: string }
+  >();
   try {
     const equipmentFile = (await readJson(
       path.join(OUT_DIR, 'equipment.json')
     )) as EquipmentFile;
     const entries = equipmentFile.equipment ?? [];
     equipmentIds = new Set(entries.map((entry) => entry.id));
+    for (const entry of entries) equipmentById.set(entry.id, entry);
     facts.push(
       `Equipment: ${entries.length} systems · ${
         entries.filter((entry) => !entry.imageUrl).length
@@ -108,6 +121,7 @@ async function main() {
   const ranks = new Map<number, string>();
   let totalInventory = 0;
   let unknownInventory = 0;
+  const misclassified: string[] = [];
   for (const entry of manifest.countries) {
     try {
       const raw = await readJson(path.join(OUT_DIR, entry.file));
@@ -122,6 +136,21 @@ async function main() {
       unknownInventory += country.inventory.filter(
         (item) => !equipmentIds.has(item.equipmentId)
       ).length;
+
+      for (const item of country.inventory) {
+        const equipment = equipmentById.get(item.equipmentId);
+        if (!equipment?.category) continue;
+        const mismatch = verifyEquipmentCategory(
+          equipment.name,
+          equipment.role,
+          equipment.category as EquipmentCategory
+        );
+        if (mismatch) {
+          misclassified.push(
+            `${country.name}: ${equipment.name} filed as ${equipment.category} (${mismatch.reason})`
+          );
+        }
+      }
 
       if (country.suppliers.length > 0) {
         const shareSum = country.suppliers.reduce(
@@ -151,6 +180,14 @@ async function main() {
   facts.push(
     `Inventory entries: ${totalInventory} · ${unknownInventory} not in the generated equipment catalog (curated ids are expected)`
   );
+
+  if (misclassified.length > 0) {
+    warnings.push(
+      `${misclassified.length} equipment entries look misclassified: ${misclassified
+        .slice(0, 6)
+        .join('; ')}${misclassified.length > 6 ? '…' : ''}`
+    );
+  }
 
   try {
     const rawRadar = await readJson(path.join(OUT_DIR, 'radar.json'));

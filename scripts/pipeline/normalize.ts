@@ -8,6 +8,21 @@ import type {
   MilitaryBranch,
 } from '../../src/types/defense';
 
+const AIRCRAFT_DESIGNATION =
+  /\b(?:f|fa|f\/a|a|av|ea|ef|e|p|ep|ec|c|kc|rc|v|hv|uh|ah|ch|mh|sh|th|vh|oh|mq|rq|b|ac|uc|yf|xf)-\d{1,3}[a-z]?\b/i;
+
+/**
+ * True for things that fly - including aircraft operated by a navy.
+ * Carriers are explicitly excluded ("aircraft carrier" is a ship).
+ */
+export function looksLikeAircraft(name: string, text: string): boolean {
+  if (/(aircraft carrier|helicopter carrier)/i.test(text)) return false;
+  if (AIRCRAFT_DESIGNATION.test(name)) return true;
+  return /(aircraft|airplane|helicopter|rotorcraft|tiltrotor|\buav\b|\buas\b|\bdrone\b)/i.test(
+    text
+  );
+}
+
 /** Guess a broad equipment category from the name/role/section text. */
 export function classifyEquipmentCategory(
   name: string,
@@ -56,8 +71,11 @@ export function classifyEquipmentCategory(
   )
     return 'Anti-Tank & Missiles';
 
+  // Aircraft stay aviation even when a navy operates them (F-16, C-2A, P-8A...).
+  const aircraftish = looksLikeAircraft(name, text);
+
   // Naval subcategories
-  if (branch === 'Navy') {
+  if (branch === 'Navy' && !aircraftish) {
     if (
       /(aircraft carrier|helicopter carrier|amphibious assault|\blhd\b|\blha\b|queen elizabeth|nimitz|gerald r\. ford|charles de gaulle|liaoning|shandong|fujian|vikrant|vikramaditya|cavour|kuznetsov|anadolu|juan carlos|izumo)/.test(
         text
@@ -132,6 +150,19 @@ export function classifyEquipmentCategory(
   )
     return 'Trainers & Recon';
 
+  // Aviation fallback by designation family: keeps navy aircraft (E-6B, C-2A,
+  // P-8A...) out of ground categories when no specific rule matched.
+  if (aircraftish) {
+    const lowerName = name.toLowerCase();
+    if (/\b(?:c|kc|vc)-\d/.test(lowerName)) return 'Transport & Tankers';
+    if (/\b(?:h|ah|uh|ch|mh|sh|th|vh|oh)-\d/.test(lowerName))
+      return 'Helicopters';
+    if (/\b(?:e|p|ea|ep|ec|rc)-\d/.test(lowerName)) return 'Trainers & Recon';
+    if (/\b(?:b|a)-\d/.test(lowerName)) return 'Bombers & Attack';
+    if (/\b(?:f|fa|f\/a|av)-\d/.test(lowerName)) return 'Fighter Aircraft';
+    return 'Trainers & Recon';
+  }
+
   if (
     branch === 'Air Force' ||
     /(fighter|interceptor|multirole|f-35|f-16|f-15|f\/a-18|f-18|f-22|gripen|rafale|typhoon|eurofighter|mirage|su-\d|mig-\d|\bj-\d|jf-17|kf-21|tejas|kaan)/.test(
@@ -185,6 +216,77 @@ export function branchForCategory(
   )
     return 'Navy';
   return null;
+}
+
+const NAVAL_HULL_CATEGORIES = new Set<EquipmentCategory>([
+  'Aircraft Carriers',
+  'Submarines',
+  'Destroyers & Cruisers',
+  'Frigates & Corvettes',
+  'Patrol & Support Ships',
+]);
+
+const AVIATION_CATEGORIES = new Set<EquipmentCategory>([
+  'Fighter Aircraft',
+  'Bombers & Attack',
+  'Transport & Tankers',
+  'Trainers & Recon',
+  'Helicopters',
+  'Drones & UAVs',
+]);
+
+const SHIP_PREFIX =
+  /\b(?:uss|hms|hmcs|hdms|fs|ins|js|roks|cns|its|tcg|arc|brp|bap|arm|sps)\b/i;
+
+/**
+ * Second line of defense for scraped data: catches contradictions between
+ * what a platform obviously is and the category it was filed under.
+ */
+export function verifyEquipmentCategory(
+  name: string,
+  role: string,
+  category: EquipmentCategory
+): { category: EquipmentCategory; reason: string } | null {
+  const text = `${name} ${role}`;
+  const aircraft = looksLikeAircraft(name, text.toLowerCase());
+
+  if (aircraft && NAVAL_HULL_CATEGORIES.has(category)) {
+    const corrected = classifyEquipmentCategory(name, role, 'Air Force');
+    if (!NAVAL_HULL_CATEGORIES.has(corrected)) {
+      return {
+        category: corrected,
+        reason: 'aircraft filed under a naval hull category',
+      };
+    }
+  }
+
+  if (
+    !aircraft &&
+    AVIATION_CATEGORIES.has(category) &&
+    SHIP_PREFIX.test(name)
+  ) {
+    return {
+      category: classifyEquipmentCategory(name, role, 'Navy'),
+      reason: 'warship filed under an aviation category',
+    };
+  }
+
+  return null;
+}
+
+/**
+ * Best-effort combination of the quantity labels of rows that describe the
+ * same platform (e.g. individual ships of one class).
+ */
+export function mergeQuantities(a: string, b: string): string {
+  const firstNumber = (text: string): number | null => {
+    const match = text.replace(/,/g, '').match(/\d+(?:\.\d+)?/);
+    return match ? Number(match[0]) : null;
+  };
+  const na = firstNumber(a);
+  const nb = firstNumber(b);
+  if (na === null && nb === null) return '2 in service';
+  return String((na ?? 1) + (nb ?? 1));
 }
 
 export function canonicalEquipmentKey(name: string): string {

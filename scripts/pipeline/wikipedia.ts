@@ -1,6 +1,6 @@
 import * as cheerio from 'cheerio';
 import type { MilitaryBranch } from '../../src/types/defense';
-import { cleanText } from './normalize';
+import { cleanText, looksLikeAircraft } from './normalize';
 import {
   USER_AGENT,
   WIKI_PAGE_OVERRIDES,
@@ -287,7 +287,7 @@ export function inferRoleFromContext(
   return `${branch} System`;
 }
 
-function parseTables(
+export function parseTables(
   html: string,
   branch: MilitaryBranch,
   page: string
@@ -324,6 +324,7 @@ function parseTables(
       const qtyCol = headerCells.findIndex((h) =>
         /(in service|quantity|number|active|total|inventory)/.test(h)
       );
+      const classCol = headerCells.findIndex((h) => /\bclass\b/.test(h));
 
       let lastRowImage: string | undefined;
 
@@ -339,7 +340,7 @@ function parseTables(
           const nameIdx = nameCol >= 0 && nameCol < cells.length ? nameCol : 0;
           const nameCell = $(cells[nameIdx]);
           const wikiTitle = nameCell.find('a').first().attr('title')?.trim();
-          const rawName = (() => {
+          let rawName = (() => {
             const clone = nameCell.clone();
             clone.find('br').replaceWith(' ');
             const links = clone
@@ -369,6 +370,21 @@ function parseTables(
           const key = `${tableBranch}:${rawName.toLowerCase()}`;
           if (seen.has(key)) return;
           seen.add(key);
+
+          // A dedicated Class column is the right catalog unit for naval
+          // tables: one entry per class instead of one per ship.
+          if (
+            tableBranch === 'Navy' &&
+            classCol >= 0 &&
+            classCol < cells.length &&
+            classCol !== nameIdx &&
+            !looksLikeAircraft(rawName, rawName.toLowerCase())
+          ) {
+            const className = cleanText($(cells[classCol]).text());
+            if (className && className.length >= 2 && className.length <= 65) {
+              rawName = className;
+            }
+          }
 
           const rowImages = $(tr)
             .find('img')

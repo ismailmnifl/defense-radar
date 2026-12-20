@@ -17,6 +17,8 @@ import {
   equipmentIdFromName,
   classifyEquipmentCategory,
   branchForCategory,
+  mergeQuantities,
+  verifyEquipmentCategory,
 } from './normalize';
 import { enrichMissingImages, type ImageCache } from './wikidata';
 import { FLAGSHIP_MATCHERS } from './sources';
@@ -310,12 +312,24 @@ async function main() {
     const inventory = new Map<string, GeneratedInventory>();
     for (const row of rowsByCountry[country.id] ?? []) {
       const equipmentId = equipmentIdFromName(row.name);
-      const category = classifyEquipmentCategory(
+      const rawCategory = classifyEquipmentCategory(
         row.name,
         row.role,
         row.branch,
         row.section
       );
+      // Second pass: verify the category against what the platform obviously is.
+      const verification = verifyEquipmentCategory(
+        row.name,
+        row.role,
+        rawCategory
+      );
+      if (verification) {
+        console.warn(
+          `  corrected ${row.name}: ${rawCategory} -> ${verification.category} (${verification.reason})`
+        );
+      }
+      const category = verification?.category ?? rawCategory;
       const branch = branchForCategory(category) ?? row.branch;
 
       if (!equipmentCatalog.has(equipmentId)) {
@@ -337,7 +351,14 @@ async function main() {
         originVotes.set(equipmentId, votes);
       }
       const key = `${equipmentId}:${branch}`;
-      if (!inventory.has(key)) {
+      const existing = inventory.get(key);
+      if (existing) {
+        // Several rows (e.g. ships of one class) describe the same platform.
+        existing.quantity = mergeQuantities(existing.quantity, row.quantity);
+        if (/order|planned|future/i.test(row.quantity)) {
+          existing.status = 'On Order';
+        }
+      } else {
         inventory.set(key, {
           equipmentId,
           branch,

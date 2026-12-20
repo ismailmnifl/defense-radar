@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { classifyEquipmentCategory } from '../scripts/pipeline/normalize';
+import {
+  classifyEquipmentCategory,
+  mergeQuantities,
+  verifyEquipmentCategory,
+} from '../scripts/pipeline/normalize';
 
 describe('equipment category classification', () => {
   it('puts infantry gear in small arms, even with vague names', () => {
@@ -103,5 +107,83 @@ describe('equipment category classification', () => {
         'Navy'
       )
     ).toBe('Aircraft Carriers');
+  });
+
+  it('keeps aircraft operated by a navy as aircraft', () => {
+    expect(
+      classifyEquipmentCategory(
+        'F-35C Lightning II',
+        'Fighter Aircraft',
+        'Navy'
+      )
+    ).toBe('Fighter Aircraft');
+    expect(
+      classifyEquipmentCategory(
+        'C-2A Greyhound',
+        'Carrier onboard delivery',
+        'Navy'
+      )
+    ).toBe('Transport & Tankers');
+    expect(
+      classifyEquipmentCategory('E-6B Mercury', 'Airborne command post', 'Navy')
+    ).toBe('Trainers & Recon');
+    expect(
+      classifyEquipmentCategory(
+        'P-3C Orion',
+        'Anti-submarine warfare aircraft',
+        'Navy'
+      )
+    ).toBe('Trainers & Recon');
+    expect(
+      classifyEquipmentCategory(
+        'P-8A Poseidon',
+        'Anti-submarine warfare aircraft',
+        'Navy'
+      )
+    ).toBe('Trainers & Recon');
+  });
+
+  it('keeps warships as ships', () => {
+    expect(
+      classifyEquipmentCategory('USS Arleigh Burke', 'Destroyer', 'Navy')
+    ).toBe('Destroyers & Cruisers');
+    expect(
+      classifyEquipmentCategory(
+        'USS Alabama',
+        'Ballistic missile submarine',
+        'Navy'
+      )
+    ).toBe('Submarines');
+  });
+
+  it('verifies contradictory categories', () => {
+    expect(
+      verifyEquipmentCategory(
+        'F-16A/B/C/D Fighting Falcon',
+        'Fighter Aircraft',
+        'Patrol & Support Ships'
+      )?.category
+    ).toBe('Fighter Aircraft');
+    expect(
+      verifyEquipmentCategory(
+        'E-6B Mercury',
+        'Submarine communications',
+        'Submarines'
+      )?.category
+    ).toBe('Trainers & Recon');
+    expect(
+      verifyEquipmentCategory('USS Arleigh Burke', 'Destroyer', 'Helicopters')
+        ?.category
+    ).toBe('Destroyers & Cruisers');
+    expect(
+      verifyEquipmentCategory('FREMM', 'Frigate', 'Frigates & Corvettes')
+    ).toBeNull();
+  });
+
+  it('aggregates repeated quantity labels', () => {
+    expect(mergeQuantities('1', '1')).toBe('2');
+    expect(mergeQuantities('In Service', 'In Service')).toBe('2 in service');
+    expect(mergeQuantities('12', 'In Service')).toBe('13');
+    expect(mergeQuantities('2 in service', 'In Service')).toBe('3');
   });
 });
