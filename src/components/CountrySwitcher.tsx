@@ -41,6 +41,8 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
   const [query, setQuery] = useState('');
   const ribbonRef = useRef<HTMLDivElement>(null);
   const activeRef = useRef<HTMLButtonElement>(null);
+  const sectionRef = useRef<HTMLElement>(null);
+  const gridInputRef = useRef<HTMLInputElement>(null);
   const touchX = useRef<number | null>(null);
 
   useEffect(() => {
@@ -52,6 +54,32 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
       behavior: 'smooth',
     });
   }, [selectedId]);
+
+  // Arrow-key navigation lives on the section, but must never hijack keys
+  // typed into the search field.
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest('input, textarea, select, [contenteditable="true"]')) {
+        return;
+      }
+      const dir =
+        event.key === 'ArrowLeft' ? -1 : event.key === 'ArrowRight' ? 1 : 0;
+      if (!dir || sorted.length === 0) return;
+      event.preventDefault();
+      const next = (index + dir + sorted.length) % sorted.length;
+      onSelect(sorted[next].id);
+    };
+    section.addEventListener('keydown', onKeyDown);
+    return () => section.removeEventListener('keydown', onKeyDown);
+  }, [index, sorted, onSelect]);
+
+  // Focus the search field when the grid opens (instead of autoFocus).
+  useEffect(() => {
+    if (gridOpen) gridInputRef.current?.focus();
+  }, [gridOpen]);
 
   if (!current) return null;
 
@@ -65,17 +93,6 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
     onSelect(sorted[next].id);
   };
 
-  const handleKeyDown = (event: React.KeyboardEvent) => {
-    if (event.key === 'ArrowLeft') {
-      event.preventDefault();
-      step(-1);
-    }
-    if (event.key === 'ArrowRight') {
-      event.preventDefault();
-      step(1);
-    }
-  };
-
   const filtered = query.trim()
     ? sorted.filter((c) =>
         `${c.name} ${c.region}`.toLowerCase().includes(query.toLowerCase())
@@ -84,8 +101,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
 
   return (
     <section
-      tabIndex={0}
-      onKeyDown={handleKeyDown}
+      ref={sectionRef}
       onTouchStart={(e) => {
         touchX.current = e.touches[0]?.clientX ?? null;
       }}
@@ -96,7 +112,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
         touchX.current = null;
       }}
       aria-label="Country switcher"
-      className="glass-card rounded-3xl p-4 sm:p-5 space-y-3.5 outline-none focus-visible:ring-2 focus-visible:ring-indigo-400/70"
+      className="glass-card rounded-3xl p-4 sm:p-5 space-y-3.5"
     >
       <div className="flex items-center gap-2 sm:gap-4">
         <button
@@ -139,19 +155,19 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
 
         <div className="hidden lg:flex items-center gap-5 shrink-0 text-right">
           <div>
-            <p className="text-[10px] font-mono uppercase text-slate-400">Right Track</p>
+            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">Right Track</p>
             <p className="text-sm font-mono font-bold text-indigo-600 dark:text-indigo-300">
               {isPending ? '–' : `${current.rightTrack.score}/100`}
             </p>
           </div>
           <div>
-            <p className="text-[10px] font-mono uppercase text-slate-400">Budget</p>
+            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">Budget</p>
             <p className="text-sm font-mono font-bold text-slate-800 dark:text-slate-100">
               {current.economy.defenseBudget}
             </p>
           </div>
           <div>
-            <p className="text-[10px] font-mono uppercase text-slate-400">Active</p>
+            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">Active</p>
             <p className="text-sm font-mono font-bold text-slate-800 dark:text-slate-100">
               {current.activePersonnel}
             </p>
@@ -166,7 +182,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
         >
           <Star
             className={`w-4 h-4 ${
-              isStarred ? 'text-amber-400 fill-amber-400' : 'text-slate-400'
+              isStarred ? 'text-amber-400 fill-amber-400' : 'text-slate-500 dark:text-slate-400'
             }`}
           />
         </button>
@@ -220,7 +236,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
           <LayoutGrid className="w-3.5 h-3.5" />
           {gridOpen ? 'Hide' : 'Browse'} all {sorted.length} countries
         </button>
-        <span className="hidden sm:inline text-[11px] font-mono text-slate-400 dark:text-slate-500">
+        <span className="hidden sm:inline text-[11px] font-mono text-slate-500 dark:text-slate-400">
           ← → keys · swipe on mobile
         </span>
       </div>
@@ -228,9 +244,10 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
       {gridOpen && (
         <div className="rounded-2xl border border-white dark:border-white/10 bg-white/60 dark:bg-white/[0.03] p-3 space-y-2.5">
           <div className="relative">
-            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
-              autoFocus
+              ref={gridInputRef}
+              aria-label="Search countries by name or region"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search a country or region..."
@@ -264,7 +281,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
                   <span className="text-[11px] font-medium truncate">
                     {country.name}
                   </span>
-                  <span className="ml-auto text-[10px] font-mono text-slate-400 shrink-0">
+                  <span className="ml-auto text-[10px] font-mono text-slate-500 dark:text-slate-400 shrink-0">
                     #{country.globalRank}
                   </span>
                 </button>

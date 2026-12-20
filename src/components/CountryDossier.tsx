@@ -35,6 +35,7 @@ import {
   groupForEquipment,
 } from '../lib/categories';
 import { percentShares } from '../lib/shares';
+import { sectionSlug } from '../lib/routing';
 import { formatDate } from '../lib/format';
 import { ratingLabel } from '../lib/badges';
 import { Badge, Button, EmptyState, InfoNote } from './ui';
@@ -259,10 +260,9 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   };
 
   const renderDealCard = (deal: ProcurementDeal) => (
-    <div
+    <button
       key={deal.id}
-      role="button"
-      tabIndex={0}
+      type="button"
       onClick={() =>
         setSelectedDeal({
           ...deal,
@@ -271,18 +271,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           countryFlag: country.flag,
         })
       }
-      onKeyDown={(event) => {
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault();
-          setSelectedDeal({
-            ...deal,
-            countryId: country.id,
-            countryName: country.name,
-            countryFlag: country.flag,
-          });
-        }
-      }}
-      className="glass-card rounded-3xl p-5 flex flex-col justify-between gap-4 cursor-pointer hover:shadow-lg transition"
+      className="glass-card rounded-3xl p-5 flex flex-col justify-between gap-4 cursor-pointer hover:shadow-lg transition text-left w-full"
     >
       <div className="space-y-2.5">
         <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -315,7 +304,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           {deal.summary}
         </p>
         {deal.source && (
-          <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500">
+          <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
             Source: {deal.source}
           </p>
         )}
@@ -326,8 +315,27 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           {deal.branch} · {deal.date}
         </span>
       </div>
-    </div>
+    </button>
   );
+
+  const handleTabKeyDown = (
+    event: React.KeyboardEvent<HTMLButtonElement>,
+    index: number
+  ) => {
+    if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const nextIndex =
+      event.key === 'Home'
+        ? 0
+        : event.key === 'End'
+        ? TABS.length - 1
+        : event.key === 'ArrowRight'
+        ? (index + 1) % TABS.length
+        : (index - 1 + TABS.length) % TABS.length;
+    const next = TABS[nextIndex];
+    onTabChange(next.id);
+    document.getElementById(`dossier-tab-${sectionSlug(next.id)}`)?.focus();
+  };
 
   return (
     <div className="space-y-6">
@@ -347,12 +355,22 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 
       {/* Military Branch Tabs + Full Arsenal Sync Button */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0 sm:flex-wrap sm:overflow-visible">
-          {TABS.map((tab) => {
+        <div
+          role="tablist"
+          aria-label="Dossier sections"
+          className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0 sm:flex-wrap sm:overflow-visible"
+        >
+          {TABS.map((tab, tabIndex) => {
             const isActive = activeTab === tab.id;
             return (
               <button
                 key={tab.id}
+                role="tab"
+                id={`dossier-tab-${sectionSlug(tab.id)}`}
+                aria-selected={isActive}
+                aria-controls="dossier-panel"
+                tabIndex={isActive ? 0 : -1}
+                onKeyDown={(event) => handleTabKeyDown(event, tabIndex)}
                 onClick={() => {
                   onTabChange(tab.id);
                   setSelectedCategory('All');
@@ -433,7 +451,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         >
           Right Track: computed
         </Badge>
-        <span className="text-[11px] font-mono text-slate-400 dark:text-slate-500">
+        <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
           Sources:{' '}
           <a
             href="https://www.sipri.org/"
@@ -486,6 +504,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 
               <button
                 onClick={() => onToggleWatchlist(country.id)}
+                aria-label={
+                  isStarred ? 'Remove from watchlist' : 'Add to watchlist'
+                }
+                aria-pressed={isStarred}
                 className="w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 border border-white/25 backdrop-blur-md flex items-center justify-center transition cursor-pointer"
                 title={isStarred ? 'Remove from Watchlist' : 'Add to Watchlist'}
               >
@@ -588,7 +610,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                             }`}
                             style={{ height: `${heightPct}%` }}
                           />
-                          <span className="text-[10px] font-mono text-slate-400">
+                          <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">
                             {pt.year}
                           </span>
                         </div>
@@ -600,7 +622,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                     <p className="text-lg font-mono font-bold text-slate-900 dark:text-white">
                       ${latestBudget.amountBillions}B
                     </p>
-                    <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500">
+                    <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
                       {latestBudget.year} · multi-year history pending
                     </p>
                   </div>
@@ -617,7 +639,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                 <p className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   Equipment Origin Mix
                 </p>
-                <p className="text-[10px] font-mono text-slate-400 dark:text-slate-500 mb-2">
+                <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 mb-2">
                   Catalogued equipment origins · not arms-transfer values
                 </p>
                 <div className="h-3 w-full rounded-full overflow-hidden flex gap-0.5 my-1">
@@ -809,6 +831,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
       })()}
 
       {/* Content Area */}
+      <div
+        role="tabpanel"
+        id="dossier-panel"
+        aria-labelledby={`dossier-tab-${sectionSlug(activeTab)}`}
+      >
       {activeTab === 'Deals' ? (
         country.deals.length === 0 ? (
           <EmptyState
@@ -863,9 +890,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           {/* In-Country Quick Search & Category Filter */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="relative w-full sm:w-72">
-              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <Search className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
+                aria-label={`Filter ${country.name} systems`}
                 value={inventoryQuery}
                 onChange={(e) => setInventoryQuery(e.target.value)}
                 placeholder={`Filter ${country.name} systems...`}
@@ -929,19 +957,12 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             ];
 
             return (
-              <div
+              <button
+                type="button"
                 key={`${item.equipmentId}-${idx}`}
-                role="button"
-                tabIndex={0}
                 aria-label={`Inspect ${eq.name}`}
                 onClick={() => onSelectEquipment(eq)}
-                onKeyDown={(event) => {
-                  if (event.key === 'Enter' || event.key === ' ') {
-                    event.preventDefault();
-                    onSelectEquipment(eq);
-                  }
-                }}
-                className="group glass-card rounded-3xl overflow-hidden flex flex-col cursor-pointer hover:shadow-xl transition"
+                className="group glass-card rounded-3xl overflow-hidden flex flex-col cursor-pointer hover:shadow-xl transition text-left w-full"
               >
                 <div className="relative h-44 overflow-hidden">
                   <SafeImage
@@ -1039,7 +1060,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                     </span>
                   </div>
                 </div>
-              </div>
+              </button>
             );
           })}
           </div>
@@ -1062,6 +1083,8 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           )}
         </div>
       )}
+
+      </div>
 
       <DealModal
         deal={selectedDeal}

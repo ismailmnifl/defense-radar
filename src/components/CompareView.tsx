@@ -53,6 +53,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
   const buttonRef = useRef<HTMLButtonElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
+  const listId = React.useId();
 
   const selected = options.find((o) => o.id === selectedId) ?? options[0];
   const hasSearch = options.length > 12;
@@ -131,12 +132,14 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
   };
 
   return (
-    <div ref={containerRef} onKeyDown={handleKeyDown} className="relative">
+    <div ref={containerRef} className="relative">
       <button
         ref={buttonRef}
         type="button"
         aria-haspopup="listbox"
         aria-expanded={open}
+        aria-controls={open ? listId : undefined}
+        onKeyDown={handleKeyDown}
         onClick={() => {
           if (open) closeDropdown(false);
           else {
@@ -174,8 +177,11 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
       {open && (
         <div
           ref={listRef}
+          id={listId}
           role="listbox"
           aria-label="Options"
+          tabIndex={-1}
+          onKeyDown={handleKeyDown}
           className="absolute left-0 right-0 mt-2 z-30 glass-shell rounded-2xl p-1.5 shadow-2xl max-h-64 overflow-y-auto"
         >
           {hasSearch && (
@@ -184,6 +190,8 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
                 ref={inputRef}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
+                onKeyDown={handleKeyDown}
+                aria-label="Search options"
                 placeholder="Search..."
                 className="w-full rounded-xl bg-white/90 dark:bg-[#111a2e] border border-white dark:border-white/10 px-3 py-2 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-indigo-400"
               />
@@ -819,7 +827,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
                 }`}
               >
                 <div className="flex items-center gap-3 min-w-0">
-                  <span className="w-7 text-right font-mono font-bold text-slate-400">
+                  <span className="w-7 text-right font-mono font-bold text-slate-500 dark:text-slate-400">
                     #{idx + 1}
                   </span>
                   <Flag
@@ -848,7 +856,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
                   <span
                     className={`px-2.5 py-1 rounded-full font-bold ${
                       rankingValue(c, counts) === 'No data'
-                        ? 'bg-slate-500/10 text-slate-400 dark:text-slate-500'
+                        ? 'bg-slate-500/10 text-slate-500 dark:text-slate-400'
                         : 'bg-slate-900/5 dark:bg-white/10 text-slate-900 dark:text-white'
                     }`}
                   >
@@ -1019,10 +1027,12 @@ export const CompareView: React.FC<CompareViewProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[equipA, equipB].map((eq) => (
-              <div
+              <button
+                type="button"
                 key={eq.id}
                 onClick={() => onSelectEquipment(eq)}
-                className="glass-card rounded-3xl overflow-hidden cursor-pointer hover:shadow-xl transition"
+                aria-label={`Inspect ${eq.name}`}
+                className="glass-card rounded-3xl overflow-hidden cursor-pointer hover:shadow-xl transition text-left w-full"
               >
                 <div className="relative h-44">
                   <img
@@ -1048,7 +1058,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
                     </span>
                   </div>
                 </div>
-              </div>
+              </button>
             ))}
           </div>
 

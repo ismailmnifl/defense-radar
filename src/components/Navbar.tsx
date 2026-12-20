@@ -12,6 +12,12 @@ import {
 } from 'lucide-react';
 import type { ActiveTab } from '../types/defense';
 
+// Shortcut hint matches the handler in App (Cmd+K / Ctrl+K).
+const SHORTCUT_LABEL =
+  typeof navigator !== 'undefined' && /Mac/i.test(navigator.platform)
+    ? '⌘K'
+    : 'Ctrl K';
+
 interface NavbarProps {
   activeTab: ActiveTab;
   onTabChange: (tab: ActiveTab) => void;
@@ -85,7 +91,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span className="hidden sm:inline truncate">
                 Country, jet, deal...
               </span>
-              <Search className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+              <kbd className="hidden md:inline-flex items-center px-1.5 py-0.5 rounded-md border border-slate-300/70 dark:border-white/15 text-[10px] font-mono text-slate-500 dark:text-slate-400 shrink-0">
+                {SHORTCUT_LABEL}
+              </kbd>
+              <Search className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 shrink-0" />
             </button>
 
             <button

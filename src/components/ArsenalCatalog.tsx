@@ -144,9 +144,10 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
 
         <div className="flex flex-col sm:flex-row sm:items-center gap-2 w-full sm:w-auto">
           <div className="relative w-full sm:w-72">
-            <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-slate-500 dark:text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
             <input
               type="text"
+              aria-label="Filter systems by name, company or role"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Filter by system or company..."
@@ -236,19 +237,12 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
           ];
 
           return (
-            <div
+            <button
+              type="button"
               key={eq.id}
-              role="button"
-              tabIndex={0}
               aria-label={`Inspect ${eq.name}`}
               onClick={() => onSelectEquipment(eq)}
-              onKeyDown={(event) => {
-                if (event.key === 'Enter' || event.key === ' ') {
-                  event.preventDefault();
-                  onSelectEquipment(eq);
-                }
-              }}
-              className="group glass-card rounded-3xl overflow-hidden flex flex-col cursor-pointer hover:shadow-xl transition"
+              className="group glass-card rounded-3xl overflow-hidden flex flex-col cursor-pointer hover:shadow-xl transition text-left w-full"
             >
               <div className="relative h-48 overflow-hidden">
                 <SafeImage
@@ -324,7 +318,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                   </span>
                 </div>
               </div>
-            </div>
+            </button>
           );
         })}
       </div>

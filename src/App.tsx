@@ -404,17 +404,30 @@ export function App() {
     setSelectedCountryId(countryId);
     setDossierSection('All');
     setActiveTab('countries');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
+  };
+
+  const scrollToTop = () => {
+    const reduceMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
   };
 
   return (
     <div className="min-h-screen bg-spatial-canvas text-slate-900 dark:text-slate-100 sm:p-4 lg:p-6 transition-colors">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:top-3 focus:left-3 focus:px-4 focus:py-2 focus:rounded-full focus:bg-slate-900 focus:text-white focus:text-xs focus:font-semibold"
+      >
+        Skip to content
+      </a>
       <div className="max-w-7xl mx-auto min-h-[calc(100vh-3rem)] sm:rounded-[32px] glass-shell flex flex-col overflow-hidden">
         <Navbar
           activeTab={activeTab}
           onTabChange={(tab) => {
             setActiveTab(tab);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            scrollToTop();
           }}
           onOpenSearch={openSearch}
           isDark={isDark}
@@ -469,7 +482,11 @@ export function App() {
         </div>
 
         {/* Main Content Canvas */}
-        <main className="flex-1 w-full px-4 sm:px-8 pt-4 pb-28 md:pb-10">
+        <main
+          id="main-content"
+          tabIndex={-1}
+          className="flex-1 w-full px-4 sm:px-8 pt-4 pb-28 md:pb-10 outline-none"
+        >
           {!bootReady ? (
             <BootSkeleton />
           ) : (
@@ -570,7 +587,7 @@ export function App() {
           onSelectBriefing={setSelectedBriefing}
           onSelectTab={(tab) => {
             setActiveTab(tab);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            scrollToTop();
           }}
           onToggleTheme={toggleTheme}
         />

@@ -63,6 +63,14 @@ export function useDialogA11y<T extends HTMLElement = HTMLDivElement>(
     openDialogIds.push(dialogId);
     lockBodyScroll();
 
+    // Backdrop click closes the dialog. Attached imperatively so the overlay
+    // stays a purely presentational element (Escape/focus are handled above).
+    const backdrop = dialog?.parentElement;
+    const onBackdropPointerDown = (event: PointerEvent) => {
+      if (event.target === backdrop) onCloseRef.current();
+    };
+    backdrop?.addEventListener('pointerdown', onBackdropPointerDown);
+
     const focusableElements = () =>
       Array.from(
         (dialog ?? document).querySelectorAll<HTMLElement>(
@@ -112,6 +120,7 @@ export function useDialogA11y<T extends HTMLElement = HTMLDivElement>(
     return () => {
       window.clearTimeout(focusTimer);
       document.removeEventListener('keydown', onKeyDown);
+      backdrop?.removeEventListener('pointerdown', onBackdropPointerDown);
       const index = openDialogIds.indexOf(dialogId);
       if (index >= 0) openDialogIds.splice(index, 1);
       unlockBodyScroll();

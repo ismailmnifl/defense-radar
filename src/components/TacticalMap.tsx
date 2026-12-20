@@ -10,6 +10,7 @@ import {
   Crosshair,
   Maximize2,
   Minimize2,
+  List,
 } from 'lucide-react';
 import {
   geoNaturalEarth1,
@@ -64,6 +65,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
   const [theater, setTheater] = useState<TheaterView>('global');
   const [rangeKm, setRangeKm] = useState<number>(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [listView, setListView] = useState(false);
   const mapCardRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -327,6 +329,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
           <div className="inline-flex p-1 rounded-full bg-white/60 dark:bg-white/[0.05] border border-white/80 dark:border-white/10">
             <button
               onClick={() => setFilterWatchlist(false)}
+              aria-pressed={!filterWatchlist}
               className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition cursor-pointer ${
                 !filterWatchlist
                   ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-xs'
@@ -337,6 +340,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
             </button>
             <button
               onClick={() => setFilterWatchlist(true)}
+              aria-pressed={filterWatchlist}
               className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium transition cursor-pointer ${
                 filterWatchlist
                   ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-xs'
@@ -347,6 +351,21 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
               Watchlist ({watchlist.length})
             </button>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setListView((value) => !value)}
+            aria-pressed={listView}
+            aria-label={listView ? 'Show map view' : 'Show list view'}
+            title={listView ? 'Map view' : 'List view (screen-reader friendly)'}
+            className="w-8 h-8 rounded-full bg-white/60 dark:bg-white/[0.05] border border-white/80 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10 transition cursor-pointer"
+          >
+            {listView ? (
+              <MapPin className="w-3.5 h-3.5" />
+            ) : (
+              <List className="w-3.5 h-3.5" />
+            )}
+          </button>
 
           <button
             type="button"
@@ -384,6 +403,42 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
             </span>
           </div>
 
+          {listView ? (
+            <div className="rounded-2xl border border-white/70 dark:border-white/[0.07] bg-white/50 dark:bg-white/[0.03] overflow-y-auto max-h-[430px]">
+              <ul className="divide-y divide-slate-200/60 dark:divide-white/10">
+                {mappedCountries.map((country) => (
+                  <li key={country.id}>
+                    <button
+                      type="button"
+                      onClick={() => setActiveId(country.id)}
+                      aria-pressed={country.id === activeCountry.id}
+                      className={`w-full flex items-center justify-between gap-3 px-3 py-2 text-left text-xs transition cursor-pointer ${
+                        country.id === activeCountry.id
+                          ? 'bg-indigo-500/10 dark:bg-indigo-500/20'
+                          : 'hover:bg-white/70 dark:hover:bg-white/[0.05]'
+                      }`}
+                    >
+                      <span className="flex items-center gap-2 min-w-0">
+                        <Flag
+                          iso2={REGISTRY_BY_ID[country.id]?.iso2 ?? 'UN'}
+                          className="w-5 h-3.5 rounded-[2px] shrink-0"
+                        />
+                        <span className="font-semibold text-slate-900 dark:text-white truncate">
+                          {country.name}
+                        </span>
+                        {watchlist.includes(country.id) && (
+                          <Star className="w-3 h-3 text-amber-400 fill-amber-400 shrink-0" />
+                        )}
+                      </span>
+                      <span className="font-mono text-[11px] text-slate-500 dark:text-slate-400 shrink-0">
+                        #{country.globalRank} · {country.economy.defenseBudget}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : (
           <div className="relative w-full aspect-[2/1] rounded-2xl overflow-hidden bg-slate-200/45 dark:bg-[#060a16]/75 border border-white/70 dark:border-white/[0.07]">
             <svg
               viewBox={THEATER_VIEWBOX[theater]}
@@ -592,6 +647,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
               })}
             </svg>
           </div>
+          )}
 
           <div className="flex flex-wrap items-center gap-3 text-[10px] font-mono text-slate-500 dark:text-slate-400 pt-2">
             <span className="inline-flex items-center gap-1">
@@ -671,13 +727,17 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
               <button
                 onClick={() => onToggleWatchlist(activeCountry.id)}
                 title={isStarred ? 'Remove from Watchlist' : 'Add to Watchlist'}
+                aria-label={
+                  isStarred ? 'Remove from watchlist' : 'Add to watchlist'
+                }
+                aria-pressed={isStarred}
                 className="w-9 h-9 rounded-full bg-white/80 dark:bg-white/[0.06] border border-white dark:border-white/10 flex items-center justify-center transition cursor-pointer hover:scale-105"
               >
                 <Star
                   className={`w-4 h-4 ${
                     isStarred
                       ? 'text-amber-400 fill-amber-400'
-                      : 'text-slate-400'
+                      : 'text-slate-500 dark:text-slate-400'
                   }`}
                 />
               </button>
@@ -717,7 +777,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                       <ShieldCheck className="w-3 h-3" />
                       {alert.sourceTier}
                     </span>
-                    <span className="text-slate-400">{radarTime(alert)}</span>
+                    <span className="text-slate-500 dark:text-slate-400">{radarTime(alert)}</span>
                   </div>
                   <p className="text-xs font-semibold text-slate-800 dark:text-slate-100 leading-snug">
                     {alert.title}

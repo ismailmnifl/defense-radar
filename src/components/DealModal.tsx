@@ -67,17 +67,13 @@ export const DealModal: React.FC<DealModalProps> = ({
   const iso2 = deal.countryId ? REGISTRY_BY_ID[deal.countryId]?.iso2 : undefined;
 
   return createPortal(
-    <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-md p-0 sm:p-6"
-      onClick={onClose}
-    >
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-md p-0 sm:p-6">
       <div
         ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label={deal.title}
         tabIndex={-1}
-        onClick={(event) => event.stopPropagation()}
         className="w-full sm:max-w-xl max-h-[88vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl overflow-y-auto outline-none"
       >
         <div className="p-5 sm:p-7 space-y-5">
@@ -177,7 +173,7 @@ export const DealModal: React.FC<DealModalProps> = ({
                   {deal.countryName ?? 'Unknown country'}
                 </p>
                 {deal.source && (
-                  <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500 truncate">
+                  <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">
                     Source: {deal.source}
                   </p>
                 )}

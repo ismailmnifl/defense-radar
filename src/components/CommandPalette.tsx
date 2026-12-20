@@ -393,16 +393,12 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   let itemIndex = -1;
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 bg-slate-950/50 backdrop-blur-md px-4"
-      onClick={onClose}
-    >
+    <div className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 bg-slate-950/50 backdrop-blur-md px-4">
       <div
         ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label="Command palette"
-        onClick={(event) => event.stopPropagation()}
         className="w-full max-w-lg rounded-3xl glass-shell shadow-2xl overflow-hidden"
       >
         <div className="flex items-center gap-3 px-5 py-4 border-b border-slate-200/70 dark:border-white/10">
@@ -419,7 +415,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
             aria-label="Search"
             className="w-full bg-transparent text-sm text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none"
           />
-          <kbd className="hidden sm:inline px-1.5 py-0.5 rounded-md border border-slate-300/70 dark:border-white/15 text-[11px] font-mono text-slate-400">
+          <kbd className="hidden sm:inline px-1.5 py-0.5 rounded-md border border-slate-300/70 dark:border-white/15 text-[11px] font-mono text-slate-500 dark:text-slate-400">
             Esc
           </kbd>
         </div>
@@ -476,7 +472,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
           )}
         </div>
 
-        <div className="px-5 py-2.5 border-t border-slate-200/70 dark:border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400 dark:text-slate-500">
+        <div className="px-5 py-2.5 border-t border-slate-200/70 dark:border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-500 dark:text-slate-400">
           <span>↑↓ navigate · Enter open</span>
           <span className="inline-flex items-center gap-1">
             <Bookmark className="w-3 h-3" /> recent picks saved locally

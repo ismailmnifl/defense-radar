@@ -82,6 +82,17 @@
   }
 }
 
+/* Respect reduced-motion preferences for all decorative animation. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* Print a briefing cleanly: drop chrome, keep the content. */
 @media print {
   body {

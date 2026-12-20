@@ -169,17 +169,13 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
   };
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-md p-0 sm:p-6"
-      onClick={onClose}
-    >
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-md p-0 sm:p-6">
       <div
         ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label={`${equipment.name} details`}
         tabIndex={-1}
-        onClick={(e) => e.stopPropagation()}
         className="w-full sm:max-w-4xl max-h-[90vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl flex flex-col overflow-hidden outline-none"
       >
         <div className="overflow-y-auto flex-1">
@@ -281,14 +277,14 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                 </span>
               )}
               {wikiUnavailable && (
-                <span className="ml-2 text-xs font-mono text-slate-400 dark:text-slate-500">
+                <span className="ml-2 text-xs font-mono text-slate-500 dark:text-slate-400">
                   Live lookup unavailable offline - showing local data.
                 </span>
               )}
             </p>
 
             {(equipment.description || activeWiki?.extract || equipment.sourcePage) && (
-              <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400 dark:text-slate-500 -mt-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400 -mt-3">
                 <span>
                   {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
                 </span>
@@ -319,7 +315,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
               <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
                 Multi-Axis Capability Telemetry
               </h3>
-              <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500 mb-4">
+              <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mb-4">
                 Analyst-entered 0-10 scores · unrated systems stay blank
                 instead of guessed
               </p>
@@ -328,7 +324,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                 <div className="md:col-span-5 flex justify-center">
                   <svg
                     viewBox="0 0 220 220"
-                    className="w-48 h-48 text-slate-400 dark:text-slate-500"
+                    className="w-48 h-48 text-slate-500 dark:text-slate-400"
                   >
                     {[0.25, 0.5, 0.75, 1].map((scale) => {
                       const r = maxR * scale;

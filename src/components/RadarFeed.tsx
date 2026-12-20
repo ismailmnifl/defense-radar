@@ -167,12 +167,14 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
 
   return (
     <div className="space-y-6">
+      <h1 className="sr-only">Defense &amp; Economy Radar</h1>
       {/* Top Filter & View Switcher Row */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
           {CATEGORIES.map((cat) => (
             <button
               key={cat}
+              aria-pressed={selectedCategory === cat && viewMode === 'feed'}
               onClick={() => {
                 setSelectedCategory(cat);
                 setViewMode('feed');
@@ -194,6 +196,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
         <div className="inline-flex p-1 rounded-full bg-white/60 dark:bg-white/[0.05] border border-white/80 dark:border-white/10 self-start sm:self-auto">
           <button
             onClick={() => setViewMode('feed')}
+            aria-pressed={viewMode === 'feed'}
             className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium transition cursor-pointer ${
               viewMode === 'feed'
                 ? 'bg-white dark:bg-indigo-500/30 text-slate-900 dark:text-white shadow-xs'
@@ -205,6 +208,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
           </button>
           <button
             onClick={() => setViewMode('pipeline')}
+            aria-pressed={viewMode === 'pipeline'}
             className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium transition cursor-pointer ${
               viewMode === 'pipeline'
                 ? 'bg-white dark:bg-indigo-500/30 text-slate-900 dark:text-white shadow-xs'
@@ -351,15 +355,15 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                         </span>
                       </div>
 
-                      <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.18]">
+                      <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.18]">
                         {activeHero.title}
-                      </h1>
+                      </h2>
 
                       <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-3">
                         {activeHero.summary}
                       </p>
 
-                      <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-slate-400 dark:text-slate-500">
+                      <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400">
                         <span>#{activeHero.countryName.replace(/\s+/g, '')}</span>
                         {activeHero.company && (
                           <span>
@@ -396,6 +400,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                           onClick={() => onToggleSave(activeHero.id)}
                           title="Save Briefing"
                           aria-label="Save briefing"
+                          aria-pressed={savedIds.includes(activeHero.id)}
                           className="w-9 h-9 rounded-full bg-white/80 dark:bg-white/10 border border-white dark:border-white/15 flex items-center justify-center text-slate-700 dark:text-white hover:scale-105 transition cursor-pointer shadow-xs"
                         >
                           <Bookmark
@@ -594,10 +599,13 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                 {gridItems.map((item) => (
                   <article
                     key={item.id}
-                    onClick={() => onSelectBriefing(item)}
-                    className="glass-card rounded-2xl p-4 flex items-start justify-between gap-3 hover:shadow-lg transition cursor-pointer"
+                    className="glass-card rounded-2xl p-4 flex items-start justify-between gap-3 hover:shadow-lg transition"
                   >
-                    <div className="space-y-1.5 min-w-0">
+                    <button
+                      type="button"
+                      onClick={() => onSelectBriefing(item)}
+                      className="space-y-1.5 min-w-0 text-left cursor-pointer"
+                    >
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="text-[11px] font-mono font-semibold text-indigo-600 dark:text-indigo-400 uppercase">
                           <Flag
@@ -613,7 +621,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                         >
                           {item.sourceTier.split('·')[0].trim()}
                         </span>
-                        <span className="text-[10px] font-mono text-slate-400 dark:text-slate-500">
+                        <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">
                           {radarTime(item)}
                         </span>
                       </div>
@@ -623,7 +631,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                       <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-2">
                         {item.summary}
                       </p>
-                    </div>
+                    </button>
                     <div className="flex flex-col items-end gap-2 shrink-0">
                       <SafeImage
                         src={item.imageUrl ?? getFallbackImage(item.countryId)}
@@ -631,16 +639,14 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                         className="w-16 h-16 rounded-2xl object-cover"
                       />
                       <button
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          onToggleSave(item.id);
-                        }}
+                        onClick={() => onToggleSave(item.id)}
+                        aria-pressed={savedIds.includes(item.id)}
                         aria-label={
                           savedIds.includes(item.id)
                             ? 'Remove from saved briefings'
                             : 'Save briefing'
                         }
-                        className="text-slate-400 hover:text-indigo-500 cursor-pointer"
+                        className="text-slate-500 dark:text-slate-400 hover:text-indigo-500 cursor-pointer"
                       >
                         <Bookmark
                           className={`w-3.5 h-3.5 ${
@@ -693,15 +699,16 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                 )}
 
                 {stageDeals.length === 0 ? (
-                  <p className="text-xs text-slate-400 py-6 text-center font-mono">
+                  <p className="text-xs text-slate-500 dark:text-slate-400 py-6 text-center font-mono">
                     No deals in this stage
                   </p>
                 ) : (
                   stageDeals.map((deal) => (
-                    <div
+                    <button
+                      type="button"
                       key={deal.id}
                       onClick={() => setSelectedDeal(deal)}
-                      className="rounded-2xl bg-white/75 dark:bg-white/[0.04] hover:bg-white dark:hover:bg-white/[0.08] border border-white dark:border-white/10 p-3.5 space-y-2 transition cursor-pointer shadow-xs"
+                      className="rounded-2xl bg-white/75 dark:bg-white/[0.04] hover:bg-white dark:hover:bg-white/[0.08] border border-white dark:border-white/10 p-3.5 space-y-2 transition cursor-pointer shadow-xs text-left w-full"
                     >
                       <div className="flex items-center justify-between text-xs">
                         <span className="font-semibold text-slate-800 dark:text-slate-200">
@@ -731,7 +738,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                           {deal.confidence}
                         </span>
                       )}
-                    </div>
+                    </button>
                   ))
                 )}
               </div>

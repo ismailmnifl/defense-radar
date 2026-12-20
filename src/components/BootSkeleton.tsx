@@ -8,10 +8,9 @@ const Block: React.FC<{ className?: string }> = ({ className = '' }) => (
 
 /** Placeholder shown while the first (small) static payload loads. */
 export const BootSkeleton: React.FC = () => (
-  <div
-    role="status"
+  <output
     aria-label="Loading intelligence data"
-    className="space-y-6"
+    className="block space-y-6"
   >
     <span className="sr-only">Loading intelligence data...</span>
     <Block className="h-28" />
@@ -24,5 +23,5 @@ export const BootSkeleton: React.FC = () => (
         <Block key={index} className="h-40" />
       ))}
     </div>
-  </div>
+  </output>
 );
