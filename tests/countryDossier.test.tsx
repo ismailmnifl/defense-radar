@@ -35,7 +35,7 @@ describe('CountryDossier', () => {
     expect(
       screen.getByRole('tablist', { name: /dossier sections/i })
     ).toBeInTheDocument();
-    expect(screen.getAllByRole('tab')).toHaveLength(7);
+    expect(screen.getAllByRole('tab')).toHaveLength(8);
     expect(screen.getByRole('tabpanel')).toBeInTheDocument();
   });
 

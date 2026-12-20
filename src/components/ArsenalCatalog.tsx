@@ -21,10 +21,12 @@ const BRANCHES: ('All' | ArsenalGroup)[] = [
   'Ground Troops',
   'Navy',
   'Small Arms',
+  'Ammunition',
 ];
 
 const CATEGORY_LABELS: Record<string, string> = {
   'Small Arms': 'Small Arms & Systems',
+  Ammunition: 'Missiles & Bombs',
 };
 
 export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({

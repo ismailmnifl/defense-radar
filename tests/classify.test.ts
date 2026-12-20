@@ -180,6 +180,40 @@ describe('equipment category classification', () => {
     ).toBeNull();
   });
 
+  it('separates munitions from the platforms that carry them', () => {
+    expect(
+      classifyEquipmentCategory(
+        'AIM-120 AMRAAM',
+        'Air-to-air missile',
+        'Air Force'
+      )
+    ).toBe('Missiles');
+    expect(
+      classifyEquipmentCategory('AGM-84 Harpoon', 'Anti-ship missile', 'Navy')
+    ).toBe('Missiles');
+    expect(
+      classifyEquipmentCategory('GBU-31 JDAM', 'Guided bomb', 'Air Force')
+    ).toBe('Bombs');
+    expect(
+      classifyEquipmentCategory('Mk 82', 'General-purpose bomb', 'Air Force')
+    ).toBe('Bombs');
+    // "Guided missile destroyer" is still a ship, not a missile.
+    expect(
+      classifyEquipmentCategory(
+        'USS Arleigh Burke',
+        'Guided missile destroyer',
+        'Navy'
+      )
+    ).toBe('Destroyers & Cruisers');
+    expect(
+      classifyEquipmentCategory(
+        'USS Alabama',
+        'Ballistic missile submarine',
+        'Navy'
+      )
+    ).toBe('Submarines');
+  });
+
   it('aggregates repeated quantity labels', () => {
     expect(mergeQuantities('1', '1')).toBe('2');
     expect(mergeQuantities('In Service', 'In Service')).toBe('2 in service');

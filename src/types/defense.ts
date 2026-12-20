@@ -2,7 +2,7 @@ export type MilitaryBranch = 'Air Force' | 'Ground Troops' | 'Navy';
 
 /** Sections of the country dossier, also used in the URL. */
 export type DossierTab =
-  'All' | MilitaryBranch | 'Deals' | 'In Talks' | 'Small Arms';
+  'All' | MilitaryBranch | 'Deals' | 'In Talks' | 'Small Arms' | 'Ammunition';
 
 export type InventoryStatus = 'Active' | 'On Order' | 'Rumored' | 'Retiring';
 
@@ -29,6 +29,8 @@ export type EquipmentCategory =
   | 'Air Defense'
   | 'MANPADS'
   | 'Anti-Tank & Missiles'
+  | 'Missiles'
+  | 'Bombs'
   | 'Small Arms'
   | 'Support & Logistics';
 

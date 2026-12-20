@@ -16,6 +16,7 @@ import {
   Search,
   Printer,
   Newspaper,
+  Rocket,
 } from 'lucide-react';
 import type {
   CountryDossier as CountryDossierType,
@@ -77,6 +78,11 @@ const TABS: { id: DossierTab; label: string; icon: React.ReactNode }[] = [
     id: 'Small Arms',
     label: 'Small Arms & Systems',
     icon: <Crosshair className="w-3.5 h-3.5" />,
+  },
+  {
+    id: 'Ammunition',
+    label: 'Missiles & Bombs',
+    icon: <Rocket className="w-3.5 h-3.5" />,
   },
   {
     id: 'In Talks',
@@ -828,9 +834,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           const ground = tabCount('Ground Troops');
           const navy = tabCount('Navy');
           const arms = tabCount('Small Arms');
-          const total = Math.max(air + ground + navy + arms, 1);
+          const ammo = tabCount('Ammunition');
+          const total = Math.max(air + ground + navy + arms + ammo, 1);
           // Integer shares that always sum to 100 (no "101%" labels).
-          const shares = percentShares([air, ground, navy, arms]);
+          const shares = percentShares([air, ground, navy, arms, ammo]);
           const segments = [
             {
               label: 'Air Force',
@@ -855,6 +862,12 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               count: arms,
               pct: shares[3],
               color: 'bg-amber-500',
+            },
+            {
+              label: 'Munitions',
+              count: ammo,
+              pct: shares[4],
+              color: 'bg-rose-500',
             },
           ];
           return (

@@ -4,7 +4,7 @@ import type {
   MilitaryBranch,
 } from '../types/defense';
 
-export type ArsenalGroup = MilitaryBranch | 'Small Arms';
+export type ArsenalGroup = MilitaryBranch | 'Small Arms' | 'Ammunition';
 
 export const CATEGORY_PRIORITY: Record<EquipmentCategory, number> = {
   'Fighter Aircraft': 100,
@@ -24,6 +24,8 @@ export const CATEGORY_PRIORITY: Record<EquipmentCategory, number> = {
   'Drones & UAVs': 72,
   'Artillery & MLRS': 70,
   MANPADS: 66,
+  Missiles: 69,
+  Bombs: 65,
   'Support & Logistics': 25,
   'Small Arms': 10,
 };
@@ -50,6 +52,7 @@ export function groupForEquipment(
   fallbackBranch: MilitaryBranch
 ): ArsenalGroup {
   if (category === 'Small Arms') return 'Small Arms';
+  if (category === 'Missiles' || category === 'Bombs') return 'Ammunition';
   if (category && AIR_CATEGORIES.has(category)) return 'Air Force';
   if (category && NAVY_CATEGORIES.has(category)) return 'Navy';
   return fallbackBranch;

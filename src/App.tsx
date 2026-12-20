@@ -69,6 +69,7 @@ const DOSSIER_SECTIONS: DossierTab[] = [
   'Ground Troops',
   'Navy',
   'Small Arms',
+  'Ammunition',
   'In Talks',
   'Deals',
 ];

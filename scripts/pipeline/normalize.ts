@@ -71,8 +71,21 @@ export function classifyEquipmentCategory(
   )
     return 'Anti-Tank & Missiles';
 
-  // Aircraft stay aviation even when a navy operates them (F-16, C-2A, P-8A...).
+  // Aircraft stay aviation even when a navy operates them (F-16, C-2A, P-8A...),
+  // and munitions are not hulls either - unless the wording is about a ship
+  // ("guided missile destroyer", "missile boat").
   const aircraftish = looksLikeAircraft(name, text);
+  // "anti-ship missile" is a munition; "missile boat" is a hull.
+  const hullText = text.replace(/anti-ship|anti-submarine/g, '');
+  const shipish =
+    /destroyer|cruiser|frigate|corvette|carrier|submarine|warship|\bship\b|vessel|\bboat\b|patrol/.test(
+      hullText
+    );
+  const munitionsish =
+    !shipish &&
+    /\bmissile\b|\bbomb\b|\bgbu-\d|\bjdam\b|paveway|\bmk[\s-]?8\d\b|\bblu-\d|\btorpedo\b/.test(
+      text
+    );
 
   // Naval subcategories
   if (branch === 'Navy' && !aircraftish) {
@@ -100,7 +113,8 @@ export function classifyEquipmentCategory(
       )
     )
       return 'Frigates & Corvettes';
-    return 'Patrol & Support Ships';
+    // Munitions carried by ships continue to the missile/bomb rules below.
+    if (!munitionsish) return 'Patrol & Support Ships';
   }
 
   // Air Force / Aviation subcategories
@@ -125,6 +139,22 @@ export function classifyEquipmentCategory(
     )
   )
     return 'Air Defense';
+
+  // Munitions: kept separate from the platforms that carry them.
+  if (
+    /\bbomb\b|guided bomb|gravity bomb|cluster munition|\bjdam\b|paveway|\bgbu-\d|\bmk[\s-]?8\d\b|\bblu-\d/.test(
+      text
+    )
+  )
+    return 'Bombs';
+
+  if (
+    !aircraftish &&
+    /\bmissile\b|air-to-air|air-to-surface|anti-ship|cruise missile|ballistic missile|\baim-\d|\bagm-\d|\br-7\d\b|\bpl-\d|\bkh-\d|\btorpedo\b/.test(
+      text
+    )
+  )
+    return 'Missiles';
 
   if (/missile/.test(text)) return 'Anti-Tank & Missiles';
 

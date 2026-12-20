@@ -30,6 +30,8 @@ export const CategorySchema = z.enum([
   'Air Defense',
   'MANPADS',
   'Anti-Tank & Missiles',
+  'Missiles',
+  'Bombs',
   'Small Arms',
   'Support & Logistics',
 ]);
