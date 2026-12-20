@@ -808,7 +808,11 @@ export const CompareView: React.FC<CompareViewProps> = ({
                           : 'bg-white/50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-400 border-white dark:border-white/10'
                       }`}
                     >
-                      {c.flag} {c.name}
+                      <Flag
+                        iso2={REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN'}
+                        className="inline-block w-4 h-3 rounded-[2px] mr-1 align-[-1px]"
+                      />
+                      {c.name}
                     </button>
                   );
                 })}
@@ -835,7 +839,11 @@ export const CompareView: React.FC<CompareViewProps> = ({
                           : 'bg-white/50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-400 border-white dark:border-white/10'
                       }`}
                     >
-                      {c.flag} {c.name}
+                      <Flag
+                        iso2={REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN'}
+                        className="inline-block w-4 h-3 rounded-[2px] mr-1 align-[-1px]"
+                      />
+                      {c.name}
                     </button>
                   );
                 })}

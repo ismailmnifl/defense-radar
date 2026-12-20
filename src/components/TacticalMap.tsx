@@ -545,7 +545,12 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
 
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400 pt-3">
             <span>
-              Selected: {activeCountry.flag} {activeCountry.name}
+              Selected:{' '}
+              <Flag
+                iso2={REGISTRY_BY_ID[activeCountry.id]?.iso2 ?? 'UN'}
+                className="inline-block w-4 h-3 rounded-[2px] align-[-1px]"
+              />{' '}
+              {activeCountry.name}
             </span>
             <span>
               Dashed Arcs = Active Arms Supply Corridors · Rank #{activeCountry.globalRank}

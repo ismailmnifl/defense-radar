@@ -214,7 +214,7 @@ export async function loadStaticEquipment(): Promise<Equipment[] | null> {
       originCountry: eq.originCountry || 'Unknown',
       unitCost: 'Unlisted',
       imageUrl: eq.imageUrl ?? '',
-      verdict: 'Mixed',
+      verdict: 'Unrated',
       ratings: {
         capability: 0,
         reliability: 0,

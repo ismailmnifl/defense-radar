@@ -8,23 +8,14 @@
 		"binding": "ASSETS",
 		"not_found_handling": "single-page-application"
 	},
+	// One database, one binding. `wrangler dev` uses a local copy; deployments
+	// use the real database. The sync endpoints additionally require the
+	// SYNC_TOKEN secret in production: npx wrangler secret put SYNC_TOKEN
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "aegis-intel-db",
-			"database_id": "8f9d7f41-c91e-445c-9d3f-3e23dcbb249b"
-		},
-		{
-			"binding": "aegis_intel_db",
-			"database_name": "aegis-intel-db",
-			"database_id": "8f9d7f41-c91e-445c-9d3f-3e23dcbb249b",
-			"remote": true
-		},
-		{
-			"binding": "aegis_radar_db",
 			"database_name": "aegis-radar-db",
-			"database_id": "ea01b095-277c-46c6-9630-cc290dc03ea9",
-			"remote": true
+			"database_id": "ea01b095-277c-46c6-9630-cc290dc03ea9"
 		}
 	],
 	"triggers": {

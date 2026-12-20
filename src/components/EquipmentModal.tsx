@@ -122,6 +122,8 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
       ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30'
       : equipment.verdict === 'Mixed'
       ? 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30'
+      : equipment.verdict === 'Unrated'
+      ? 'bg-slate-500/15 text-slate-600 dark:text-slate-300 border-slate-500/30'
       : 'bg-rose-500/15 text-rose-700 dark:text-rose-400 border-rose-500/30';
 
   const ratingBars = [

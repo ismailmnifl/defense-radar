@@ -2,7 +2,11 @@ import { createHash } from 'node:crypto';
 import { XMLParser } from 'fast-xml-parser';
 import type { RadarCategory } from '../../src/types/defense';
 import { COUNTRY_REGISTRY, flagEmoji } from '../../src/data/countryRegistry';
-import { COUNTRY_MATCH_ALIASES, RSS_FEEDS } from './sources';
+import {
+  COUNTRY_MATCH_ALIASES,
+  DEFENSE_COMPANIES,
+  RSS_FEEDS,
+} from './sources';
 
 export interface RadarNewsItem {
   id: string;
@@ -28,28 +32,6 @@ const parser = new XMLParser({
   attributeNamePrefix: '@_',
   cdataPropName: '__cdata',
 });
-
-const COMPANIES = [
-  'Lockheed Martin',
-  'Boeing',
-  'Raytheon',
-  'Northrop Grumman',
-  'General Dynamics',
-  'BAE Systems',
-  'Dassault',
-  'Rheinmetall',
-  'KNDS',
-  'Baykar',
-  'Hanwha',
-  'Hyundai Rotem',
-  'Naval Group',
-  'Mitsubishi',
-  'HII',
-  'Airbus',
-  'Leonardo',
-  'Elbit',
-  'Saab',
-];
 
 function toArray<T>(value: T | T[] | undefined): T[] {
   if (value === undefined || value === null) return [];
@@ -189,7 +171,7 @@ export async function collectRssItems(): Promise<RadarNewsItem[]> {
           : new Date(publishedRaw).toISOString();
 
         const category = classifyCategory(combined);
-        const company = COMPANIES.find((name) =>
+        const company = DEFENSE_COMPANIES.find((name) =>
           combined.toLowerCase().includes(name.toLowerCase())
         );
 

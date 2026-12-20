@@ -1,5 +1,15 @@
 import { Hono } from 'hono';
 import { COUNTRIES, EQUIPMENT, RADAR_ITEMS } from '../src/data/mockData';
+import {
+  COUNTRY_REGISTRY,
+  flagEmoji,
+} from '../src/data/countryRegistry';
+import {
+  COUNTRY_MATCH_ALIASES,
+  DEFENSE_COMPANIES,
+  RSS_FEEDS,
+  WIKI_PAGE_OVERRIDES,
+} from '../scripts/pipeline/sources';
 import type {
   CountryDossier,
   Equipment,
@@ -25,17 +35,34 @@ interface Fetcher {
 }
 
 type Bindings = {
-  aegis_radar_db?: D1Database;
   DB?: D1Database;
   ASSETS: Fetcher;
+  /** Bearer token required by the sync endpoints outside localhost. */
+  SYNC_TOKEN?: string;
 };
 
 const app = new Hono<{ Bindings: Bindings }>();
 
 function getDb(env: Bindings): D1Database {
-  const db = env.aegis_radar_db ?? env.DB;
+  const db = env.DB;
   if (!db) throw new Error('D1 database binding not found');
   return db;
+}
+
+/**
+ * The sync endpoints trigger RSS/Wikipedia scraping, so they are admin-only.
+ * Local `wrangler dev` stays open; production requires the SYNC_TOKEN secret.
+ */
+function canTriggerSync(request: Request, env: Bindings): boolean {
+  const hostname = new URL(request.url).hostname;
+  if (hostname === 'localhost' || hostname === '127.0.0.1') return true;
+  const expected = env.SYNC_TOKEN;
+  if (!expected) return false;
+  const token = (request.headers.get('authorization') ?? '').replace(
+    /^Bearer\s+/i,
+    ''
+  );
+  return token.length > 0 && token === expected;
 }
 
 async function runBatched(db: D1Database, statements: D1PreparedStatement[]) {
@@ -44,112 +71,6 @@ async function runBatched(db: D1Database, statements: D1PreparedStatement[]) {
     await db.batch(statements.slice(i, i + chunkSize));
   }
 }
-
-const RSS_FEEDS = [
-  {
-    name: 'Breaking Defense',
-    url: 'https://breakingdefense.com/feed/',
-    tier: 'Tier 2 · Defense Press' as const,
-  },
-  {
-    name: 'Naval News',
-    url: 'https://www.navalnews.com/feed/',
-    tier: 'Tier 2 · Defense Press' as const,
-  },
-  {
-    name: 'The Defense Post',
-    url: 'https://www.thedefensepost.com/feed/',
-    tier: 'Tier 2 · Defense Press' as const,
-  },
-];
-
-const COUNTRY_MATCHERS = [
-  { id: 'mar', name: 'Morocco', flag: '🇲🇦', terms: ['morocco', 'moroccan', 'rabat', 'far '] },
-  { id: 'usa', name: 'United States', flag: '🇺🇸', terms: ['u.s.', 'united states', 'pentagon', 'usaf', 'us navy', 'usmc', 'american'] },
-  { id: 'chn', name: 'China', flag: '🇨🇳', terms: ['china', 'chinese', 'beijing', 'pla ', 'plan ', 'plaaf'] },
-  { id: 'fra', name: 'France', flag: '🇫🇷', terms: ['france', 'french', 'paris', 'dassault', 'rafale'] },
-  { id: 'gbr', name: 'United Kingdom', flag: '🇬🇧', terms: ['uk ', 'u.k.', 'britain', 'british', 'royal navy', 'raf ', 'london'] },
-  { id: 'deu', name: 'Germany', flag: '🇩🇪', terms: ['germany', 'german', 'berlin', 'bundeswehr', 'rheinmetall'] },
-  { id: 'jpn', name: 'Japan', flag: '🇯🇵', terms: ['japan', 'japanese', 'tokyo', 'jsdf', 'jmsdf'] },
-  { id: 'pol', name: 'Poland', flag: '🇵🇱', terms: ['poland', 'polish', 'warsaw'] },
-  { id: 'kor', name: 'South Korea', flag: '🇰🇷', terms: ['south korea', 'korean', 'seoul', 'hanwha', 'kai '] },
-  { id: 'tur', name: 'Turkey', flag: '🇹🇷', terms: ['turkey', 'turkish', 'türkiye', 'ankara', 'baykar'] },
-];
-
-const WIKI_ARSENAL_SOURCES: Record<
-  string,
-  { branch: MilitaryBranch; page: string }[]
-> = {
-  mar: [
-    { branch: 'Air Force', page: 'Royal_Moroccan_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Royal_Moroccan_Army' },
-    { branch: 'Navy', page: 'Royal_Moroccan_Navy' },
-  ],
-  usa: [
-    { branch: 'Air Force', page: 'List_of_active_United_States_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_United_States_Army' },
-    { branch: 'Navy', page: 'List_of_current_ships_of_the_United_States_Navy' },
-    { branch: 'Navy', page: 'List_of_vehicles_of_the_United_States_Marine_Corps' },
-  ],
-  chn: [
-    { branch: 'Air Force', page: "List_of_active_People's_Liberation_Army_aircraft" },
-    { branch: 'Ground Troops', page: "List_of_equipment_of_the_People's_Liberation_Army_Ground_Force" },
-    { branch: 'Navy', page: "List_of_ships_of_the_People's_Liberation_Army_Navy" },
-  ],
-  fra: [
-    { branch: 'Air Force', page: 'List_of_active_French_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_French_Army' },
-    { branch: 'Navy', page: 'List_of_active_French_Navy_ships' },
-  ],
-  gbr: [
-    { branch: 'Air Force', page: 'List_of_active_United_Kingdom_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_British_Army' },
-    { branch: 'Navy', page: 'List_of_active_Royal_Navy_ships' },
-  ],
-  deu: [
-    { branch: 'Air Force', page: 'List_of_active_German_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_German_Army' },
-    { branch: 'Navy', page: 'List_of_active_German_Navy_ships' },
-  ],
-  jpn: [
-    { branch: 'Air Force', page: 'List_of_active_Japanese_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Japan_Ground_Self-Defense_Force' },
-    { branch: 'Navy', page: 'List_of_active_Japan_Maritime_Self-Defense_Force_ships' },
-  ],
-  pol: [
-    { branch: 'Air Force', page: 'List_of_equipment_of_Polish_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Polish_Land_Forces' },
-    { branch: 'Navy', page: 'List_of_ships_of_the_Polish_Navy' },
-  ],
-  kor: [
-    { branch: 'Air Force', page: 'List_of_equipment_of_the_Republic_of_Korea_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Republic_of_Korea_Army' },
-    { branch: 'Navy', page: 'List_of_ships_of_the_Republic_of_Korea_Navy' },
-  ],
-  tur: [
-    { branch: 'Air Force', page: 'List_of_active_Turkish_Air_Force_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Turkish_Land_Forces' },
-    { branch: 'Navy', page: 'List_of_active_Turkish_Navy_ships' },
-  ],
-};
-
-const COMPANIES = [
-  'Lockheed Martin',
-  'Boeing',
-  'Raytheon',
-  'Northrop Grumman',
-  'General Dynamics',
-  'BAE Systems',
-  'Dassault',
-  'Rheinmetall',
-  'KNDS',
-  'Baykar',
-  'Hanwha',
-  'Hyundai Rotem',
-  'Naval Group',
-  'Mitsubishi',
-  'HII',
-];
 
 function stripHtml(input: string): string {
   return input
@@ -223,18 +144,21 @@ const DEFAULT_BRANCH_IMAGE: Record<MilitaryBranch, string> = {
 };
 
 async function syncCountryArsenal(db: D1Database, countryId: string): Promise<number> {
-  const sources = WIKI_ARSENAL_SOURCES[countryId];
+  const sources = WIKI_PAGE_OVERRIDES[countryId];
   if (!sources) return 0;
 
   await ensureSeeded(db);
 
-  // Clear previously synced wiki entries for this country so it stays fresh
-  await db
-    .prepare("DELETE FROM country_inventory WHERE country_id = ? AND equipment_id LIKE 'wiki-%'")
-    .bind(countryId)
-    .run();
-
-  const statements: D1PreparedStatement[] = [];
+  // Clear + reinsert happens in one D1 batch (a transaction), so a failed
+  // scrape can never leave the country half-empty.
+  const statements: D1PreparedStatement[] = [
+    db
+      .prepare("DELETE FROM country_inventory WHERE country_id = ? AND equipment_id LIKE ?")
+      .bind(countryId, `wiki-${countryId}-%`),
+    db
+      .prepare('DELETE FROM equipment WHERE id LIKE ?')
+      .bind(`wiki-${countryId}-%`),
+  ];
   const seenNames = new Set<string>();
   let totalAdded = 0;
 
@@ -261,7 +185,8 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
         const rows = table.match(/<tr[^>]*>[\s\S]*?<\/tr>/gi) ?? [];
         if (rows.length < 2) continue;
 
-        const headerCells = (rows[0].match(/<th[^>]*>[\s\S]*?<\/th>/gi) ?? []).map((h) =>
+        const headerRow = rows[0] ?? '';
+        const headerCells = (headerRow.match(/<th[^>]*>[\s\S]*?<\/th>/gi) ?? []).map((h) =>
           stripHtml(h).toLowerCase()
         );
 
@@ -327,12 +252,13 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
 
           const eqId = `wiki-${countryId}-${slugify(rawName)}`;
 
+          // Scraped rows are unrated: no invented scores or verdict.
           const ratings = {
-            capability: 8.2,
-            reliability: 8.4,
-            costEfficiency: 8.0,
-            combatProven: 8.3,
-            overall: 8.2,
+            capability: 0,
+            reliability: 0,
+            costEfficiency: 0,
+            combatProven: 0,
+            overall: 0,
           };
 
           statements.push(
@@ -351,7 +277,7 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
                 origin,
                 'Classified / Est.',
                 imageUrl,
-                'Good',
+                'Unrated',
                 JSON.stringify(ratings),
                 `${rawName} (${role}) operated in active service. Automatically synced from open-source defense order-of-battle records.`,
                 JSON.stringify([
@@ -373,7 +299,7 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
           statements.push(
             db
               .prepare(
-                `INSERT INTO country_inventory (country_id, equipment_id, branch, quantity, status, note)
+                `INSERT OR IGNORE INTO country_inventory (country_id, equipment_id, branch, quantity, status, note)
                 VALUES (?, ?, ?, ?, ?, ?)`
               )
               .bind(
@@ -395,9 +321,8 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
     }
   }
 
-  if (statements.length > 0) {
-    await runBatched(db, statements);
-  }
+  // One batch = one transaction: the deletes and inserts are all-or-nothing.
+  await db.batch(statements);
 
   return totalAdded;
 }
@@ -469,7 +394,7 @@ async function ensureSeeded(db: D1Database) {
       statements.push(
         db
           .prepare(
-            `INSERT INTO country_inventory (country_id, equipment_id, branch, quantity, status, note)
+            `INSERT OR IGNORE INTO country_inventory (country_id, equipment_id, branch, quantity, status, note)
             VALUES (?, ?, ?, ?, ?, ?)`
           )
           .bind(c.id, inv.equipmentId, inv.branch, inv.quantity, inv.status, inv.note ?? null)
@@ -481,8 +406,8 @@ async function ensureSeeded(db: D1Database) {
         db
           .prepare(
             `INSERT OR IGNORE INTO procurement_deals
-            (id, country_id, title, supplier, stage, value, branch, date, summary)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
+            (id, country_id, title, supplier, stage, value, branch, date, summary, confidence, source)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
           )
           .bind(
             deal.id,
@@ -493,7 +418,9 @@ async function ensureSeeded(db: D1Database) {
             deal.value,
             deal.branch,
             deal.date,
-            deal.summary
+            deal.summary,
+            deal.confidence ?? null,
+            deal.source ?? null
           )
       );
     }
@@ -534,6 +461,33 @@ async function ensureSeeded(db: D1Database) {
   }
 }
 
+/** Attribute a news item to a tracked country (names first, then aliases). */
+function matchCountry(text: string) {
+  const lower = text.toLowerCase();
+  const longestFirst = [...COUNTRY_REGISTRY].sort(
+    (a, b) => b.name.length - a.name.length
+  );
+  for (const country of longestFirst) {
+    if (lower.includes(country.name.toLowerCase())) return country;
+  }
+  for (const country of COUNTRY_REGISTRY) {
+    const aliases = COUNTRY_MATCH_ALIASES[country.id];
+    if (aliases?.some((alias) => lower.includes(alias))) return country;
+  }
+  return null;
+}
+
+async function hashRadarId(input: string): Promise<string> {
+  const digest = await crypto.subtle.digest(
+    'SHA-1',
+    new TextEncoder().encode(input)
+  );
+  const hex = [...new Uint8Array(digest)]
+    .map((byte) => byte.toString(16).padStart(2, '0'))
+    .join('');
+  return `rss-${hex.slice(0, 28)}`;
+}
+
 async function syncLiveRss(db: D1Database): Promise<number> {
   await ensureSeeded(db);
   let inserted = 0;
@@ -557,17 +511,15 @@ async function syncLiveRss(db: D1Database): Promise<number> {
         if (!title) continue;
 
         const combined = `${title} ${desc}`.toLowerCase();
-        const matchedCountry = COUNTRY_MATCHERS.find((m) =>
-          m.terms.some((t) => combined.includes(t))
-        );
+        const matchedCountry = matchCountry(`${title} ${desc}`);
         if (!matchedCountry) continue;
 
         const category = classifyCategory(`${title} ${desc}`);
-        const company = COMPANIES.find((comp) =>
+        const company = DEFENSE_COMPANIES.find((comp) =>
           combined.includes(comp.toLowerCase())
         );
         const imageUrl = extractImage(block);
-        const id = `rss-${btoa(unescape(encodeURIComponent(link || title))).slice(0, 28)}`;
+        const id = await hashRadarId(link || title);
         const isoDate = Number.isNaN(Date.parse(pubDate))
           ? new Date().toISOString()
           : new Date(pubDate).toISOString();
@@ -585,7 +537,7 @@ async function syncLiveRss(db: D1Database): Promise<number> {
               category,
               matchedCountry.id,
               matchedCountry.name,
-              matchedCountry.flag,
+              flagEmoji(matchedCountry.iso2),
               company ?? null,
               feed.name,
               feed.tier,
@@ -612,11 +564,26 @@ async function syncLiveRss(db: D1Database): Promise<number> {
   return inserted;
 }
 
-async function readBootstrap(db: D1Database) {
+interface BootstrapOptions {
+  equipmentLimit?: number;
+  equipmentOffset?: number;
+}
+
+async function readBootstrap(
+  db: D1Database,
+  options: BootstrapOptions = {}
+) {
   await ensureSeeded(db);
 
+  const equipmentStatement =
+    options.equipmentLimit !== undefined
+      ? db
+          .prepare('SELECT * FROM equipment ORDER BY name ASC LIMIT ? OFFSET ?')
+          .bind(options.equipmentLimit, options.equipmentOffset ?? 0)
+      : db.prepare('SELECT * FROM equipment');
+
   const [eqRows, countryRows, invRows, dealRows, radarRows] = await Promise.all([
-    db.prepare('SELECT * FROM equipment').all<Record<string, string>>(),
+    equipmentStatement.all<Record<string, string>>(),
     db
       .prepare('SELECT * FROM countries ORDER BY global_rank ASC')
       .all<Record<string, string | number>>(),
@@ -680,6 +647,10 @@ async function readBootstrap(db: D1Database) {
         branch: d.branch as Equipment['branch'],
         date: d.date,
         summary: d.summary,
+        confidence:
+          (d.confidence as CountryDossier['deals'][number]['confidence']) ||
+          undefined,
+        source: d.source || undefined,
       })),
   }));
 
@@ -694,7 +665,9 @@ async function readBootstrap(db: D1Database) {
     source: r.source,
     sourceTier: r.source_tier as RadarItem['sourceTier'],
     publishedAt: r.published_at,
-    timestamp: formatRelativeTime(r.published_at) || r.timestamp_label,
+    timestamp: Number.isNaN(Date.parse(r.published_at))
+      ? r.timestamp_label
+      : formatRelativeTime(r.published_at),
     confidence: r.confidence as RadarItem['confidence'],
     impact: r.impact as RadarItem['impact'],
     summary: r.summary,
@@ -707,11 +680,24 @@ async function readBootstrap(db: D1Database) {
 
 app.get('/api/bootstrap', async (c) => {
   const db = getDb(c.env);
-  const data = await readBootstrap(db);
+  const rawLimit = Number(c.req.query('equipmentLimit'));
+  const rawOffset = Number(c.req.query('equipmentOffset'));
+  const equipmentLimit =
+    Number.isFinite(rawLimit) && rawLimit > 0
+      ? Math.min(Math.floor(rawLimit), 500)
+      : undefined;
+  const equipmentOffset =
+    Number.isFinite(rawOffset) && rawOffset > 0 ? Math.floor(rawOffset) : 0;
+
+  const data = await readBootstrap(db, { equipmentLimit, equipmentOffset });
+  c.header('Cache-Control', 'public, max-age=60, stale-while-revalidate=300');
   return c.json(data);
 });
 
 app.post('/api/sync', async (c) => {
+  if (!canTriggerSync(c.req.raw, c.env)) {
+    return c.json({ error: 'Sync requires authorization.' }, 401);
+  }
   const db = getDb(c.env);
   const synced = await syncLiveRss(db);
   const data = await readBootstrap(db);
@@ -719,6 +705,9 @@ app.post('/api/sync', async (c) => {
 });
 
 app.post('/api/sync-arsenal/:countryId', async (c) => {
+  if (!canTriggerSync(c.req.raw, c.env)) {
+    return c.json({ error: 'Sync requires authorization.' }, 401);
+  }
   const db = getDb(c.env);
   const countryId = c.req.param('countryId');
   const added = await syncCountryArsenal(db, countryId);
@@ -734,7 +723,7 @@ export default {
     const db = getDb(env);
     await syncLiveRss(db);
     // Rotate through countries automatically on each 4h Cron run
-    const ids = Object.keys(WIKI_ARSENAL_SOURCES);
+    const ids = Object.keys(WIKI_PAGE_OVERRIDES);
     const slot = Math.floor(Date.now() / (4 * 3600 * 1000)) % ids.length;
     await syncCountryArsenal(db, ids[slot]);
   },

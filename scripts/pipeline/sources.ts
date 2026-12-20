@@ -38,6 +38,29 @@ export const RSS_FEEDS: RssFeed[] = [
   },
 ];
 
+/** Major defense manufacturers, used to attribute news items. */
+export const DEFENSE_COMPANIES = [
+  'Lockheed Martin',
+  'Boeing',
+  'Raytheon',
+  'Northrop Grumman',
+  'General Dynamics',
+  'BAE Systems',
+  'Dassault',
+  'Rheinmetall',
+  'KNDS',
+  'Baykar',
+  'Hanwha',
+  'Hyundai Rotem',
+  'Naval Group',
+  'Mitsubishi',
+  'HII',
+  'Airbus',
+  'Leonardo',
+  'Elbit',
+  'Saab',
+];
+
 /**
  * Known-good Wikipedia pages for the hand-curated countries. Other countries
  * are discovered through the Wikipedia search API.

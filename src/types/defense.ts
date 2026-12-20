@@ -29,7 +29,7 @@ export type EquipmentCategory =
 
 export type RadarCategory = 'Purchase' | 'Rumor' | 'Movement' | 'Economy';
 
-export type VerdictLabel = 'Excellent' | 'Good' | 'Mixed' | 'Outdated';
+export type VerdictLabel = 'Excellent' | 'Good' | 'Mixed' | 'Outdated' | 'Unrated';
 
 export type SourceTier =
   | 'Tier 1 · Official/Sat'

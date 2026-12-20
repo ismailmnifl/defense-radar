@@ -55,6 +55,8 @@ CREATE TABLE IF NOT EXISTS procurement_deals (
   branch TEXT NOT NULL,
   date TEXT NOT NULL,
   summary TEXT NOT NULL,
+  confidence TEXT,
+  source TEXT,
   FOREIGN KEY (country_id) REFERENCES countries(id) ON DELETE CASCADE
 );
 
@@ -80,3 +82,7 @@ CREATE TABLE IF NOT EXISTS radar_items (
 CREATE INDEX IF NOT EXISTS idx_radar_published ON radar_items(published_at DESC);
 CREATE INDEX IF NOT EXISTS idx_inventory_country ON country_inventory(country_id);
 CREATE INDEX IF NOT EXISTS idx_deals_country ON procurement_deals(country_id);
+-- One inventory row per (country, equipment, branch): makes re-seeding and the
+-- arsenal sync idempotent. Existing databases: see migrations/.
+CREATE UNIQUE INDEX IF NOT EXISTS idx_inventory_unique
+  ON country_inventory(country_id, equipment_id, branch);
