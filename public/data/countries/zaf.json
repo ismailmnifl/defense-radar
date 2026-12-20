@@ -9,14 +9,47 @@
   "activePersonnel": "69,200",
   "activePersonnelNum": 69200,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$3.2B",
+    "budgetNumericBillions": 3.2,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+6.7% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $3.2B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.4
+    },
+    {
+      "year": "2020",
+      "amountBillions": 3.2
+    },
+    {
+      "year": "2021",
+      "amountBillions": 3.5
+    },
+    {
+      "year": "2022",
+      "amountBillions": 3.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.1
+    },
+    {
+      "year": "2024",
+      "amountBillions": 3
+    },
+    {
+      "year": "2025",
+      "amountBillions": 3.2
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-date",
@@ -916,7 +949,7 @@
     },
     {
       "equipmentId": "eq-rooikat",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "~ 174",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
@@ -1098,7 +1131,7 @@
     },
     {
       "equipmentId": "eq-esr-220",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "~ 4",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
@@ -1112,7 +1145,7 @@
     },
     {
       "equipmentId": "eq-thales-squire",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "~ 14",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
@@ -1419,35 +1452,28 @@
       "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-imvubu",
+      "equipmentId": "eq-2015-damen-atd-tug-2909",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-inyathi",
+      "equipmentId": "eq-2016-damen-atd-tug-2909",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-indlovu",
+      "equipmentId": "eq-2006-damen-stan-tug-2006",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-tschukundu",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
-    },
-    {
-      "equipmentId": "eq-umalusi",
+      "equipmentId": "eq-1995",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -1457,7 +1483,7 @@
   "suppliers": [
     {
       "country": "South Africa",
-      "share": 51
+      "share": 53
     },
     {
       "country": "United States",
@@ -1465,7 +1491,7 @@
     },
     {
       "country": "United Kingdom",
-      "share": 6
+      "share": 5
     },
     {
       "country": "Japan",
@@ -1473,23 +1499,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 33
+      "share": 32
     }
   ],
   "rightTrack": {
-    "score": 75,
+    "score": 74,
     "status": "On Track",
     "modernization": 77,
-    "forceBalance": 87,
+    "forceBalance": 85,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 205 catalogued systems from 24 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 204 catalogued systems from 23 supplier nations, defence spending unreported (~$3.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "South_African_Air_Force",
       "List_of_equipment_of_the_South_African_Army",

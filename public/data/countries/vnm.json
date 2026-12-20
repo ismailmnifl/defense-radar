@@ -12,11 +12,39 @@
     "defenseBudget": "$10.5B",
     "budgetNumericBillions": 10.5,
     "gdpShare": "2.2% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+22.1% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $10.5B (2.2% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 6.9
+    },
+    {
+      "year": "2019",
+      "amountBillions": 7.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 7.2
+    },
+    {
+      "year": "2021",
+      "amountBillions": 7.5
+    },
+    {
+      "year": "2022",
+      "amountBillions": 7.1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 8.6
+    },
     {
       "year": "2025",
       "amountBillions": 10.5
@@ -431,7 +459,7 @@
     },
     {
       "equipmentId": "eq-pzl-m28",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
@@ -654,6 +682,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
+      "equipmentId": "eq-tp-150",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
       "equipmentId": "eq-ppk-37",
       "branch": "Air Force",
       "quantity": "In Service",
@@ -678,13 +713,6 @@
       "equipmentId": "eq-dassault-mirage-2000",
       "branch": "Air Force",
       "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-c-130j",
-      "branch": "Air Force",
-      "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
@@ -1047,7 +1075,7 @@
     },
     {
       "equipmentId": "eq-iai-heron",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
@@ -1272,7 +1300,7 @@
     {
       "equipmentId": "eq-marom-dolphin-fusion-system",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Navy)."
     },
@@ -2342,7 +2370,7 @@
     },
     {
       "equipmentId": "eq-cadillac-v-100",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
@@ -2364,16 +2392,16 @@
   ],
   "suppliers": [
     {
+      "country": "Soviet Union",
+      "share": 24
+    },
+    {
       "country": "Vietnam",
       "share": 22
     },
     {
-      "country": "Soviet Union",
-      "share": 21
-    },
-    {
       "country": "United States",
-      "share": 10
+      "share": 12
     },
     {
       "country": "Russia",
@@ -2381,23 +2409,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 39
+      "share": 34
     }
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 334 catalogued systems from 60 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 334 catalogued systems from 49 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Vietnam People's Air Force",
       "List of equipment of the Vietnam People's Navy",

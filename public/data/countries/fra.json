@@ -12,11 +12,39 @@
     "defenseBudget": "$68.0B",
     "budgetNumericBillions": 68,
     "gdpShare": "2.0% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+6.9% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $68.0B (2.0% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 51.3
+    },
+    {
+      "year": "2019",
+      "amountBillions": 50.5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 53.5
+    },
+    {
+      "year": "2021",
+      "amountBillions": 58.7
+    },
+    {
+      "year": "2022",
+      "amountBillions": 54.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 59.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 63.6
+    },
     {
       "year": "2025",
       "amountBillions": 68
@@ -935,14 +963,14 @@
     },
     {
       "equipmentId": "eq-amx-10-rc",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "181",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
     },
     {
       "equipmentId": "eq-ebrc-jaguar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "128",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_French_Army)."
@@ -1818,7 +1846,7 @@
     {
       "equipmentId": "eq-f-lix-bou",
       "branch": "Navy",
-      "quantity": "4(+2 to be delivered)",
+      "quantity": "788",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
     },
@@ -2699,14 +2727,14 @@
     },
     {
       "equipmentId": "eq-ulstein-ut-712",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
     },
     {
       "equipmentId": "eq-ulstein-ut-745",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_French_Navy_ships)."
@@ -2715,7 +2743,7 @@
   "suppliers": [
     {
       "country": "France",
-      "share": 40
+      "share": 41
     },
     {
       "country": "United States",
@@ -2723,7 +2751,7 @@
     },
     {
       "country": "Germany",
-      "share": 6
+      "share": 5
     },
     {
       "country": "Belgium",
@@ -2736,12 +2764,12 @@
   ],
   "rightTrack": {
     "score": 88,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 86,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 384 catalogued systems from 93 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 384 catalogued systems from 88 supplier nations, defence spending 2.0% of GDP (~$68.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -2758,9 +2786,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_French_military_aircraft",
       "List_of_equipment_of_the_French_Army",

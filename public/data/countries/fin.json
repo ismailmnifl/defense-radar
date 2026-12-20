@@ -12,11 +12,39 @@
     "defenseBudget": "$8.1B",
     "budgetNumericBillions": 8.1,
     "gdpShare": "2.6% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+24.6% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $8.1B (2.6% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.6
+    },
+    {
+      "year": "2020",
+      "amountBillions": 3.9
+    },
+    {
+      "year": "2021",
+      "amountBillions": 3.8
+    },
+    {
+      "year": "2022",
+      "amountBillions": 4.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 5.9
+    },
+    {
+      "year": "2024",
+      "amountBillions": 6.5
+    },
     {
       "year": "2025",
       "amountBillions": 8.1
@@ -1845,21 +1873,21 @@
     },
     {
       "country": "Germany",
-      "share": 8
+      "share": 9
     },
     {
       "country": "Other suppliers",
-      "share": 37
+      "share": 36
     }
   ],
   "rightTrack": {
     "score": 86,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 80,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 258 catalogued systems from 55 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 258 catalogued systems from 49 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1876,9 +1904,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Finnish_Air_Force",
       "List_of_equipment_of_the_Finnish_Army",

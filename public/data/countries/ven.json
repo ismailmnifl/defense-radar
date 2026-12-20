@@ -9,14 +9,23 @@
   "activePersonnel": "123,000",
   "activePersonnelNum": 123000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$2.1B",
+    "budgetNumericBillions": 2.1,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+950.0% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2017: $2.1B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2016",
+      "amountBillions": 0.2
+    },
+    {
+      "year": "2017",
+      "amountBillions": 2.1
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-sukhoi-su-30",
@@ -98,7 +107,7 @@
     {
       "equipmentId": "eq-mil-mi-17",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of Bolivarian Military Aviation)."
     },
@@ -237,14 +246,14 @@
     },
     {
       "equipmentId": "eq-v-150",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "79",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
       "equipmentId": "eq-v-100",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
@@ -665,7 +674,7 @@
     {
       "equipmentId": "eq-ur-416",
       "branch": "Ground Troops",
-      "quantity": "20",
+      "quantity": "60",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
@@ -749,7 +758,7 @@
     {
       "equipmentId": "eq-pzl-m26-iskierka",
       "branch": "Air Force",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
@@ -770,7 +779,7 @@
     {
       "equipmentId": "eq-bell-212",
       "branch": "Air Force",
-      "quantity": "1",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
@@ -1105,28 +1114,28 @@
     },
     {
       "equipmentId": "eq-casa-c-212",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
     },
     {
       "equipmentId": "eq-beechcraft-super-king-air",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
     },
     {
       "equipmentId": "eq-cessna-208-caravan",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
     },
     {
       "equipmentId": "eq-turbo-commander",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (Bolivarian Navy of Venezuela)."
@@ -1154,27 +1163,27 @@
     },
     {
       "country": "France",
-      "share": 5
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 55
+      "share": 54
     }
   ],
   "rightTrack": {
     "score": 75,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 73,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 160 catalogued systems from 44 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 160 catalogued systems from 40 supplier nations, defence spending unreported (~$2.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of Bolivarian Military Aviation",
       "List of equipment of the Venezuelan Armed Forces",

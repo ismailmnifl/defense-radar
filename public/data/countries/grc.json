@@ -5,18 +5,46 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AGM-114_and_Hydra_70.jpeg/1280px-AGM-114_and_Hydra_70.jpeg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tank_Leopard_2A7_NATO_Days_2022.jpg/1280px-Tank_Leopard_2A7_NATO_Days_2022.jpg",
   "activePersonnel": "132,000",
   "activePersonnelNum": 132000,
   "economy": {
     "defenseBudget": "$8.4B",
     "budgetNumericBillions": 8.4,
     "gdpShare": "3.0% of GDP",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+13.5% YoY",
     "economicHealth": "Stable",
     "summary": "SIPRI military expenditure for 2025: $8.4B (3.0% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 5.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 5.4
+    },
+    {
+      "year": "2020",
+      "amountBillions": 5.8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 8.3
+    },
+    {
+      "year": "2022",
+      "amountBillions": 8.8
+    },
+    {
+      "year": "2023",
+      "amountBillions": 7
+    },
+    {
+      "year": "2024",
+      "amountBillions": 7.4
+    },
     {
       "year": "2025",
       "amountBillions": 8.4
@@ -1259,7 +1287,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 30
+      "share": 37
     },
     {
       "country": "Greece",
@@ -1271,21 +1299,21 @@
     },
     {
       "country": "Germany / Greece",
-      "share": 6
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 44
+      "share": 38
     }
   ],
   "rightTrack": {
     "score": 83,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 75,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 78,
-    "analysis": "Algorithmic baseline from open-source data: 176 catalogued systems from 41 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 176 catalogued systems from 31 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1302,9 +1330,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Hellenic Army"
     ]

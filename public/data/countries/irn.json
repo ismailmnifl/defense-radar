@@ -12,11 +12,39 @@
     "defenseBudget": "$7.4B",
     "budgetNumericBillions": 7.4,
     "gdpShare": "2.1% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "-6.3% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $7.4B (2.1% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 11.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 4.9
+    },
+    {
+      "year": "2020",
+      "amountBillions": 3.3
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.7
+    },
+    {
+      "year": "2022",
+      "amountBillions": 7.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 7.4
+    },
+    {
+      "year": "2024",
+      "amountBillions": 7.9
+    },
     {
       "year": "2025",
       "amountBillions": 7.4
@@ -250,7 +278,7 @@
     {
       "equipmentId": "eq-azarakhsh",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
@@ -593,7 +621,7 @@
     {
       "equipmentId": "eq-raad",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
@@ -690,7 +718,7 @@
     },
     {
       "equipmentId": "eq-fv101-scorpion",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "80",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
@@ -732,7 +760,7 @@
     },
     {
       "equipmentId": "eq-m113-c-r-lynx",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
@@ -1496,7 +1524,7 @@
     {
       "equipmentId": "eq-agusta-bell-206",
       "branch": "Air Force",
-      "quantity": "3",
+      "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
@@ -1510,14 +1538,14 @@
     {
       "equipmentId": "eq-boeing-ch-47-chinook",
       "branch": "Air Force",
-      "quantity": "38",
+      "quantity": "43",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
     {
       "equipmentId": "eq-fokker-f27-friendship",
       "branch": "Air Force",
-      "quantity": "1",
+      "quantity": "13",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Iranian Army)."
     },
@@ -1985,14 +2013,14 @@
     },
     {
       "equipmentId": "eq-sukhoi-su-24",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "18",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
     },
     {
       "equipmentId": "eq-lockheed-p-3-orion",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Iranian Air Force)."
@@ -2344,39 +2372,39 @@
   "suppliers": [
     {
       "country": "Iran",
-      "share": 45
+      "share": 44
     },
     {
       "country": "United States",
-      "share": 8
+      "share": 11
     },
     {
       "country": "Soviet Union",
-      "share": 7
+      "share": 9
     },
     {
       "country": "Russia",
-      "share": 4
+      "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 36
+      "share": 33
     }
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 55 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 51 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Iranian Army",
       "List of equipment of the Islamic Republic of Iran Air Defense Force",

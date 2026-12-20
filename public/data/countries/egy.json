@@ -5,18 +5,51 @@
   "region": "North Africa",
   "globalRank": 19,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mistral_Atlas_launcher_of_the_Hungarian_Armed_Forces_cropped.jpg/1280px-Mistral_Atlas_launcher_of_the_Hungarian_Armed_Forces_cropped.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Abrams_in_Tahrir.jpg/1280px-Abrams_in_Tahrir.jpg",
   "activePersonnel": "438,500",
   "activePersonnelNum": 438500,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$2.5B",
+    "budgetNumericBillions": 2.5,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+4.2% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $2.5B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.1
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2020",
+      "amountBillions": 4.5
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.2
+    },
+    {
+      "year": "2022",
+      "amountBillions": 4.6
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.2
+    },
+    {
+      "year": "2024",
+      "amountBillions": 2.4
+    },
+    {
+      "year": "2025",
+      "amountBillions": 2.5
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-m-3e",
@@ -993,7 +1026,7 @@
     },
     {
       "equipmentId": "eq-st-500",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
@@ -1721,7 +1754,7 @@
     },
     {
       "equipmentId": "eq-zsu-57-2",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "100 ordered in 1960 from Sovie",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Egyptian Army)."
@@ -2563,39 +2596,39 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 25
+      "share": 27
     },
     {
       "country": "Soviet Union",
-      "share": 17
+      "share": 19
     },
     {
       "country": "Egypt",
       "share": 7
     },
     {
-      "country": "France",
+      "country": "Russia",
       "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 45
+      "share": 41
     }
   ],
   "rightTrack": {
     "score": 78,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 85,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 363 catalogued systems from 74 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 363 catalogued systems from 65 supplier nations, defence spending unreported (~$2.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Egyptian Army",
       "List of munitions used by the Egyptian Air Force",

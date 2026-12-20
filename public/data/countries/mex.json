@@ -12,11 +12,39 @@
     "defenseBudget": "$13.6B",
     "budgetNumericBillions": 13.6,
     "gdpShare": "0.7% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "-34.0% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $13.6B (0.7% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 5.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 6.7
+    },
+    {
+      "year": "2020",
+      "amountBillions": 8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 8.7
+    },
+    {
+      "year": "2022",
+      "amountBillions": 10.1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 11.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 20.6
+    },
     {
       "year": "2025",
       "amountBillions": 13.6
@@ -390,7 +418,7 @@
     {
       "equipmentId": "eq-super-king-air",
       "branch": "Air Force",
-      "quantity": "3",
+      "quantity": "7",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Air_Force)."
     },
@@ -411,7 +439,7 @@
     {
       "equipmentId": "eq-turbo-commander",
       "branch": "Air Force",
-      "quantity": "2",
+      "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Air_Force)."
     },
@@ -446,21 +474,21 @@
     {
       "equipmentId": "eq-mil-mi-17",
       "branch": "Air Force",
-      "quantity": "18",
+      "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Air_Force)."
     },
     {
       "equipmentId": "eq-sikorsky-uh-60",
       "branch": "Air Force",
-      "quantity": "20",
+      "quantity": "29",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Air_Force)."
     },
     {
       "equipmentId": "eq-eurocopter-ec725",
       "branch": "Air Force",
-      "quantity": "16",
+      "quantity": "19",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Air_Force)."
     },
@@ -495,7 +523,7 @@
     {
       "equipmentId": "eq-t-6-texan-ii",
       "branch": "Air Force",
-      "quantity": "56",
+      "quantity": "69",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Air_Force)."
     },
@@ -872,7 +900,7 @@
     },
     {
       "equipmentId": "eq-panhard-erc-90",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "120 in active service (105 to",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
@@ -900,21 +928,21 @@
     },
     {
       "equipmentId": "eq-dn-iv-caballo",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
     },
     {
       "equipmentId": "eq-dn-3",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
     },
     {
       "equipmentId": "eq-dn-v-toro",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "340 in active service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
@@ -1033,7 +1061,7 @@
     },
     {
       "equipmentId": "eq-dn-vi",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
@@ -1537,14 +1565,14 @@
     },
     {
       "equipmentId": "eq-bofors-l70",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
     },
     {
       "equipmentId": "eq-oerlikon-35-mm-twin-cannon",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
@@ -2304,12 +2332,19 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Navy)."
+    },
+    {
+      "equipmentId": "eq-mujeres-ilustres",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican_Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 26
+      "share": 29
     },
     {
       "country": "Mexico",
@@ -2325,23 +2360,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 40
+      "share": 37
     }
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 326 catalogued systems from 54 supplier nations, defence spending 0.7% of GDP (~$13.6B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 327 catalogued systems from 43 supplier nations, defence spending 0.7% of GDP (~$13.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Mexican_Air_Force",
       "Mexican_Army",

@@ -12,11 +12,39 @@
     "defenseBudget": "$23.9B",
     "budgetNumericBillions": 23.9,
     "gdpShare": "1.1% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+13.8% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $23.9B (1.1% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 28.2
+    },
+    {
+      "year": "2019",
+      "amountBillions": 25.9
+    },
+    {
+      "year": "2020",
+      "amountBillions": 19.6
+    },
+    {
+      "year": "2021",
+      "amountBillions": 19.2
+    },
+    {
+      "year": "2022",
+      "amountBillions": 20.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 21.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 21
+    },
     {
       "year": "2025",
       "amountBillions": 23.9
@@ -787,7 +815,7 @@
     },
     {
       "country": "United States",
-      "share": 7
+      "share": 8
     },
     {
       "country": "France",
@@ -795,11 +823,11 @@
     },
     {
       "country": "United Kingdom",
-      "share": 6
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 59
+      "share": 57
     }
   ],
   "rightTrack": {
@@ -826,9 +854,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_Brazilian_military_aircraft",
       "List_of_ships_of_the_Brazilian_Navy"

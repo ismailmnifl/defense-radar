@@ -9,14 +9,47 @@
   "activePersonnel": "503,000",
   "activePersonnelNum": 503000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$0.5B",
+    "budgetNumericBillions": 0.5,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "-28.6% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $0.5B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 0.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 0.5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 0.5
+    },
+    {
+      "year": "2021",
+      "amountBillions": 0.4
+    },
+    {
+      "year": "2022",
+      "amountBillions": 1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 1.2
+    },
+    {
+      "year": "2024",
+      "amountBillions": 0.7
+    },
+    {
+      "year": "2025",
+      "amountBillions": 0.5
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-pasgt",
@@ -342,7 +375,7 @@
     },
     {
       "equipmentId": "eq-cadillac-v-150",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
@@ -426,7 +459,7 @@
     },
     {
       "equipmentId": "eq-kamaz-53949-typhoon-k",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "238(on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
@@ -727,7 +760,7 @@
     },
     {
       "equipmentId": "eq-p-18",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Ethiopian Army)."
@@ -778,15 +811,15 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 36
+      "share": 40
+    },
+    {
+      "country": "United States",
+      "share": 14
     },
     {
       "country": "China",
       "share": 11
-    },
-    {
-      "country": "United States",
-      "share": 8
     },
     {
       "country": "Russia",
@@ -794,23 +827,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 40
+      "share": 30
     }
   ],
   "rightTrack": {
-    "score": 73,
+    "score": 72,
     "status": "On Track",
     "modernization": 68,
-    "forceBalance": 90,
+    "forceBalance": 84,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 108 catalogued systems from 39 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 108 catalogued systems from 26 supplier nations, defence spending unreported (~$0.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Ethiopian Army",
       "Commander of the Ethiopian Navy"

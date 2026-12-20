@@ -12,11 +12,39 @@
     "defenseBudget": "$9.7B",
     "budgetNumericBillions": 9.7,
     "gdpShare": "2.3% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+16.9% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $9.7B (2.3% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 4.4
+    },
+    {
+      "year": "2019",
+      "amountBillions": 4.6
+    },
+    {
+      "year": "2020",
+      "amountBillions": 5.1
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.3
+    },
+    {
+      "year": "2022",
+      "amountBillions": 5.2
+    },
+    {
+      "year": "2023",
+      "amountBillions": 5.6
+    },
+    {
+      "year": "2024",
+      "amountBillions": 8.3
+    },
     {
       "year": "2025",
       "amountBillions": 9.7
@@ -82,21 +110,21 @@
     {
       "equipmentId": "eq-iar-330",
       "branch": "Air Force",
-      "quantity": "56",
+      "quantity": "91",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
     {
       "equipmentId": "eq-iar-99",
       "branch": "Air Force",
-      "quantity": "21",
+      "quantity": "134",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
     {
       "equipmentId": "eq-iar-316",
       "branch": "Air Force",
-      "quantity": "7",
+      "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
@@ -110,7 +138,7 @@
     {
       "equipmentId": "eq-mim-104-patriot",
       "branch": "Air Force",
-      "quantity": "3 batteries",
+      "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
@@ -152,21 +180,21 @@
     {
       "equipmentId": "eq-p-14",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
     {
       "equipmentId": "eq-p-18",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
     {
       "equipmentId": "eq-p-37",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Romanian_Air_Force)."
     },
@@ -1418,7 +1446,7 @@
     },
     {
       "equipmentId": "eq-ppe-pgsr-3i-beagle",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
@@ -1732,20 +1760,6 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-p-14",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
-    },
-    {
-      "equipmentId": "eq-p-18",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
-    },
-    {
       "equipmentId": "eq-prv-13",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1907,11 +1921,11 @@
     },
     {
       "country": "United States",
-      "share": 23
+      "share": 26
     },
     {
       "country": "Soviet Union",
-      "share": 7
+      "share": 8
     },
     {
       "country": "Germany",
@@ -1919,17 +1933,17 @@
     },
     {
       "country": "Other suppliers",
-      "share": 34
+      "share": 30
     }
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 268 catalogued systems from 54 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 266 catalogued systems from 40 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1946,9 +1960,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Romanian_Air_Force",
       "List_of_equipment_of_the_Romanian_Armed_Forces"

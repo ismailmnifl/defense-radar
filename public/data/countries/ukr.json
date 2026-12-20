@@ -12,11 +12,39 @@
     "defenseBudget": "$84.1B",
     "budgetNumericBillions": 84.1,
     "gdpShare": "40.0% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+29.8% YoY",
+    "economicHealth": "Strained",
     "summary": "SIPRI military expenditure for 2025: $84.1B (40.0% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 4.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 6.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 6.8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 6.8
+    },
+    {
+      "year": "2022",
+      "amountBillions": 41.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 65.3
+    },
+    {
+      "year": "2024",
+      "amountBillions": 64.8
+    },
     {
       "year": "2025",
       "amountBillions": 84.1
@@ -40,7 +68,7 @@
     {
       "equipmentId": "eq-makarov-pm",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -54,7 +82,7 @@
     {
       "equipmentId": "eq-fort-12",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -82,7 +110,7 @@
     {
       "equipmentId": "eq-glock-17",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -187,7 +215,7 @@
     {
       "equipmentId": "eq-saiga-12",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -201,14 +229,14 @@
     {
       "equipmentId": "eq-akms",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
       "equipmentId": "eq-ak-74",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -222,7 +250,7 @@
     {
       "equipmentId": "eq-ak-12",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -236,7 +264,7 @@
     {
       "equipmentId": "eq-fort-221",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -250,7 +278,7 @@
     {
       "equipmentId": "eq-uar-15",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -418,7 +446,7 @@
     {
       "equipmentId": "eq-aks-74u",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -481,7 +509,7 @@
     {
       "equipmentId": "eq-fort-301",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -495,7 +523,7 @@
     {
       "equipmentId": "eq-uar-10",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -530,7 +558,7 @@
     {
       "equipmentId": "eq-barrett-mrad",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -642,7 +670,7 @@
     {
       "equipmentId": "eq-rpk-74",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -936,7 +964,7 @@
     {
       "equipmentId": "eq-rgp-40",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -964,7 +992,7 @@
     {
       "equipmentId": "eq-uag-40",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -985,7 +1013,7 @@
     {
       "equipmentId": "eq-spg-9",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1013,7 +1041,7 @@
     {
       "equipmentId": "eq-at4",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1034,28 +1062,28 @@
     {
       "equipmentId": "eq-rpg-7",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
       "equipmentId": "eq-rpg-18",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
       "equipmentId": "eq-rpg-22",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
       "equipmentId": "eq-rpg-26",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1083,7 +1111,7 @@
     {
       "equipmentId": "eq-m72-law",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1097,7 +1125,7 @@
     {
       "equipmentId": "eq-9k111-fagot",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1118,7 +1146,7 @@
     {
       "equipmentId": "eq-barrier",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1132,7 +1160,7 @@
     {
       "equipmentId": "eq-stugna-p",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1153,7 +1181,7 @@
     {
       "equipmentId": "eq-nlaw",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1181,7 +1209,7 @@
     {
       "equipmentId": "eq-m141-bunker-defeat-munition",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1202,7 +1230,7 @@
     {
       "equipmentId": "eq-rpo-a-shmel",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1580,14 +1608,14 @@
     {
       "equipmentId": "eq-t-64",
       "branch": "Ground Troops",
-      "quantity": "200",
+      "quantity": "201",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
     {
       "equipmentId": "eq-t-72",
       "branch": "Ground Troops",
-      "quantity": "520",
+      "quantity": "521",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1684,7 +1712,7 @@
     },
     {
       "equipmentId": "eq-brm-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "50",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
@@ -1705,7 +1733,7 @@
     },
     {
       "equipmentId": "eq-brdm-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "120",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
@@ -1734,7 +1762,7 @@
     {
       "equipmentId": "eq-bmp-2",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1747,7 +1775,7 @@
     },
     {
       "equipmentId": "eq-bmp-3",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
@@ -1755,7 +1783,7 @@
     {
       "equipmentId": "eq-bmd-2",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Armed Forces of Ukraine)."
     },
@@ -1818,6 +1846,13 @@
     {
       "equipmentId": "eq-m4a1",
       "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
+    },
+    {
+      "equipmentId": "eq-fort-500",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
@@ -2273,7 +2308,7 @@
     {
       "equipmentId": "eq-antonov-an-26",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
@@ -2301,7 +2336,7 @@
     {
       "equipmentId": "eq-mil-mi-8",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the National Guard of Ukraine)."
     },
@@ -4143,11 +4178,11 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 22
+      "share": 23
     },
     {
       "country": "United States",
-      "share": 11
+      "share": 12
     },
     {
       "country": "Ukraine",
@@ -4155,11 +4190,11 @@
     },
     {
       "country": "Germany",
-      "share": 5
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 53
+      "share": 50
     }
   ],
   "rightTrack": {
@@ -4169,9 +4204,21 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 588 catalogued systems from 134 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 589 catalogued systems from 120 supplier nations, defence spending 40.0% of GDP (~$84.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-255408163aed5710",
+      "title": "SkyFall Says StarGate Evacuation Drone Rescued 10th Ukrainian Soldier",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-20",
+      "summary": "Ukrainian troops have flown a frostbitten infantryman off a front-line position with SkyFall‘s StarGate drone, the company’s founder said, calling it the platform’s 10th rescue. The post SkyFall Says StarGate Evacuation ...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
     {
       "id": "news-rss-693c20fc881ce773",
       "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
@@ -4204,21 +4251,9 @@
       "value": "Undisclosed",
       "branch": "Ground Troops",
       "date": "2026-12-18",
-      "summary": "This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. The post Ukraine Makes Another Run At Dropping Russia&#8217;s Kerch Bridge Rail Span appeared first on TW...",
+      "summary": "This was the fourth Ukrainian attack on the bridge in just over a month with just the railway span still standing. The post Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span appeared first on TWZ .",
       "confidence": "Confirmed",
       "source": "The War Zone"
-    },
-    {
-      "id": "news-rss-65f81397ddb9650e",
-      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-      "supplier": "Defense News",
-      "stage": "In Talks",
-      "value": "Undisclosed",
-      "branch": "Ground Troops",
-      "date": "2026-12-17",
-      "summary": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine.",
-      "confidence": "Confirmed",
-      "source": "Defense News"
     },
     {
       "id": "news-rss-f15a372c1afdf038",
@@ -4228,7 +4263,7 @@
       "value": "Undisclosed",
       "branch": "Air Force",
       "date": "2026-12-17",
-      "summary": "The threat of sea mines from the war in Ukraine had been a major concern for Black Sea mariners, now it's lost explosive-laden drones. The post Lost Drones, Not Sea Mines, Now Black Sea&#8217;s Most Common Unexploded Ord...",
+      "summary": "The threat of sea mines from the war in Ukraine had been a major concern for Black Sea mariners, now it's lost explosive-laden drones. The post Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance ...",
       "confidence": "Confirmed",
       "source": "The War Zone"
     },
@@ -4243,12 +4278,24 @@
       "summary": "SPECTATOR streams a horizon-stabilized day and thermal view from the gun barrel to a helmet-mounted monocular. The post Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners appeared first on TWZ...",
       "confidence": "Confirmed",
       "source": "The War Zone"
+    },
+    {
+      "id": "news-rss-65f81397ddb9650e",
+      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-17",
+      "summary": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Armed Forces of Ukraine",
       "List of equipment of the National Guard of Ukraine",

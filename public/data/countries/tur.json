@@ -12,11 +12,39 @@
     "defenseBudget": "$30.0B",
     "budgetNumericBillions": 30,
     "gdpShare": "1.9% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+20.0% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $30.0B (1.9% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 19.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 20.5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 15.8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 15.2
+    },
+    {
+      "year": "2022",
+      "amountBillions": 15
+    },
+    {
+      "year": "2023",
+      "amountBillions": 19.2
+    },
+    {
+      "year": "2024",
+      "amountBillions": 25
+    },
     {
       "year": "2025",
       "amountBillions": 30
@@ -1719,14 +1747,14 @@
     },
     {
       "equipmentId": "eq-bmc-aktan",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
       "equipmentId": "eq-bmc-water-tanker",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
@@ -1957,14 +1985,14 @@
     },
     {
       "equipmentId": "eq-herikks",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
       "equipmentId": "eq-acar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
@@ -3315,49 +3343,49 @@
     },
     {
       "equipmentId": "eq-tcg-e-2",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
     {
       "equipmentId": "eq-tcg-e-3",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
     {
       "equipmentId": "eq-tcg-e-4",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
     {
       "equipmentId": "eq-tcg-e-5",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
     {
       "equipmentId": "eq-tcg-e-6",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
     {
       "equipmentId": "eq-tcg-e-7",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
     {
       "equipmentId": "eq-tcg-e-8",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
@@ -3421,7 +3449,7 @@
     {
       "equipmentId": "eq-ulaq",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     },
@@ -3534,15 +3562,15 @@
   "suppliers": [
     {
       "country": "Turkey",
-      "share": 21
+      "share": 23
     },
     {
       "country": "United States",
-      "share": 9
+      "share": 16
     },
     {
       "country": "Germany",
-      "share": 3
+      "share": 4
     },
     {
       "country": "United States / Turkey",
@@ -3550,23 +3578,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 65
+      "share": 55
     }
   ],
   "rightTrack": {
     "score": 89,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 90,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 501 catalogued systems from 126 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 501 catalogued systems from 113 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_Turkish_Air_Force_aircraft",
       "List_of_equipment_of_the_Turkish_Land_Forces",

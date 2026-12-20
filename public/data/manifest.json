@@ -1,12 +1,6 @@
 {
-  "generatedAt": "2026-12-19T22:43:13.049Z",
-  "rankSource": "Global Firepower 2026",
-  "maxTrackedRank": 56,
-  "counts": {
-    "countries": 56,
-    "equipment": 13222,
-    "radarItems": 35
-  },
+  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "contentHash": "14571070120e987e",
   "countries": [
     {
       "id": "usa",
@@ -512,5 +506,13 @@
       "pinned": true,
       "file": "countries/mar.json"
     }
-  ]
+  ],
+  "schemaVersion": 3,
+  "rankSource": "Global Firepower 2026",
+  "maxTrackedRank": 56,
+  "counts": {
+    "countries": 56,
+    "equipment": 12992,
+    "radarItems": 51
+  }
 }

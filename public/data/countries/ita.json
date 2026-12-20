@@ -12,11 +12,39 @@
     "defenseBudget": "$48.1B",
     "budgetNumericBillions": 48.1,
     "gdpShare": "1.9% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+27.2% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $48.1B (1.9% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 27.7
+    },
+    {
+      "year": "2019",
+      "amountBillions": 25.2
+    },
+    {
+      "year": "2020",
+      "amountBillions": 31.6
+    },
+    {
+      "year": "2021",
+      "amountBillions": 35
+    },
+    {
+      "year": "2022",
+      "amountBillions": 33.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 35.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 37.8
+    },
     {
       "year": "2025",
       "amountBillions": 48.1
@@ -837,7 +865,7 @@
     },
     {
       "equipmentId": "eq-vbr-nbc",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "15",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Italian_Army)."
@@ -893,7 +921,7 @@
     },
     {
       "equipmentId": "eq-jeep-wrangler-j8-nuova-autovettura-da-ricognizione",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "210 (+ 210 option)",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Italian_Army)."
@@ -2981,12 +3009,12 @@
   ],
   "rightTrack": {
     "score": 88,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 87,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 419 catalogued systems from 33 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 419 catalogued systems from 34 supplier nations, defence spending 1.9% of GDP (~$48.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -3003,9 +3031,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Italian_Air_Force",
       "List_of_equipment_of_the_Italian_Army",

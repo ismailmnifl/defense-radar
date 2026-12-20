@@ -12,11 +12,39 @@
     "defenseBudget": "$6.3B",
     "budgetNumericBillions": 6.3,
     "gdpShare": "3.5% of GDP",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+14.5% YoY",
     "economicHealth": "Stable",
     "summary": "SIPRI military expenditure for 2025: $6.3B (3.5% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2020",
+      "amountBillions": 4.8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.3
+    },
+    {
+      "year": "2022",
+      "amountBillions": 5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 5.2
+    },
+    {
+      "year": "2024",
+      "amountBillions": 5.5
+    },
     {
       "year": "2025",
       "amountBillions": 6.3
@@ -1306,14 +1334,14 @@
     },
     {
       "equipmentId": "eq-eland-armoured-car",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
     },
     {
       "equipmentId": "eq-brdm-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
@@ -2083,7 +2111,7 @@
     },
     {
       "equipmentId": "eq-damen-interceptor-1503",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal_Moroccan_Navy)."
@@ -2176,39 +2204,39 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 29
+      "share": 34
     },
     {
       "country": "France",
-      "share": 13
-    },
-    {
-      "country": "Israel",
-      "share": 6
+      "share": 14
     },
     {
       "country": "Soviet Union",
       "share": 6
     },
     {
+      "country": "Israel",
+      "share": 6
+    },
+    {
       "country": "Other suppliers",
-      "share": 46
+      "share": 40
     }
   ],
   "rightTrack": {
     "score": 84,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 83,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 72,
-    "analysis": "Algorithmic baseline from open-source data: 307 catalogued systems from 80 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 307 catalogued systems from 60 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Royal_Moroccan_Air_Force",
       "List_of_equipment_of_the_Royal_Moroccan_Army",

@@ -5,18 +5,31 @@
   "region": "East Asia",
   "globalRank": 31,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Diagram_of_KN-23.svg/1280px-Diagram_of_KN-23.svg.png",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/152mm_M1974_T%C5%8Fkch%E2%80%99%C5%8Fn_-_North_Korea_Victory_Day-2013_01.jpg/1280px-152mm_M1974_T%C5%8Fkch%E2%80%99%C5%8Fn_-_North_Korea_Victory_Day-2013_01.jpg",
   "activePersonnel": "1,280,000",
   "activePersonnelNum": 1280000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$1.6B",
+    "budgetNumericBillions": 1.6,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+60.0% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2018: $1.6B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2016",
+      "amountBillions": 0.9
+    },
+    {
+      "year": "2017",
+      "amountBillions": 1
+    },
+    {
+      "year": "2018",
+      "amountBillions": 1.6
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-ssh-40",
@@ -671,7 +684,7 @@
     },
     {
       "equipmentId": "eq-a-19",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
@@ -1018,20 +1031,923 @@
       "quantity": "500",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Korean People's Army Ground Force)."
+    },
+    {
+      "equipmentId": "eq-al-iman",
+      "branch": "Navy",
+      "quantity": "7712975",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-an-song",
+      "branch": "Navy",
+      "quantity": "8513883",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-bassant",
+      "branch": "Navy",
+      "quantity": "6421581",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-bei-si-te-1",
+      "branch": "Navy",
+      "quantity": "9089401",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-bu-gang",
+      "branch": "Navy",
+      "quantity": "7909164",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-bu-hung",
+      "branch": "Navy",
+      "quantity": "7516424",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chang-dok",
+      "branch": "Navy",
+      "quantity": "8020252",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-cheng-hai",
+      "branch": "Navy",
+      "quantity": "9036533",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chong-chon-gang",
+      "branch": "Navy",
+      "quantity": "7937317",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chong-gen",
+      "branch": "Navy",
+      "quantity": "8862155",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chong-jin-2",
+      "branch": "Navy",
+      "quantity": "7628241",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chong-ryon-san",
+      "branch": "Navy",
+      "quantity": "7803839",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chong-ryu-2",
+      "branch": "Navy",
+      "quantity": "8891845",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-courageous",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ja-ryok",
+      "branch": "Navy",
+      "quantity": "9826952",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chong-un-san-1",
+      "branch": "Navy",
+      "quantity": "8977900",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chun-yang-8",
+      "branch": "Navy",
+      "quantity": "8661290",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-chun-yang-9",
+      "branch": "Navy",
+      "quantity": "8652756",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-dae-bong-1",
+      "branch": "Navy",
+      "quantity": "8408193",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-dai-hong-dan",
+      "branch": "Navy",
+      "quantity": "7944695",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-dong-fang-qi-yung",
+      "branch": "Navy",
+      "quantity": "9095412",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-fortune-star-7",
+      "branch": "Navy",
+      "quantity": "8326022",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hae-do-ji",
+      "branch": "Navy",
+      "quantity": "8316326",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hao-fan-6",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hoe-ryong",
+      "branch": "Navy",
+      "quantity": "9041552",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hu-chang",
+      "branch": "Navy",
+      "quantity": "8330815",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hua-dong-7",
+      "branch": "Navy",
+      "quantity": "8749200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hung-gyong",
+      "branch": "Navy",
+      "quantity": "8825664",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hung-tae-1",
+      "branch": "Navy",
+      "quantity": "8604541",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hwang-chol-1",
+      "branch": "Navy",
+      "quantity": "7431117",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hwanggumphong-2",
+      "branch": "Navy",
+      "quantity": "8520719",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-hyok-sin-2",
+      "branch": "Navy",
+      "quantity": "8018900",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-jang-san",
+      "branch": "Navy",
+      "quantity": "8328599",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-jaryok",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-jie-shun",
+      "branch": "Navy",
+      "quantity": "8518780",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-3",
+      "branch": "Navy",
+      "quantity": "8106094",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-5",
+      "branch": "Navy",
+      "quantity": "9063146",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-6",
+      "branch": "Navy",
+      "quantity": "8898740",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-7",
+      "branch": "Navy",
+      "quantity": "8622634",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-8",
+      "branch": "Navy",
+      "quantity": "8503228",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-9",
+      "branch": "Navy",
+      "quantity": "8627658",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-10",
+      "branch": "Navy",
+      "quantity": "9525845",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ji-song-12",
+      "branch": "Navy",
+      "quantity": "8103250",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-jin-hung",
+      "branch": "Navy",
+      "quantity": "9095747",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-jin-hung-8",
+      "branch": "Navy",
+      "quantity": "8416023",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-jin-teng",
+      "branch": "Navy",
+      "quantity": "9163166",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kang-nam-1",
+      "branch": "Navy",
+      "quantity": "8922436",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kang-nam-3",
+      "branch": "Navy",
+      "quantity": "8151415",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kang-nam-5",
+      "branch": "Navy",
+      "quantity": "8626006",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kang-nam-6",
+      "branch": "Navy",
+      "quantity": "8323812",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kang-nam-7",
+      "branch": "Navy",
+      "quantity": "8132304",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kang-bong",
+      "branch": "Navy",
+      "quantity": "8994245",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-pit",
+      "branch": "Navy",
+      "quantity": "9022362",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-pit-1",
+      "branch": "Navy",
+      "quantity": "8613578",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-pit-2",
+      "branch": "Navy",
+      "quantity": "8731497",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-pit-28",
+      "branch": "Navy",
+      "quantity": "8989874",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-pit-34",
+      "branch": "Navy",
+      "quantity": "8731502",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-pit-35",
+      "branch": "Navy",
+      "quantity": "8731514",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-song",
+      "branch": "Navy",
+      "quantity": "8518962",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-san-bong",
+      "branch": "Navy",
+      "quantity": "8810384",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kum-un-san",
+      "branch": "Navy",
+      "quantity": "8720436",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-kwang-pho",
+      "branch": "Navy",
+      "quantity": "8029806",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-lian-shun-9",
+      "branch": "Navy",
+      "quantity": "8651221",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-man-gyong-bong-92",
+      "branch": "Navy",
+      "quantity": "8890580",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-man-pung",
+      "branch": "Navy",
+      "quantity": "7432953",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-rim",
+      "branch": "Navy",
+      "quantity": "8713471",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-yang-1",
+      "branch": "Navy",
+      "quantity": "8031653",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-yang-5",
+      "branch": "Navy",
+      "quantity": "8620454",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-yang-6",
+      "branch": "Navy",
+      "quantity": "8828927",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-yang-7",
+      "branch": "Navy",
+      "quantity": "8303214",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-yang-8",
+      "branch": "Navy",
+      "quantity": "8863733",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mi-yang-9",
+      "branch": "Navy",
+      "quantity": "9092563",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mu-bong-1",
+      "branch": "Navy",
+      "quantity": "8610461",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-mu-du-bong",
+      "branch": "Navy",
+      "quantity": "8328197",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-o-ka-san",
+      "branch": "Navy",
+      "quantity": "8735924",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-paek-sa-bong",
+      "branch": "Navy",
+      "quantity": "8882002",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-paek-song-2",
+      "branch": "Navy",
+      "quantity": "8416009",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-pe-gae-bong",
+      "branch": "Navy",
+      "quantity": "8328616",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-pho-thae",
+      "branch": "Navy",
+      "quantity": "7632955",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-pho-thong-gang",
+      "branch": "Navy",
+      "quantity": "8829555",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-pi-ryu-gang",
+      "branch": "Navy",
+      "quantity": "8829593",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-pom-san",
+      "branch": "Navy",
+      "quantity": "9534652",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-su-ri-bong",
+      "branch": "Navy",
+      "quantity": "8605727",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-puk-song-1",
+      "branch": "Navy",
+      "quantity": "7910383",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-puk-song-2",
+      "branch": "Navy",
+      "quantity": "8312813",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ra-nam-1",
+      "branch": "Navy",
+      "quantity": "7433268",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ra-nam-2",
+      "branch": "Navy",
+      "quantity": "8625545",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ra-nam-3",
+      "branch": "Navy",
+      "quantity": "9314650",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-rak-won",
+      "branch": "Navy",
+      "quantity": "7319814",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-rak-won-2",
+      "branch": "Navy",
+      "quantity": "8819017",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-rung-ra-1",
+      "branch": "Navy",
+      "quantity": "8713457",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-rung-ra-do",
+      "branch": "Navy",
+      "quantity": "8226040",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ryo-myong",
+      "branch": "Navy",
+      "quantity": "8987333",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ryong-gang-2",
+      "branch": "Navy",
+      "quantity": "7640378",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ryong-gun-bong-renamed-chol-ryong",
+      "branch": "Navy",
+      "quantity": "8606173",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ryon-phung",
+      "branch": "Navy",
+      "quantity": "9154189",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-sai-nal-2",
+      "branch": "Navy",
+      "quantity": "8651398",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-sa-ja-bong",
+      "branch": "Navy",
+      "quantity": "8826046",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-sam-il-pho",
+      "branch": "Navy",
+      "quantity": "8829567",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-sea-blue",
+      "branch": "Navy",
+      "quantity": "7358638",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-sea-mist",
+      "branch": "Navy",
+      "quantity": "7000932",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-son-bong-1",
+      "branch": "Navy",
+      "quantity": "8221222",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-song-bong",
+      "branch": "Navy",
+      "quantity": "8739372",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-song-gwang",
+      "branch": "Navy",
+      "quantity": "8992778",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-song-gwang-ryon",
+      "branch": "Navy",
+      "quantity": "8106800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-sultan-1",
+      "branch": "Navy",
+      "quantity": "9361081",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-tae-dok-san",
+      "branch": "Navy",
+      "quantity": "8627804",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-tae-gong-gang",
+      "branch": "Navy",
+      "quantity": "7738656",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-thae-song-1",
+      "branch": "Navy",
+      "quantity": "8732037",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-tong-chong",
+      "branch": "Navy",
+      "quantity": "8829579",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-tu-ru-bong",
+      "branch": "Navy",
+      "quantity": "8882040",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-tu-ru-bong-1",
+      "branch": "Navy",
+      "quantity": "8891869",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-tu-ru-bong-3",
+      "branch": "Navy",
+      "quantity": "8891871",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ul-ji-bong",
+      "branch": "Navy",
+      "quantity": "8214516",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-ul-ji-bong-2",
+      "branch": "Navy",
+      "quantity": "8035788",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-un-ha",
+      "branch": "Navy",
+      "quantity": "7627027",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-wise-honest",
+      "branch": "Navy",
+      "quantity": "8905490",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-won-san-2",
+      "branch": "Navy",
+      "quantity": "9159787",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-woory-star",
+      "branch": "Navy",
+      "quantity": "8408595",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-xin-zhou-2",
+      "branch": "Navy",
+      "quantity": "8652823",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-xoh-paek",
+      "branch": "Navy",
+      "quantity": "7374888",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yang-gak-do",
+      "branch": "Navy",
+      "quantity": "7929774",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yang-gak-do-3",
+      "branch": "Navy",
+      "quantity": "8305872",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yang-gak-do-7",
+      "branch": "Navy",
+      "quantity": "8832227",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yang-gak-do-9",
+      "branch": "Navy",
+      "quantity": "8328587",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yon-bong",
+      "branch": "Navy",
+      "quantity": "9089114",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yu-jong-1",
+      "branch": "Navy",
+      "quantity": "8405311",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-yu-jong-2",
+      "branch": "Navy",
+      "quantity": "8604917",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
+    },
+    {
+      "equipmentId": "eq-zo-kwang",
+      "branch": "Navy",
+      "quantity": "8125363",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of North Korean merchant ships)."
     }
   ],
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 36
+      "share": 38
     },
     {
       "country": "North Korea",
-      "share": 21
+      "share": 20
     },
     {
       "country": "China",
-      "share": 7
+      "share": 9
     },
     {
       "country": "Russia",
@@ -1039,25 +1955,26 @@
     },
     {
       "country": "Other suppliers",
-      "share": 31
+      "share": 28
     }
   ],
   "rightTrack": {
-    "score": 74,
-    "status": "On Track",
-    "modernization": 72,
+    "score": 77,
+    "status": "Accelerating",
+    "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 143 catalogued systems from 28 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 272 catalogued systems from 26 supplier nations, defence spending unreported (~$1.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
-      "List of equipment of the Korean People's Army Ground Force"
+      "List of equipment of the Korean People's Army Ground Force",
+      "List of North Korean merchant ships"
     ]
   }
 }

@@ -12,11 +12,39 @@
     "defenseBudget": "$14.9B",
     "budgetNumericBillions": 14.9,
     "gdpShare": "3.3% of GDP",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+55.2% YoY",
     "economicHealth": "Stable",
     "summary": "SIPRI military expenditure for 2025: $14.9B (3.3% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 4.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 4.5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 4.9
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.3
+    },
+    {
+      "year": "2022",
+      "amountBillions": 5.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 8.1
+    },
+    {
+      "year": "2024",
+      "amountBillions": 9.6
+    },
     {
       "year": "2025",
       "amountBillions": 14.9
@@ -88,21 +116,21 @@
     },
     {
       "equipmentId": "eq-airbus-a330-mrtt-multi-role-tanker-transport",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "9 (+3 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
     },
     {
       "equipmentId": "eq-a330-mrtt-medevac-kit",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
     },
     {
       "equipmentId": "eq-northrop-grumman-rq-4-global-hawk",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
@@ -362,7 +390,7 @@
     {
       "equipmentId": "eq-general-purpose-machine-gun",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
@@ -1637,7 +1665,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 33
+      "share": 32
     },
     {
       "country": "Denmark",
@@ -1645,7 +1673,7 @@
     },
     {
       "country": "United Kingdom",
-      "share": 5
+      "share": 4
     },
     {
       "country": "Sweden",
@@ -1653,12 +1681,12 @@
     },
     {
       "country": "Other suppliers",
-      "share": 48
+      "share": 50
     }
   ],
   "rightTrack": {
     "score": 83,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
@@ -1667,9 +1695,9 @@
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Royal_Danish_Air_Force",
       "List_of_equipment_of_the_Royal_Danish_Army",

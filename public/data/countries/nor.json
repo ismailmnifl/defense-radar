@@ -12,11 +12,39 @@
     "defenseBudget": "$17.0B",
     "budgetNumericBillions": 17,
     "gdpShare": "3.3% of GDP",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+57.4% YoY",
     "economicHealth": "Stable",
     "summary": "SIPRI military expenditure for 2025: $17.0B (3.3% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 7.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 7.5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 7.2
+    },
+    {
+      "year": "2021",
+      "amountBillions": 8.4
+    },
+    {
+      "year": "2022",
+      "amountBillions": 8.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 8.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 10.8
+    },
     {
       "year": "2025",
       "amountBillions": 17
@@ -389,7 +417,7 @@
     },
     {
       "equipmentId": "eq-tpz-fuchs-1a8",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
@@ -599,7 +627,7 @@
     },
     {
       "equipmentId": "eq-ground-master-200-mm-c",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "8 ordered",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
@@ -620,7 +648,7 @@
     },
     {
       "equipmentId": "eq-thales-squire",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "44",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
@@ -937,7 +965,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 23
+      "share": 24
     },
     {
       "country": "Norway",
@@ -953,23 +981,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 53
+      "share": 52
     }
   ],
   "rightTrack": {
     "score": 81,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 70,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 130 catalogued systems from 48 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 130 catalogued systems from 45 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Norwegian Army",
       "Royal Norwegian Air Force"

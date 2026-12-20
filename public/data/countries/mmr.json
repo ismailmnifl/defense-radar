@@ -9,14 +9,47 @@
   "activePersonnel": "134,000",
   "activePersonnelNum": 134000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$5.0B",
+    "budgetNumericBillions": 5,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+100.0% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2024: $5.0B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2017",
+      "amountBillions": 2.2
+    },
+    {
+      "year": "2018",
+      "amountBillions": 1.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 1.5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 2.5
+    },
+    {
+      "year": "2021",
+      "amountBillions": 2.6
+    },
+    {
+      "year": "2022",
+      "amountBillions": 2.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 2.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 5
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-sukhoi-su-30",
@@ -490,7 +523,7 @@
     {
       "equipmentId": "eq-type-56",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
@@ -1210,7 +1243,7 @@
     },
     {
       "equipmentId": "eq-nora-b-52",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "30",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
@@ -1504,21 +1537,21 @@
     },
     {
       "equipmentId": "eq-ylc-2v",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
     {
       "equipmentId": "eq-1l117-big-bar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
     {
       "equipmentId": "eq-galaxy-radar-system",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
@@ -1560,7 +1593,7 @@
     },
     {
       "equipmentId": "eq-p-18m",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
@@ -1882,21 +1915,21 @@
     },
     {
       "equipmentId": "eq-baac-84",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
     {
       "equipmentId": "eq-baac-85",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
     {
       "equipmentId": "eq-baac-86",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
@@ -1910,21 +1943,21 @@
     },
     {
       "equipmentId": "eq-ularv-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
     {
       "equipmentId": "eq-ularv-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
     },
     {
       "equipmentId": "eq-ularv-3",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Myanmar_Army)."
@@ -1933,14 +1966,14 @@
   "suppliers": [
     {
       "country": "China",
-      "share": 20
-    },
-    {
-      "country": "Myanmar",
-      "share": 9
+      "share": 21
     },
     {
       "country": "United States",
+      "share": 10
+    },
+    {
+      "country": "Myanmar",
       "share": 9
     },
     {
@@ -1949,23 +1982,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 52
     }
   ],
   "rightTrack": {
     "score": 77,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 273 catalogued systems from 71 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 273 catalogued systems from 61 supplier nations, defence spending unreported (~$5.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Myanmar_Air_Force",
       "List_of_equipment_of_the_Myanmar_Army"

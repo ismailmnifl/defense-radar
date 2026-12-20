@@ -13,12 +13,12 @@
     "budgetNumericBillions": 18.2,
     "gdpShare": "2.1% of GDP",
     "budgetTrend": "Pending",
-    "economicHealth": "Stable",
-    "summary": "SIPRI military expenditure for 2025: $18.2B (2.1% of GDP)."
+    "economicHealth": "Strong",
+    "summary": "SIPRI military expenditure for Latest: $18.2B (2.1% of GDP)."
   },
   "budgetHistory": [
     {
-      "year": "2025",
+      "year": "Latest",
       "amountBillions": 18.2
     }
   ],
@@ -152,7 +152,7 @@
     {
       "equipmentId": "eq-sikorsky-s-70",
       "branch": "Air Force",
-      "quantity": "2",
+      "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
     },
@@ -187,7 +187,7 @@
     {
       "equipmentId": "eq-aim-9-sidewinder",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "301",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Air Force)."
     },
@@ -998,7 +998,7 @@
     },
     {
       "equipmentId": "eq-v-150s-commando",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "300",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
@@ -1068,7 +1068,7 @@
     },
     {
       "equipmentId": "eq-man-tgs-6x4-fuel-tanker-truck",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "54",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
@@ -1286,7 +1286,7 @@
     {
       "equipmentId": "eq-ncsist-albatross",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "27",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
@@ -1452,22 +1452,15 @@
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Army)."
     },
     {
-      "equipmentId": "eq-ncsist-albatross",
-      "branch": "Navy",
-      "quantity": "26",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
-    },
-    {
       "equipmentId": "eq-ncsist-albatross-ii",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "36",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
     },
     {
       "equipmentId": "eq-ncsist-cardinal",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "54",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Republic of China Navy)."
@@ -1679,7 +1672,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 42
+      "share": 47
     },
     {
       "country": "Taiwan",
@@ -1695,17 +1688,17 @@
     },
     {
       "country": "Other suppliers",
-      "share": 29
+      "share": 24
     }
   ],
   "rightTrack": {
     "score": 86,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 236 catalogued systems from 53 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 235 catalogued systems from 44 supplier nations, defence spending 2.1% of GDP (~$18.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1722,9 +1715,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Republic of China Air Force",
       "List of equipment of the Republic of China Army",

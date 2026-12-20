@@ -13,13 +13,26 @@ const AIRCRAFT_DESIGNATION =
 
 /**
  * True for things that fly - including aircraft operated by a navy.
+ * `context` can be the section heading or source page ("List of ... aircraft").
  * Carriers are explicitly excluded ("aircraft carrier" is a ship).
  */
-export function looksLikeAircraft(name: string, text: string): boolean {
+export function looksLikeAircraft(
+  name: string,
+  text: string,
+  context = ''
+): boolean {
   if (/(aircraft carrier|helicopter carrier)/i.test(text)) return false;
   if (AIRCRAFT_DESIGNATION.test(name)) return true;
-  return /(aircraft|airplane|helicopter|rotorcraft|tiltrotor|\buav\b|\buas\b|\bdrone\b)/i.test(
-    text
+  if (
+    /(aircraft|airplane|helicopter|rotorcraft|tiltrotor|\buav\b|\buas\b|\bdrone\b)/i.test(
+      text
+    )
+  ) {
+    return true;
+  }
+  // Rows from an aircraft list are aviation even when they only say "Navy".
+  return /(military aircraft|list of .*aircraft|air force|aviation)/i.test(
+    context.replace(/_/g, ' ')
   );
 }
 
@@ -28,7 +41,8 @@ export function classifyEquipmentCategory(
   name: string,
   role: string,
   branch: MilitaryBranch,
-  section = ''
+  section = '',
+  sourcePage = ''
 ): EquipmentCategory {
   const text = `${name} ${role}`.toLowerCase();
   const sectionLower = section.toLowerCase();
@@ -74,7 +88,7 @@ export function classifyEquipmentCategory(
   // Aircraft stay aviation even when a navy operates them (F-16, C-2A, P-8A...),
   // and munitions are not hulls either - unless the wording is about a ship
   // ("guided missile destroyer", "missile boat").
-  const aircraftish = looksLikeAircraft(name, text);
+  const aircraftish = looksLikeAircraft(name, text, `${section} ${sourcePage}`);
   // "anti-ship missile" is a munition; "missile boat" is a hull.
   const hullText = text.replace(/anti-ship|anti-submarine/g, '');
   const shipish =

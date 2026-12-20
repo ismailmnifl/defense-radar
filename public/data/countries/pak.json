@@ -12,11 +12,39 @@
     "defenseBudget": "$11.9B",
     "budgetNumericBillions": 11.9,
     "gdpShare": "2.9% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+15.5% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $11.9B (2.9% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 11.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 10.2
+    },
+    {
+      "year": "2020",
+      "amountBillions": 10.2
+    },
+    {
+      "year": "2021",
+      "amountBillions": 11.6
+    },
+    {
+      "year": "2022",
+      "amountBillions": 10.3
+    },
+    {
+      "year": "2023",
+      "amountBillions": 8.6
+    },
+    {
+      "year": "2024",
+      "amountBillions": 10.3
+    },
     {
       "year": "2025",
       "amountBillions": 11.9
@@ -2140,7 +2168,7 @@
     {
       "equipmentId": "eq-hk-mp5",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2175,14 +2203,14 @@
     {
       "equipmentId": "eq-fn-p90",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-hk-g3",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2196,14 +2224,14 @@
     {
       "equipmentId": "eq-type-56",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-m4-carbine",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2217,7 +2245,7 @@
     {
       "equipmentId": "eq-steyr-aug",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2322,7 +2350,7 @@
     {
       "equipmentId": "eq-accuracy-international-arctic-warfare",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2357,7 +2385,7 @@
     {
       "equipmentId": "eq-m249-saw",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2371,7 +2399,7 @@
     {
       "equipmentId": "eq-fn-minimi",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2385,7 +2413,7 @@
     {
       "equipmentId": "eq-m2-browning",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2483,7 +2511,7 @@
     {
       "equipmentId": "eq-m203",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2525,7 +2553,7 @@
     {
       "equipmentId": "eq-rpg-7",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2539,7 +2567,7 @@
     {
       "equipmentId": "eq-mk-153-smaw",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
@@ -2720,7 +2748,7 @@
     },
     {
       "equipmentId": "eq-cavalier-interceptor-mk-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4x4 armoured security vehicle",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
@@ -3077,126 +3105,126 @@
     },
     {
       "equipmentId": "eq-mercedes-benz-atego",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-maz-7310",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-a-100",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-tas5380",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-tas5450",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-ws-1-ws-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-ws2400",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-ws2500",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-maz-547a",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-ws21200",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-isuzu-f",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-hino-ranger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-rmmv-tg-mil",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-mercedes-benz-unimog",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-mercedes-benz-1017a",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-m35",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-hit-al-qaswa",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
       "equipmentId": "eq-yasoob",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
@@ -3826,7 +3854,7 @@
     },
     {
       "equipmentId": "eq-f-17p-mod-2",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
@@ -4233,6 +4261,10 @@
   ],
   "suppliers": [
     {
+      "country": "United States",
+      "share": 17
+    },
+    {
       "country": "Pakistan",
       "share": 16
     },
@@ -4241,32 +4273,28 @@
       "share": 16
     },
     {
-      "country": "United States",
-      "share": 15
-    },
-    {
       "country": "United Kingdom",
       "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 46
+      "share": 44
     }
   ],
   "rightTrack": {
     "score": 88,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 92,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 79,
-    "analysis": "Algorithmic baseline from open-source data: 601 catalogued systems from 120 supplier nations, defence spending 2.9% of GDP (~$11.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 601 catalogued systems from 104 supplier nations, defence spending 2.9% of GDP (~$11.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of active Pakistan Navy vessels",
       "List of equipment of the Pakistan Air Force",

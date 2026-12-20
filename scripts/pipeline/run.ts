@@ -316,7 +316,8 @@ async function main() {
         row.name,
         row.role,
         row.branch,
-        row.section
+        row.section,
+        row.page
       );
       // Second pass: verify the category against what the platform obviously is.
       const verification = verifyEquipmentCategory(

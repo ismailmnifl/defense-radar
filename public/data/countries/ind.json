@@ -12,11 +12,39 @@
     "defenseBudget": "$92.1B",
     "budgetNumericBillions": 92.1,
     "gdpShare": "2.3% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+7.6% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $92.1B (2.3% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 66.2
+    },
+    {
+      "year": "2019",
+      "amountBillions": 71.4
+    },
+    {
+      "year": "2020",
+      "amountBillions": 72.8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 76.3
+    },
+    {
+      "year": "2022",
+      "amountBillions": 79.9
+    },
+    {
+      "year": "2023",
+      "amountBillions": 82.3
+    },
+    {
+      "year": "2024",
+      "amountBillions": 85.6
+    },
     {
       "year": "2025",
       "amountBillions": 92.1
@@ -33,7 +61,7 @@
     {
       "equipmentId": "eq-dassault-rafale",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
@@ -222,7 +250,7 @@
     {
       "equipmentId": "eq-dornier-228",
       "branch": "Air Force",
-      "quantity": "6 on order",
+      "quantity": "37",
       "status": "On Order",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
@@ -257,7 +285,7 @@
     {
       "equipmentId": "eq-a-rospatiale-alouette-iii",
       "branch": "Air Force",
-      "quantity": "79",
+      "quantity": "121",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
@@ -278,7 +306,7 @@
     {
       "equipmentId": "eq-hal-dhruv",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
@@ -334,14 +362,14 @@
     {
       "equipmentId": "eq-bae-hawk",
       "branch": "Air Force",
-      "quantity": "102",
+      "quantity": "119",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-hal-kiran",
       "branch": "Air Force",
-      "quantity": "77",
+      "quantity": "78",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
@@ -362,14 +390,14 @@
     {
       "equipmentId": "eq-pipistrel-virus",
       "branch": "Air Force",
-      "quantity": "72",
+      "quantity": "84",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-iai-heron",
       "branch": "Air Force",
-      "quantity": "9",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
@@ -446,146 +474,83 @@
     {
       "equipmentId": "eq-elbit-hermes-900",
       "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-dassault-rafale",
-      "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-mikoyan-mig-29k",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-mig-29kub",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-boeing-p-8",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-britten-norman-bn-2",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
-      "equipmentId": "eq-dornier-228",
-      "branch": "Navy",
-      "quantity": "31",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-a-rospatiale-alouette-iii",
-      "branch": "Navy",
-      "quantity": "42",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-hal-dhruv",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
       "equipmentId": "eq-dhruv-mk-iii-mr",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-kamov-ka-27",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-westland-sea-king",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-utility",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-kamov-ka-31",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
       "equipmentId": "eq-sikorsky-sh-60",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
     },
     {
-      "equipmentId": "eq-bae-hawk",
-      "branch": "Navy",
-      "quantity": "17",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-hal-kiran",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-pipistrel-virus",
-      "branch": "Navy",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-elbit-hermes-900",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-iai-heron",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
-    },
-    {
       "equipmentId": "eq-general-atomics-mq-9-reaper",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
@@ -648,7 +613,7 @@
     },
     {
       "equipmentId": "eq-nbc-reconnaissance-vehicle",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
@@ -886,7 +851,7 @@
     },
     {
       "equipmentId": "eq-ashok-leyland-4x4-refueling-tanker",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
@@ -970,7 +935,7 @@
     },
     {
       "equipmentId": "eq-armoured-engineer-reconnaissance-vehicle",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
@@ -1355,7 +1320,7 @@
     },
     {
       "equipmentId": "eq-bel-battle-field-surveillance-radar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1400",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
@@ -1397,7 +1362,7 @@
     },
     {
       "equipmentId": "eq-sanjay",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
@@ -1572,77 +1537,77 @@
     },
     {
       "equipmentId": "eq-harop",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-berkut-bm",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-harpy",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-skystriker",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tasl-als-mk-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-nibe-vayu-astra-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-warmate",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": ">100",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-nagastra-1-nagastra-1r",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "480450",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-johnnette-jm-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": ">150",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-l-spike-1x",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "200",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-hoverbee",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
@@ -2595,7 +2560,7 @@
     {
       "equipmentId": "eq-sandhayak",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
     },
@@ -3135,11 +3100,11 @@
   "suppliers": [
     {
       "country": "India",
-      "share": 41
+      "share": 42
     },
     {
       "country": "United States",
-      "share": 7
+      "share": 8
     },
     {
       "country": "Soviet Union",
@@ -3151,23 +3116,48 @@
     },
     {
       "country": "Other suppliers",
-      "share": 45
+      "share": 43
     }
   ],
   "rightTrack": {
     "score": 88,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 444 catalogued systems from 72 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 435 catalogued systems from 70 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-9d603052a9e34d5b",
+      "title": "India to Induct Homegrown HTT-40 Basic Trainer Into Air Force",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-20",
+      "summary": "India has announced its air force will formally induct the HTT-40, a homegrown basic trainer built by Hindustan Aeronautics Limited to train newly inducted pilots. The post India to Induct Homegrown HTT-40 Basic Trainer ...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-4bf07e5277775cb4",
+      "title": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft",
+      "supplier": "Naval News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-20",
+      "summary": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW SWC), and DSC A22, a Diving Support Craft (DSC)... The post Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving ...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_Indian_military_aircraft",
       "List_of_equipment_of_the_Indian_Army",

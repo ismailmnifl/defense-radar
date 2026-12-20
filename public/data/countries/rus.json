@@ -5,18 +5,46 @@
   "region": "Europe / Asia",
   "globalRank": 2,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20fighter.svg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kirov-class_battlecruiser.jpg/1280px-Kirov-class_battlecruiser.jpg",
   "activePersonnel": "1,134,000",
   "activePersonnelNum": 1134000,
   "economy": {
     "defenseBudget": "$190.0B",
     "budgetNumericBillions": 190,
     "gdpShare": "7.5% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+27.2% YoY",
+    "economicHealth": "Strained",
     "summary": "SIPRI military expenditure for 2025: $190.0B (7.5% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 61.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 65.1
+    },
+    {
+      "year": "2020",
+      "amountBillions": 61.9
+    },
+    {
+      "year": "2021",
+      "amountBillions": 65.9
+    },
+    {
+      "year": "2022",
+      "amountBillions": 104.4
+    },
+    {
+      "year": "2023",
+      "amountBillions": 109.2
+    },
+    {
+      "year": "2024",
+      "amountBillions": 149.4
+    },
     {
       "year": "2025",
       "amountBillions": 190
@@ -26,7 +54,7 @@
     {
       "equipmentId": "eq-jet",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
     },
@@ -54,7 +82,7 @@
     {
       "equipmentId": "eq-propeller",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
     },
@@ -234,23 +262,9 @@
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
     },
     {
-      "equipmentId": "eq-jet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-propeller",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
-    },
-    {
       "equipmentId": "eq-attack-reconnaissance",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "branch": "Air Force",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
     },
@@ -263,7 +277,7 @@
     },
     {
       "equipmentId": "eq-geran-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
@@ -277,7 +291,7 @@
     },
     {
       "equipmentId": "eq-istar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
@@ -293,13 +307,6 @@
       "equipmentId": "eq-close-air-support",
       "branch": "Air Force",
       "quantity": "Similar to the Lockheed AC-130",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-attack-reconnaissance",
-      "branch": "Air Force",
-      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_military_aircraft)."
     },
@@ -1341,7 +1348,7 @@
     },
     {
       "equipmentId": "eq-bmp-3",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "650",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
@@ -1754,7 +1761,7 @@
     },
     {
       "equipmentId": "eq-irm-zhuk",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
@@ -2020,70 +2027,70 @@
     },
     {
       "equipmentId": "eq-bpm-97-kamaz-43269",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-sanr-10m-pantera",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-brm-3k-rys",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-rkhm-6-povozka",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-rkhm-4",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-rpm-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-1v12m-and-1v152",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-prp-4",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-prp-4a-argus",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
     },
     {
       "equipmentId": "eq-azk-7",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Russian_Ground_Forces)."
@@ -3846,14 +3853,14 @@
     },
     {
       "country": "Soviet Union",
-      "share": 36
+      "share": 38
     },
     {
       "country": "Soviet Union / Russia",
-      "share": 6
+      "share": 4
     },
     {
-      "country": "Propeller",
+      "country": "Jet",
       "share": 1
     },
     {
@@ -3868,13 +3875,38 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 545 catalogued systems from 29 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 542 catalogued systems from 31 supplier nations, defence spending 7.5% of GDP (~$190.0B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-2b24c37e389a120c",
+      "title": "Russia Says Ukraine Fired Over 200 Drones, Missiles at Crimean Bridge",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-20",
+      "summary": "Russian authorities have said Ukraine fired more than 200 drones and missiles at the Crimean Bridge overnight, halting rail traffic across the strait that links Russia to the occupied peninsula. The post Russia Says Ukra...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-65f81397ddb9650e",
+      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-17",
+      "summary": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_Russian_military_aircraft",
       "List_of_equipment_of_the_Russian_Ground_Forces",

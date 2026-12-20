@@ -12,11 +12,39 @@
     "defenseBudget": "$40.2B",
     "budgetNumericBillions": 40.2,
     "gdpShare": "2.1% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+59.5% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $40.2B (2.1% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 17.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 17.2
+    },
+    {
+      "year": "2020",
+      "amountBillions": 17.5
+    },
+    {
+      "year": "2021",
+      "amountBillions": 20
+    },
+    {
+      "year": "2022",
+      "amountBillions": 20.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 24.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 25.2
+    },
     {
       "year": "2025",
       "amountBillions": 40.2
@@ -26,14 +54,14 @@
     {
       "equipmentId": "eq-heckler-koch-usp",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
       "equipmentId": "eq-glock-43",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -54,7 +82,7 @@
     {
       "equipmentId": "eq-heckler-koch-mp7",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -68,14 +96,14 @@
     {
       "equipmentId": "eq-fn-p90",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
       "equipmentId": "eq-heckler-koch-g36e",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -131,7 +159,7 @@
     {
       "equipmentId": "eq-heckler-koch-mg5",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -145,14 +173,14 @@
     {
       "equipmentId": "eq-rheinmetall-mg3",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
       "equipmentId": "eq-fn-mag",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -194,7 +222,7 @@
     {
       "equipmentId": "eq-sb-lag-40",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -222,7 +250,7 @@
     {
       "equipmentId": "eq-instalaza-alcot-n-100",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -271,7 +299,7 @@
     {
       "equipmentId": "eq-m109a5e",
       "branch": "Ground Troops",
-      "quantity": "96",
+      "quantity": "192",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -382,7 +410,7 @@
     },
     {
       "equipmentId": "eq-uro-vamtac-vert-veh-culo-de-reconocimiento-terrestre",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "17 (Additional ordered)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
@@ -417,7 +445,7 @@
     },
     {
       "equipmentId": "eq-rpas-atlantic",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
@@ -425,20 +453,20 @@
     {
       "equipmentId": "eq-leopard-2e",
       "branch": "Ground Troops",
-      "quantity": "219",
+      "quantity": "438",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
       "equipmentId": "eq-leopard-2a4",
       "branch": "Ground Troops",
-      "quantity": "79",
+      "quantity": "134",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
       "equipmentId": "eq-centauro-b1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "84",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
@@ -467,7 +495,7 @@
     {
       "equipmentId": "eq-airbus-h145m",
       "branch": "Air Force",
-      "quantity": "0 (+50 on order)",
+      "quantity": "0",
       "status": "On Order",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -509,7 +537,7 @@
     {
       "equipmentId": "eq-airbus-h135",
       "branch": "Air Force",
-      "quantity": "12",
+      "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
@@ -1547,31 +1575,31 @@
     },
     {
       "country": "United States",
-      "share": 10
+      "share": 11
     },
     {
-      "country": "United Kingdom",
+      "country": "Italy",
       "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 46
+      "share": 45
     }
   ],
   "rightTrack": {
     "score": 86,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 72 supplier nations, defence spending 2.1% of GDP (~$40.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 69 supplier nations, defence spending 2.1% of GDP (~$40.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Equipment of the Spanish Army",
       "List of equipment of the Spanish Army",

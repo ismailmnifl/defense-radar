@@ -5,18 +5,51 @@
   "region": "South America",
   "globalRank": 50,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FN_F2000S_noBG.png/1280px-FN_F2000S_noBG.png",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/M-55S_SV.jpg/1280px-M-55S_SV.jpg",
   "activePersonnel": "81,000",
   "activePersonnelNum": 81000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$2.6B",
+    "budgetNumericBillions": 2.6,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+4.0% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $2.6B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 2.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 2.8
+    },
+    {
+      "year": "2020",
+      "amountBillions": 2.7
+    },
+    {
+      "year": "2021",
+      "amountBillions": 2.6
+    },
+    {
+      "year": "2022",
+      "amountBillions": 2.8
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.3
+    },
+    {
+      "year": "2024",
+      "amountBillions": 2.5
+    },
+    {
+      "year": "2025",
+      "amountBillions": 2.6
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-unipat",
@@ -615,7 +648,7 @@
     },
     {
       "equipmentId": "eq-zsu-23-4",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "~35",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
@@ -729,7 +762,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 20
+      "share": 24
     },
     {
       "country": "Soviet Union",
@@ -737,15 +770,15 @@
     },
     {
       "country": "Israel",
-      "share": 6
+      "share": 8
     },
     {
       "country": "Belgium",
-      "share": 4
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 45
     }
   ],
   "rightTrack": {
@@ -755,13 +788,13 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 33 supplier nations, defence spending unreported (~$2.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Peruvian Army"
     ]

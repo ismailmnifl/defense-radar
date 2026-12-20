@@ -12,11 +12,39 @@
     "defenseBudget": "$83.2B",
     "budgetNumericBillions": 83.2,
     "gdpShare": "6.5% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+3.6% YoY",
+    "economicHealth": "Strained",
     "summary": "SIPRI military expenditure for 2025: $83.2B (6.5% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 74.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 65.4
+    },
+    {
+      "year": "2020",
+      "amountBillions": 64.6
+    },
+    {
+      "year": "2021",
+      "amountBillions": 63.2
+    },
+    {
+      "year": "2022",
+      "amountBillions": 70.9
+    },
+    {
+      "year": "2023",
+      "amountBillions": 77.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 80.3
+    },
     {
       "year": "2025",
       "amountBillions": 83.2
@@ -347,7 +375,7 @@
     },
     {
       "equipmentId": "eq-amx-30-au-f-1",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
@@ -979,23 +1007,23 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 36
+      "share": 42
     },
     {
       "country": "France",
-      "share": 13
+      "share": 11
+    },
+    {
+      "country": "United Kingdom",
+      "share": 4
     },
     {
       "country": "Saudi Arabia",
       "share": 4
     },
     {
-      "country": "Russia",
-      "share": 3
-    },
-    {
       "country": "Other suppliers",
-      "share": 44
+      "share": 39
     }
   ],
   "rightTrack": {
@@ -1005,9 +1033,21 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 36,
-    "analysis": "Algorithmic baseline from open-source data: 136 catalogued systems from 49 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 136 catalogued systems from 41 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-3ad822471f49e833",
+      "title": "Saudi-Led Coalition Says Houthi Drone Hit Jeddah Gas Facility",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-20",
+      "summary": "A drone launched by Yemen's Houthis has hit a liquefied petroleum gas facility in the Saudi city of Jeddah, the Saudi-led coalition fighting the group said, Al Jazeera reported. The post Saudi-Led Coalition Says Houthi D...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
     {
       "id": "news-rss-a7693c99c910f1ba",
       "title": "Eight Nations Urge End to Attacks on Ships in Hormuz, Bab al-Mandab",
@@ -1022,9 +1062,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Saudi Arabian Army",
       "Royal Saudi Air Force"

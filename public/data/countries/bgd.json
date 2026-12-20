@@ -9,14 +9,47 @@
   "activePersonnel": "171,250",
   "activePersonnelNum": 171250,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$3.8B",
+    "budgetNumericBillions": 3.8,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+2.7% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $3.8B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 4.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 4.6
+    },
+    {
+      "year": "2021",
+      "amountBillions": 4.8
+    },
+    {
+      "year": "2022",
+      "amountBillions": 4.3
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2024",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2025",
+      "amountBillions": 3.8
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-mikoyan-mig-29",
@@ -98,7 +131,7 @@
     {
       "equipmentId": "eq-mil-mi-17",
       "branch": "Air Force",
-      "quantity": "35",
+      "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
@@ -161,7 +194,7 @@
     {
       "equipmentId": "eq-bell-206",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
@@ -195,15 +228,15 @@
     },
     {
       "equipmentId": "eq-cessna-208",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
     {
       "equipmentId": "eq-cessna-152-aerobat",
-      "branch": "Ground Troops",
-      "quantity": "5",
+      "branch": "Air Force",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
@@ -216,28 +249,21 @@
     },
     {
       "equipmentId": "eq-diamond-da40",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
     {
-      "equipmentId": "eq-bell-206",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
-    },
-    {
       "equipmentId": "eq-bell-407",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
     {
       "equipmentId": "eq-eurocopter-as365",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
@@ -259,7 +285,7 @@
     {
       "equipmentId": "eq-bramor-c4eye",
       "branch": "Air Force",
-      "quantity": "36",
+      "quantity": "72",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
@@ -272,14 +298,14 @@
     },
     {
       "equipmentId": "eq-dornier-228",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
     },
     {
       "equipmentId": "eq-agustawestland-aw109",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
@@ -335,7 +361,7 @@
     },
     {
       "equipmentId": "eq-leonardo-mh-313x",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
@@ -594,7 +620,7 @@
     },
     {
       "equipmentId": "eq-bov-m11",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
@@ -1000,7 +1026,7 @@
     },
     {
       "equipmentId": "eq-trg-300-tiger",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "18–36 (sources vary)",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
@@ -1174,13 +1200,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
     },
     {
-      "equipmentId": "eq-cessna-152-aerobat",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
-    },
-    {
       "equipmentId": "eq-da40ng",
       "branch": "Air Force",
       "quantity": "4",
@@ -1266,14 +1285,14 @@
     },
     {
       "equipmentId": "eq-metal-shark-boat",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
     },
     {
       "equipmentId": "eq-sea-horse-13",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
@@ -1744,7 +1763,7 @@
   "suppliers": [
     {
       "country": "China",
-      "share": 21
+      "share": 22
     },
     {
       "country": "United States",
@@ -1756,7 +1775,7 @@
     },
     {
       "country": "Italy",
-      "share": 5
+      "share": 4
     },
     {
       "country": "Other suppliers",
@@ -1765,18 +1784,18 @@
   ],
   "rightTrack": {
     "score": 76,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 246 catalogued systems from 63 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 244 catalogued systems from 53 supplier nations, defence spending unreported (~$3.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of active Bangladesh military aircraft",
       "List of equipment of the Bangladesh Army",

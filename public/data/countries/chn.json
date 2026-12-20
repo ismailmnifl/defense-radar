@@ -9,17 +9,45 @@
   "activePersonnel": "2,035,000",
   "activePersonnelNum": 2035000,
   "economy": {
-    "defenseBudget": "$336.0B",
-    "budgetNumericBillions": 336,
+    "defenseBudget": "$335.5B",
+    "budgetNumericBillions": 335.5,
     "gdpShare": "1.7% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
-    "summary": "SIPRI military expenditure for 2025: $336.0B (1.7% of GDP)."
+    "budgetTrend": "+7.6% YoY",
+    "economicHealth": "Strong",
+    "summary": "SIPRI military expenditure for 2025: $335.5B (1.7% of GDP)."
   },
   "budgetHistory": [
     {
+      "year": "2018",
+      "amountBillions": 232.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 240.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 258
+    },
+    {
+      "year": "2021",
+      "amountBillions": 286.1
+    },
+    {
+      "year": "2022",
+      "amountBillions": 291.6
+    },
+    {
+      "year": "2023",
+      "amountBillions": 296.3
+    },
+    {
+      "year": "2024",
+      "amountBillions": 311.9
+    },
+    {
       "year": "2025",
-      "amountBillions": 336
+      "amountBillions": 335.5
     }
   ],
   "inventory": [
@@ -2209,7 +2237,7 @@
     },
     {
       "equipmentId": "eq-vme-203-arv",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
@@ -2531,7 +2559,7 @@
     },
     {
       "equipmentId": "eq-type-071",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "8, 5 on order",
       "status": "On Order",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
@@ -2881,7 +2909,7 @@
     },
     {
       "equipmentId": "eq-training-701",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
@@ -2931,7 +2959,7 @@
     {
       "equipmentId": "eq-unknown",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_People's_Liberation_Army_Navy)."
     },
@@ -3219,7 +3247,7 @@
   "suppliers": [
     {
       "country": "China",
-      "share": 86
+      "share": 85
     },
     {
       "country": "Soviet Union",
@@ -3231,21 +3259,21 @@
     },
     {
       "country": "Soviet Union / China",
-      "share": 2
+      "share": 1
     },
     {
       "country": "Other suppliers",
-      "share": 8
+      "share": 10
     }
   ],
   "rightTrack": {
     "score": 88,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 456 catalogued systems from 31 supplier nations, defence spending 1.7% of GDP (~$336.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 456 catalogued systems from 33 supplier nations, defence spending 1.7% of GDP (~$335.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -3274,9 +3302,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_People's_Liberation_Army_aircraft",
       "List_of_equipment_of_the_People's_Liberation_Army_Ground_Force",

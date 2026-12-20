@@ -12,11 +12,39 @@
     "defenseBudget": "$46.8B",
     "budgetNumericBillions": 46.8,
     "gdpShare": "4.5% of GDP",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+35.7% YoY",
     "economicHealth": "Stable",
     "summary": "SIPRI military expenditure for 2025: $46.8B (4.5% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 12
+    },
+    {
+      "year": "2019",
+      "amountBillions": 11.8
+    },
+    {
+      "year": "2020",
+      "amountBillions": 13.7
+    },
+    {
+      "year": "2021",
+      "amountBillions": 15.3
+    },
+    {
+      "year": "2022",
+      "amountBillions": 15.3
+    },
+    {
+      "year": "2023",
+      "amountBillions": 26.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 34.5
+    },
     {
       "year": "2025",
       "amountBillions": 46.8
@@ -299,14 +327,14 @@
     {
       "equipmentId": "eq-ppzr-grom",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "401",
       "status": "Active",
       "note": "Synced from Wikipedia (Polish_Air_Force)."
     },
     {
       "equipmentId": "eq-ppzr-piorun",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "1021",
       "status": "Active",
       "note": "Synced from Wikipedia (Polish_Air_Force)."
     },
@@ -1491,7 +1519,7 @@
     },
     {
       "country": "Soviet Union",
-      "share": 4
+      "share": 6
     },
     {
       "country": "South Korea",
@@ -1499,17 +1527,17 @@
     },
     {
       "country": "Other suppliers",
-      "share": 35
+      "share": 33
     }
   ],
   "rightTrack": {
     "score": 79,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 77,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 60,
-    "analysis": "Algorithmic baseline from open-source data: 208 catalogued systems from 63 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 208 catalogued systems from 60 supplier nations, defence spending 4.5% of GDP (~$46.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1526,9 +1554,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Polish_Air_Force",
       "List_of_equipment_of_the_Polish_Land_Forces",

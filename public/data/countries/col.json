@@ -12,11 +12,39 @@
     "defenseBudget": "$14.5B",
     "budgetNumericBillions": 14.5,
     "gdpShare": "3.2% of GDP",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+4.3% YoY",
     "economicHealth": "Stable",
     "summary": "SIPRI military expenditure for 2025: $14.5B (3.2% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 10.1
+    },
+    {
+      "year": "2019",
+      "amountBillions": 10.2
+    },
+    {
+      "year": "2020",
+      "amountBillions": 9.6
+    },
+    {
+      "year": "2021",
+      "amountBillions": 10.2
+    },
+    {
+      "year": "2022",
+      "amountBillions": 9.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 10.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 13.9
+    },
     {
       "year": "2025",
       "amountBillions": 14.5
@@ -578,7 +606,7 @@
     },
     {
       "equipmentId": "eq-iai-kfir",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -599,14 +627,14 @@
     },
     {
       "equipmentId": "eq-cessna-208",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-cessna-560-citation-ultra",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -620,14 +648,14 @@
     },
     {
       "equipmentId": "eq-boeing-kc-767",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-embraer-c-390-millennium",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -648,7 +676,7 @@
     },
     {
       "equipmentId": "eq-casa-c-212",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -1168,38 +1196,38 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 45
+      "share": 50
     },
     {
       "country": "Israel",
-      "share": 7
+      "share": 11
     },
     {
       "country": "Brazil",
-      "share": 5
+      "share": 6
     },
     {
       "country": "France",
-      "share": 4
+      "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 39
+      "share": 30
     }
   ],
   "rightTrack": {
     "score": 83,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 74,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 76,
-    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 38 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 31 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
       "id": "news-rss-fdd108656d5c9319",
-      "title": "From Colombia&#8217;s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+      "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
       "supplier": "Breaking Defense",
       "stage": "In Talks",
       "value": "Undisclosed",
@@ -1211,9 +1239,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the National Army of Colombia",
       "Colombian Aerospace Force",

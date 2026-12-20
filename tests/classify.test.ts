@@ -214,6 +214,28 @@ describe('equipment category classification', () => {
     ).toBe('Submarines');
   });
 
+  it('uses the source page to recognise aviation rows', () => {
+    expect(
+      classifyEquipmentCategory(
+        'NP-3C/D Orion',
+        'Navy',
+        'Navy',
+        'Navy',
+        'List_of_active_United_States_military_aircraft'
+      )
+    ).toBe('Trainers & Recon');
+    // A ship list must still classify hulls as ships.
+    expect(
+      classifyEquipmentCategory(
+        'USS Arleigh Burke',
+        'Destroyer',
+        'Navy',
+        '',
+        'List_of_current_ships_of_the_United_States_Navy'
+      )
+    ).toBe('Destroyers & Cruisers');
+  });
+
   it('aggregates repeated quantity labels', () => {
     expect(mergeQuantities('1', '1')).toBe('2');
     expect(mergeQuantities('In Service', 'In Service')).toBe('2 in service');

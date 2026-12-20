@@ -12,11 +12,39 @@
     "defenseBudget": "$62.2B",
     "budgetNumericBillions": 62.2,
     "gdpShare": "1.4% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+14.8% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $62.2B (1.4% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 48.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 50.8
+    },
+    {
+      "year": "2020",
+      "amountBillions": 51.4
+    },
+    {
+      "year": "2021",
+      "amountBillions": 53.6
+    },
+    {
+      "year": "2022",
+      "amountBillions": 43.1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 48.1
+    },
+    {
+      "year": "2024",
+      "amountBillions": 54.2
+    },
     {
       "year": "2025",
       "amountBillions": 62.2
@@ -956,7 +984,7 @@
     },
     {
       "equipmentId": "eq-js-kaga",
-      "branch": "Air Force",
+      "branch": "Navy",
       "quantity": "CVM-184",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
@@ -970,7 +998,7 @@
     },
     {
       "equipmentId": "eq-js-ise",
-      "branch": "Air Force",
+      "branch": "Navy",
       "quantity": "DDH-182",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
@@ -1558,21 +1586,21 @@
     },
     {
       "equipmentId": "eq-js-harima",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "AOS-5202",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
     },
     {
       "equipmentId": "eq-js-aki",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "AOS-5203",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
     },
     {
       "equipmentId": "eq-js-bingo",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "AOS-5204",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
@@ -1763,15 +1791,15 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 32
+      "share": 37
     },
     {
       "country": "Japan",
-      "share": 28
+      "share": 26
     },
     {
       "country": "Germany",
-      "share": 7
+      "share": 8
     },
     {
       "country": "United States / Japan",
@@ -1779,19 +1807,31 @@
     },
     {
       "country": "Other suppliers",
-      "share": 28
+      "share": 24
     }
   ],
   "rightTrack": {
     "score": 86,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 80,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 248 catalogued systems from 28 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 248 catalogued systems from 24 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-d23004a415ca3f73",
+      "title": "Japan Plans Fighter Jet Base on Pacific Island of Iwo Jima: Report",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-20",
+      "summary": "Japan has decided to build a base on the Pacific island of Iwo Jima from which its air force fighters can operate, aiming to strengthen thin surveillance coverage as China pushes into the Pacific, the Yomiuri Shimbun rep...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
     {
       "id": "news-rss-715962ec414878a1",
       "title": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
@@ -1806,9 +1846,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_Japanese_military_aircraft",
       "List_of_equipment_of_the_Japan_Ground_Self-Defense_Force",

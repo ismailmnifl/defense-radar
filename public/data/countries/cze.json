@@ -12,11 +12,39 @@
     "defenseBudget": "$7.1B",
     "budgetNumericBillions": 7.1,
     "gdpShare": "1.8% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+9.2% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $7.1B (1.8% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 2.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 3.2
+    },
+    {
+      "year": "2021",
+      "amountBillions": 3.9
+    },
+    {
+      "year": "2022",
+      "amountBillions": 3.9
+    },
+    {
+      "year": "2023",
+      "amountBillions": 4.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 6.5
+    },
     {
       "year": "2025",
       "amountBillions": 7.1
@@ -25,119 +53,119 @@
   "inventory": [
     {
       "equipmentId": "eq-saab-jas-39-gripen",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-aero-l-159",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-f-35-lightning-ii",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "0 (+24 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-let-l-410-turbolet",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-airbus-a319",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-embraer-c-390-millennium",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1 (+1 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-airbus-c295",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-c295mw",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-let-l-410",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-bell-ah-1-viper",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4 (+6 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-mil-mi-17",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-vip-transport",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-mil-mi-171",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "7",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-mil-mi-171shkm",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-bell-uh-1-venom",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "7 (+2 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-pzl-w-3-sok",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
     },
     {
       "equipmentId": "eq-l-159t2",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Czech_Air_Force)."
@@ -307,7 +335,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 36
+      "share": 40
     },
     {
       "country": "Czech Republic",
@@ -319,27 +347,27 @@
     },
     {
       "country": "2",
-      "share": 3
+      "share": 2
     },
     {
       "country": "Other suppliers",
-      "share": 43
+      "share": 40
     }
   ],
   "rightTrack": {
-    "score": 75,
+    "score": 74,
     "status": "On Track",
     "modernization": 54,
-    "forceBalance": 70,
+    "forceBalance": 68,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 40 catalogued systems from 21 supplier nations, defence spending 1.8% of GDP (~$7.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 40 catalogued systems from 20 supplier nations, defence spending 1.8% of GDP (~$7.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Czech_Air_Force"
     ]

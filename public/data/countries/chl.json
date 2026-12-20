@@ -9,14 +9,47 @@
   "activePersonnel": "68,500",
   "activePersonnelNum": 68500,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$5.3B",
+    "budgetNumericBillions": 5.3,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "-3.6% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $5.3B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 5.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 5.2
+    },
+    {
+      "year": "2020",
+      "amountBillions": 5.2
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.2
+    },
+    {
+      "year": "2022",
+      "amountBillions": 4.6
+    },
+    {
+      "year": "2023",
+      "amountBillions": 5.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 5.5
+    },
+    {
+      "year": "2025",
+      "amountBillions": 5.3
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-f-35a-lightning-ii",
@@ -259,7 +292,7 @@
     {
       "equipmentId": "eq-as350-h125-cureuil",
       "branch": "Air Force",
-      "quantity": "5",
+      "quantity": "7",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Chile military aircraft)."
     },
@@ -1232,7 +1265,7 @@
     {
       "equipmentId": "eq-imi-galil",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
@@ -1253,14 +1286,14 @@
     {
       "equipmentId": "eq-barrett-m82a1",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
     {
       "equipmentId": "eq-accuracy-international-ax50",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
@@ -1274,7 +1307,7 @@
     {
       "equipmentId": "eq-heckler-koch-mp5",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
@@ -1288,14 +1321,14 @@
     {
       "equipmentId": "eq-fn-minimi",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
     {
       "equipmentId": "eq-fn-mag",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
@@ -1715,14 +1748,14 @@
     {
       "equipmentId": "eq-m72-law",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
       "equipmentId": "eq-at4",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
@@ -1959,7 +1992,7 @@
     },
     {
       "equipmentId": "eq-land-rover-toqui-a-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
@@ -2295,7 +2328,7 @@
     },
     {
       "equipmentId": "eq-fv101-scorpion",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
@@ -2413,6 +2446,13 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
     },
     {
+      "equipmentId": "eq-skua",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
       "equipmentId": "eq-cherc-n",
       "branch": "Navy",
       "quantity": "In Service",
@@ -2437,7 +2477,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 17
+      "share": 18
     },
     {
       "country": "US",
@@ -2445,7 +2485,7 @@
     },
     {
       "country": "France",
-      "share": 4
+      "share": 5
     },
     {
       "country": "DE",
@@ -2453,23 +2493,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 64
+      "share": 62
     }
   ],
   "rightTrack": {
     "score": 77,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 345 catalogued systems from 94 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 346 catalogued systems from 88 supplier nations, defence spending unreported (~$5.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of active Chile military aircraft",
       "List of active ships of the Chilean Navy",

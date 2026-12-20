@@ -5,18 +5,51 @@
   "region": "South America",
   "globalRank": 32,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Veh%C3%ADculo_oruga_lanzamisiles.JPG/1280px-Veh%C3%ADculo_oruga_lanzamisiles.JPG",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Desfile_militar_argentino-2019-6.jpg/1280px-Desfile_militar_argentino-2019-6.jpg",
   "activePersonnel": "72,100",
   "activePersonnelNum": 72100,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$3.9B",
+    "budgetNumericBillions": 3.9,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "-7.1% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $3.9B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.1
+    },
+    {
+      "year": "2020",
+      "amountBillions": 2.8
+    },
+    {
+      "year": "2021",
+      "amountBillions": 3.1
+    },
+    {
+      "year": "2022",
+      "amountBillions": 4.3
+    },
+    {
+      "year": "2023",
+      "amountBillions": 4.9
+    },
+    {
+      "year": "2024",
+      "amountBillions": 4.2
+    },
+    {
+      "year": "2025",
+      "amountBillions": 3.9
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-aeritalia-g-222",
@@ -335,7 +368,7 @@
     },
     {
       "equipmentId": "eq-arm-657-mamboret",
-      "branch": "Air Force",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
@@ -440,21 +473,21 @@
     },
     {
       "equipmentId": "eq-rheinmetall-rh-202",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "36",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-oerlikon-20-mm",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
     {
       "equipmentId": "eq-oerlikon-gdf",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
@@ -462,7 +495,7 @@
     {
       "equipmentId": "eq-rbs-70-ng",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Air Force)."
     },
@@ -776,7 +809,7 @@
     },
     {
       "equipmentId": "eq-citedef-cp-30",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
@@ -855,6 +888,13 @@
       "equipmentId": "eq-oerlikon-20-mm-cannon",
       "branch": "Ground Troops",
       "quantity": "230",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf",
+      "branch": "Ground Troops",
+      "quantity": "38",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     },
@@ -1660,39 +1700,39 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 29
+      "share": 34
     },
     {
       "country": "Argentina",
-      "share": 13
+      "share": 12
     },
     {
       "country": "US",
       "share": 7
     },
     {
-      "country": "Italy",
+      "country": "Austria",
       "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 47
+      "share": 43
     }
   ],
   "rightTrack": {
     "score": 76,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 234 catalogued systems from 45 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 235 catalogued systems from 37 supplier nations, defence spending unreported (~$3.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of aircraft of the Argentine Army Aviation",
       "List of equipment of the Argentine Air Force",

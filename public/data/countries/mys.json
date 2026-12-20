@@ -9,19 +9,52 @@
   "activePersonnel": "113,000",
   "activePersonnelNum": 113000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$4.9B",
+    "budgetNumericBillions": 4.9,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+11.4% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $4.9B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.4
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 3.4
+    },
+    {
+      "year": "2021",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2022",
+      "amountBillions": 3.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.9
+    },
+    {
+      "year": "2024",
+      "amountBillions": 4.4
+    },
+    {
+      "year": "2025",
+      "amountBillions": 4.9
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-tanfoglio-limited",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -35,21 +68,21 @@
     {
       "equipmentId": "eq-beretta-92",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-browning-hi-power",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-sig-sauer-p226",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -154,7 +187,7 @@
     {
       "equipmentId": "eq-sig-mpx",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -217,7 +250,7 @@
     {
       "equipmentId": "eq-steyr-aug",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -357,7 +390,7 @@
     {
       "equipmentId": "eq-sako-trg",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -385,7 +418,7 @@
     {
       "equipmentId": "eq-barrett-m82",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -448,7 +481,7 @@
     {
       "equipmentId": "eq-fn-mag",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -483,7 +516,7 @@
     {
       "equipmentId": "eq-fn-minimi",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -504,7 +537,7 @@
     {
       "equipmentId": "eq-m203-grenade-launcher",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -518,7 +551,7 @@
     {
       "equipmentId": "eq-m79-grenade-launcher",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -532,7 +565,7 @@
     {
       "equipmentId": "eq-milkor-mgl",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -595,21 +628,21 @@
     {
       "equipmentId": "eq-aselsan-siper",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-aselsan-sarp",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-reutech-rogue",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -658,28 +691,28 @@
     {
       "equipmentId": "eq-yugoimport",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-yugoimport-commando-m70-mortar",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-hirtenberger-m6-mortar",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-esperanza-mortar",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -714,7 +747,7 @@
     {
       "equipmentId": "eq-baktar-shikan",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -735,21 +768,21 @@
     {
       "equipmentId": "eq-m72-law",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-rpg-7",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-rapier",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -763,35 +796,35 @@
     {
       "equipmentId": "eq-igla-dzhigit",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "41",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-starstreak",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "121",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-igla",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "383",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-anza",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "601",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-fn-6",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "65",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -812,308 +845,308 @@
     {
       "equipmentId": "eq-pt-91m-pendekar",
       "branch": "Ground Troops",
-      "quantity": "48",
+      "quantity": "96",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-k-200a1-mifv",
       "branch": "Ground Troops",
-      "quantity": "111",
+      "quantity": "222",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-acv-300-adnan",
       "branch": "Ground Troops",
-      "quantity": "267",
+      "quantity": "534",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-av8-gempita",
       "branch": "Ground Troops",
-      "quantity": "257",
+      "quantity": "514",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tarantula-hmav",
       "branch": "Ground Troops",
-      "quantity": "0+(136)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-av4-lipanbara",
       "branch": "Ground Troops",
-      "quantity": "20",
+      "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-ejder-yalcin",
       "branch": "Ground Troops",
-      "quantity": "20",
+      "quantity": "40",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-guardian",
       "branch": "Ground Troops",
-      "quantity": "12",
+      "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-kltv",
       "branch": "Ground Troops",
-      "quantity": "0+(17)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-jackal",
       "branch": "Ground Troops",
-      "quantity": "0+(9)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-ferret",
       "branch": "Ground Troops",
-      "quantity": "8",
+      "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-bandvagn-206",
       "branch": "Ground Troops",
-      "quantity": "80",
+      "quantity": "160",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-uro-vamtac-s3",
       "branch": "Ground Troops",
-      "quantity": "103",
+      "quantity": "206",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-cendana-auto-4x4",
       "branch": "Ground Troops",
-      "quantity": "267",
+      "quantity": "534",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-weststar-gk-m1-m2",
       "branch": "Ground Troops",
-      "quantity": "238",
+      "quantity": "476",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-agrale-marru",
       "branch": "Ground Troops",
-      "quantity": "163",
+      "quantity": "326",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mercedes-benz-g",
       "branch": "Ground Troops",
-      "quantity": "91",
+      "quantity": "182",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-glover-webb-hornet",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-argo-frontier-650",
       "branch": "Ground Troops",
-      "quantity": "7",
+      "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-supacat-atmp",
       "branch": "Ground Troops",
-      "quantity": "17",
+      "quantity": "34",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-can-am-maverick",
       "branch": "Ground Troops",
-      "quantity": "100",
+      "quantity": "200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tgb-blade-600-ltx-eps",
       "branch": "Ground Troops",
-      "quantity": "57",
+      "quantity": "114",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-kawasaki-klx250s",
       "branch": "Ground Troops",
-      "quantity": "378",
+      "quantity": "756",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-wmoto-sxr-300",
       "branch": "Ground Troops",
-      "quantity": "70",
+      "quantity": "140",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-voge-300-rally",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-talaria-sting-r-mx4",
       "branch": "Ground Troops",
-      "quantity": "45",
+      "quantity": "90",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-surron-light-bee-x",
       "branch": "Ground Troops",
-      "quantity": "45",
+      "quantity": "90",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-astros-ii-mlrs",
       "branch": "Ground Troops",
-      "quantity": "36",
+      "quantity": "72",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-caesar-mk-i",
       "branch": "Ground Troops",
-      "quantity": "0+(18)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-denel-g5-mk-iii",
       "branch": "Ground Troops",
-      "quantity": "28",
+      "quantity": "56",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-oto-melara-mod-56",
       "branch": "Ground Troops",
-      "quantity": "110",
+      "quantity": "220",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-lg1-mk-iii",
       "branch": "Ground Troops",
-      "quantity": "18+(36)",
+      "quantity": "36",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-m102",
       "branch": "Ground Troops",
-      "quantity": "40",
+      "quantity": "80",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mid-m",
       "branch": "Ground Troops",
-      "quantity": "3",
+      "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-pmc-leguan",
       "branch": "Ground Troops",
-      "quantity": "5",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-vickers-br-90",
       "branch": "Ground Troops",
-      "quantity": "3",
+      "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-cnim-pfm",
       "branch": "Ground Troops",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-pmp",
       "branch": "Ground Troops",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mercedes-benz-actros-hgms",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-man-tmss",
       "branch": "Ground Troops",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-wzt-4",
       "branch": "Ground Troops",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-k288a1-arv",
       "branch": "Ground Troops",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-volvo-fmx-ahrv",
       "branch": "Ground Troops",
-      "quantity": "9",
+      "quantity": "18",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-iveco-trakker-440-hrv",
       "branch": "Ground Troops",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -1127,371 +1160,371 @@
     {
       "equipmentId": "eq-isuzu-fts33h-lrv",
       "branch": "Ground Troops",
-      "quantity": "13",
+      "quantity": "26",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mercedes-benz-l-lrv",
       "branch": "Ground Troops",
-      "quantity": "22",
+      "quantity": "44",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mildef-lfrv",
       "branch": "Ground Troops",
-      "quantity": "13",
+      "quantity": "26",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-scania-p360",
       "branch": "Ground Troops",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tectran-av-ucf",
       "branch": "Ground Troops",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tactran-av-vbl",
       "branch": "Ground Troops",
-      "quantity": "10",
+      "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-unimog",
       "branch": "Ground Troops",
-      "quantity": "13",
+      "quantity": "26",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-iveco-vm90",
       "branch": "Ground Troops",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-iveco-daily",
       "branch": "Ground Troops",
-      "quantity": "25",
+      "quantity": "50",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-toyota-land-cruiser-prado",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-iveco-eurotrakker-380",
       "branch": "Ground Troops",
-      "quantity": "28",
+      "quantity": "56",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-scania-p500",
       "branch": "Ground Troops",
-      "quantity": "5",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-volvo-fl7",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-scania-r460",
       "branch": "Ground Troops",
-      "quantity": "3",
+      "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-oshkosh-hemtt",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-dongfeng-hemtt",
       "branch": "Ground Troops",
-      "quantity": "3",
+      "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-man-tg-mil",
       "branch": "Ground Troops",
-      "quantity": "unknown1432",
+      "quantity": "2864",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mercedes-benz-ng",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tatra-815",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-iveco-eurocargo",
       "branch": "Ground Troops",
-      "quantity": "196",
+      "quantity": "392",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-isuzu-f",
       "branch": "Ground Troops",
-      "quantity": "39",
+      "quantity": "78",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-deftech-handalan",
       "branch": "Ground Troops",
-      "quantity": "2,674",
+      "quantity": "5348",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-amdac",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mowag-duro-ii",
       "branch": "Ground Troops",
-      "quantity": "57",
+      "quantity": "114",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-pinzgauer-multi-purpose-vehicle",
       "branch": "Ground Troops",
-      "quantity": "330",
+      "quantity": "660",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-ford-f550",
       "branch": "Ground Troops",
-      "quantity": "18",
+      "quantity": "36",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mitsubishi-canter",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-land-rover-defender-110",
       "branch": "Ground Troops",
-      "quantity": "3,600",
+      "quantity": "7200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-deftech",
       "branch": "Ground Troops",
-      "quantity": "493",
+      "quantity": "986",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-toyota-hilux",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-isuzu-d-max",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mitsubishi-triton",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-ford-ranger",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-sj-09",
       "branch": "Ground Troops",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-powercraft-marine-mac",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-powecraft-marine-lcd",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mri-technologies-viper",
-      "branch": "Ground Troops",
-      "quantity": "10",
+      "branch": "Air Force",
+      "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mri-technologies-rover-stingray",
-      "branch": "Ground Troops",
-      "quantity": "10",
+      "branch": "Air Force",
+      "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mset-fic-alum-1300-rhfb",
-      "branch": "Ground Troops",
-      "quantity": "9",
+      "branch": "Air Force",
+      "quantity": "18",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mset-rigid-inflatable-boat-tornado",
       "branch": "Ground Troops",
-      "quantity": "12",
+      "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-offshore-raiding-craft",
       "branch": "Ground Troops",
-      "quantity": "14",
+      "quantity": "28",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-assault-boat",
       "branch": "Ground Troops",
-      "quantity": "100",
+      "quantity": "200",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-rxt-x-300cv",
       "branch": "Ground Troops",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-airlift-kaiman",
       "branch": "Ground Troops",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-flyeye",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-cw-25d",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-cw-15",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-cw-007",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-aerobo-wing-as-vto2",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "18",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-schiebel-camcopter-s-100",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-dji-matrice",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-dji-mavic",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-skyranger-r60",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -1505,259 +1538,259 @@
     {
       "equipmentId": "eq-agustawestland-aw109",
       "branch": "Air Force",
-      "quantity": "10",
+      "quantity": "20",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-agustawestland-aw149",
       "branch": "Air Force",
-      "quantity": "0+(4)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-perdana-menteri",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-maharaja-lela",
       "branch": "Navy",
-      "quantity": "0+(5)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-lekiu",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tunku",
       "branch": "Navy",
-      "quantity": "0+(3)",
+      "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-kasturi",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-laksamana",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-kedah",
       "branch": "Navy",
-      "quantity": "6",
+      "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-keris",
       "branch": "Navy",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-perdana",
       "branch": "Navy",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-handalan",
       "branch": "Navy",
-      "quantity": "3",
+      "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-jerung",
       "branch": "Navy",
-      "quantity": "5",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-kris",
       "branch": "Navy",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-sri-tiga",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-cb90",
       "branch": "Navy",
-      "quantity": "17",
+      "quantity": "34",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-g2000-fic-18m",
       "branch": "Navy",
-      "quantity": "19",
+      "quantity": "38",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-pengawal",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-sandakan-jaya-teknik-mpb",
       "branch": "Navy",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-ibrahim-ic-1170",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-rigid-hull-inflatable-boat",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-rxt-x-300cv",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mahamiru",
       "branch": "Navy",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-sri-indera-sakti",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-bunga-mas-lima",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tun-azizan",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-gagah-samudera",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-tunas-samudera",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mv-mega-bakti",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-perantau",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mv-dayang-sari",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-mv-aishah",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-amin-1600hsv",
       "branch": "Navy",
-      "quantity": "2",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-swift-sea-stalker",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-westland-lynx",
       "branch": "Air Force",
-      "quantity": "5",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-eurocopter-fennec",
       "branch": "Air Force",
-      "quantity": "4",
+      "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
       "equipmentId": "eq-agustawestland-aw139",
       "branch": "Air Force",
-      "quantity": "2+(2)",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -1784,7 +1817,7 @@
     },
     {
       "equipmentId": "eq-vera",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
@@ -1798,14 +1831,14 @@
     },
     {
       "equipmentId": "eq-eads",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-thales",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
@@ -1826,7 +1859,7 @@
     },
     {
       "equipmentId": "eq-alenia-marconi-dagger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
@@ -1840,7 +1873,7 @@
     },
     {
       "equipmentId": "eq-thales-squire",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
@@ -1861,14 +1894,14 @@
     },
     {
       "equipmentId": "eq-aselsan-askarad",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "7",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
       "equipmentId": "eq-sperry-marine-visionmaster",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
@@ -3366,7 +3399,7 @@
     },
     {
       "equipmentId": "eq-new-anti-submarine-warfare-helicopter-program",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "6 planned",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Navy)."
@@ -3375,39 +3408,39 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 16
+      "share": 19
     },
     {
       "country": "Germany",
-      "share": 10
+      "share": 11
     },
     {
       "country": "Malaysia",
-      "share": 8
+      "share": 7
     },
     {
-      "country": "United Kingdom",
+      "country": "Italy",
       "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 59
+      "share": 56
     }
   ],
   "rightTrack": {
     "score": 79,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 89,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 479 catalogued systems from 85 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 479 catalogued systems from 63 supplier nations, defence spending unreported (~$4.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Malaysian Armed Forces",
       "List of equipment of the Malaysian Army",

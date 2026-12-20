@@ -12,11 +12,39 @@
     "defenseBudget": "$89.0B",
     "budgetNumericBillions": 89,
     "gdpShare": "2.4% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "-0.9% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $89.0B (2.4% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 55.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 56.6
+    },
+    {
+      "year": "2020",
+      "amountBillions": 58.3
+    },
+    {
+      "year": "2021",
+      "amountBillions": 65.1
+    },
+    {
+      "year": "2022",
+      "amountBillions": 64
+    },
+    {
+      "year": "2023",
+      "amountBillions": 73.6
+    },
+    {
+      "year": "2024",
+      "amountBillions": 89.8
+    },
     {
       "year": "2025",
       "amountBillions": 89
@@ -26,21 +54,21 @@
     {
       "equipmentId": "eq-jet",
       "branch": "Air Force",
-      "quantity": "111",
+      "quantity": "158",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
     },
     {
       "equipmentId": "eq-propeller",
       "branch": "Air Force",
-      "quantity": "6",
+      "quantity": "11",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
     },
     {
       "equipmentId": "eq-rotorcraft",
       "branch": "Air Force",
-      "quantity": "36",
+      "quantity": "83",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
     },
@@ -54,41 +82,20 @@
     {
       "equipmentId": "eq-uav",
       "branch": "Air Force",
-      "quantity": "10",
+      "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
     },
     {
       "equipmentId": "eq-helicopter",
       "branch": "Air Force",
-      "quantity": "50",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-jet",
-      "branch": "Navy",
-      "quantity": "47",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-rotorcraft",
-      "branch": "Navy",
-      "quantity": "22",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-propeller",
-      "branch": "Navy",
-      "quantity": "5",
+      "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
     },
     {
       "equipmentId": "eq-rotorcraft-uav",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_Kingdom_military_aircraft)."
@@ -529,7 +536,7 @@
     },
     {
       "equipmentId": "eq-mtvr-medium-tactical-vehicle-replacement",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "354 tractor + 432 trailer",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
@@ -599,7 +606,7 @@
     },
     {
       "equipmentId": "eq-tpz-fuchs-tpz-transportpanzer",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_British_Army)."
@@ -1084,7 +1091,7 @@
   "suppliers": [
     {
       "country": "United Kingdom",
-      "share": 40
+      "share": 43
     },
     {
       "country": "United States",
@@ -1095,28 +1102,41 @@
       "share": 11
     },
     {
-      "country": "Soviet Union",
-      "share": 7
+      "country": "Sweden",
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 25
+      "share": 23
     }
   ],
   "rightTrack": {
     "score": 80,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 72,
     "forceBalance": 71,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 151 catalogued systems from 18 supplier nations, defence spending 2.4% of GDP (~$89.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 148 catalogued systems from 18 supplier nations, defence spending 2.4% of GDP (~$89.0B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-e5d66df66f17fadc",
+      "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+      "supplier": "BAE Systems",
+      "stage": "Signed",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-17",
+      "summary": "On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden’s new Luleå-class frigates. BAE Systems press release Supporting one of Sweden’s most significant naval capability investmen...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_active_United_Kingdom_military_aircraft",
       "List_of_equipment_of_the_British_Army",

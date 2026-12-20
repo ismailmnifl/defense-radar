@@ -12,11 +12,39 @@
     "defenseBudget": "$7.6B",
     "budgetNumericBillions": 7.6,
     "gdpShare": "0.8% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+16.9% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $7.6B (0.8% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 4.7
+    },
+    {
+      "year": "2019",
+      "amountBillions": 5
+    },
+    {
+      "year": "2020",
+      "amountBillions": 5.7
+    },
+    {
+      "year": "2021",
+      "amountBillions": 5.5
+    },
+    {
+      "year": "2022",
+      "amountBillions": 5.7
+    },
+    {
+      "year": "2023",
+      "amountBillions": 6.3
+    },
+    {
+      "year": "2024",
+      "amountBillions": 6.5
+    },
     {
       "year": "2025",
       "amountBillions": 7.6
@@ -1187,14 +1215,14 @@
     },
     {
       "equipmentId": "eq-mowag-eagle-v-6-6-aufkl-rungssystem-tasys",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2025",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-mowag-eagle-ii-aufkl-rungsfahrzeug-97-06",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1997",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -1299,21 +1327,21 @@
     },
     {
       "equipmentId": "eq-piranha-iiic-8-8",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2015",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-duro-iiip-duro-abc-nachweis-fahrzeug",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2015",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-acs-enok-5-4-radiometrie-wagen-l22-mercedes-benz-g280-cdi-4-",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -1467,7 +1495,7 @@
     },
     {
       "equipmentId": "eq-agf-serval-leicht-aufkl-rung-fahrzeug-06",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2007",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -2006,21 +2034,21 @@
     },
     {
       "equipmentId": "eq-wescam-mx-rsta-tasys",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-an-tps-75",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2004",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-an-tps-70",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1985",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -2034,7 +2062,7 @@
     },
     {
       "equipmentId": "eq-hensoldt-asr-s-flugplatz-luftraum-berwachungsradar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -2055,7 +2083,7 @@
     },
     {
       "equipmentId": "eq-an-ppq-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2002",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -2195,7 +2223,7 @@
     },
     {
       "equipmentId": "eq-thales-gm200-mm-a",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -2230,7 +2258,7 @@
     },
     {
       "equipmentId": "eq-an-mpq-65a",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "5",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
@@ -2358,18 +2386,18 @@
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 330 catalogued systems from 56 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 330 catalogued systems from 52 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_aircraft_of_the_Swiss_Air_Force",
       "List_of_equipment_of_the_Swiss_Army"

@@ -12,11 +12,39 @@
     "defenseBudget": "$35.3B",
     "budgetNumericBillions": 35.3,
     "gdpShare": "1.9% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+3.2% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $35.3B (1.9% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 26.8
+    },
+    {
+      "year": "2019",
+      "amountBillions": 26.1
+    },
+    {
+      "year": "2020",
+      "amountBillions": 27.3
+    },
+    {
+      "year": "2021",
+      "amountBillions": 32.7
+    },
+    {
+      "year": "2022",
+      "amountBillions": 32.4
+    },
+    {
+      "year": "2023",
+      "amountBillions": 32.4
+    },
+    {
+      "year": "2024",
+      "amountBillions": 34.2
+    },
     {
       "year": "2025",
       "amountBillions": 35.3
@@ -599,140 +627,140 @@
     },
     {
       "equipmentId": "eq-fairey-iiid",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-supermarine-seagull",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-supermarine-southampton",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-supermarine-walrus-seagull-v",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-short-s-23-empire",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-short-s-26-g-flying-boat",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-short-sunderland",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-consolidated-catalina",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-fairey-swordfish",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-vought-kingfisher",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-lockheed-neptune",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-lockheed-p-3-orion",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-lockheed-ap-3c-orion",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-boeing-p-8-poseidon",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-hawker-audax",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-westland-lysander",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-piper-cub",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-taylorcraft-auster-aop",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-stinson-sentinel",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
       "equipmentId": "eq-cessna-180",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
@@ -852,7 +880,7 @@
     {
       "equipmentId": "eq-hawker-siddeley-hs-748",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "1967",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
@@ -1510,7 +1538,7 @@
     {
       "equipmentId": "eq-agustawestland-aw139",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
@@ -1767,268 +1795,79 @@
       "note": "Synced from Wikipedia (List of aircraft of the Royal Australian Air Force)."
     },
     {
-      "equipmentId": "eq-hmas-adelaide",
+      "equipmentId": "eq-canberra",
+      "branch": "Air Force",
+      "quantity": "2 in service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-armidale",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-arafura",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-albany",
+      "equipmentId": "eq-anzac",
+      "branch": "Navy",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-hobart",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-cape",
+      "branch": "Navy",
+      "quantity": "8084",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-bay",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-arafura",
+      "equipmentId": "eq-collins",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-huon",
+      "branch": "Navy",
+      "quantity": "2 in service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-leeuwin",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-arunta",
+      "equipmentId": "eq-supply",
       "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-ballarat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bathurst",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-brisbane",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-canberra",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cape-capricorn",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cape-naturaliste",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cape-pillar",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cape-schanck",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cape-solander",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cape-woolamai",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-childers",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-choules",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-collins",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-dechaineux",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-diamantina",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-farncomb",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-hobart",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-leeuwin",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-parramatta",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-perth",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-rankin",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-sheean",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-stalwart",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-stuart",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-supply",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-sydney",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-toowoomba",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-waller",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-warramunga",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-yarra",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-adv-cape-fourcroy",
-      "branch": "Navy",
-      "quantity": "2017",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-adv-cape-inscription",
-      "branch": "Navy",
-      "quantity": "2017",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-adv-cape-otway",
-      "branch": "Navy",
-      "quantity": "2022",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-adv-cape-peron",
-      "branch": "Navy",
-      "quantity": "2022",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
@@ -2089,42 +1928,28 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-aase-maersk",
+      "equipmentId": "eq-auxiliary-vessel",
+      "branch": "Navy",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-jan-van-amstel",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-abraham-crijnssen",
+      "equipmentId": "eq-attack",
       "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-acute",
-      "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
       "equipmentId": "eq-hmas-adele",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-adroit",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-advance",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2145,170 +1970,9 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-air-bird",
+      "equipmentId": "eq-air-sea-search-and-rescue-vessel",
       "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-chief",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-clan",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-cloud",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-faith",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-foam",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-guide",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-hope",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-host",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-master",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-mercy",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-mist",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-nymph",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-rest",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-sailor",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-save",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-sense",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-spray",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-sprite",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-trail",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-view",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-watch",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-air-wave",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-aitape",
-      "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
@@ -2321,13 +1985,6 @@
     },
     {
       "equipmentId": "eq-hmas-alatna",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-alacrity",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2348,28 +2005,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-alfie-cam",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-allenwood",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-alvina",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-amohine",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2390,70 +2026,21 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-anzac",
+      "equipmentId": "eq-parker",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-aorangi",
+      "equipmentId": "eq-bathurst",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "30",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-ararat",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-archer",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-ardent",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-armidale",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-arrow",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-assail",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-attack",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-australia",
+      "equipmentId": "eq-indefatigable",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2474,112 +2061,35 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-aware",
+      "equipmentId": "eq-balikpapan",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
+    },
+    {
+      "equipmentId": "eq-bandicoot",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-balikpapan",
+      "equipmentId": "eq-explorer",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-msa-bandicoot",
+      "equipmentId": "eq-river",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-bandolier",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-banks",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-baralaba",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-barbette",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-barcoo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-barcoo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-barricade",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-barwon",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bass",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bataan",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bayonet",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-benalla",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bendigo",
+      "equipmentId": "eq-tribal",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2614,21 +2124,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-betano",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-biloela",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bingera",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2642,21 +2138,14 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-bishopdale",
+      "equipmentId": "eq-dale",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-black-snake",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bombard",
+      "equipmentId": "eq-snake",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2684,21 +2173,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-boronia",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bowen",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-brolga",
+      "equipmentId": "eq-wattle",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2719,48 +2194,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-broome",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-brunei",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-buccaneer",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-buna",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bunbury",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-bundaberg",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-bungaree",
       "branch": "Navy",
       "quantity": "In Service",
@@ -2768,28 +2201,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-burdekin",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-burnie",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-burra-bra",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-cairns",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2852,13 +2264,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-castlemaine",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-cerberus",
       "branch": "Navy",
       "quantity": "In Service",
@@ -2866,35 +2271,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-cessnock",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmvs-childers",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-colac",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-condamine",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-coogee",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2922,13 +2299,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-cootamundra",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-countess-of-hopetoun",
       "branch": "Navy",
       "quantity": "In Service",
@@ -2936,42 +2306,14 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-cowra",
+      "equipmentId": "eq-ton",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-culgoa",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-curlew",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-darwin",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-deloraine",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-derwent",
+      "equipmentId": "eq-adelaide",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -2985,21 +2327,14 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-doomba",
+      "equipmentId": "eq-hunt",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-dubbo",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-duchess",
+      "equipmentId": "eq-daring",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3013,13 +2348,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-echuca",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-eduardo",
       "branch": "Navy",
       "quantity": "In Service",
@@ -3027,14 +2355,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-elwing",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-encounter",
+      "equipmentId": "eq-challenger",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3048,13 +2369,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-esturia",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-falie",
       "branch": "Navy",
       "quantity": "In Service",
@@ -3062,14 +2376,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-falkefjell",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-fantome",
+      "equipmentId": "eq-cadmus",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3104,27 +2411,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-fremantle",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-gascoyne",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-gawler",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-gayundah",
       "branch": "Navy",
       "quantity": "In Service",
@@ -3132,35 +2418,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-geelong",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-geraldton",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-geranium",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-gladstone",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-glenelg",
+      "equipmentId": "eq-arabis",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3195,13 +2453,6 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-goulburn",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-grantala",
       "branch": "Navy",
       "quantity": "In Service",
@@ -3209,42 +2460,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-gull",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-gumleaf",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
       "equipmentId": "eq-hmas-gunbar",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-gunundaal",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-msa-gunundaal",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-gympie",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3259,13 +2475,6 @@
     },
     {
       "equipmentId": "eq-hmas-hawk",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-hawkesbury",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3398,21 +2607,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-heros",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-horsham",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-huon",
+      "equipmentId": "eq-rescue-saint",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3420,20 +2615,6 @@
     },
     {
       "equipmentId": "eq-hmas-ibis",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-inverell",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-ipswich",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3496,21 +2677,7 @@
       "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
     },
     {
-      "equipmentId": "eq-hmas-john-oxley",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-junee",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of ships of the Royal Australian Navy)."
-    },
-    {
-      "equipmentId": "eq-hmas-k9",
+      "equipmentId": "eq-k-viii",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3791,14 +2958,14 @@
     },
     {
       "equipmentId": "eq-aslav",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "257",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
     },
     {
       "equipmentId": "eq-boxer-crv",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "25 (+186 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
@@ -3952,28 +3119,28 @@
     },
     {
       "equipmentId": "eq-pd-100-black-hornet",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
     },
     {
       "equipmentId": "eq-a61-integrator",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
     },
     {
       "equipmentId": "eq-rq-12a-wasp-ae",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
     },
     {
       "equipmentId": "eq-teal-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Australian Army)."
@@ -4000,11 +3167,11 @@
     },
     {
       "country": "United Kingdom",
-      "share": 30
+      "share": 29
     },
     {
       "country": "Australia",
-      "share": 8
+      "share": 7
     },
     {
       "country": "France",
@@ -4012,23 +3179,23 @@
     },
     {
       "country": "Other suppliers",
-      "share": 19
+      "share": 21
     }
   ],
   "rightTrack": {
-    "score": 89,
-    "status": "On Track",
-    "modernization": 91,
+    "score": 88,
+    "status": "Accelerating",
+    "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 567 catalogued systems from 34 supplier nations, defence spending 1.9% of GDP (~$35.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 444 catalogued systems from 38 supplier nations, defence spending 1.9% of GDP (~$35.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of aircraft of the Royal Australian Air Force",
       "List of ships of the Royal Australian Navy",

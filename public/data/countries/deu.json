@@ -5,21 +5,49 @@
   "region": "Western Europe",
   "globalRank": 12,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/1280px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Leopard_2_A5_ADGUS_equipped_Letzlingen_2015.jpg/1280px-Leopard_2_A5_ADGUS_equipped_Letzlingen_2015.jpg",
   "activePersonnel": "179,850",
   "activePersonnelNum": 179850,
   "economy": {
-    "defenseBudget": "$114.0B",
-    "budgetNumericBillions": 114,
+    "defenseBudget": "$113.6B",
+    "budgetNumericBillions": 113.6,
     "gdpShare": "2.3% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
-    "summary": "SIPRI military expenditure for 2025: $114.0B (2.3% of GDP)."
+    "budgetTrend": "+31.9% YoY",
+    "economicHealth": "Strong",
+    "summary": "SIPRI military expenditure for 2025: $113.6B (2.3% of GDP)."
   },
   "budgetHistory": [
     {
+      "year": "2018",
+      "amountBillions": 46.5
+    },
+    {
+      "year": "2019",
+      "amountBillions": 49.1
+    },
+    {
+      "year": "2020",
+      "amountBillions": 53.4
+    },
+    {
+      "year": "2021",
+      "amountBillions": 56.5
+    },
+    {
+      "year": "2022",
+      "amountBillions": 56.1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 68.6
+    },
+    {
+      "year": "2024",
+      "amountBillions": 86.1
+    },
+    {
       "year": "2025",
-      "amountBillions": 114
+      "amountBillions": 113.6
     }
   ],
   "inventory": [
@@ -1089,7 +1117,7 @@
     },
     {
       "equipmentId": "eq-fennek",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "217",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_modern_equipment_of_the_German_Army)."
@@ -1866,28 +1894,28 @@
     },
     {
       "equipmentId": "eq-abra-radar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "35",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_modern_equipment_of_the_German_Army)."
     },
     {
       "equipmentId": "eq-para",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_modern_equipment_of_the_German_Army)."
     },
     {
       "equipmentId": "eq-bor-a-550",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_modern_equipment_of_the_German_Army)."
     },
     {
       "equipmentId": "eq-bar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "69",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_modern_equipment_of_the_German_Army)."
@@ -2091,7 +2119,7 @@
     {
       "equipmentId": "eq-braunschweig-type-k130-batch-2",
       "branch": "Navy",
-      "quantity": "1 (+4 under construction)",
+      "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
     },
@@ -2399,7 +2427,7 @@
     {
       "equipmentId": "eq-type-212cd",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
     },
@@ -2440,7 +2468,7 @@
     },
     {
       "equipmentId": "eq-meko-a-200-deu-type-f128",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_German_Navy_ships)."
@@ -2568,7 +2596,7 @@
   "suppliers": [
     {
       "country": "Germany",
-      "share": 43
+      "share": 44
     },
     {
       "country": "United States",
@@ -2576,7 +2604,7 @@
     },
     {
       "country": "West Germany",
-      "share": 4
+      "share": 3
     },
     {
       "country": "–",
@@ -2589,12 +2617,12 @@
   ],
   "rightTrack": {
     "score": 88,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 85,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 363 catalogued systems from 78 supplier nations, defence spending 2.3% of GDP (~$114.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 363 catalogued systems from 76 supplier nations, defence spending 2.3% of GDP (~$113.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -2610,6 +2638,18 @@
       "source": "The Defense Post"
     },
     {
+      "id": "news-rss-9d7b8ce49e6ace0b",
+      "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-18",
+      "summary": "The German-designed GMF140 would be more heavily armed than the canceled Constellation class and far more so than the new FF(X). The post German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan app...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
+    {
       "id": "news-rss-2c5e510daee89c95",
       "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
       "supplier": "The War Zone",
@@ -2617,15 +2657,15 @@
       "value": "Undisclosed",
       "branch": "Ground Troops",
       "date": "2026-12-18",
-      "summary": "Upgraded truck-mounted Patriot systems offer increasingly vital benefits in terms of tactical flexibility and survivability. The post Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian &#8216;SAMbus...",
+      "summary": "Upgraded truck-mounted Patriot systems offer increasingly vital benefits in terms of tactical flexibility and survivability. The post Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tac...",
       "confidence": "Confirmed",
       "source": "The War Zone"
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "German_Air_Force",
       "List_of_modern_equipment_of_the_German_Army",

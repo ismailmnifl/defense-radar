@@ -9,14 +9,47 @@
   "activePersonnel": "143,000",
   "activePersonnelNum": 143000,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$2.1B",
+    "budgetNumericBillions": 2.1,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+90.9% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $2.1B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 2.1
+    },
+    {
+      "year": "2019",
+      "amountBillions": 2.2
+    },
+    {
+      "year": "2020",
+      "amountBillions": 2.7
+    },
+    {
+      "year": "2021",
+      "amountBillions": 4.4
+    },
+    {
+      "year": "2022",
+      "amountBillions": 3.1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.1
+    },
+    {
+      "year": "2024",
+      "amountBillions": 1.1
+    },
+    {
+      "year": "2025",
+      "amountBillions": 2.1
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-m14-pattern-camouflage",
@@ -335,14 +368,14 @@
     },
     {
       "equipmentId": "eq-fv101-scorpion",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "157",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
     },
     {
       "equipmentId": "eq-fv107-scimitar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Nigerian Army)."
@@ -707,7 +740,7 @@
     {
       "equipmentId": "eq-alti-transition",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "13",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Air Force)."
     },
@@ -1014,42 +1047,35 @@
     },
     {
       "equipmentId": "eq-agustawestland-aw109",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Navy)."
     },
     {
       "equipmentId": "eq-aw139",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Navy)."
     },
     {
       "equipmentId": "eq-ar-500b",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Navy)."
     },
     {
-      "equipmentId": "eq-alti-transition",
-      "branch": "Navy",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Nigerian Navy)."
-    },
-    {
       "equipmentId": "eq-ads-aerostar",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Navy)."
     },
     {
       "equipmentId": "eq-remoeye-002bs",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Nigerian Navy)."
@@ -1057,24 +1083,24 @@
   ],
   "suppliers": [
     {
+      "country": "China",
+      "share": 10
+    },
+    {
       "country": "Nigeria",
       "share": 9
     },
     {
-      "country": "China",
-      "share": 9
-    },
-    {
       "country": "France",
-      "share": 9
+      "share": 8
     },
     {
-      "country": "United Kingdom",
-      "share": 7
+      "country": "United States",
+      "share": 8
     },
     {
       "country": "Other suppliers",
-      "share": 66
+      "share": 65
     }
   ],
   "rightTrack": {
@@ -1084,13 +1110,13 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 148 catalogued systems from 55 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 147 catalogued systems from 45 supplier nations, defence spending unreported (~$2.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Nigerian Army",
       "Nigerian Air Force",

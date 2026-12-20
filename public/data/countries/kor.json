@@ -12,11 +12,39 @@
     "defenseBudget": "$47.8B",
     "budgetNumericBillions": 47.8,
     "gdpShare": "2.6% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+0.4% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $47.8B (2.6% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 43.1
+    },
+    {
+      "year": "2019",
+      "amountBillions": 44.1
+    },
+    {
+      "year": "2020",
+      "amountBillions": 46.1
+    },
+    {
+      "year": "2021",
+      "amountBillions": 50.9
+    },
+    {
+      "year": "2022",
+      "amountBillions": 46.4
+    },
+    {
+      "year": "2023",
+      "amountBillions": 47.8
+    },
+    {
+      "year": "2024",
+      "amountBillions": 47.6
+    },
     {
       "year": "2025",
       "amountBillions": 47.8
@@ -760,7 +788,7 @@
     },
     {
       "equipmentId": "eq-bmp-3",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "33 BMP-3F37 BMP-3M",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
@@ -774,7 +802,7 @@
     },
     {
       "equipmentId": "eq-k216k221k255k277",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "≈800",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
@@ -1012,7 +1040,7 @@
     },
     {
       "equipmentId": "eq-arc-900k",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
@@ -1096,7 +1124,7 @@
     },
     {
       "equipmentId": "eq-tmmr",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
@@ -2407,33 +2435,33 @@
   "suppliers": [
     {
       "country": "South Korea",
-      "share": 27
+      "share": 26
     },
     {
       "country": "United States",
-      "share": 11
-    },
-    {
-      "country": "Daewoo Precision Industries",
-      "share": 3
+      "share": 16
     },
     {
       "country": "United States / South Korea",
       "share": 3
     },
     {
+      "country": "Republic of Korea",
+      "share": 2
+    },
+    {
       "country": "Other suppliers",
-      "share": 56
+      "share": 53
     }
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 340 catalogued systems from 102 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 340 catalogued systems from 105 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -2450,9 +2478,9 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Republic_of_Korea_Air_Force",
       "List_of_equipment_of_the_Republic_of_Korea_Army",

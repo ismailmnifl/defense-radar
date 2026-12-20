@@ -9,19 +9,52 @@
   "activePersonnel": "26,050",
   "activePersonnelNum": 26050,
   "economy": {
-    "defenseBudget": "Pending",
-    "budgetNumericBillions": 0,
+    "defenseBudget": "$5.9B",
+    "budgetNumericBillions": 5.9,
     "gdpShare": "Pending",
-    "budgetTrend": "Pending",
+    "budgetTrend": "+31.1% YoY",
     "economicHealth": "Stable",
-    "summary": "Budget data pending from SIPRI-based sources."
+    "summary": "SIPRI military expenditure for 2025: $5.9B."
   },
-  "budgetHistory": [],
+  "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 3.4
+    },
+    {
+      "year": "2019",
+      "amountBillions": 3.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 3.3
+    },
+    {
+      "year": "2021",
+      "amountBillions": 3.9
+    },
+    {
+      "year": "2022",
+      "amountBillions": 3.5
+    },
+    {
+      "year": "2023",
+      "amountBillions": 3.5
+    },
+    {
+      "year": "2024",
+      "amountBillions": 4.5
+    },
+    {
+      "year": "2025",
+      "amountBillions": 5.9
+    }
+  ],
   "inventory": [
     {
       "equipmentId": "eq-de-havilland-dh-82-tiger-moth",
       "branch": "Air Force",
-      "quantity": "1952",
+      "quantity": "3886",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -168,7 +201,7 @@
     {
       "equipmentId": "eq-de-havilland-dh-89a-dragon-rapide",
       "branch": "Air Force",
-      "quantity": "1952",
+      "quantity": "3902",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -189,7 +222,7 @@
     {
       "equipmentId": "eq-piper-pa-18-l-21-b-super-cub",
       "branch": "Air Force",
-      "quantity": "1955",
+      "quantity": "3907",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -735,8 +768,8 @@
     {
       "equipmentId": "eq-sikorsky-uh-60-black-hawk",
       "branch": "Air Force",
-      "quantity": "2023",
-      "status": "Active",
+      "quantity": "4050",
+      "status": "On Order",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
@@ -775,79 +808,72 @@
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
-      "equipmentId": "eq-piper-pa-18-l-21-b-super-cub",
-      "branch": "Ground Troops",
-      "quantity": "1952",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
-    },
-    {
       "equipmentId": "eq-griffon-aerospace-mqm-170-outlaw",
-      "branch": "Ground Troops",
-      "quantity": "2012",
+      "branch": "Air Force",
+      "quantity": "2013",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-dji-mavic-pro",
-      "branch": "Ground Troops",
-      "quantity": "2018",
+      "branch": "Air Force",
+      "quantity": "2020",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-aerovironment-rq-11-raven",
-      "branch": "Ground Troops",
-      "quantity": "2019",
+      "branch": "Air Force",
+      "quantity": "2031",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-sensefly-ebee-x",
-      "branch": "Ground Troops",
-      "quantity": "2020",
+      "branch": "Air Force",
+      "quantity": "2021",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-dji-matrice-300-rtk",
-      "branch": "Ground Troops",
-      "quantity": "2020",
+      "branch": "Air Force",
+      "quantity": "2021",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-myflydream-nimbus-tricopter-1800",
-      "branch": "Ground Troops",
-      "quantity": "2020",
+      "branch": "Air Force",
+      "quantity": "2032",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-parrot-anafi",
-      "branch": "Ground Troops",
-      "quantity": "2022",
+      "branch": "Air Force",
+      "quantity": "2023",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-microuav",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2022",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-autel-evo-ii-dual-640t-enterprise-v2",
-      "branch": "Ground Troops",
-      "quantity": "2023",
+      "branch": "Air Force",
+      "quantity": "4047",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
       "equipmentId": "eq-beyond-vision-bvq418",
-      "branch": "Ground Troops",
-      "quantity": "2024",
+      "branch": "Air Force",
+      "quantity": "2025",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -855,13 +881,6 @@
       "equipmentId": "eq-tekever-ar4",
       "branch": "Air Force",
       "quantity": "2014",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-dji-mavic-pro",
-      "branch": "Air Force",
-      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -1043,7 +1062,7 @@
     {
       "equipmentId": "eq-de-havilland-dh-82a-tiger-moth",
       "branch": "Air Force",
-      "quantity": "1943",
+      "quantity": "1944",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -1092,14 +1111,7 @@
     {
       "equipmentId": "eq-beyond-vision-heifu",
       "branch": "Air Force",
-      "quantity": "2023",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-autel-evo-ii-dual-640t-enterprise-v2",
-      "branch": "Air Force",
-      "quantity": "2023",
+      "quantity": "2024",
       "status": "Active",
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
@@ -1973,7 +1985,7 @@
     },
     {
       "equipmentId": "eq-an-pps5-b",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -1987,7 +1999,7 @@
     },
     {
       "equipmentId": "eq-ratac-s",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -2057,14 +2069,14 @@
     },
     {
       "equipmentId": "eq-commando-v-150",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "15",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
       "equipmentId": "eq-pandur-ii-rec-reconnaissance",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -2260,7 +2272,7 @@
     },
     {
       "equipmentId": "eq-iveco-40-10",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -2302,7 +2314,7 @@
     },
     {
       "equipmentId": "eq-4-4-armoured-communications-truck",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -2316,7 +2328,7 @@
     },
     {
       "equipmentId": "eq-6-6-armoured-truck",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -2967,7 +2979,7 @@
     },
     {
       "equipmentId": "eq-thales-ground-master-200",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1 + 1 on order",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -3036,23 +3048,9 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-aerovironment-rq-11-raven",
-      "branch": "Air Force",
-      "quantity": "12 systems36 aircraft",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
       "equipmentId": "eq-skydio-x10d",
       "branch": "Air Force",
       "quantity": "40",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
-      "equipmentId": "eq-parrot-anafi",
-      "branch": "Air Force",
-      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
@@ -3085,21 +3083,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-myflydream-nimbus-tricopter-1800",
-      "branch": "Air Force",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
       "equipmentId": "eq-autel-dragonfish",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
-      "equipmentId": "eq-dji-matrice-300-rtk",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -3134,13 +3118,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-beyond-vision-bvq418",
-      "branch": "Air Force",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
       "equipmentId": "eq-raven",
       "branch": "Air Force",
       "quantity": "1",
@@ -3148,23 +3125,9 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-griffon-aerospace-mqm-170-outlaw",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
       "equipmentId": "eq-ads-garajau",
       "branch": "Air Force",
       "quantity": "6",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
-    },
-    {
-      "equipmentId": "eq-sensefly-ebee-x",
-      "branch": "Air Force",
-      "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
@@ -3184,14 +3147,14 @@
     },
     {
       "equipmentId": "eq-mercury-500",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
       "equipmentId": "eq-vanguard-marine",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
@@ -3200,7 +3163,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 12
+      "share": 13
     },
     {
       "country": "USA",
@@ -3212,27 +3175,40 @@
     },
     {
       "country": "UK",
-      "share": 10
+      "share": 11
     },
     {
       "country": "Other suppliers",
-      "share": 56
+      "share": 54
     }
   ],
   "rightTrack": {
     "score": 78,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 454 catalogued systems from 72 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 444 catalogued systems from 62 supplier nations, defence spending unreported (~$5.9B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-bcb637fb190b7687",
+      "title": "Portugal Orders Uncrewed MV7 Vessels to Test Sub-Hunting and Surveillance",
+      "supplier": "The Defense Post",
+      "stage": "Signed",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-20",
+      "summary": "Portugal’s navy has bought two uncrewed surface vessels from the local arm of Ukraine’s Uforce to test them for surveillance and anti-submarine roles, ECO reported. The post Portugal Orders Uncrewed MV7 Vessels to Test S...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T14:19:46.939Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of aircraft of the Portuguese Armed Forces",
       "List of equipment of the Portuguese Army"

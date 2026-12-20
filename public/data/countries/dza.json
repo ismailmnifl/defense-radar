@@ -12,11 +12,39 @@
     "defenseBudget": "$25.4B",
     "budgetNumericBillions": 25.4,
     "gdpShare": "8.8% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+16.5% YoY",
+    "economicHealth": "Strained",
     "summary": "SIPRI military expenditure for 2025: $25.4B (8.8% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 9.6
+    },
+    {
+      "year": "2019",
+      "amountBillions": 10.3
+    },
+    {
+      "year": "2020",
+      "amountBillions": 9.7
+    },
+    {
+      "year": "2021",
+      "amountBillions": 9.1
+    },
+    {
+      "year": "2022",
+      "amountBillions": 9.1
+    },
+    {
+      "year": "2023",
+      "amountBillions": 18.3
+    },
+    {
+      "year": "2024",
+      "amountBillions": 21.8
+    },
     {
       "year": "2025",
       "amountBillions": 25.4
@@ -88,7 +116,7 @@
     },
     {
       "equipmentId": "eq-brdm-2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "26",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
@@ -845,7 +873,7 @@
     {
       "equipmentId": "eq-ch-4",
       "branch": "Air Force",
-      "quantity": "10",
+      "quantity": "11",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Algerian Land Forces)."
     },
@@ -1146,7 +1174,7 @@
     {
       "equipmentId": "eq-agustawestland-aw139",
       "branch": "Air Force",
-      "quantity": "11",
+      "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (Algerian Air Force)."
     },
@@ -1434,11 +1462,11 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 23
+      "share": 27
     },
     {
       "country": "Russia",
-      "share": 15
+      "share": 14
     },
     {
       "country": "China",
@@ -1450,7 +1478,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 45
+      "share": 42
     }
   ],
   "rightTrack": {
@@ -1460,13 +1488,13 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 58 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 50 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Algerian Land Forces",
       "Algerian Air Force",

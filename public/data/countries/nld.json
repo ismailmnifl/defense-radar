@@ -12,11 +12,39 @@
     "defenseBudget": "$28.9B",
     "budgetNumericBillions": 28.9,
     "gdpShare": "2.2% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+22.5% YoY",
+    "economicHealth": "Strong",
     "summary": "SIPRI military expenditure for 2025: $28.9B (2.2% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 11.1
+    },
+    {
+      "year": "2019",
+      "amountBillions": 12
+    },
+    {
+      "year": "2020",
+      "amountBillions": 13.1
+    },
+    {
+      "year": "2021",
+      "amountBillions": 14.4
+    },
+    {
+      "year": "2022",
+      "amountBillions": 13.6
+    },
+    {
+      "year": "2023",
+      "amountBillions": 16.6
+    },
+    {
+      "year": "2024",
+      "amountBillions": 23.6
+    },
     {
       "year": "2025",
       "amountBillions": 28.9
@@ -46,7 +74,7 @@
     },
     {
       "equipmentId": "eq-airbus-a330-mrtt",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "10 (+2 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
@@ -67,7 +95,7 @@
     },
     {
       "equipmentId": "eq-c-390-millennium",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "0 (+ 5 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
@@ -501,7 +529,7 @@
     },
     {
       "equipmentId": "eq-plyca",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
@@ -515,7 +543,7 @@
     },
     {
       "equipmentId": "eq-t",
-      "branch": "Navy",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
@@ -628,7 +656,7 @@
     {
       "equipmentId": "eq-arie-visser",
       "branch": "Navy",
-      "quantity": "10",
+      "quantity": "2009",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
@@ -1782,14 +1810,14 @@
     },
     {
       "equipmentId": "eq-fennek",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "345",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     },
     {
       "equipmentId": "eq-tpz-fuchs",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
@@ -2012,7 +2040,7 @@
       "share": 7
     },
     {
-      "country": "France",
+      "country": "United Kingdom",
       "share": 3
     },
     {
@@ -2022,18 +2050,31 @@
   ],
   "rightTrack": {
     "score": 87,
-    "status": "On Track",
+    "status": "Accelerating",
     "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 282 catalogued systems from 82 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 282 catalogued systems from 80 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-986410b2ab7e71e8",
+      "title": "Netherlands Orders GDELS M3 Amphibious Bridges for Its Army",
+      "supplier": "General Dynamics",
+      "stage": "Signed",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-20",
+      "summary": "The Netherlands has ordered amphibious bridge and ferry vehicles from General Dynamics European Land Systems, giving its army a mobile way to move tanks and troops across rivers. The post Netherlands Orders GDELS M3 Amph...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Royal Netherlands Air and Space Force",
       "List of active Royal Netherlands Navy ships",

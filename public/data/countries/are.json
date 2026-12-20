@@ -734,7 +734,7 @@
     },
     {
       "equipmentId": "eq-bmp-3",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "652",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the United Arab Emirates Army)."
@@ -846,7 +846,7 @@
     },
     {
       "equipmentId": "eq-tatra-t-815",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the United Arab Emirates Army)."
@@ -862,7 +862,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 23
+      "share": 27
     },
     {
       "country": "United Arab Emirates",
@@ -874,11 +874,11 @@
     },
     {
       "country": "Germany",
-      "share": 8
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 46
     }
   ],
   "rightTrack": {
@@ -888,13 +888,13 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 120 catalogued systems from 44 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 120 catalogued systems from 37 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "United Arab Emirates Air Force",
       "United Arab Emirates Navy",

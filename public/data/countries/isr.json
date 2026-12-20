@@ -12,11 +12,39 @@
     "defenseBudget": "$48.3B",
     "budgetNumericBillions": 48.3,
     "gdpShare": "7.8% of GDP",
-    "budgetTrend": "Pending",
-    "economicHealth": "Stable",
+    "budgetTrend": "+5.2% YoY",
+    "economicHealth": "Strained",
     "summary": "SIPRI military expenditure for 2025: $48.3B (7.8% of GDP)."
   },
   "budgetHistory": [
+    {
+      "year": "2018",
+      "amountBillions": 19.3
+    },
+    {
+      "year": "2019",
+      "amountBillions": 19.8
+    },
+    {
+      "year": "2020",
+      "amountBillions": 21
+    },
+    {
+      "year": "2021",
+      "amountBillions": 23.6
+    },
+    {
+      "year": "2022",
+      "amountBillions": 22.8
+    },
+    {
+      "year": "2023",
+      "amountBillions": 27.1
+    },
+    {
+      "year": "2024",
+      "amountBillions": 45.9
+    },
     {
       "year": "2025",
       "amountBillions": 48.3
@@ -222,7 +250,7 @@
     {
       "equipmentId": "eq-beechcraft-bonanza",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -236,7 +264,7 @@
     {
       "equipmentId": "eq-beechcraft-super-king-air",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "30",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -250,7 +278,7 @@
     {
       "equipmentId": "eq-boeing-707",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -404,14 +432,14 @@
     {
       "equipmentId": "eq-lockheed-c-130-hercules",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "13",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
     {
       "equipmentId": "eq-lockheed-martin-c-130j-super-hercules",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -537,7 +565,7 @@
     {
       "equipmentId": "eq-alenia-aermacchi-m-346-master",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -579,7 +607,7 @@
     {
       "equipmentId": "eq-grob-g-120",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "28",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -656,7 +684,7 @@
     {
       "equipmentId": "eq-bell-206",
       "branch": "Air Force",
-      "quantity": "In Service",
+      "quantity": "2 in service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_aircraft_of_the_Israeli_Air_Force)."
     },
@@ -1852,7 +1880,7 @@
     },
     {
       "equipmentId": "eq-nagmapop",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Israel_Defense_Forces)."
@@ -2210,19 +2238,19 @@
   ],
   "suppliers": [
     {
-      "country": "Israel",
-      "share": 32
+      "country": "United States",
+      "share": 35
     },
     {
-      "country": "United States",
-      "share": 32
+      "country": "Israel",
+      "share": 30
     },
     {
       "country": "United States / Israel",
-      "share": 5
+      "share": 4
     },
     {
-      "country": "United Kingdom / Israel",
+      "country": "Germany",
       "share": 3
     },
     {
@@ -2237,13 +2265,26 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 312 catalogued systems from 37 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 312 catalogued systems from 34 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-cadd92c17122c8f1",
+      "title": "Israel Picks Builder for $105.5-Million Navy Base in Eilat",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-20",
+      "summary": "Israel has picked a contractor to build a new navy base in Eilat, a project the defense ministry said would strengthen its response in the Red Sea. The post Israel Picks Builder for $105.5-Million Navy Base in Eilat appe...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T22:43:13.049Z",
+  "generatedAt": "2026-12-20T13:42:52.252Z",
   "sources": {
-    "budget": "SIPRI via Wikipedia military expenditure lists",
+    "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List_of_aircraft_of_the_Israeli_Air_Force",
       "List_of_ships_of_the_Israeli_Navy",
