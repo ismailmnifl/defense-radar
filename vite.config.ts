@@ -1,12 +1,37 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { CONTENT_SECURITY_POLICY } from './src/lib/security.ts'
+
+/**
+ * Inject the CSP meta tag into the production HTML only: Vite's dev client
+ * (inline scripts, websockets) is not meant to run under the strict policy.
+ */
+function injectContentSecurityPolicy(): Plugin {
+  return {
+    name: 'inject-csp',
+    apply: 'build',
+    transformIndexHtml() {
+      return [
+        {
+          tag: 'meta',
+          attrs: {
+            'http-equiv': 'Content-Security-Policy',
+            content: CONTENT_SECURITY_POLICY,
+          },
+          injectTo: 'head-prepend',
+        },
+      ]
+    },
+  }
+}
 
 export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    injectContentSecurityPolicy(),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],

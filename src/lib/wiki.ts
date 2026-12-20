@@ -1,3 +1,24 @@
+import { z } from 'zod';
+
+const SummaryResponseSchema = z.object({
+  extract: z.string().optional(),
+  originalimage: z.object({ source: z.string().optional() }).optional(),
+  thumbnail: z.object({ source: z.string().optional() }).optional(),
+  content_urls: z
+    .object({
+      desktop: z.object({ page: z.string().optional() }).optional(),
+    })
+    .optional(),
+});
+
+const SearchResponseSchema = z.object({
+  query: z
+    .object({
+      search: z.array(z.object({ title: z.string() })).optional(),
+    })
+    .optional(),
+});
+
 export interface WikiSummary {
   extract?: string;
   imageUrl?: string;
@@ -25,7 +46,8 @@ async function fetchSummary(title: string): Promise<{
     )}`
   );
   if (!res.ok) return null;
-  return res.json();
+  const parsed = SummaryResponseSchema.safeParse(await res.json());
+  return parsed.success ? parsed.data : null;
 }
 
 async function lookup(name: string): Promise<WikiSummary | null> {
@@ -37,10 +59,10 @@ async function lookup(name: string): Promise<WikiSummary | null> {
       )}&srlimit=1&origin=*&format=json&formatversion=2`
     );
     if (searchRes.ok) {
-      const searchJson = (await searchRes.json()) as {
-        query?: { search?: { title: string }[] };
-      };
-      const topTitle = searchJson.query?.search?.[0]?.title;
+      const parsed = SearchResponseSchema.safeParse(await searchRes.json());
+      const topTitle = parsed.success
+        ? parsed.data.query?.search?.[0]?.title
+        : undefined;
       if (topTitle) data = await fetchSummary(topTitle);
     }
   }

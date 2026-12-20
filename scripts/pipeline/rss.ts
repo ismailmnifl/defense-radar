@@ -90,10 +90,19 @@ function stripHtml(input: string): string {
     .trim();
 }
 
-/** RSS images are often http:// or protocol-relative; the app is https-only. */
+/** RSS images are often http:// or protocol-relative; only valid https URLs pass. */
 function secureUrl(url?: string): string | undefined {
   if (!url) return undefined;
-  return url.replace(/^http:\/\//i, 'https://').replace(/^\/\//, 'https://');
+  const upgraded = url
+    .trim()
+    .replace(/^http:\/\//i, 'https://')
+    .replace(/^\/\//, 'https://');
+  try {
+    const parsed = new URL(upgraded);
+    return parsed.protocol === 'https:' ? parsed.toString() : undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 function escapeRegExp(input: string): string {

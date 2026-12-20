@@ -1,5 +1,16 @@
+import type { ZodType } from 'zod';
 import type { CountryDossier, Equipment, RadarItem } from '../types/defense';
 import { ALL_COUNTRIES, EQUIPMENT, RADAR_ITEMS } from './mockData';
+import {
+  CountryFileSchema,
+  EquipmentIndexFileSchema,
+  ManifestFileSchema,
+  RadarFileSchema,
+  type CountryFile,
+  type EquipmentIndexEntry,
+  type ManifestFile,
+  type RadarFileItem,
+} from './schemas';
 import { sortRadarItems } from '../lib/radar';
 import { cacheGet, cacheSet, pruneDataCache } from '../lib/dataCache';
 
@@ -17,42 +28,6 @@ import { cacheGet, cacheSet, pruneDataCache } from '../lib/dataCache';
  * Big files are cached in IndexedDB keyed by the manifest version.
  */
 
-interface GeneratedCountryFile {
-  id: string;
-  name: string;
-  iso2: string;
-  region: string;
-  globalRank: number;
-  heroImageUrl: string;
-  activePersonnel: string;
-  activePersonnelNum: number;
-  economy: CountryDossier['economy'];
-  budgetHistory: CountryDossier['budgetHistory'];
-  inventory: CountryDossier['inventory'];
-  suppliers: CountryDossier['suppliers'];
-  rightTrack: CountryDossier['rightTrack'];
-  deals: CountryDossier['deals'];
-  generatedAt?: string;
-}
-
-interface GeneratedEquipmentIndexFile {
-  id: string;
-  name: string;
-  role: string;
-  branch: Equipment['branch'];
-  category?: Equipment['category'];
-  manufacturer: string;
-  originCountry: string;
-  imageUrl: string | null;
-  sourcePage?: string;
-}
-
-interface Manifest {
-  generatedAt?: string;
-  contentHash?: string;
-  countries?: { id: string; file: string }[];
-}
-
 export interface StaticData {
   countries?: CountryDossier[];
   radarItems?: RadarItem[];
@@ -62,12 +37,21 @@ const dataUrl = (path: string) => `${import.meta.env.BASE_URL}data/${path}`;
 
 async function fetchJson<T>(
   url: string,
+  schema: ZodType<T>,
   cache: RequestCache = 'default'
 ): Promise<T | null> {
   try {
     const res = await fetch(url, { cache });
     if (!res.ok) return null;
-    return (await res.json()) as T;
+    const parsed = schema.safeParse(await res.json());
+    if (!parsed.success) {
+      console.warn(
+        `Invalid data from ${url}:`,
+        parsed.error.issues.slice(0, 3)
+      );
+      return null;
+    }
+    return parsed.data;
   } catch {
     return null;
   }
@@ -75,22 +59,29 @@ async function fetchJson<T>(
 
 let dataVersion = 'legacy';
 
-/** Fetch through the IndexedDB cache (network fallback, ignore storage errors). */
-async function fetchJsonCached<T>(url: string): Promise<T | null> {
+/** Fetch through the IndexedDB cache (network fallback, storage errors ignored). */
+async function fetchJsonCached<T>(
+  url: string,
+  schema: ZodType<T>
+): Promise<T | null> {
   const key = `${url}::${dataVersion}`;
   const cached = await cacheGet<T>(key);
   if (cached !== null) return cached;
-  const fresh = await fetchJson<T>(url);
+  const fresh = await fetchJson<T>(url, schema);
   if (fresh !== null) void cacheSet(key, fresh);
   return fresh;
 }
 
-let manifestPromise: Promise<Manifest | null> | null = null;
+let manifestPromise: Promise<ManifestFile | null> | null = null;
 
-async function loadManifest(): Promise<Manifest | null> {
+async function loadManifest(): Promise<ManifestFile | null> {
   // Always revalidate the manifest so a fresh pipeline run is picked up,
   // while the big data files can come from the cache or HTTP cache.
-  manifestPromise ??= fetchJson<Manifest>(dataUrl('manifest.json'), 'no-cache');
+  manifestPromise ??= fetchJson<ManifestFile>(
+    dataUrl('manifest.json'),
+    ManifestFileSchema,
+    'no-cache'
+  );
   const manifest = await manifestPromise;
   if (manifest) {
     dataVersion = manifest.contentHash ?? manifest.generatedAt ?? 'legacy';
@@ -101,7 +92,7 @@ async function loadManifest(): Promise<Manifest | null> {
 
 function mergeDossier(
   base: CountryDossier,
-  generated: GeneratedCountryFile
+  generated: CountryFile
 ): CountryDossier {
   // Inventory and deals are additive: keep curated entries and append the
   // generated ones (deduplicated).
@@ -152,8 +143,9 @@ async function fetchCountryDossier(entry: {
   id: string;
   file: string;
 }): Promise<CountryDossier | null> {
-  const generated = await fetchJsonCached<GeneratedCountryFile>(
-    dataUrl(entry.file)
+  const generated = await fetchJsonCached<CountryFile>(
+    dataUrl(entry.file),
+    CountryFileSchema
   );
   if (!generated) return null;
   const base = ALL_COUNTRIES.find((country) => country.id === generated.id);
@@ -206,9 +198,10 @@ export async function loadStaticCountries(
  * the full equipment.json, which the app no longer downloads.
  */
 export async function loadStaticEquipmentIndex(): Promise<Equipment[] | null> {
-  const file = await fetchJsonCached<{
-    equipment?: GeneratedEquipmentIndexFile[];
-  }>(dataUrl('equipment-index.json'));
+  const file = await fetchJsonCached<{ equipment: EquipmentIndexEntry[] }>(
+    dataUrl('equipment-index.json'),
+    EquipmentIndexFileSchema
+  );
   if (!file?.equipment?.length) return null;
 
   const curatedIds = new Set(EQUIPMENT.map((eq) => eq.id));
@@ -217,7 +210,7 @@ export async function loadStaticEquipmentIndex(): Promise<Equipment[] | null> {
     name: eq.name,
     role: eq.role,
     branch: eq.branch,
-    category: eq.category,
+    category: eq.category as Equipment['category'],
     manufacturer: eq.manufacturer || 'Unknown',
     originCountry: eq.originCountry || 'Unknown',
     unitCost: 'Unlisted',
@@ -245,8 +238,9 @@ export async function loadStaticEquipmentIndex(): Promise<Equipment[] | null> {
 }
 
 export async function loadStaticRadar(): Promise<RadarItem[] | null> {
-  const file = await fetchJsonCached<{ items?: RadarItem[] }>(
-    dataUrl('radar.json')
+  const file = await fetchJsonCached<{ items: RadarFileItem[] }>(
+    dataUrl('radar.json'),
+    RadarFileSchema
   );
   if (!file?.items?.length) return null;
 

@@ -1,4 +1,4 @@
-import { Hono } from 'hono';
+import { Hono, type Context } from 'hono';
 import { COUNTRIES, EQUIPMENT, RADAR_ITEMS } from '../src/data/mockData';
 import {
   COUNTRY_REGISTRY,
@@ -10,6 +10,7 @@ import {
   RSS_FEEDS,
   WIKI_PAGE_OVERRIDES,
 } from '../scripts/pipeline/sources';
+import { SECURITY_HEADERS } from '../src/lib/security';
 import type {
   CountryDossier,
   Equipment,
@@ -39,6 +40,10 @@ type Bindings = {
   ASSETS: Fetcher;
   /** Bearer token required by the sync endpoints outside localhost. */
   SYNC_TOKEN?: string;
+  /** Optional Cloudflare rate-limiting binding (see wrangler.jsonc). */
+  API_RATE_LIMITER?: {
+    limit(input: { key: string }): Promise<{ success: boolean }>;
+  };
 };
 
 const app = new Hono<{ Bindings: Bindings }>();
@@ -63,6 +68,21 @@ function canTriggerSync(request: Request, env: Bindings): boolean {
     ''
   );
   return token.length > 0 && token === expected;
+}
+
+/** Best-effort rate limit when the Cloudflare binding is configured. */
+async function isRateLimited(
+  c: Context<{ Bindings: Bindings }>
+): Promise<boolean> {
+  const limiter = c.env.API_RATE_LIMITER;
+  if (!limiter) return false;
+  const key = c.req.header('cf-connecting-ip') ?? 'anonymous';
+  try {
+    const { success } = await limiter.limit({ key });
+    return !success;
+  } catch {
+    return false;
+  }
 }
 
 async function runBatched(db: D1Database, statements: D1PreparedStatement[]) {
@@ -92,9 +112,11 @@ function extractTag(xml: string, tag: string): string {
 
 function extractImage(xml: string): string | undefined {
   const mediaMatch = xml.match(/<(?:media:content|enclosure|media:thumbnail)[^>]+url=["']([^"']+)["']/i);
-  if (mediaMatch?.[1]) return mediaMatch[1];
-  const imgMatch = xml.match(/<img[^>]+src=["']([^"']+)["']/i);
-  return imgMatch?.[1];
+  const raw = mediaMatch?.[1] ?? xml.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
+  if (!raw) return undefined;
+  // Only https images are usable on the deployed site.
+  const upgraded = raw.replace(/^http:\/\//i, 'https://').replace(/^\/\//, 'https://');
+  return /^https:\/\//i.test(upgraded) ? upgraded : undefined;
 }
 
 function classifyCategory(text: string): RadarCategory {
@@ -679,6 +701,9 @@ async function readBootstrap(
 }
 
 app.get('/api/bootstrap', async (c) => {
+  if (await isRateLimited(c)) {
+    return c.json({ error: 'Too many requests.' }, 429);
+  }
   const db = getDb(c.env);
   const rawLimit = Number(c.req.query('equipmentLimit'));
   const rawOffset = Number(c.req.query('equipmentOffset'));
@@ -695,6 +720,9 @@ app.get('/api/bootstrap', async (c) => {
 });
 
 app.post('/api/sync', async (c) => {
+  if (await isRateLimited(c)) {
+    return c.json({ error: 'Too many requests.' }, 429);
+  }
   if (!canTriggerSync(c.req.raw, c.env)) {
     return c.json({ error: 'Sync requires authorization.' }, 401);
   }
@@ -705,6 +733,9 @@ app.post('/api/sync', async (c) => {
 });
 
 app.post('/api/sync-arsenal/:countryId', async (c) => {
+  if (await isRateLimited(c)) {
+    return c.json({ error: 'Too many requests.' }, 429);
+  }
   if (!canTriggerSync(c.req.raw, c.env)) {
     return c.json({ error: 'Sync requires authorization.' }, 401);
   }
@@ -715,7 +746,18 @@ app.post('/api/sync-arsenal/:countryId', async (c) => {
   return c.json({ added, ...data });
 });
 
-app.all('*', (c) => c.env.ASSETS.fetch(c.req.raw));
+app.all('*', async (c) => {
+  const response = await c.env.ASSETS.fetch(c.req.raw);
+  const headers = new Headers(response.headers);
+  for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
+    headers.set(name, value);
+  }
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+});
 
 export default {
   fetch: app.fetch,

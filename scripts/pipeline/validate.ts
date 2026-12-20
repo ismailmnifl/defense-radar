@@ -2,6 +2,12 @@ import { access, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { COUNTRY_REGISTRY } from '../../src/data/countryRegistry';
 import {
+  CountryFileSchema as AppCountryFileSchema,
+  EquipmentIndexFileSchema as AppEquipmentIndexFileSchema,
+  ManifestFileSchema as AppManifestFileSchema,
+  RadarFileSchema as AppRadarFileSchema,
+} from '../../src/data/schemas';
+import {
   GeneratedCountrySchema,
   ManifestSchema,
   RadarFileSchema,
@@ -41,9 +47,11 @@ async function main() {
 
   let manifest;
   try {
-    manifest = ManifestSchema.parse(
-      await readJson(path.join(OUT_DIR, 'manifest.json'))
-    );
+    const rawManifest = await readJson(path.join(OUT_DIR, 'manifest.json'));
+    manifest = ManifestSchema.parse(rawManifest);
+    if (!AppManifestFileSchema.safeParse(rawManifest).success) {
+      problems.push('manifest.json is rejected by the app runtime schema');
+    }
   } catch (error) {
     console.error('manifest.json is invalid:', (error as Error).message);
     process.exit(1);
@@ -74,6 +82,10 @@ async function main() {
     const indexFile = (await readJson(
       path.join(OUT_DIR, 'equipment-index.json')
     )) as { equipment?: { id: string }[] };
+    const appIndex = AppEquipmentIndexFileSchema.safeParse(indexFile);
+    if (!appIndex.success) {
+      problems.push('equipment-index.json is rejected by the app runtime schema');
+    }
     const indexIds = new Set((indexFile.equipment ?? []).map((entry) => entry.id));
     const missingFromIndex = [...equipmentIds].filter((id) => !indexIds.has(id));
     if (missingFromIndex.length > 0) {
@@ -90,9 +102,14 @@ async function main() {
   let unknownInventory = 0;
   for (const entry of manifest.countries) {
     try {
-      const country = GeneratedCountrySchema.parse(
-        await readJson(path.join(OUT_DIR, entry.file))
-      );
+      const raw = await readJson(path.join(OUT_DIR, entry.file));
+      const country = GeneratedCountrySchema.parse(raw);
+      const appParsed = AppCountryFileSchema.safeParse(raw);
+      if (!appParsed.success) {
+        problems.push(
+          `${entry.id}: app runtime schema rejects the file (${appParsed.error.issues[0]?.message})`
+        );
+      }
       totalInventory += country.inventory.length;
       unknownInventory += country.inventory.filter(
         (item) => !equipmentIds.has(item.equipmentId)
@@ -128,9 +145,11 @@ async function main() {
   );
 
   try {
-    const radar = RadarFileSchema.parse(
-      await readJson(path.join(OUT_DIR, 'radar.json'))
-    );
+    const rawRadar = await readJson(path.join(OUT_DIR, 'radar.json'));
+    const radar = RadarFileSchema.parse(rawRadar);
+    if (!AppRadarFileSchema.safeParse(rawRadar).success) {
+      problems.push('radar.json is rejected by the app runtime schema');
+    }
     const withoutDate = radar.items.filter((item) => !item.publishedAt).length;
     const withoutLink = radar.items.filter((item) => !item.link).length;
     facts.push(

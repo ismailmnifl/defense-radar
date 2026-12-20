@@ -14,6 +14,8 @@
     "data:validate": "tsx scripts/pipeline/validate.ts"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "d3-geo": "^3.1.2",
     "hono": "^5.0.3",
@@ -22,7 +24,8 @@
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5",
     "topojson-client": "^3.1.0",
-    "world-atlas": "^2.0.2"
+    "world-atlas": "^2.0.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/d3-geo": "^3.1.1",
@@ -42,7 +45,6 @@
     "vite": "^8.4.3",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.176.0",
-    "zod": "^4.6.7"
+    "wrangler": "^4.176.0"
   }
 }
