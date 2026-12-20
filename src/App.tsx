@@ -5,7 +5,7 @@ import {
   useEffect,
   useRef,
 } from 'react';
-import { RefreshCw } from 'lucide-react';
+import { RefreshCw, WifiOff } from 'lucide-react';
 import type {
   ActiveTab,
   CountryDossier as CountryDossierType,
@@ -18,7 +18,10 @@ import {
   loadStaticBoot,
   loadStaticCountries,
   loadStaticEquipmentIndex,
+  getDataTimestamp,
+  wasServedFromCache,
 } from './data/staticData';
+import { formatDate } from './lib/format';
 import { buildHash, parseHash, sectionSlug } from './lib/routing';
 import { readStoredStrings } from './lib/storage';
 import { Navbar } from './components/Navbar';
@@ -29,6 +32,7 @@ import { EquipmentModal } from './components/EquipmentModal';
 import { BriefingModal } from './components/BriefingModal';
 import { CommandPalette } from './components/CommandPalette';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { PwaUpdateToast } from './components/PwaUpdateToast';
 
 // Heavy tabs (map libraries, big comparison views) load on demand.
 const TacticalMap = lazy(() =>
@@ -90,6 +94,11 @@ export function App() {
     'baseline' | 'static' | 'api'
   >('baseline');
   const [syncNotice, setSyncNotice] = useState<string | null>(null);
+  const [isOnline, setIsOnline] = useState(() => navigator.onLine);
+  const [servedFromCache, setServedFromCache] = useState(false);
+  const [dataTimestamp, setDataTimestamp] = useState<string | undefined>(
+    undefined
+  );
 
   const [selectedEquipment, setSelectedEquipment] = useState<Equipment | null>(
     null
@@ -163,6 +172,8 @@ export function App() {
       // equipment catalog and the other 55 dossiers no longer block first paint.
       const boot = await loadStaticBoot(bootCountryId);
       if (cancelled) return;
+      setServedFromCache(wasServedFromCache());
+      setDataTimestamp(getDataTimestamp());
 
       const hasStatic = Boolean(
         boot.countries?.length || boot.radarItems?.length
@@ -314,6 +325,18 @@ export function App() {
     return () => {
       window.removeEventListener('popstate', onRouteChange);
       window.removeEventListener('hashchange', onRouteChange);
+    };
+  }, []);
+
+  // Track connectivity so the UI can say when it shows cached data.
+  useEffect(() => {
+    const onOnline = () => setIsOnline(true);
+    const onOffline = () => setIsOnline(false);
+    window.addEventListener('online', onOnline);
+    window.addEventListener('offline', onOffline);
+    return () => {
+      window.removeEventListener('online', onOnline);
+      window.removeEventListener('offline', onOffline);
     };
   }, []);
 
@@ -481,6 +504,20 @@ export function App() {
           </div>
         </div>
 
+        {(!isOnline || servedFromCache) && (
+          <div
+            role="status"
+            className="mx-4 sm:mx-8 mt-2 rounded-2xl border border-amber-400/40 bg-amber-500/10 px-3 py-1.5 text-[11px] font-mono text-amber-700 dark:text-amber-300 flex flex-wrap items-center gap-2"
+          >
+            <WifiOff className="w-3.5 h-3.5 shrink-0" />
+            <span>
+              {isOnline ? 'Cached data' : 'Offline'}
+              {dataTimestamp ? ` from ${formatDate(dataTimestamp)}` : ''} ·
+              showing the last downloaded intelligence
+            </span>
+          </div>
+        )}
+
         {/* Main Content Canvas */}
         <main
           id="main-content"
@@ -592,6 +629,8 @@ export function App() {
           onToggleTheme={toggleTheme}
         />
       )}
+
+      <PwaUpdateToast />
     </div>
   );
 }

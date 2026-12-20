@@ -58,6 +58,18 @@ async function fetchJson<T>(
 }
 
 let dataVersion = 'legacy';
+let dataTimestamp: string | undefined;
+let servedFromCache = false;
+
+/** True when at least one data file came from the IndexedDB cache. */
+export function wasServedFromCache(): boolean {
+  return servedFromCache;
+}
+
+/** Publish date of the dataset currently loaded (for the offline banner). */
+export function getDataTimestamp(): string | undefined {
+  return dataTimestamp;
+}
 
 /** Fetch through the IndexedDB cache (network fallback, storage errors ignored). */
 async function fetchJsonCached<T>(
@@ -66,7 +78,10 @@ async function fetchJsonCached<T>(
 ): Promise<T | null> {
   const key = `${url}::${dataVersion}`;
   const cached = await cacheGet<T>(key);
-  if (cached !== null) return cached;
+  if (cached !== null) {
+    servedFromCache = true;
+    return cached;
+  }
   const fresh = await fetchJson<T>(url, schema);
   if (fresh !== null) void cacheSet(key, fresh);
   return fresh;
@@ -85,6 +100,7 @@ async function loadManifest(): Promise<ManifestFile | null> {
   const manifest = await manifestPromise;
   if (manifest) {
     dataVersion = manifest.contentHash ?? manifest.generatedAt ?? 'legacy';
+    dataTimestamp = manifest.generatedAt;
     void pruneDataCache(dataVersion);
   }
   return manifest;
