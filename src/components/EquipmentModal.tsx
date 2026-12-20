@@ -81,10 +81,10 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
     .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
     .sort((a, b) => a.country.globalRank - b.country.globalRank);
 
-  const wikiForEquipment =
-    wikiLookup?.id === equipment.id ? wikiLookup : null;
+  const wikiForEquipment = wikiLookup?.id === equipment.id ? wikiLookup : null;
   const isLookingUp =
-    (!equipment.description || !equipment.imageUrl) && wikiForEquipment === null;
+    (!equipment.description || !equipment.imageUrl) &&
+    wikiForEquipment === null;
   // Network failures get an explicit message; "no article" stays quiet.
   const wikiUnavailable =
     Boolean(wikiForEquipment?.offline) && !equipment.description;
@@ -113,19 +113,22 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
   const resolvedSpecs =
     activeWiki?.year &&
     !equipment.specs.some((s) => s.label === 'In Service / Built')
-      ? [...equipment.specs, { label: 'In Service / Built', value: activeWiki.year }]
+      ? [
+          ...equipment.specs,
+          { label: 'In Service / Built', value: activeWiki.year },
+        ]
       : equipment.specs;
 
   const verdictColor =
     equipment.verdict === 'Excellent'
       ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30'
       : equipment.verdict === 'Good'
-      ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30'
-      : equipment.verdict === 'Mixed'
-      ? 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30'
-      : equipment.verdict === 'Unrated'
-      ? 'bg-slate-500/15 text-slate-600 dark:text-slate-300 border-slate-500/30'
-      : 'bg-rose-500/15 text-rose-700 dark:text-rose-400 border-rose-500/30';
+        ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30'
+        : equipment.verdict === 'Mixed'
+          ? 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30'
+          : equipment.verdict === 'Unrated'
+            ? 'bg-slate-500/15 text-slate-600 dark:text-slate-300 border-slate-500/30'
+            : 'bg-rose-500/15 text-rose-700 dark:text-rose-400 border-rose-500/30';
 
   const ratingBars = [
     { label: 'Capability & Tech', value: equipment.ratings.capability },
@@ -283,10 +286,13 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
               )}
             </p>
 
-            {(equipment.description || activeWiki?.extract || equipment.sourcePage) && (
+            {(equipment.description ||
+              activeWiki?.extract ||
+              equipment.sourcePage) && (
               <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400 -mt-3">
                 <span>
-                  {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
+                  {equipment.name} · {equipment.role} · Source: Wikipedia (CC
+                  BY-SA)
                 </span>
                 <span className="flex items-center gap-3">
                   <button
@@ -311,144 +317,144 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
 
             {/* Tactical Telemetry: SVG Diamond Radar + 4-Axis Bars (only for rated platforms) */}
             {hasRatings && (
-            <div className="glass-card rounded-3xl p-5 sm:p-6">
-              <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
-                Multi-Axis Capability Telemetry
-              </h3>
-              <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mb-4">
-                Analyst-entered 0-10 scores · unrated systems stay blank
-                instead of guessed
-              </p>
+              <div className="glass-card rounded-3xl p-5 sm:p-6">
+                <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
+                  Multi-Axis Capability Telemetry
+                </h3>
+                <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mb-4">
+                  Analyst-entered 0-10 scores · unrated systems stay blank
+                  instead of guessed
+                </p>
 
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-                <div className="md:col-span-5 flex justify-center">
-                  <svg
-                    viewBox="0 0 220 220"
-                    className="w-48 h-48 text-slate-500 dark:text-slate-400"
-                  >
-                    {[0.25, 0.5, 0.75, 1].map((scale) => {
-                      const r = maxR * scale;
-                      const ringPoints = `${cx},${cy - r} ${cx + r},${cy} ${cx},${
-                        cy + r
-                      } ${cx - r},${cy}`;
-                      return (
-                        <polygon
-                          key={scale}
-                          points={ringPoints}
-                          fill="none"
-                          stroke="currentColor"
-                          strokeOpacity="0.22"
-                          strokeWidth="1"
-                        />
-                      );
-                    })}
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                  <div className="md:col-span-5 flex justify-center">
+                    <svg
+                      viewBox="0 0 220 220"
+                      className="w-48 h-48 text-slate-500 dark:text-slate-400"
+                    >
+                      {[0.25, 0.5, 0.75, 1].map((scale) => {
+                        const r = maxR * scale;
+                        const ringPoints = `${cx},${cy - r} ${cx + r},${cy} ${cx},${
+                          cy + r
+                        } ${cx - r},${cy}`;
+                        return (
+                          <polygon
+                            key={scale}
+                            points={ringPoints}
+                            fill="none"
+                            stroke="currentColor"
+                            strokeOpacity="0.22"
+                            strokeWidth="1"
+                          />
+                        );
+                      })}
 
-                    <line
-                      x1={cx}
-                      y1={cy - maxR}
-                      x2={cx}
-                      y2={cy + maxR}
-                      stroke="currentColor"
-                      strokeOpacity="0.22"
-                      strokeWidth="1"
-                    />
-                    <line
-                      x1={cx - maxR}
-                      y1={cy}
-                      x2={cx + maxR}
-                      y2={cy}
-                      stroke="currentColor"
-                      strokeOpacity="0.22"
-                      strokeWidth="1"
-                    />
-
-                    <polygon
-                      points={polygonPoints}
-                      fill="rgba(99, 102, 241, 0.24)"
-                      stroke="#6366f1"
-                      strokeWidth="2"
-                    />
-
-                    {[
-                      [cx, cy - capR],
-                      [cx + relR, cy],
-                      [cx, cy + combR],
-                      [cx - costR, cy],
-                    ].map(([px, py], i) => (
-                      <circle
-                        key={i}
-                        cx={px}
-                        cy={py}
-                        r="4"
-                        fill="#6366f1"
-                        stroke="#ffffff"
-                        strokeWidth="1.5"
+                      <line
+                        x1={cx}
+                        y1={cy - maxR}
+                        x2={cx}
+                        y2={cy + maxR}
+                        stroke="currentColor"
+                        strokeOpacity="0.22"
+                        strokeWidth="1"
                       />
-                    ))}
+                      <line
+                        x1={cx - maxR}
+                        y1={cy}
+                        x2={cx + maxR}
+                        y2={cy}
+                        stroke="currentColor"
+                        strokeOpacity="0.22"
+                        strokeWidth="1"
+                      />
 
-                    <text
-                      x={cx}
-                      y="22"
-                      textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
-                    >
-                      CAP {equipment.ratings.capability.toFixed(1)}
-                    </text>
-                    <text
-                      x="196"
-                      y={cy + 4}
-                      textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
-                    >
-                      REL
-                    </text>
-                    <text
-                      x={cx}
-                      y="205"
-                      textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
-                    >
-                      CMB {equipment.ratings.combatProven.toFixed(1)}
-                    </text>
-                    <text
-                      x="22"
-                      y={cy + 4}
-                      textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
-                    >
-                      CST
-                    </text>
-                  </svg>
-                </div>
+                      <polygon
+                        points={polygonPoints}
+                        fill="rgba(99, 102, 241, 0.24)"
+                        stroke="#6366f1"
+                        strokeWidth="2"
+                      />
 
-                <div className="md:col-span-7 space-y-3.5">
-                  {ratingBars.map((bar) => (
-                    <div key={bar.label} className="space-y-1.5">
-                      <div className="flex justify-between text-xs sm:text-sm">
-                        <span className="text-slate-700 dark:text-slate-300 font-medium">
-                          {bar.label}
-                        </span>
-                        <span className="font-mono font-bold text-slate-900 dark:text-white">
-                          {bar.value.toFixed(1)}
-                        </span>
-                      </div>
-                      <div className="h-2 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
-                        <div
-                          className={`h-full rounded-full ${
-                            bar.value >= 8.5
-                              ? 'bg-emerald-500'
-                              : bar.value >= 7.5
-                              ? 'bg-indigo-500'
-                              : 'bg-amber-500'
-                          }`}
-                          style={{ width: `${bar.value * 10}%` }}
+                      {[
+                        [cx, cy - capR],
+                        [cx + relR, cy],
+                        [cx, cy + combR],
+                        [cx - costR, cy],
+                      ].map(([px, py], i) => (
+                        <circle
+                          key={i}
+                          cx={px}
+                          cy={py}
+                          r="4"
+                          fill="#6366f1"
+                          stroke="#ffffff"
+                          strokeWidth="1.5"
                         />
+                      ))}
+
+                      <text
+                        x={cx}
+                        y="22"
+                        textAnchor="middle"
+                        className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
+                      >
+                        CAP {equipment.ratings.capability.toFixed(1)}
+                      </text>
+                      <text
+                        x="196"
+                        y={cy + 4}
+                        textAnchor="middle"
+                        className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
+                      >
+                        REL
+                      </text>
+                      <text
+                        x={cx}
+                        y="205"
+                        textAnchor="middle"
+                        className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
+                      >
+                        CMB {equipment.ratings.combatProven.toFixed(1)}
+                      </text>
+                      <text
+                        x="22"
+                        y={cy + 4}
+                        textAnchor="middle"
+                        className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
+                      >
+                        CST
+                      </text>
+                    </svg>
+                  </div>
+
+                  <div className="md:col-span-7 space-y-3.5">
+                    {ratingBars.map((bar) => (
+                      <div key={bar.label} className="space-y-1.5">
+                        <div className="flex justify-between text-xs sm:text-sm">
+                          <span className="text-slate-700 dark:text-slate-300 font-medium">
+                            {bar.label}
+                          </span>
+                          <span className="font-mono font-bold text-slate-900 dark:text-white">
+                            {bar.value.toFixed(1)}
+                          </span>
+                        </div>
+                        <div className="h-2 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
+                          <div
+                            className={`h-full rounded-full ${
+                              bar.value >= 8.5
+                                ? 'bg-emerald-500'
+                                : bar.value >= 7.5
+                                  ? 'bg-indigo-500'
+                                  : 'bg-amber-500'
+                            }`}
+                            style={{ width: `${bar.value * 10}%` }}
+                          />
+                        </div>
                       </div>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
             )}
 
             {/* Tracked Operators */}
@@ -476,7 +482,9 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                         {country.name}
                       </span>
                       <span className="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
-                        {[...new Set(items.map((item) => item.quantity))].join(' · ')}
+                        {[...new Set(items.map((item) => item.quantity))].join(
+                          ' · '
+                        )}
                       </span>
                     </button>
                   ))}
@@ -488,7 +496,10 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
             {resolvedSpecs.length > 0 && (
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {resolvedSpecs.map((spec) => (
-                  <div key={spec.label} className="glass-card rounded-2xl p-3.5">
+                  <div
+                    key={spec.label}
+                    className="glass-card rounded-2xl p-3.5"
+                  >
                     <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 uppercase">
                       {spec.label}
                     </p>
@@ -502,47 +513,47 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
 
             {/* Strengths vs Weaknesses */}
             {(equipment.strengths.length > 0 || hasRatings) && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="rounded-3xl bg-emerald-500/[0.08] border border-emerald-500/20 p-5 space-y-3">
-                <h4 className="text-xs font-mono uppercase tracking-wider text-emerald-700 dark:text-emerald-400 font-semibold flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4" />
-                  Why It&apos;s Good
-                </h4>
-                <ul className="space-y-2">
-                  {equipment.strengths.map((s, idx) => (
-                    <li
-                      key={idx}
-                      className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed flex items-start gap-2"
-                    >
-                      <span className="text-emerald-600 dark:text-emerald-400 font-bold">
-                        +
-                      </span>
-                      <span>{s}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="rounded-3xl bg-emerald-500/[0.08] border border-emerald-500/20 p-5 space-y-3">
+                  <h4 className="text-xs font-mono uppercase tracking-wider text-emerald-700 dark:text-emerald-400 font-semibold flex items-center gap-1.5">
+                    <CheckCircle2 className="w-4 h-4" />
+                    Why It&apos;s Good
+                  </h4>
+                  <ul className="space-y-2">
+                    {equipment.strengths.map((s, idx) => (
+                      <li
+                        key={idx}
+                        className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed flex items-start gap-2"
+                      >
+                        <span className="text-emerald-600 dark:text-emerald-400 font-bold">
+                          +
+                        </span>
+                        <span>{s}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-              <div className="rounded-3xl bg-rose-500/[0.08] border border-rose-500/20 p-5 space-y-3">
-                <h4 className="text-xs font-mono uppercase tracking-wider text-rose-700 dark:text-rose-400 font-semibold flex items-center gap-1.5">
-                  <AlertCircle className="w-4 h-4" />
-                  Limitations
-                </h4>
-                <ul className="space-y-2">
-                  {equipment.weaknesses.map((w, idx) => (
-                    <li
-                      key={idx}
-                      className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed flex items-start gap-2"
-                    >
-                      <span className="text-rose-600 dark:text-rose-400 font-bold">
-                        -
-                      </span>
-                      <span>{w}</span>
-                    </li>
-                  ))}
-                </ul>
+                <div className="rounded-3xl bg-rose-500/[0.08] border border-rose-500/20 p-5 space-y-3">
+                  <h4 className="text-xs font-mono uppercase tracking-wider text-rose-700 dark:text-rose-400 font-semibold flex items-center gap-1.5">
+                    <AlertCircle className="w-4 h-4" />
+                    Limitations
+                  </h4>
+                  <ul className="space-y-2">
+                    {equipment.weaknesses.map((w, idx) => (
+                      <li
+                        key={idx}
+                        className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed flex items-start gap-2"
+                      >
+                        <span className="text-rose-600 dark:text-rose-400 font-bold">
+                          -
+                        </span>
+                        <span>{w}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
-            </div>
             )}
           </div>
         </div>

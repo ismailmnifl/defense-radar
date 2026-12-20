@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+.wrangler
+public/data
+public/flags
+scripts/pipeline/cache
+package-lock.json
+data-quality.md
+coverage
+playwright-report
+test-results

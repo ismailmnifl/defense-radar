@@ -53,9 +53,7 @@ function truncateAtSentence(text: string, maxLength: number): string {
     cut.lastIndexOf('! '),
     cut.lastIndexOf('? ')
   );
-  return lastStop > 200
-    ? cut.slice(0, lastStop + 1)
-    : `${cut.trimEnd()}...`;
+  return lastStop > 200 ? cut.slice(0, lastStop + 1) : `${cut.trimEnd()}...`;
 }
 
 /** JSON with volatile timestamps removed, for content hashing. */
@@ -77,9 +75,7 @@ async function writeJsonIfChanged(
 ): Promise<boolean> {
   const next = compact ? JSON.stringify(data) : JSON.stringify(data, null, 2);
   const normalize = (value: string) =>
-    value
-      .replace(/\r\n/g, '\n')
-      .replace(/"generatedAt":\s*"[^"]*",?\n?/g, '');
+    value.replace(/\r\n/g, '\n').replace(/"generatedAt":\s*"[^"]*",?\n?/g, '');
   try {
     const current = await readFile(filePath, 'utf8');
     if (normalize(current) === normalize(next)) return false;
@@ -100,7 +96,11 @@ function assessRightTrack(
   gdpShare: number | null,
   budgetBillions: number | null
 ) {
-  const modernization = clamp(Math.round(10 * Math.log2(inventoryCount + 1)), 10, 100);
+  const modernization = clamp(
+    Math.round(10 * Math.log2(inventoryCount + 1)),
+    10,
+    100
+  );
   const supplyResilience = clamp(20 + originCount * 6, 20, 90);
   const sustainability =
     gdpShare === null
@@ -122,12 +122,12 @@ function assessRightTrack(
   const status = !hasInputs
     ? 'Awaiting Data'
     : score >= 75 && modernization >= 70
-    ? 'Accelerating'
-    : score >= 70
-    ? 'On Track'
-    : score >= 50
-    ? 'Mixed'
-    : 'At Risk';
+      ? 'Accelerating'
+      : score >= 70
+        ? 'On Track'
+        : score >= 50
+          ? 'Mixed'
+          : 'At Risk';
   const analysis = `Algorithmic baseline from open-source data: ${inventoryCount} catalogued systems from ${originCount} supplier nation${
     originCount === 1 ? '' : 's'
   }, defence spending ${
@@ -177,14 +177,14 @@ function dealsFromRadar(countryId: string, items: RadarNewsItem[]) {
         item.category === 'Rumor'
           ? ('In Talks' as const)
           : /(contract|signed|award|order|purchase|approv)/i.test(item.title)
-          ? ('Signed' as const)
-          : ('In Talks' as const),
+            ? ('Signed' as const)
+            : ('In Talks' as const),
       value: 'Undisclosed',
       branch: /air|jet|aircraft|helicopter|drone|uav/i.test(item.title)
         ? ('Air Force' as const)
         : /navy|ship|frigate|submarine|vessel/i.test(item.title)
-        ? ('Navy' as const)
-        : ('Ground Troops' as const),
+          ? ('Navy' as const)
+          : ('Ground Troops' as const),
       date: item.publishedAt.slice(0, 10),
       summary: item.summary || item.title,
       confidence: item.confidence,
@@ -224,7 +224,8 @@ function pickHeroImage(
   // combat platform (aircraft, warship, tank, air defense, etc.) has an image.
   const combatCandidates = allCandidates.filter(
     (entry) =>
-      entry.category !== 'Small Arms' && entry.category !== 'Support & Logistics'
+      entry.category !== 'Small Arms' &&
+      entry.category !== 'Support & Logistics'
   );
   const candidates =
     combatCandidates.length > 0 ? combatCandidates : allCandidates;
@@ -380,7 +381,9 @@ async function main() {
       }
     }
   }
-  const extracts = await fetchArticleExtracts([...new Set(titleByEquipment.values())]);
+  const extracts = await fetchArticleExtracts([
+    ...new Set(titleByEquipment.values()),
+  ]);
   let describedCount = 0;
   for (const entry of equipmentCatalog.values()) {
     const title = titleByEquipment.get(entry.id);
@@ -478,7 +481,9 @@ async function main() {
   }
 
   const mergedNews = [...freshNews, ...existingNews]
-    .filter((item, index, all) => all.findIndex((x) => x.id === item.id) === index)
+    .filter(
+      (item, index, all) => all.findIndex((x) => x.id === item.id) === index
+    )
     // Expire by age as well as by count so old items don't linger forever.
     .filter((item) => {
       const published = Date.parse(item.publishedAt);
@@ -583,7 +588,9 @@ async function main() {
         : 'Pending',
       activePersonnelNum: stats.personnel ? Math.round(stats.personnel) : 0,
       economy: {
-        defenseBudget: latest ? `$${latest.amountBillions.toFixed(1)}B` : 'Pending',
+        defenseBudget: latest
+          ? `$${latest.amountBillions.toFixed(1)}B`
+          : 'Pending',
         budgetNumericBillions: latest?.amountBillions ?? 0,
         gdpShare: stats.gdpShare
           ? `${stats.gdpShare.toFixed(1)}% of GDP`
@@ -722,9 +729,7 @@ async function main() {
       radarItems: mergedNews.length,
     },
     countries: countries
-      .filter((country) =>
-        countryFiles.some((file) => file.id === country.id)
-      )
+      .filter((country) => countryFiles.some((file) => file.id === country.id))
       .map((country) => ({
         id: country.id,
         iso2: country.iso2,
@@ -735,9 +740,7 @@ async function main() {
         file: `countries/${country.id}.json`,
       })),
   });
-  if (
-    await writeJsonIfChanged(path.join(OUT_DIR, 'manifest.json'), manifest)
-  ) {
+  if (await writeJsonIfChanged(path.join(OUT_DIR, 'manifest.json'), manifest)) {
     written += 1;
   }
   console.log(`Wrote ${OUT_DIR} (${written} files changed)`);

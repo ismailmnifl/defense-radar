@@ -2,11 +2,7 @@ import { createHash } from 'node:crypto';
 import { XMLParser } from 'fast-xml-parser';
 import type { RadarCategory } from '../../src/types/defense';
 import { COUNTRY_REGISTRY, flagEmoji } from '../../src/data/countryRegistry';
-import {
-  COUNTRY_MATCH_ALIASES,
-  DEFENSE_COMPANIES,
-  RSS_FEEDS,
-} from './sources';
+import { COUNTRY_MATCH_ALIASES, DEFENSE_COMPANIES, RSS_FEEDS } from './sources';
 
 export interface RadarNewsItem {
   id: string;
@@ -40,7 +36,8 @@ function toArray<T>(value: T | T[] | undefined): T[] {
 
 function textOf(value: unknown): string {
   if (value === null || value === undefined) return '';
-  if (typeof value === 'string' || typeof value === 'number') return String(value);
+  if (typeof value === 'string' || typeof value === 'number')
+    return String(value);
   if (Array.isArray(value)) return textOf(value[0]);
   if (typeof value === 'object') {
     const obj = value as Record<string, unknown>;
@@ -171,19 +168,30 @@ export function matchCountry(text: string, title = '') {
 
   return (
     [...matches.values()].sort(
-      (a, b) =>
-        Number(b.inTitle) - Number(a.inTitle) || a.position - b.position
+      (a, b) => Number(b.inTitle) - Number(a.inTitle) || a.position - b.position
     )[0]?.country ?? null
   );
 }
 
 function classifyCategory(text: string): RadarCategory {
   const lower = text.toLowerCase();
-  if (/(rumor|talks|weigh|consider|eyeing|potential|reportedly|negotiating)/.test(lower))
+  if (
+    /(rumor|talks|weigh|consider|eyeing|potential|reportedly|negotiating)/.test(
+      lower
+    )
+  )
     return 'Rumor';
-  if (/(budget|gdp|spending|economy|export|industry|contract value|billion|funding)/.test(lower))
+  if (
+    /(budget|gdp|spending|economy|export|industry|contract value|billion|funding)/.test(
+      lower
+    )
+  )
     return 'Economy';
-  if (/(deploy|drill|exercise|sail|patrol|intercept|strike|movement|carrier|fleet)/.test(lower))
+  if (
+    /(deploy|drill|exercise|sail|patrol|intercept|strike|movement|carrier|fleet)/.test(
+      lower
+    )
+  )
     return 'Movement';
   return 'Purchase';
 }
@@ -236,7 +244,9 @@ export async function collectRssItems(): Promise<RadarNewsItem[]> {
         if (!country) continue;
         seen.add(id);
 
-        const publishedRaw = textOf(item.pubDate ?? item.published ?? item.updated);
+        const publishedRaw = textOf(
+          item.pubDate ?? item.published ?? item.updated
+        );
         const publishedAt = Number.isNaN(Date.parse(publishedRaw))
           ? new Date().toISOString()
           : new Date(publishedRaw).toISOString();
@@ -247,14 +257,17 @@ export async function collectRssItems(): Promise<RadarNewsItem[]> {
         );
 
         const enclosure = item.enclosure as Record<string, unknown> | undefined;
-        const media = item['media:content'] as Record<string, unknown> | undefined;
-        const imageFromHtml = description.match(/https?:\/\/[^\s"']+\.(?:jpg|jpeg|png|webp)/i)?.[0];
+        const media = item['media:content'] as
+          Record<string, unknown> | undefined;
+        const imageFromHtml = description.match(
+          /https?:\/\/[^\s"']+\.(?:jpg|jpeg|png|webp)/i
+        )?.[0];
         const imageUrl = secureUrl(
           enclosure?.['@_url']
             ? String(enclosure['@_url'])
             : media?.['@_url']
-            ? String(media['@_url'])
-            : imageFromHtml
+              ? String(media['@_url'])
+              : imageFromHtml
         );
 
         collected.push({
@@ -271,7 +284,8 @@ export async function collectRssItems(): Promise<RadarNewsItem[]> {
           timestamp: formatRelativeTime(publishedAt),
           confidence: category === 'Rumor' ? 'Likely' : 'Confirmed',
           impact: 'Medium',
-          summary: description.slice(0, 220) + (description.length > 220 ? '...' : ''),
+          summary:
+            description.slice(0, 220) + (description.length > 220 ? '...' : ''),
           imageUrl,
           link: link || undefined,
         });

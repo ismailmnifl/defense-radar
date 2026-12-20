@@ -31,7 +31,11 @@ const NAV_ITEMS: { id: ActiveTab; label: string; icon: React.ReactNode }[] = [
   { id: 'map', label: 'Map', icon: <MapPin className="w-4 h-4" /> },
   { id: 'countries', label: 'Countries', icon: <Globe className="w-4 h-4" /> },
   { id: 'arsenal', label: 'Arsenal', icon: <Crosshair className="w-4 h-4" /> },
-  { id: 'compare', label: 'Compare', icon: <ArrowLeftRight className="w-4 h-4" /> },
+  {
+    id: 'compare',
+    label: 'Compare',
+    icon: <ArrowLeftRight className="w-4 h-4" />,
+  },
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -56,7 +60,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <Shield className="w-4 h-4" />
               </div>
               <span className="font-bold tracking-tight text-base text-slate-900 dark:text-white">
-                Aegis<span className="text-indigo-500 dark:text-indigo-400">Intel</span>
+                Aegis
+                <span className="text-indigo-500 dark:text-indigo-400">
+                  Intel
+                </span>
               </span>
             </button>
 
@@ -102,7 +109,11 @@ export const Navbar: React.FC<NavbarProps> = ({
               aria-label="Toggle light and dark mode"
               className="w-9 h-9 rounded-full bg-white/80 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.1] border border-slate-200/80 dark:border-white/10 flex items-center justify-center text-slate-700 dark:text-amber-300 transition cursor-pointer shadow-xs"
             >
-              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              {isDark ? (
+                <Sun className="w-4 h-4" />
+              ) : (
+                <Moon className="w-4 h-4" />
+              )}
             </button>
           </div>
         </div>

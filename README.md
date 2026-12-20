@@ -22,11 +22,11 @@ Firepower 2026 ranks 1–56, with Morocco as the pinned "primary" country at #56
 
 ## Stack
 
-| Layer | Tech |
-| --- | --- |
-| Frontend | React 19, TypeScript, Vite 8, Tailwind CSS 4, lucide-react |
-| Map | d3-geo, topojson-client, world-atlas |
-| PWA | vite-plugin-pwa |
+| Layer          | Tech                                                          |
+| -------------- | ------------------------------------------------------------- |
+| Frontend       | React 19, TypeScript, Vite 8, Tailwind CSS 4, lucide-react    |
+| Map            | d3-geo, topojson-client, world-atlas                          |
+| PWA            | vite-plugin-pwa                                               |
 | Legacy backend | Cloudflare Worker (Hono) + D1 – being replaced by static JSON |
 
 ## Getting started
@@ -36,13 +36,27 @@ npm install
 npm run dev        # UI at http://localhost:5173 (falls back to local baseline data)
 npm run build      # type-check + production build
 npm run preview    # preview the build
-npm run lint       # oxlint
+npm run lint       # oxlint (+ jsx-a11y)
+```
+
+Quality & tooling:
+
+```bash
+npm run typecheck       # strict TS project build
+npm test                # unit, component and data-contract tests
+npm run test:coverage   # with coverage thresholds
+npm run e2e             # Playwright + axe (builds first)
+npm run format          # Prettier
+npm run size            # bundle budget
+npm run knip            # unused files/exports/dependencies
+npm run data:validate   # data-quality report
 ```
 
 Full-stack (legacy Worker + local D1):
 
 ```bash
-npx wrangler dev   # http://localhost:8787
+npm run worker:dev   # http://localhost:8787
+npm run deploy       # build + wrangler deploy
 ```
 
 ## Architecture

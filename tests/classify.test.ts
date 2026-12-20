@@ -4,19 +4,38 @@ import { classifyEquipmentCategory } from '../scripts/pipeline/normalize';
 describe('equipment category classification', () => {
   it('puts infantry gear in small arms, even with vague names', () => {
     expect(
-      classifyEquipmentCategory('Gallet TC 801', '', 'Ground Troops', 'Personal equipment')
+      classifyEquipmentCategory(
+        'Gallet TC 801',
+        '',
+        'Ground Troops',
+        'Personal equipment'
+      )
     ).toBe('Small Arms');
     expect(
-      classifyEquipmentCategory('EOTech 552', 'Holographic sight', 'Ground Troops')
+      classifyEquipmentCategory(
+        'EOTech 552',
+        'Holographic sight',
+        'Ground Troops'
+      )
     ).toBe('Small Arms');
     expect(
-      classifyEquipmentCategory('Desert Lizard', '', 'Ground Troops', 'Infantry equipment')
+      classifyEquipmentCategory(
+        'Desert Lizard',
+        '',
+        'Ground Troops',
+        'Infantry equipment'
+      )
     ).toBe('Small Arms');
   });
 
   it('keeps vehicles out of small arms', () => {
     expect(
-      classifyEquipmentCategory('M1A2 Abrams', 'Main battle tank', 'Ground Troops', 'Vehicles')
+      classifyEquipmentCategory(
+        'M1A2 Abrams',
+        'Main battle tank',
+        'Ground Troops',
+        'Vehicles'
+      )
     ).toBe('Main Battle Tanks');
     expect(
       classifyEquipmentCategory(
@@ -27,22 +46,39 @@ describe('equipment category classification', () => {
       )
     ).toBe('Armored Vehicles');
     expect(
-      classifyEquipmentCategory('M777', 'Howitzer', 'Ground Troops', 'Artillery')
+      classifyEquipmentCategory(
+        'M777',
+        'Howitzer',
+        'Ground Troops',
+        'Artillery'
+      )
     ).toBe('Artillery & MLRS');
   });
 
   it('classifies air defense, MANPADS, drones, and aircraft correctly', () => {
     expect(
-      classifyEquipmentCategory('MIM-104 Patriot', 'Air defense system', 'Air Force')
+      classifyEquipmentCategory(
+        'MIM-104 Patriot',
+        'Air defense system',
+        'Air Force'
+      )
     ).toBe('Air Defense');
     expect(
       classifyEquipmentCategory('FIM-92 Stinger', 'MANPADS', 'Ground Troops')
     ).toBe('MANPADS');
     expect(
-      classifyEquipmentCategory('MQ-9 Reaper', 'Unmanned aerial vehicle', 'Air Force')
+      classifyEquipmentCategory(
+        'MQ-9 Reaper',
+        'Unmanned aerial vehicle',
+        'Air Force'
+      )
     ).toBe('Drones & UAVs');
     expect(
-      classifyEquipmentCategory('AH-64 Apache', 'Attack helicopter', 'Ground Troops')
+      classifyEquipmentCategory(
+        'AH-64 Apache',
+        'Attack helicopter',
+        'Ground Troops'
+      )
     ).toBe('Helicopters');
     expect(
       classifyEquipmentCategory('F-35A', 'Stealth fighter', 'Air Force')
@@ -50,14 +86,22 @@ describe('equipment category classification', () => {
   });
 
   it('classifies naval equipment into naval subcategories', () => {
+    expect(classifyEquipmentCategory('FREMM', 'Frigate', 'Navy')).toBe(
+      'Frigates & Corvettes'
+    );
     expect(
-      classifyEquipmentCategory('FREMM', 'Frigate', 'Navy')
-    ).toBe('Frigates & Corvettes');
-    expect(
-      classifyEquipmentCategory('Virginia-class', 'Nuclear attack submarine', 'Navy')
+      classifyEquipmentCategory(
+        'Virginia-class',
+        'Nuclear attack submarine',
+        'Navy'
+      )
     ).toBe('Submarines');
     expect(
-      classifyEquipmentCategory('HMS Queen Elizabeth', 'Aircraft carrier', 'Navy')
+      classifyEquipmentCategory(
+        'HMS Queen Elizabeth',
+        'Aircraft carrier',
+        'Navy'
+      )
     ).toBe('Aircraft Carriers');
   });
 });

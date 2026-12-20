@@ -55,8 +55,10 @@ export function groupForEquipment(
   return fallbackBranch;
 }
 
-export function equipmentPriority(eq: Pick<Equipment, 'name' | 'category' | 'ratings' | 'imageUrl'>): number {
-  const catScore = eq.category ? CATEGORY_PRIORITY[eq.category] ?? 40 : 40;
+export function equipmentPriority(
+  eq: Pick<Equipment, 'name' | 'category' | 'ratings' | 'imageUrl'>
+): number {
+  const catScore = eq.category ? (CATEGORY_PRIORITY[eq.category] ?? 40) : 40;
   const flagshipBonus =
     /(f-35|f-22|su-57|su-35|su-30|su-27|j-20|rafale|typhoon|eurofighter|f-15|f-16|f\/a-18|gripen|carrier|destroyer|frigate|submarine|corvette|abrams|leopard|\bk2\b|t-90|s-400|s-300|patriot|himars)/i.test(
       eq.name

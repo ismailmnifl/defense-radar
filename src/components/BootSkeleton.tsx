@@ -1,17 +1,13 @@
 import React from 'react';
+import { Skeleton } from './ui';
 
 const Block: React.FC<{ className?: string }> = ({ className = '' }) => (
-  <div
-    className={`animate-pulse rounded-3xl bg-slate-300/40 dark:bg-white/[0.06] ${className}`}
-  />
+  <Skeleton className={`rounded-3xl ${className}`} />
 );
 
 /** Placeholder shown while the first (small) static payload loads. */
 export const BootSkeleton: React.FC = () => (
-  <output
-    aria-label="Loading intelligence data"
-    className="block space-y-6"
-  >
+  <output aria-label="Loading intelligence data" className="block space-y-6">
     <span className="sr-only">Loading intelligence data...</span>
     <Block className="h-28" />
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">

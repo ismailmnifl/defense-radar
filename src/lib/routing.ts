@@ -1,7 +1,7 @@
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import type { ActiveTab } from '../types/defense';
 
-export const VALID_TABS: ActiveTab[] = [
+const VALID_TABS: ActiveTab[] = [
   'radar',
   'map',
   'countries',
@@ -20,7 +20,7 @@ export function parseHash(hash: string): {
 } {
   const raw = hash.replace(/^#\/?/, '');
   const [tabPart, countryPart, sectionPart] = raw.split('/');
-  const tab = (VALID_TABS as string[]).includes(tabPart)
+  const tab = (VALID_TABS as string[]).includes(tabPart ?? '')
     ? (tabPart as ActiveTab)
     : 'radar';
   const countryId = countryPart?.toLowerCase();

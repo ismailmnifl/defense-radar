@@ -20,8 +20,12 @@ jobs:
       - run: npm ci
       - run: npm audit --omit=dev --audit-level=high
       - run: npm run lint
+      - run: npm run format:check
       - run: npm run build
+      - run: npm run test:coverage
       - run: npm run data:validate
+      - run: npm run size
+      - run: npm run knip
 
       - name: Upload data quality report
         if: always()
@@ -29,4 +33,12 @@ jobs:
         with:
           name: data-quality
           path: data-quality.md
+          if-no-files-found: ignore
+
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage/coverage-summary.json
           if-no-files-found: ignore

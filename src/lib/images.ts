@@ -14,7 +14,5 @@ export function upgradeImageWidth(url: string, target = 1280): string {
   if (!match) return url;
   const current = Number(match[1]);
   const best = WIDTH_BUCKETS.find((width) => width >= target);
-  return best && best > current
-    ? url.replace(/\/\d+px-/, `/${best}px-`)
-    : url;
+  return best && best > current ? url.replace(/\/\d+px-/, `/${best}px-`) : url;
 }

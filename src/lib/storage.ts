@@ -12,7 +12,8 @@ export function readStoredJson<T>(key: string, fallback: T): T {
 /** Read a persisted string list (watchlist, saved briefings), rejecting corruption. */
 export function readStoredStrings(key: string, fallback: string[]): string[] {
   const value = readStoredJson<unknown>(key, fallback);
-  return Array.isArray(value) && value.every((entry) => typeof entry === 'string')
+  return Array.isArray(value) &&
+    value.every((entry) => typeof entry === 'string')
     ? value
     : fallback;
 }

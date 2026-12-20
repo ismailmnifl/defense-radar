@@ -112,10 +112,7 @@ function mergeDossier(
 ): CountryDossier {
   // Inventory and deals are additive: keep curated entries and append the
   // generated ones (deduplicated).
-  const inventory = [
-    ...base.inventory,
-    ...(generated.inventory ?? []),
-  ].filter(
+  const inventory = [...base.inventory, ...(generated.inventory ?? [])].filter(
     (item, index, all) =>
       all.findIndex(
         (other) =>
@@ -124,7 +121,8 @@ function mergeDossier(
   );
 
   const deals = [...base.deals, ...(generated.deals ?? [])].filter(
-    (deal, index, all) => all.findIndex((other) => other.id === deal.id) === index
+    (deal, index, all) =>
+      all.findIndex((other) => other.id === deal.id) === index
   );
 
   const hasBudget = base.budgetHistory.length > 0;
@@ -139,11 +137,11 @@ function mergeDossier(
     budgetHistory: hasBudget ? base.budgetHistory : generated.budgetHistory,
     economy: hasBudget ? base.economy : generated.economy,
     suppliers:
-      base.suppliers.length > 0 ? base.suppliers : generated.suppliers ?? [],
+      base.suppliers.length > 0 ? base.suppliers : (generated.suppliers ?? []),
     rightTrack:
       base.rightTrack.score > 0
         ? base.rightTrack
-        : generated.rightTrack ?? base.rightTrack,
+        : (generated.rightTrack ?? base.rightTrack),
     heroImageUrl:
       base.dataStatus === 'pending'
         ? generated.heroImageUrl || base.heroImageUrl
@@ -253,7 +251,7 @@ export async function loadStaticEquipmentIndex(): Promise<Equipment[] | null> {
   return [...EQUIPMENT, ...generated.filter((eq) => !curatedIds.has(eq.id))];
 }
 
-export async function loadStaticRadar(): Promise<RadarItem[] | null> {
+async function loadStaticRadar(): Promise<RadarItem[] | null> {
   const file = await fetchJsonCached<{ items: RadarFileItem[] }>(
     dataUrl('radar.json'),
     RadarFileSchema

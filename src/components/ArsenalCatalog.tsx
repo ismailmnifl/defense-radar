@@ -1,9 +1,6 @@
 import React, { useDeferredValue, useMemo, useState } from 'react';
 import { Crosshair, Search, ChevronRight } from 'lucide-react';
-import type {
-  Equipment,
-  EquipmentCategory,
-} from '../types/defense';
+import type { Equipment, EquipmentCategory } from '../types/defense';
 import { SafeImage } from './SafeImage';
 import { ratingLabel } from '../lib/badges';
 import {
@@ -34,7 +31,9 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
   equipmentList,
   onSelectEquipment,
 }) => {
-  const [selectedBranch, setSelectedBranch] = useState<'All' | ArsenalGroup>('All');
+  const [selectedBranch, setSelectedBranch] = useState<'All' | ArsenalGroup>(
+    'All'
+  );
   const [selectedCategory, setSelectedCategory] = useState<
     'All' | EquipmentCategory
   >('All');
@@ -60,7 +59,9 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
               Boolean(category)
             )
         )
-      ).sort((a, b) => (CATEGORY_PRIORITY[b] ?? 0) - (CATEGORY_PRIORITY[a] ?? 0)),
+      ).sort(
+        (a, b) => (CATEGORY_PRIORITY[b] ?? 0) - (CATEGORY_PRIORITY[a] ?? 0)
+      ),
     [equipmentList, selectedBranch]
   );
 
@@ -111,13 +112,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
         }
         return equipmentPriority(b) - equipmentPriority(a);
       });
-  }, [
-    equipmentList,
-    selectedBranch,
-    activeCategory,
-    deferredQuery,
-    sortBy,
-  ]);
+  }, [equipmentList, selectedBranch, activeCategory, deferredQuery, sortBy]);
 
   // Every view paginates; a broad category can hold thousands of systems.
   const PAGE_SIZE = 36;
@@ -138,7 +133,8 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
             Global Defense Arsenal
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
-            Tap any platform for specs, telemetry radar, and &ldquo;Good vs. Bad&rdquo; ratings.
+            Tap any platform for specs, telemetry radar, and &ldquo;Good vs.
+            Bad&rdquo; ratings.
           </p>
         </div>
 
@@ -265,7 +261,9 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 </div>
 
                 <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/20 border border-white/25 backdrop-blur-md text-xs font-mono font-bold text-white">
-                  {eq.ratings.overall > 0 ? eq.ratings.overall.toFixed(1) : 'NR'}
+                  {eq.ratings.overall > 0
+                    ? eq.ratings.overall.toFixed(1)
+                    : 'NR'}
                 </div>
               </div>
 
@@ -299,8 +297,8 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                             b.v >= 8.5
                               ? 'bg-emerald-500'
                               : b.v >= 7.5
-                              ? 'bg-indigo-500'
-                              : 'bg-amber-500'
+                                ? 'bg-indigo-500'
+                                : 'bg-amber-500'
                           }`}
                           style={{ width: `${b.v * 10}%` }}
                         />

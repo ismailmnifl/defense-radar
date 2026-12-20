@@ -58,11 +58,27 @@ const RECENTS_KEY = 'aegis-recent-commands';
 const MAX_PER_GROUP = 8;
 
 const TAB_ACTIONS: { id: ActiveTab; label: string; icon: React.ReactNode }[] = [
-  { id: 'radar', label: 'Go to Radar', icon: <Radar className="w-3.5 h-3.5" /> },
+  {
+    id: 'radar',
+    label: 'Go to Radar',
+    icon: <Radar className="w-3.5 h-3.5" />,
+  },
   { id: 'map', label: 'Go to Map', icon: <MapPin className="w-3.5 h-3.5" /> },
-  { id: 'countries', label: 'Go to Countries', icon: <Globe className="w-3.5 h-3.5" /> },
-  { id: 'arsenal', label: 'Go to Arsenal', icon: <Crosshair className="w-3.5 h-3.5" /> },
-  { id: 'compare', label: 'Go to Compare', icon: <Layers className="w-3.5 h-3.5" /> },
+  {
+    id: 'countries',
+    label: 'Go to Countries',
+    icon: <Globe className="w-3.5 h-3.5" />,
+  },
+  {
+    id: 'arsenal',
+    label: 'Go to Arsenal',
+    icon: <Crosshair className="w-3.5 h-3.5" />,
+  },
+  {
+    id: 'compare',
+    label: 'Go to Compare',
+    icon: <Layers className="w-3.5 h-3.5" />,
+  },
 ];
 
 const includes = (haystack: string, needle: string) =>
@@ -121,9 +137,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       list
         .filter(
           (country) =>
-            !q ||
-            includes(country.name, q) ||
-            includes(country.region, q)
+            !q || includes(country.name, q) || includes(country.region, q)
         )
         .slice(0, MAX_PER_GROUP)
         .map<PaletteResult>((country) => ({
@@ -243,7 +257,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       const [kind, value] = id.split(':');
       if (kind === 'country') {
         const country = countries.find((entry) => entry.id === value);
-        return country ? countryResults([country])[0] ?? null : null;
+        return country ? (countryResults([country])[0] ?? null) : null;
       }
       if (kind === 'equipment') {
         const eq = equipment.find((entry) => entry.id === value);
@@ -302,7 +316,11 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
             kind: 'action',
             label: isDark ? 'Switch to light theme' : 'Switch to dark theme',
             hint: 'Appearance',
-            icon: isDark ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />,
+            icon: isDark ? (
+              <Sun className="w-3.5 h-3.5" />
+            ) : (
+              <Moon className="w-3.5 h-3.5" />
+            ),
             value: 'theme',
           };
         }

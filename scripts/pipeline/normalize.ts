@@ -3,7 +3,10 @@
  * must resolve to one shared equipment id.
  */
 
-import type { EquipmentCategory, MilitaryBranch } from '../../src/types/defense';
+import type {
+  EquipmentCategory,
+  MilitaryBranch,
+} from '../../src/types/defense';
 
 /** Guess a broad equipment category from the name/role/section text. */
 export function classifyEquipmentCategory(

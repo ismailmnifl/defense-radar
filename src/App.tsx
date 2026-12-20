@@ -1,10 +1,4 @@
-import {
-  lazy,
-  Suspense,
-  useState,
-  useEffect,
-  useRef,
-} from 'react';
+import { lazy, Suspense, useState, useEffect, useRef } from 'react';
 import { RefreshCw, WifiOff } from 'lucide-react';
 import type {
   ActiveTab,
@@ -70,12 +64,13 @@ const DOSSIER_SECTIONS: DossierTab[] = [
 const readDossierSection = (hash: string): DossierTab => {
   const section = parseHash(hash).section;
   return (
-    DOSSIER_SECTIONS.find((candidate) => sectionSlug(candidate) === section) ??
-    'All'
+    DOSSIER_SECTIONS.find(
+      (candidate) => sectionSlug(candidate) === section?.toLowerCase()
+    ) ?? 'All'
   );
 };
 
-export function App() {
+function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>(
     () => parseHash(window.location.hash).tab
   );
@@ -90,9 +85,9 @@ export function App() {
   const equipmentRequestedRef = useRef(false);
 
   const [bootReady, setBootReady] = useState(false);
-  const [dataOrigin, setDataOrigin] = useState<
-    'baseline' | 'static' | 'api'
-  >('baseline');
+  const [dataOrigin, setDataOrigin] = useState<'baseline' | 'static' | 'api'>(
+    'baseline'
+  );
   const [syncNotice, setSyncNotice] = useState<string | null>(null);
   const [isOnline, setIsOnline] = useState(() => navigator.onLine);
   const [servedFromCache, setServedFromCache] = useState(false);
@@ -110,7 +105,8 @@ export function App() {
   // Refs let the global keyboard listener stay registered once.
   const searchOpenRef = useRef(false);
 
-  const [countries, setCountries] = useState<CountryDossierType[]>(ALL_COUNTRIES);
+  const [countries, setCountries] =
+    useState<CountryDossierType[]>(ALL_COUNTRIES);
   const [equipment, setEquipment] = useState<Equipment[]>(EQUIPMENT);
   const [radarItems, setRadarItems] = useState<RadarItem[]>(RADAR_ITEMS);
   const [isSyncing, setIsSyncing] = useState(false);
@@ -145,7 +141,9 @@ export function App() {
   };
 
   /** Read a JSON API response, rejecting SPA-fallback HTML served with 200. */
-  const readJsonResponse = async (res: Response): Promise<ServerPayload | null> => {
+  const readJsonResponse = async (
+    res: Response
+  ): Promise<ServerPayload | null> => {
     if (!res.ok) return null;
     const contentType = res.headers.get('content-type') ?? '';
     if (!contentType.includes('application/json')) return null;
@@ -237,7 +235,8 @@ export function App() {
     });
   }, [isSearchOpen, activeTab, dataOrigin]);
 
-  const showSyncNotice = (message: string) => {    setSyncNotice(message);
+  const showSyncNotice = (message: string) => {
+    setSyncNotice(message);
     window.setTimeout(() => {
       setSyncNotice((current) => (current === message ? null : current));
     }, 4000);
@@ -382,7 +381,10 @@ export function App() {
   }, [watchlist]);
 
   useEffect(() => {
-    localStorage.setItem('aegis-saved-briefings', JSON.stringify(savedBriefings));
+    localStorage.setItem(
+      'aegis-saved-briefings',
+      JSON.stringify(savedBriefings)
+    );
   }, [savedBriefings]);
 
   const openSearch = () => {
@@ -465,17 +467,17 @@ export function App() {
                 !bootReady
                   ? 'bg-sky-400 animate-pulse'
                   : dataOrigin === 'baseline'
-                  ? 'bg-amber-400'
-                  : 'bg-emerald-500 animate-pulse'
+                    ? 'bg-amber-400'
+                    : 'bg-emerald-500 animate-pulse'
               }`}
             />
             {!bootReady
               ? 'SYNCING INTELLIGENCE DATA...'
               : dataOrigin === 'baseline'
-              ? 'OFFLINE / LOCAL BASELINE'
-              : dataOrigin === 'api'
-              ? `LIVE D1 DATABASE · ${equipment.length} SYSTEMS TRACKED`
-              : `INTEL DATABASE · ${equipment.length} SYSTEMS TRACKED`}
+                ? 'OFFLINE / LOCAL BASELINE'
+                : dataOrigin === 'api'
+                  ? `LIVE D1 DATABASE · ${equipment.length} SYSTEMS TRACKED`
+                  : `INTEL DATABASE · ${equipment.length} SYSTEMS TRACKED`}
           </span>
 
           <div className="flex items-center gap-2.5">
@@ -529,61 +531,61 @@ export function App() {
           ) : (
             <ErrorBoundary key={activeTab}>
               <Suspense fallback={<BootSkeleton />}>
-              <>
-              {activeTab === 'radar' && (
-                <RadarFeed
-                  items={radarItems}
-                  countries={countries}
-                  onSelectCountry={handleSelectCountry}
-                  onSelectBriefing={setSelectedBriefing}
-                  savedIds={savedBriefings}
-                  onToggleSave={toggleSavedBriefing}
-                />
-              )}
+                <>
+                  {activeTab === 'radar' && (
+                    <RadarFeed
+                      items={radarItems}
+                      countries={countries}
+                      onSelectCountry={handleSelectCountry}
+                      onSelectBriefing={setSelectedBriefing}
+                      savedIds={savedBriefings}
+                      onToggleSave={toggleSavedBriefing}
+                    />
+                  )}
 
-              {activeTab === 'map' && (
-                <TacticalMap
-                  countries={countries}
-                  radarItems={radarItems}
-                  watchlist={watchlist}
-                  onToggleWatchlist={toggleWatchlist}
-                  onOpenDossier={handleSelectCountry}
-                />
-              )}
+                  {activeTab === 'map' && (
+                    <TacticalMap
+                      countries={countries}
+                      radarItems={radarItems}
+                      watchlist={watchlist}
+                      onToggleWatchlist={toggleWatchlist}
+                      onOpenDossier={handleSelectCountry}
+                    />
+                  )}
 
-              {activeTab === 'countries' && (
-                <CountryDossier
-                  countries={countries}
-                  selectedCountryId={selectedCountryId}
-                  onSelectCountry={setSelectedCountryId}
-                  equipmentList={equipment}
-                  onSelectEquipment={setSelectedEquipment}
-                  watchlist={watchlist}
-                  onToggleWatchlist={toggleWatchlist}
-                  onSyncArsenal={handleSyncCountryArsenal}
-                  isSyncingArsenal={isSyncingArsenal}
-                  canSyncArsenal={dataOrigin === 'api'}
-                  activeTab={dossierSection}
-                  onTabChange={setDossierSection}
-                />
-              )}
+                  {activeTab === 'countries' && (
+                    <CountryDossier
+                      countries={countries}
+                      selectedCountryId={selectedCountryId}
+                      onSelectCountry={setSelectedCountryId}
+                      equipmentList={equipment}
+                      onSelectEquipment={setSelectedEquipment}
+                      watchlist={watchlist}
+                      onToggleWatchlist={toggleWatchlist}
+                      onSyncArsenal={handleSyncCountryArsenal}
+                      isSyncingArsenal={isSyncingArsenal}
+                      canSyncArsenal={dataOrigin === 'api'}
+                      activeTab={dossierSection}
+                      onTabChange={setDossierSection}
+                    />
+                  )}
 
-              {activeTab === 'arsenal' && (
-                <ArsenalCatalog
-                  equipmentList={equipment}
-                  onSelectEquipment={setSelectedEquipment}
-                />
-              )}
+                  {activeTab === 'arsenal' && (
+                    <ArsenalCatalog
+                      equipmentList={equipment}
+                      onSelectEquipment={setSelectedEquipment}
+                    />
+                  )}
 
-              {activeTab === 'compare' && (
-                <CompareView
-                  countries={countries}
-                  equipmentList={equipment}
-                  onSelectEquipment={setSelectedEquipment}
-                  onSelectCountry={handleSelectCountry}
-                />
-              )}
-              </>
+                  {activeTab === 'compare' && (
+                    <CompareView
+                      countries={countries}
+                      equipmentList={equipment}
+                      onSelectEquipment={setSelectedEquipment}
+                      onSelectCountry={handleSelectCountry}
+                    />
+                  )}
+                </>
               </Suspense>
             </ErrorBoundary>
           )}

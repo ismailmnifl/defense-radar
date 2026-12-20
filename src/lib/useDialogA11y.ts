@@ -79,7 +79,8 @@ export function useDialogA11y<T extends HTMLElement = HTMLDivElement>(
       ).filter((element) => element.getClientRects().length > 0);
 
     const focusTimer = window.setTimeout(() => {
-      const target = initialFocusRef?.current ?? focusableElements()[0] ?? dialog;
+      const target =
+        initialFocusRef?.current ?? focusableElements()[0] ?? dialog;
       target?.focus();
     }, 0);
 
@@ -102,6 +103,7 @@ export function useDialogA11y<T extends HTMLElement = HTMLDivElement>(
       }
       const first = nodes[0];
       const last = nodes[nodes.length - 1];
+      if (!first || !last) return;
       const active = document.activeElement;
       if (!dialog?.contains(active)) {
         event.preventDefault();

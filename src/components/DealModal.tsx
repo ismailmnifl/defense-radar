@@ -64,7 +64,9 @@ export const DealModal: React.FC<DealModalProps> = ({
   if (!deal) return null;
 
   const isUnconfirmed = deal.stage === 'Rumor' || deal.stage === 'In Talks';
-  const iso2 = deal.countryId ? REGISTRY_BY_ID[deal.countryId]?.iso2 : undefined;
+  const iso2 = deal.countryId
+    ? REGISTRY_BY_ID[deal.countryId]?.iso2
+    : undefined;
 
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-md p-0 sm:p-6">

@@ -1,13 +1,7 @@
 import React from 'react';
 import { AlertTriangle, Info, RotateCcw } from 'lucide-react';
 
-type BadgeTone =
-  | 'slate'
-  | 'emerald'
-  | 'indigo'
-  | 'amber'
-  | 'rose'
-  | 'sky';
+type BadgeTone = 'slate' | 'emerald' | 'indigo' | 'amber' | 'rose' | 'sky';
 
 const BADGE_TONES: Record<BadgeTone, string> = {
   slate:
@@ -76,7 +70,7 @@ export const Skeleton: React.FC<{ className?: string }> = ({
   className = '',
 }) => (
   <div
-    className={`animate-pulse rounded-2xl bg-slate-300/40 dark:bg-white/[0.06] ${className}`}
+    className={`animate-pulse bg-slate-300/40 dark:bg-white/[0.06] ${className}`}
   />
 );
 
@@ -128,7 +122,9 @@ export const InfoNote: React.FC<{
   </p>
 );
 
-export const ReloadButton: React.FC<{ onClick: () => void }> = ({ onClick }) => (
+export const ReloadButton: React.FC<{ onClick: () => void }> = ({
+  onClick,
+}) => (
   <Button variant="secondary" size="sm" onClick={onClick}>
     <RotateCcw className="w-3.5 h-3.5" />
     Reload data

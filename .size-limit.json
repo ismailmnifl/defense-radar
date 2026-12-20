@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Main bundle (gzip)",
+    "path": "dist/assets/index-*.js",
+    "limit": "170 kB",
+    "gzip": true
+  },
+  {
+    "name": "All JS (gzip)",
+    "path": "dist/assets/*.js",
+    "limit": "280 kB",
+    "gzip": true
+  }
+]

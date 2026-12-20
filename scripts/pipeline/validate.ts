@@ -84,17 +84,25 @@ async function main() {
     )) as { equipment?: { id: string }[] };
     const appIndex = AppEquipmentIndexFileSchema.safeParse(indexFile);
     if (!appIndex.success) {
-      problems.push('equipment-index.json is rejected by the app runtime schema');
+      problems.push(
+        'equipment-index.json is rejected by the app runtime schema'
+      );
     }
-    const indexIds = new Set((indexFile.equipment ?? []).map((entry) => entry.id));
-    const missingFromIndex = [...equipmentIds].filter((id) => !indexIds.has(id));
+    const indexIds = new Set(
+      (indexFile.equipment ?? []).map((entry) => entry.id)
+    );
+    const missingFromIndex = [...equipmentIds].filter(
+      (id) => !indexIds.has(id)
+    );
     if (missingFromIndex.length > 0) {
       problems.push(
         `equipment-index.json is missing ${missingFromIndex.length} ids from equipment.json`
       );
     }
   } catch {
-    problems.push('equipment.json or equipment-index.json is missing or invalid');
+    problems.push(
+      'equipment.json or equipment-index.json is missing or invalid'
+    );
   }
 
   const ranks = new Map<number, string>();
@@ -163,7 +171,9 @@ async function main() {
   }
 
   for (const country of COUNTRY_REGISTRY) {
-    if (!(await fileExists(path.resolve('public/flags', `${country.iso2}.svg`)))) {
+    if (
+      !(await fileExists(path.resolve('public/flags', `${country.iso2}.svg`)))
+    ) {
       warnings.push(`Missing flag asset: public/flags/${country.iso2}.svg`);
     }
   }

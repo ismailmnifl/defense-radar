@@ -1,7 +1,9 @@
 import type { RadarItem } from '../types/defense';
 
 /** Shared color classes for source-tier chips. */
-export function sourceTierColor(tier: RadarItem['sourceTier'] | string): string {
+export function sourceTierColor(
+  tier: RadarItem['sourceTier'] | string
+): string {
   if (tier.startsWith('Tier 1')) {
     return 'text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 border-emerald-500/25';
   }

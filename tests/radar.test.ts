@@ -6,13 +6,22 @@ const now = Date.parse('2026-12-20T12:00:00Z');
 describe('radarTime', () => {
   it('computes relative time from the real publish date', () => {
     expect(
-      radarTime({ publishedAt: '2026-12-20T09:00:00Z', timestamp: 'stale' }, now)
+      radarTime(
+        { publishedAt: '2026-12-20T09:00:00Z', timestamp: 'stale' },
+        now
+      )
     ).toBe('3h ago');
     expect(
-      radarTime({ publishedAt: '2026-12-20T11:30:00Z', timestamp: 'stale' }, now)
+      radarTime(
+        { publishedAt: '2026-12-20T11:30:00Z', timestamp: 'stale' },
+        now
+      )
     ).toBe('30m ago');
     expect(
-      radarTime({ publishedAt: '2026-12-18T12:00:00Z', timestamp: 'stale' }, now)
+      radarTime(
+        { publishedAt: '2026-12-18T12:00:00Z', timestamp: 'stale' },
+        now
+      )
     ).toBe('2d ago');
   });
 

@@ -1,8 +1,9 @@
-import { defineConfig, type Plugin } from 'vite'
-import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
-import { VitePWA } from 'vite-plugin-pwa'
-import { CONTENT_SECURITY_POLICY } from './src/lib/security.ts'
+import { defineConfig } from 'vitest/config';
+import type { Plugin } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { VitePWA } from 'vite-plugin-pwa';
+import { CONTENT_SECURITY_POLICY } from './src/lib/security.ts';
 
 /**
  * Inject the CSP meta tag into the production HTML only: Vite's dev client
@@ -22,14 +23,14 @@ function injectContentSecurityPolicy(): Plugin {
           },
           injectTo: 'head-prepend',
         },
-      ]
+      ];
     },
-  }
+  };
 }
 
 export default defineConfig(() => {
   // Sub-path deployments (GitHub Pages) set BASE_URL=/repo-name/.
-  const base = process.env.BASE_URL ?? '/'
+  const base = process.env.BASE_URL ?? '/';
 
   return {
     base,
@@ -123,5 +124,22 @@ export default defineConfig(() => {
         },
       }),
     ],
-  }
-})
+    test: {
+      // Playwright specs live in e2e/ and must not be picked up by vitest.
+      include: ['tests/**/*.test.{ts,tsx}'],
+      setupFiles: ['./tests/setup.ts'],
+      coverage: {
+        provider: 'v8' as const,
+        reporter: ['text', 'json-summary'],
+        include: ['src/**/*.{ts,tsx}'],
+        exclude: ['src/main.tsx', 'src/vite-env.d.ts', 'src/data/mockData.ts'],
+        thresholds: {
+          lines: 28,
+          functions: 25,
+          statements: 28,
+          branches: 20,
+        },
+      },
+    },
+  };
+});

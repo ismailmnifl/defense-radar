@@ -34,7 +34,10 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
     [countries]
   );
 
-  const index = Math.max(0, sorted.findIndex((c) => c.id === selectedId));
+  const index = Math.max(
+    0,
+    sorted.findIndex((c) => c.id === selectedId)
+  );
   const current = sorted[index] ?? sorted[0];
 
   const [gridOpen, setGridOpen] = useState(false);
@@ -49,6 +52,8 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
     const ribbon = ribbonRef.current;
     const active = activeRef.current;
     if (!ribbon || !active) return;
+    // jsdom (component tests) has no scrollTo on elements.
+    if (typeof ribbon.scrollTo !== 'function') return;
     ribbon.scrollTo({
       left: active.offsetLeft - ribbon.clientWidth / 2 + active.clientWidth / 2,
       behavior: 'smooth',
@@ -62,7 +67,9 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
     if (!section) return;
     const onKeyDown = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
-      if (target?.closest('input, textarea, select, [contenteditable="true"]')) {
+      if (
+        target?.closest('input, textarea, select, [contenteditable="true"]')
+      ) {
         return;
       }
       const dir =
@@ -70,7 +77,8 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
       if (!dir || sorted.length === 0) return;
       event.preventDefault();
       const next = (index + dir + sorted.length) % sorted.length;
-      onSelect(sorted[next].id);
+      const nextCountry = sorted[next];
+      if (nextCountry) onSelect(nextCountry.id);
     };
     section.addEventListener('keydown', onKeyDown);
     return () => section.removeEventListener('keydown', onKeyDown);
@@ -90,7 +98,8 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
 
   const step = (dir: 1 | -1) => {
     const next = (index + dir + sorted.length) % sorted.length;
-    onSelect(sorted[next].id);
+    const nextCountry = sorted[next];
+    if (nextCountry) onSelect(nextCountry.id);
   };
 
   const filtered = query.trim()
@@ -107,7 +116,8 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
       }}
       onTouchEnd={(e) => {
         if (touchX.current === null) return;
-        const delta = (e.changedTouches[0]?.clientX ?? touchX.current) - touchX.current;
+        const delta =
+          (e.changedTouches[0]?.clientX ?? touchX.current) - touchX.current;
         if (Math.abs(delta) > 50) step(delta > 0 ? -1 : 1);
         touchX.current = null;
       }}
@@ -155,19 +165,25 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
 
         <div className="hidden lg:flex items-center gap-5 shrink-0 text-right">
           <div>
-            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">Right Track</p>
+            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+              Right Track
+            </p>
             <p className="text-sm font-mono font-bold text-indigo-600 dark:text-indigo-300">
               {isPending ? '–' : `${current.rightTrack.score}/100`}
             </p>
           </div>
           <div>
-            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">Budget</p>
+            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+              Budget
+            </p>
             <p className="text-sm font-mono font-bold text-slate-800 dark:text-slate-100">
               {current.economy.defenseBudget}
             </p>
           </div>
           <div>
-            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">Active</p>
+            <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+              Active
+            </p>
             <p className="text-sm font-mono font-bold text-slate-800 dark:text-slate-100">
               {current.activePersonnel}
             </p>
@@ -182,7 +198,9 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
         >
           <Star
             className={`w-4 h-4 ${
-              isStarred ? 'text-amber-400 fill-amber-400' : 'text-slate-500 dark:text-slate-400'
+              isStarred
+                ? 'text-amber-400 fill-amber-400'
+                : 'text-slate-500 dark:text-slate-400'
             }`}
           />
         </button>

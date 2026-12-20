@@ -1,7 +1,11 @@
 import * as cheerio from 'cheerio';
 import type { MilitaryBranch } from '../../src/types/defense';
 import { cleanText } from './normalize';
-import { USER_AGENT, WIKI_PAGE_OVERRIDES, COUNTRY_MATCH_ALIASES } from './sources';
+import {
+  USER_AGENT,
+  WIKI_PAGE_OVERRIDES,
+  COUNTRY_MATCH_ALIASES,
+} from './sources';
 
 export interface WikiEquipmentRow {
   name: string;
@@ -29,8 +33,7 @@ const HISTORICAL_PATTERN =
 
 let lastRequestAt = 0;
 
-const sleep = (ms: number) =>
-  new Promise((resolve) => setTimeout(resolve, ms));
+const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 /** Honor Retry-After (seconds or HTTP date), capped at one minute. */
 function retryAfterMs(value: string | null): number | null {
@@ -92,7 +95,9 @@ export async function fetchParsedHtml(page: string): Promise<string | null> {
 
 function branchForPage(title: string): MilitaryBranch {
   const lower = title.toLowerCase();
-  if (/(navy|naval|ships?|fleet|maritime|submarine|marine|amphibious)/.test(lower))
+  if (
+    /(navy|naval|ships?|fleet|maritime|submarine|marine|amphibious)/.test(lower)
+  )
     return 'Navy';
   if (/(air force|aircraft|aviation|helicopter|drone|uav)/.test(lower))
     return 'Air Force';
@@ -128,7 +133,10 @@ async function categoryPages(countryName: string): Promise<string[]> {
 }
 
 /** Search one likely Wikipedia page per service branch. */
-const BRANCH_SEARCHES: { branch: MilitaryBranch; query: (name: string) => string }[] = [
+const BRANCH_SEARCHES: {
+  branch: MilitaryBranch;
+  query: (name: string) => string;
+}[] = [
   { branch: 'Air Force', query: (name) => `${name} Air Force aircraft list` },
   { branch: 'Navy', query: (name) => `${name} Navy ships list` },
   { branch: 'Ground Troops', query: (name) => `${name} Army equipment list` },
@@ -149,7 +157,11 @@ function containsTerm(haystack: string, term: string): boolean {
  * country (or a known adjective/alias). This is stricter than "not another
  * country" and prevents pages like the Iranian Air Force sneaking in.
  */
-function isTitleAboutCountry(title: string, countryId: string, countryName: string): boolean {
+function isTitleAboutCountry(
+  title: string,
+  countryId: string,
+  countryName: string
+): boolean {
   const lower = title.toLowerCase();
   if (containsTerm(lower, countryName)) return true;
   return (COUNTRY_MATCH_ALIASES[countryId] ?? []).some((alias) =>
@@ -191,24 +203,42 @@ export function inferRoleFromContext(
   const rules: [RegExp, string][] = [
     [/\bsubmarines?\b|\bssn\b|\bssbn\b|\bssk\b|\bu-boat/, 'Submarine'],
     [/aircraft carriers?|helicopter carriers?/, 'Aircraft Carrier'],
-    [/amphibious assault|\blhd\b|\blha\b|\blpd\b|\blsd\b/, 'Amphibious Warfare Ship'],
+    [
+      /amphibious assault|\blhd\b|\blha\b|\blpd\b|\blsd\b/,
+      'Amphibious Warfare Ship',
+    ],
     [/\bdestroyers?\b|\bddg\b/, 'Destroyer'],
     [/\bfrigates?\b|\bffg\b|\bffm\b/, 'Frigate'],
     [/\bcorvettes?\b/, 'Corvette'],
-    [/mine countermeasure|minesweeper|minehunter/, 'Mine Countermeasures Vessel'],
-    [/patrol (boat|vessel|craft|ship)|offshore patrol|\bopv\b|coast guard/, 'Patrol Vessel'],
+    [
+      /mine countermeasure|minesweeper|minehunter/,
+      'Mine Countermeasures Vessel',
+    ],
+    [
+      /patrol (boat|vessel|craft|ship)|offshore patrol|\bopv\b|coast guard/,
+      'Patrol Vessel',
+    ],
     [/fast attack craft|missile boat/, 'Fast Attack Craft'],
     [/landing craft|\blcu\b|\blcm\b|\blcac\b/, 'Landing Craft'],
-    [/replenishment|oiler|tanker ship|auxiliary|support ship|icebreaker|survey/, 'Auxiliary / Support Ship'],
+    [
+      /replenishment|oiler|tanker ship|auxiliary|support ship|icebreaker|survey/,
+      'Auxiliary / Support Ship',
+    ],
     [/attack helicopter/, 'Attack Helicopter'],
-    [/transport helicopter|utility helicopter|helicopter|rotorcraft/, 'Helicopter'],
+    [
+      /transport helicopter|utility helicopter|helicopter|rotorcraft/,
+      'Helicopter',
+    ],
     [/unmanned aerial|\buav\b|\bucav\b|\bdrone\b/, 'Unmanned Aerial Vehicle'],
     [/fighter|interceptor|multirole/, 'Fighter Aircraft'],
     [/\bbomber\b/, 'Bomber Aircraft'],
     [/trainer|training aircraft/, 'Trainer Aircraft'],
     [/transport|cargo aircraft|airlifter/, 'Transport Aircraft'],
     [/tanker|aerial refueling/, 'Aerial Refueling Tanker'],
-    [/awacs|aew&c|early warning|reconnaissance|surveillance|maritime patrol/, 'Surveillance / Patrol Aircraft'],
+    [
+      /awacs|aew&c|early warning|reconnaissance|surveillance|maritime patrol/,
+      'Surveillance / Patrol Aircraft',
+    ],
     [/main battle tank|\bmbt\b/, 'Main Battle Tank'],
     [/infantry fighting vehicle|\bifv\b/, 'Infantry Fighting Vehicle'],
     [/armou?red personnel carrier|\bapc\b/, 'Armored Personnel Carrier'],
@@ -216,7 +246,10 @@ export function inferRoleFromContext(
     [/self-propelled (artillery|howitzer|gun)/, 'Self-Propelled Artillery'],
     [/multiple rocket|\bmlrs\b|rocket artillery/, 'Multiple Rocket Launcher'],
     [/howitzer|towed artillery|field gun/, 'Artillery / Howitzer'],
-    [/air defen[cs]e|surface-to-air|\bsam\b|anti-aircraft/, 'Air Defense System'],
+    [
+      /air defen[cs]e|surface-to-air|\bsam\b|anti-aircraft/,
+      'Air Defense System',
+    ],
     [/anti-tank|\batgm\b/, 'Anti-Tank System'],
     [/assault rifle|battle rifle|carbine/, 'Assault Rifle'],
     [/sniper|anti-materiel/, 'Sniper Rifle'],
@@ -224,8 +257,14 @@ export function inferRoleFromContext(
     [/submachine/, 'Submachine Gun'],
     [/pistol|sidearm|handgun/, 'Pistol / Sidearm'],
     [/grenade launcher/, 'Grenade Launcher'],
-    [/helmet|body armor|plate carrier|night vision/, 'Personal / Protective Gear'],
-    [/truck|utility vehicle|all-terrain|engineering/, 'Military Utility Vehicle'],
+    [
+      /helmet|body armor|plate carrier|night vision/,
+      'Personal / Protective Gear',
+    ],
+    [
+      /truck|utility vehicle|all-terrain|engineering/,
+      'Military Utility Vehicle',
+    ],
   ];
 
   for (const [pattern, label] of rules) {
@@ -272,7 +311,9 @@ function parseTables(
         .get();
 
       const nameCol = headerCells.findIndex((h) =>
-        /(aircraft|name|model|equipment|vehicle|vessel|ship|class|system|weapon)/.test(h)
+        /(aircraft|name|model|equipment|vehicle|vessel|ship|class|system|weapon)/.test(
+          h
+        )
       );
       const originCol = headerCells.findIndex((h) =>
         /(origin|country|manufacturer|builder)/.test(h)
@@ -295,8 +336,7 @@ function parseTables(
           const cells = $(tr).find('td, th');
           if (cells.length < 2) return;
 
-          const nameIdx =
-            nameCol >= 0 && nameCol < cells.length ? nameCol : 0;
+          const nameIdx = nameCol >= 0 && nameCol < cells.length ? nameCol : 0;
           const nameCell = $(cells[nameIdx]);
           const wikiTitle = nameCell.find('a').first().attr('title')?.trim();
           const rawName = (() => {
@@ -308,7 +348,9 @@ function parseTables(
               .get()
               .filter(Boolean);
             const text = links.length > 1 ? links[0] : clone.text();
-            return cleanText(text).replace(/\(.*?\)/g, '').trim();
+            return cleanText(text)
+              .replace(/\(.*?\)/g, '')
+              .trim();
           })();
 
           if (
@@ -317,7 +359,9 @@ function parseTables(
             rawName.length > 65 ||
             /^\d+$/.test(rawName) ||
             EXCLUDED_NAME_PATTERN.test(rawName) ||
-            /^(total|notes?|image|name|model|unknown|various|n\/a|see also)/i.test(rawName)
+            /^(total|notes?|image|name|model|unknown|various|n\/a|see also)/i.test(
+              rawName
+            )
           ) {
             return;
           }
@@ -333,7 +377,9 @@ function parseTables(
             .filter(
               (src) =>
                 src &&
-                !/(Flag_of|Roundel|Emblem|COA|Coat_of_arms|Icon|Blank|Symbol)/i.test(src)
+                !/(Flag_of|Roundel|Emblem|COA|Coat_of_arms|Icon|Blank|Symbol)/i.test(
+                  src
+                )
             );
           if (rowImages[0]) lastRowImage = rowImages[0];
           // Variant rows grouped under a rowspan image have fewer cells:
@@ -433,7 +479,11 @@ export async function collectCountryEquipment(
       const html = await fetchParsedHtml(target.page);
       if (!html) continue;
       results.push(
-        ...parseTables(html, target.branch ?? branchForPage(target.page), target.page)
+        ...parseTables(
+          html,
+          target.branch ?? branchForPage(target.page),
+          target.page
+        )
       );
     } catch {
       // One unavailable page must not wipe the country's whole inventory.
@@ -518,7 +568,12 @@ export async function fetchPageImages(
     const byTitle = new Map<string, string>();
     for (const page of json.query?.pages ?? []) {
       const src = page.thumbnail?.source;
-      if (src && !/(Flag_of|Roundel|Emblem|COA|Coat_of_arms|Icon|Blank|Symbol)/i.test(src)) {
+      if (
+        src &&
+        !/(Flag_of|Roundel|Emblem|COA|Coat_of_arms|Icon|Blank|Symbol)/i.test(
+          src
+        )
+      ) {
         byTitle.set(page.title, normalizeWikiThumb(src));
       }
     }

@@ -8,7 +8,11 @@ import {
   Check,
   Users,
 } from 'lucide-react';
-import type { CountryDossier, Equipment, EquipmentCategory } from '../types/defense';
+import type {
+  CountryDossier,
+  Equipment,
+  EquipmentCategory,
+} from '../types/defense';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
 import { equipmentPriority, groupForEquipment } from '../lib/categories';
@@ -125,8 +129,8 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
             ? 0
             : nodes.length - 1
           : event.key === 'ArrowDown'
-          ? (current + 1) % nodes.length
-          : (current - 1 + nodes.length) % nodes.length;
+            ? (current + 1) % nodes.length
+            : (current - 1 + nodes.length) % nodes.length;
       nodes[next]?.focus();
     }
   };
@@ -234,7 +238,9 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
                     </p>
                   </div>
                 </div>
-                {isActive && <Check className="w-4 h-4 text-indigo-500 shrink-0" />}
+                {isActive && (
+                  <Check className="w-4 h-4 text-indigo-500 shrink-0" />
+                )}
               </button>
             );
           })}
@@ -265,18 +271,18 @@ export const CompareView: React.FC<CompareViewProps> = ({
   );
   const [rankingDomain, setRankingDomain] = useState<RankingDomain>(
     initialRoute?.mode === 'rankings'
-      ? initialRoute.domain ?? 'overall'
+      ? (initialRoute.domain ?? 'overall')
       : 'overall'
   );
   const [countryAId, setCountryAId] = useState<string>(
     initialRoute?.mode === 'countries' && initialRoute.a
       ? initialRoute.a
-      : countries[0]?.id ?? ''
+      : (countries[0]?.id ?? '')
   );
   const [countryBId, setCountryBId] = useState<string>(
     initialRoute?.mode === 'countries' && initialRoute.b
       ? initialRoute.b
-      : countries[3]?.id ?? countries[1]?.id ?? ''
+      : (countries[3]?.id ?? countries[1]?.id ?? '')
   );
   const [coalitionA, setCoalitionA] = useState<string[]>(() =>
     initialRoute?.mode === 'coalition' && initialRoute.listA?.length
@@ -291,12 +297,12 @@ export const CompareView: React.FC<CompareViewProps> = ({
   const [equipAId, setEquipAId] = useState<string>(
     initialRoute?.mode === 'equipment' && initialRoute.a
       ? initialRoute.a
-      : equipmentList[0]?.id ?? ''
+      : (equipmentList[0]?.id ?? '')
   );
   const [equipBId, setEquipBId] = useState<string>(
     initialRoute?.mode === 'equipment' && initialRoute.b
       ? initialRoute.b
-      : equipmentList[1]?.id ?? ''
+      : (equipmentList[1]?.id ?? '')
   );
 
   // Coalitions are a small workspace: persist them across visits.
@@ -358,14 +364,18 @@ export const CompareView: React.FC<CompareViewProps> = ({
 
   const countryA = countries.find((c) => c.id === countryAId) ?? countries[0];
   const countryB = countries.find((c) => c.id === countryBId) ?? countries[1];
-  const equipA = equipmentList.find((e) => e.id === equipAId) ?? equipmentList[0];
-  const equipB = equipmentList.find((e) => e.id === equipBId) ?? equipmentList[1];
+  const equipA =
+    equipmentList.find((e) => e.id === equipAId) ?? equipmentList[0];
+  const equipB =
+    equipmentList.find((e) => e.id === equipBId) ?? equipmentList[1];
 
   const countryOptions: DropdownOption[] = countries.map((c) => ({
     id: c.id,
     label: c.name,
     sublabel: `Rank #${c.globalRank} · ${
-      c.rightTrack.score > 0 ? `Track ${c.rightTrack.score}/100` : 'No track data'
+      c.rightTrack.score > 0
+        ? `Track ${c.rightTrack.score}/100`
+        : 'No track data'
     } · ${c.economy.defenseBudget}`,
     flagIso2: REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN',
   }));
@@ -376,7 +386,9 @@ export const CompareView: React.FC<CompareViewProps> = ({
       id: eq.id,
       label: eq.name,
       sublabel: `${eq.category ?? eq.branch} · ${eq.role} · ${
-        eq.ratings.overall > 0 ? `${eq.ratings.overall.toFixed(1)}/10` : 'Unrated'
+        eq.ratings.overall > 0
+          ? `${eq.ratings.overall.toFixed(1)}/10`
+          : 'Unrated'
       }`,
     }));
 
@@ -407,8 +419,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
     const scored = members.filter((c) => c.rightTrack.score > 0);
     const avgTrack = scored.length
       ? Math.round(
-          scored.reduce((acc, c) => acc + c.rightTrack.score, 0) /
-            scored.length
+          scored.reduce((acc, c) => acc + c.rightTrack.score, 0) / scored.length
         )
       : 0;
     const totalSystems = members.reduce(
@@ -439,8 +450,10 @@ export const CompareView: React.FC<CompareViewProps> = ({
       let drones = 0;
       let fighters = 0;
       let tanks = 0;
-      const isCat = (cat: EquipmentCategory | undefined, target: EquipmentCategory) =>
-        cat === target;
+      const isCat = (
+        cat: EquipmentCategory | undefined,
+        target: EquipmentCategory
+      ) => cat === target;
 
       for (const item of country.inventory) {
         const eq = equipById.get(item.equipmentId);
@@ -466,8 +479,8 @@ export const CompareView: React.FC<CompareViewProps> = ({
     return map;
   }, [countries, domainCounts]);
 
-  const cADomains = countryA ? countsById.get(countryA.id) ?? null : null;
-  const cBDomains = countryB ? countsById.get(countryB.id) ?? null : null;
+  const cADomains = countryA ? (countsById.get(countryA.id) ?? null) : null;
+  const cBDomains = countryB ? (countsById.get(countryB.id) ?? null) : null;
 
   const rankedCountries = React.useMemo(
     () =>
@@ -476,15 +489,30 @@ export const CompareView: React.FC<CompareViewProps> = ({
         .sort((a, b) => {
           switch (rankingDomain) {
             case 'air':
-              return b.counts.air - a.counts.air || a.country.globalRank - b.country.globalRank;
+              return (
+                b.counts.air - a.counts.air ||
+                a.country.globalRank - b.country.globalRank
+              );
             case 'navy':
-              return b.counts.navy - a.counts.navy || a.country.globalRank - b.country.globalRank;
+              return (
+                b.counts.navy - a.counts.navy ||
+                a.country.globalRank - b.country.globalRank
+              );
             case 'land':
-              return b.counts.land - a.counts.land || a.country.globalRank - b.country.globalRank;
+              return (
+                b.counts.land - a.counts.land ||
+                a.country.globalRank - b.country.globalRank
+              );
             case 'airdef':
-              return b.counts.airDef - a.counts.airDef || a.country.globalRank - b.country.globalRank;
+              return (
+                b.counts.airDef - a.counts.airDef ||
+                a.country.globalRank - b.country.globalRank
+              );
             case 'drones':
-              return b.counts.drones - a.counts.drones || a.country.globalRank - b.country.globalRank;
+              return (
+                b.counts.drones - a.counts.drones ||
+                a.country.globalRank - b.country.globalRank
+              );
             case 'budget':
               return (
                 b.country.economy.budgetNumericBillions -
@@ -517,12 +545,12 @@ export const CompareView: React.FC<CompareViewProps> = ({
           kind === 'rank'
             ? Math.abs(country.globalRank - countryA.globalRank)
             : kind === 'region'
-            ? (country.region === countryA.region ? 0 : 1000) +
-              Math.abs(country.globalRank - countryA.globalRank) / 100
-            : Math.abs(
-                country.economy.budgetNumericBillions -
-                  countryA.economy.budgetNumericBillions
-              ),
+              ? (country.region === countryA.region ? 0 : 1000) +
+                Math.abs(country.globalRank - countryA.globalRank) / 100
+              : Math.abs(
+                  country.economy.budgetNumericBillions -
+                    countryA.economy.budgetNumericBillions
+                ),
       }))
       .sort((a, b) => a.score - b.score);
     if (candidate) setCountryBId(candidate.country.id);
@@ -546,12 +574,12 @@ export const CompareView: React.FC<CompareViewProps> = ({
       rankingDomain === 'air'
         ? counts.air
         : rankingDomain === 'navy'
-        ? counts.navy
-        : rankingDomain === 'land'
-        ? counts.land
-        : rankingDomain === 'airdef'
-        ? counts.airDef
-        : counts.drones;
+          ? counts.navy
+          : rankingDomain === 'land'
+            ? counts.land
+            : rankingDomain === 'airdef'
+              ? counts.airDef
+              : counts.drones;
     return value > 0 ? `${value} types` : 'No data';
   };
 
@@ -565,7 +593,8 @@ export const CompareView: React.FC<CompareViewProps> = ({
             Tactical Matchup &amp; Coalition Builder
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
-            Compare 1v1 nations, build multi-nation alliances, or duel weapon systems.
+            Compare 1v1 nations, build multi-nation alliances, or duel weapon
+            systems.
           </p>
         </div>
 
@@ -759,22 +788,23 @@ export const CompareView: React.FC<CompareViewProps> = ({
                     {row.b}
                   </div>
                 </div>
-                {typeof row.barA === 'number' && typeof row.barB === 'number' && (
-                  <div className="grid grid-cols-2 gap-4 mt-2">
-                    <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden flex justify-end">
-                      <div
-                        className="h-full rounded-full bg-emerald-500"
-                        style={{ width: `${row.barA}%` }}
-                      />
+                {typeof row.barA === 'number' &&
+                  typeof row.barB === 'number' && (
+                    <div className="grid grid-cols-2 gap-4 mt-2">
+                      <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden flex justify-end">
+                        <div
+                          className="h-full rounded-full bg-emerald-500"
+                          style={{ width: `${row.barA}%` }}
+                        />
+                      </div>
+                      <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
+                        <div
+                          className="h-full rounded-full bg-indigo-500"
+                          style={{ width: `${row.barB}%` }}
+                        />
+                      </div>
                     </div>
-                    <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
-                      <div
-                        className="h-full rounded-full bg-indigo-500"
-                        style={{ width: `${row.barB}%` }}
-                      />
-                    </div>
-                  </div>
-                )}
+                  )}
               </div>
             ))}
           </div>
@@ -810,7 +840,8 @@ export const CompareView: React.FC<CompareViewProps> = ({
           </div>
 
           <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
-            Ranked by catalogued equipment types for the selected domain - not unit counts.
+            Ranked by catalogued equipment types for the selected domain - not
+            unit counts.
           </p>
 
           <div className="glass-card rounded-3xl overflow-hidden">
@@ -839,7 +870,8 @@ export const CompareView: React.FC<CompareViewProps> = ({
                       {c.name}
                     </p>
                     <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
-                      GFP #{c.globalRank} · {c.economy.defenseBudget} · {c.activePersonnel} troops
+                      GFP #{c.globalRank} · {c.economy.defenseBudget} ·{' '}
+                      {c.activePersonnel} troops
                     </p>
                   </div>
                 </div>
@@ -950,8 +982,12 @@ export const CompareView: React.FC<CompareViewProps> = ({
               },
               {
                 label: 'Avg. Right Track Score',
-                a: cAStats.scoredCount ? `${cAStats.avgTrack} / 100` : 'No data',
-                b: cBStats.scoredCount ? `${cBStats.avgTrack} / 100` : 'No data',
+                a: cAStats.scoredCount
+                  ? `${cAStats.avgTrack} / 100`
+                  : 'No data',
+                b: cBStats.scoredCount
+                  ? `${cBStats.avgTrack} / 100`
+                  : 'No data',
                 barA: cAStats.avgTrack,
                 barB: cBStats.avgTrack,
               },
@@ -980,22 +1016,23 @@ export const CompareView: React.FC<CompareViewProps> = ({
                     {row.b}
                   </div>
                 </div>
-                {typeof row.barA === 'number' && typeof row.barB === 'number' && (
-                  <div className="grid grid-cols-2 gap-4 mt-2">
-                    <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden flex justify-end">
-                      <div
-                        className="h-full rounded-full bg-emerald-500"
-                        style={{ width: `${row.barA}%` }}
-                      />
+                {typeof row.barA === 'number' &&
+                  typeof row.barB === 'number' && (
+                    <div className="grid grid-cols-2 gap-4 mt-2">
+                      <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden flex justify-end">
+                        <div
+                          className="h-full rounded-full bg-emerald-500"
+                          style={{ width: `${row.barA}%` }}
+                        />
+                      </div>
+                      <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
+                        <div
+                          className="h-full rounded-full bg-indigo-500"
+                          style={{ width: `${row.barB}%` }}
+                        />
+                      </div>
                     </div>
-                    <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
-                      <div
-                        className="h-full rounded-full bg-indigo-500"
-                        style={{ width: `${row.barB}%` }}
-                      />
-                    </div>
-                  </div>
-                )}
+                  )}
               </div>
             ))}
           </div>

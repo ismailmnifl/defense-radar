@@ -1,13 +1,7 @@
 export type CompareMode = 'countries' | 'coalition' | 'equipment' | 'rankings';
 
 export type RankingDomain =
-  | 'overall'
-  | 'air'
-  | 'navy'
-  | 'land'
-  | 'airdef'
-  | 'drones'
-  | 'budget';
+  'overall' | 'air' | 'navy' | 'land' | 'airdef' | 'drones' | 'budget';
 
 export interface CompareRoute {
   mode: CompareMode;
@@ -47,7 +41,7 @@ export function parseCompareHash(hash: string): CompareRoute | null {
   const [tab, rawMode, left, right] = hash.replace(/^#\/?/, '').split('/');
   if (tab !== 'compare') return null;
 
-  const mode = (MODES as string[]).includes(rawMode)
+  const mode = (MODES as string[]).includes(rawMode ?? '')
     ? (rawMode as CompareMode)
     : 'countries';
 
@@ -61,7 +55,7 @@ export function parseCompareHash(hash: string): CompareRoute | null {
   }
 
   if (mode === 'rankings') {
-    const domain = (DOMAINS as string[]).includes(left)
+    const domain = (DOMAINS as string[]).includes(left ?? '')
       ? (left as RankingDomain)
       : 'overall';
     return { mode, domain };

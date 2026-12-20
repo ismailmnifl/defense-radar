@@ -10,11 +10,6 @@ export function formatPersonnel(value: number): string {
   return value.toLocaleString('en-US');
 }
 
-export function formatNumber(value: number): string {
-  if (!Number.isFinite(value)) return '–';
-  return value.toLocaleString('en-US');
-}
-
 /** "20 Dec 2026" from an ISO date; falls back to the raw string. */
 export function formatDate(iso?: string): string {
   if (!iso) return '–';
@@ -37,7 +32,9 @@ export function parseMoneyToBillions(input: string): number | null {
     /([0-9]+(?:[.,][0-9]+)?)\s*(trillion|billion|million|bn|b|m|t)?/i
   );
   if (!match) return null;
-  const value = Number(match[1].replace(',', '.'));
+  const rawValue = match[1];
+  if (!rawValue) return null;
+  const value = Number(rawValue.replace(',', '.'));
   if (!Number.isFinite(value)) return null;
   const unit = (match[2] ?? '').toLowerCase();
   if (unit.startsWith('t')) return value * 1000;

@@ -236,10 +236,8 @@ export async function fetchCountryStats(
 
   // Real multi-year history (SIPRI values via the World Bank), fetched only
   // for the countries this run actually processes.
-  const worldBankHistories = await mapWithConcurrency(
-    countries,
-    6,
-    (country) => fetchWorldBankBudgetHistory(country.iso2)
+  const worldBankHistories = await mapWithConcurrency(countries, 6, (country) =>
+    fetchWorldBankBudgetHistory(country.iso2)
   );
 
   const stats: Record<string, CountryStats> = {};

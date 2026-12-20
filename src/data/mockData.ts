@@ -930,7 +930,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$4.8B',
         branch: 'Air Force',
         date: '2026-Q4',
-        summary: 'First Block 72 test flight completed; local F-16/C-130 maintenance hub rising.',
+        summary:
+          'First Block 72 test flight completed; local F-16/C-130 maintenance hub rising.',
       },
       {
         id: 'mar-d2',
@@ -950,7 +951,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: 'Industrial',
         branch: 'Ground Troops',
         date: '2026-Q2',
-        summary: '35–50% local integration on armored vehicles and domestic UAV assembly.',
+        summary:
+          '35–50% local integration on armored vehicles and domestic UAV assembly.',
       },
       {
         id: 'mar-d4',
@@ -1078,7 +1080,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$28B+',
         branch: 'Air Force',
         date: '2026-Q4',
-        summary: 'Block 4 TR-3 hardware/software integration for USAF and allies.',
+        summary:
+          'Block 4 TR-3 hardware/software integration for USAF and allies.',
       },
       {
         id: 'usa-d2',
@@ -1088,7 +1091,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$14.6B',
         branch: 'Navy',
         date: '2026-Q3',
-        summary: 'Expanding SPY-6 radar fleet to counter Indo-Pacific missile threats.',
+        summary:
+          'Expanding SPY-6 radar fleet to counter Indo-Pacific missile threats.',
       },
     ],
   },
@@ -1160,7 +1164,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$5.5B (Est.)',
         branch: 'Navy',
         date: '2026-Q4',
-        summary: 'Expanding blue-water anti-ship ballistic missile & carrier escort fleet.',
+        summary:
+          'Expanding blue-water anti-ship ballistic missile & carrier escort fleet.',
       },
     ],
   },
@@ -1239,7 +1244,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$3.2B',
         branch: 'Ground Troops',
         date: '2026-Q3',
-        summary: 'Trophy-APS equipped tanks equipping Bundeswehr & Lithuanian brigade.',
+        summary:
+          'Trophy-APS equipped tanks equipping Bundeswehr & Lithuanian brigade.',
       },
     ],
   },
@@ -1317,7 +1323,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$2.9B',
         branch: 'Air Force',
         date: '2026-Q4',
-        summary: 'Next-gen electronic attack radar keeping RAF Typhoons lethal through 2040.',
+        summary:
+          'Next-gen electronic attack radar keeping RAF Typhoons lethal through 2040.',
       },
     ],
   },
@@ -1389,7 +1396,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$5.4B',
         branch: 'Air Force',
         date: '2026-Q3',
-        summary: 'Upgraded connectivity, helmet sights, and AESA electronic warfare.',
+        summary:
+          'Upgraded connectivity, helmet sights, and AESA electronic warfare.',
       },
     ],
   },
@@ -1467,7 +1475,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$4.4B',
         branch: 'Navy',
         date: '2026-Q4',
-        summary: 'Establishes Japan’s first long-range counter-strike naval deterrent.',
+        summary:
+          'Establishes Japan’s first long-range counter-strike naval deterrent.',
       },
     ],
   },
@@ -1567,7 +1576,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$12B',
         branch: 'Ground Troops',
         date: '2026-Q2',
-        summary: 'Largest Apache export order in history to pair with Abrams brigades.',
+        summary:
+          'Largest Apache export order in history to pair with Abrams brigades.',
       },
     ],
   },
@@ -1644,7 +1654,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$6.2B',
         branch: 'Air Force',
         date: '2026-Q4',
-        summary: '4.5+ gen indigenous fighter replacing aging F-4 and F-5 squadrons.',
+        summary:
+          '4.5+ gen indigenous fighter replacing aging F-4 and F-5 squadrons.',
       },
     ],
   },
@@ -1723,7 +1734,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$23B (Max Ceiling)',
         branch: 'Air Force',
         date: '2026-Q3',
-        summary: 'Secures interim air superiority alongside domestic Ozgur upgrades.',
+        summary:
+          'Secures interim air superiority alongside domestic Ozgur upgrades.',
       },
       {
         id: 'tur-d2',
@@ -1733,7 +1745,8 @@ export const COUNTRIES: CountryDossier[] = [
         value: '$5.5B (Est.)',
         branch: 'Air Force',
         date: '2026-Q4',
-        summary: 'Reported negotiations for 40x Typhoons to diversify twin-engine fleet.',
+        summary:
+          'Reported negotiations for 40x Typhoons to diversify twin-engine fleet.',
       },
     ],
   },
@@ -1792,7 +1805,8 @@ export const ALL_COUNTRIES: CountryDossier[] = [
 export const RADAR_ITEMS: RadarItem[] = [
   {
     id: 'r1',
-    title: 'Morocco’s first F-16D Block 72 completes maiden flight as 2026 procurement hits $15.7B',
+    title:
+      'Morocco’s first F-16D Block 72 completes maiden flight as 2026 procurement hits $15.7B',
     category: 'Purchase',
     countryId: 'mar',
     countryName: 'Morocco',
@@ -1810,7 +1824,8 @@ export const RADAR_ITEMS: RadarItem[] = [
   },
   {
     id: 'mar-r1',
-    title: 'RUMOR: Morocco reportedly negotiating ~400 South Korean main battle tanks',
+    title:
+      'RUMOR: Morocco reportedly negotiating ~400 South Korean main battle tanks',
     category: 'Rumor',
     countryId: 'mar',
     countryName: 'Morocco',
@@ -1857,7 +1872,8 @@ export const RADAR_ITEMS: RadarItem[] = [
   },
   {
     id: 'r2',
-    title: 'Germany locks in $127.4B 2026 defense plan with 105x Leopard 2A8 tank order',
+    title:
+      'Germany locks in $127.4B 2026 defense plan with 105x Leopard 2A8 tank order',
     category: 'Economy',
     countryId: 'deu',
     countryName: 'Germany',
@@ -1875,7 +1891,8 @@ export const RADAR_ITEMS: RadarItem[] = [
   },
   {
     id: 'r3',
-    title: 'RUMOR: Eurofighter consortium pushing 40-jet package in Ankara talks',
+    title:
+      'RUMOR: Eurofighter consortium pushing 40-jet package in Ankara talks',
     category: 'Rumor',
     countryId: 'tur',
     countryName: 'Turkey',
@@ -1891,7 +1908,8 @@ export const RADAR_ITEMS: RadarItem[] = [
   },
   {
     id: 'r4',
-    title: 'Japan deploys Mogami-class stealth frigates & Tomahawk Block V strike upgrade',
+    title:
+      'Japan deploys Mogami-class stealth frigates & Tomahawk Block V strike upgrade',
     category: 'Movement',
     countryId: 'jpn',
     countryName: 'Japan',
@@ -1909,7 +1927,8 @@ export const RADAR_ITEMS: RadarItem[] = [
   },
   {
     id: 'r5',
-    title: 'China expands Type 055 cruiser & two-seat J-20S loyal-wingman fleet',
+    title:
+      'China expands Type 055 cruiser & two-seat J-20S loyal-wingman fleet',
     category: 'Movement',
     countryId: 'chn',
     countryName: 'China',
@@ -1927,7 +1946,8 @@ export const RADAR_ITEMS: RadarItem[] = [
   },
   {
     id: 'r6',
-    title: 'UK & RAF accelerate Typhoon ECRS Mk2 AESA radar trials ahead of fleet retrofit',
+    title:
+      'UK & RAF accelerate Typhoon ECRS Mk2 AESA radar trials ahead of fleet retrofit',
     category: 'Purchase',
     countryId: 'gbr',
     countryName: 'United Kingdom',

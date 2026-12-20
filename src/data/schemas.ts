@@ -8,15 +8,13 @@ import { z } from 'zod';
 export const ManifestFileSchema = z.object({
   generatedAt: z.string().optional(),
   contentHash: z.string().optional(),
-  countries: z
-    .array(z.object({ id: z.string(), file: z.string() }))
-    .optional(),
+  countries: z.array(z.object({ id: z.string(), file: z.string() })).optional(),
 });
 export type ManifestFile = z.infer<typeof ManifestFileSchema>;
 
-const BranchSchema = z.enum(['Air Force', 'Ground Troops', 'Navy']);
+export const BranchSchema = z.enum(['Air Force', 'Ground Troops', 'Navy']);
 
-const EconomySchema = z.object({
+export const EconomySchema = z.object({
   defenseBudget: z.string(),
   budgetNumericBillions: z.number(),
   gdpShare: z.string(),
@@ -25,7 +23,7 @@ const EconomySchema = z.object({
   summary: z.string(),
 });
 
-const RightTrackSchema = z.object({
+export const RightTrackSchema = z.object({
   score: z.number(),
   status: z.enum([
     'On Track',
@@ -41,7 +39,7 @@ const RightTrackSchema = z.object({
   analysis: z.string(),
 });
 
-const InventoryItemSchema = z.object({
+export const InventoryItemSchema = z.object({
   equipmentId: z.string(),
   branch: BranchSchema,
   quantity: z.string(),
@@ -49,7 +47,7 @@ const InventoryItemSchema = z.object({
   note: z.string().optional(),
 });
 
-const DealSchema = z.object({
+export const DealSchema = z.object({
   id: z.string(),
   title: z.string(),
   supplier: z.string(),

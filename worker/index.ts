@@ -1,9 +1,6 @@
 import { Hono, type Context } from 'hono';
 import { COUNTRIES, EQUIPMENT, RADAR_ITEMS } from '../src/data/mockData';
-import {
-  COUNTRY_REGISTRY,
-  flagEmoji,
-} from '../src/data/countryRegistry';
+import { COUNTRY_REGISTRY, flagEmoji } from '../src/data/countryRegistry';
 import {
   COUNTRY_MATCH_ALIASES,
   DEFENSE_COMPANIES,
@@ -106,28 +103,47 @@ function stripHtml(input: string): string {
 }
 
 function extractTag(xml: string, tag: string): string {
-  const match = xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i'));
+  const match = xml.match(
+    new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i')
+  );
   return match ? stripHtml(match[1]) : '';
 }
 
 function extractImage(xml: string): string | undefined {
-  const mediaMatch = xml.match(/<(?:media:content|enclosure|media:thumbnail)[^>]+url=["']([^"']+)["']/i);
-  const raw = mediaMatch?.[1] ?? xml.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
+  const mediaMatch = xml.match(
+    /<(?:media:content|enclosure|media:thumbnail)[^>]+url=["']([^"']+)["']/i
+  );
+  const raw =
+    mediaMatch?.[1] ?? xml.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
   if (!raw) return undefined;
   // Only https images are usable on the deployed site.
-  const upgraded = raw.replace(/^http:\/\//i, 'https://').replace(/^\/\//, 'https://');
+  const upgraded = raw
+    .replace(/^http:\/\//i, 'https://')
+    .replace(/^\/\//, 'https://');
   return /^https:\/\//i.test(upgraded) ? upgraded : undefined;
 }
 
 function classifyCategory(text: string): RadarCategory {
   const lower = text.toLowerCase();
-  if (/(rumor|talks|weigh|consider|eyeing|potential|reportedly|negotiating)/.test(lower)) {
+  if (
+    /(rumor|talks|weigh|consider|eyeing|potential|reportedly|negotiating)/.test(
+      lower
+    )
+  ) {
     return 'Rumor';
   }
-  if (/(budget|gdp|spending|economy|export|industry|contract value|billion|funding)/.test(lower)) {
+  if (
+    /(budget|gdp|spending|economy|export|industry|contract value|billion|funding)/.test(
+      lower
+    )
+  ) {
     return 'Economy';
   }
-  if (/(deploy|drill|exercise|sail|patrol|intercept|strike|movement|carrier|fleet)/.test(lower)) {
+  if (
+    /(deploy|drill|exercise|sail|patrol|intercept|strike|movement|carrier|fleet)/.test(
+      lower
+    )
+  ) {
     return 'Movement';
   }
   return 'Purchase';
@@ -161,11 +177,13 @@ const DEFAULT_BRANCH_IMAGE: Record<MilitaryBranch, string> = {
     'https://upload.wikimedia.org/wikipedia/commons/6/66/F-16_Fighting_Falcon.jpg',
   'Ground Troops':
     'https://upload.wikimedia.org/wikipedia/commons/0/01/M1A2_Abrams_firing.jpg',
-  Navy:
-    'https://upload.wikimedia.org/wikipedia/commons/9/95/Carlo_Margottini_%28F_592%29_04.JPG',
+  Navy: 'https://upload.wikimedia.org/wikipedia/commons/9/95/Carlo_Margottini_%28F_592%29_04.JPG',
 };
 
-async function syncCountryArsenal(db: D1Database, countryId: string): Promise<number> {
+async function syncCountryArsenal(
+  db: D1Database,
+  countryId: string
+): Promise<number> {
   const sources = WIKI_PAGE_OVERRIDES[countryId];
   if (!sources) return 0;
 
@@ -175,7 +193,9 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
   // scrape can never leave the country half-empty.
   const statements: D1PreparedStatement[] = [
     db
-      .prepare("DELETE FROM country_inventory WHERE country_id = ? AND equipment_id LIKE ?")
+      .prepare(
+        'DELETE FROM country_inventory WHERE country_id = ? AND equipment_id LIKE ?'
+      )
       .bind(countryId, `wiki-${countryId}-%`),
     db
       .prepare('DELETE FROM equipment WHERE id LIKE ?')
@@ -191,15 +211,22 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
       )}&prop=text&format=json&origin=*`;
 
       const res = await fetch(apiUrl, {
-        headers: { 'User-Agent': 'AegisDefenseRadar/1.0 (https://workers.dev)' },
+        headers: {
+          'User-Agent': 'AegisDefenseRadar/1.0 (https://workers.dev)',
+        },
       });
       if (!res.ok) continue;
 
-      const json = (await res.json()) as { parse?: { text?: { '*'?: string } } };
+      const json = (await res.json()) as {
+        parse?: { text?: { '*'?: string } };
+      };
       const html = json?.parse?.text?.['*'];
       if (!html) continue;
 
-      const tables = html.match(/<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>[\s\S]*?<\/table>/gi) ?? [];
+      const tables =
+        html.match(
+          /<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>[\s\S]*?<\/table>/gi
+        ) ?? [];
       let branchCount = 0;
 
       for (const table of tables) {
@@ -208,17 +235,21 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
         if (rows.length < 2) continue;
 
         const headerRow = rows[0] ?? '';
-        const headerCells = (headerRow.match(/<th[^>]*>[\s\S]*?<\/th>/gi) ?? []).map((h) =>
-          stripHtml(h).toLowerCase()
-        );
+        const headerCells = (
+          headerRow.match(/<th[^>]*>[\s\S]*?<\/th>/gi) ?? []
+        ).map((h) => stripHtml(h).toLowerCase());
 
         const nameCol = headerCells.findIndex((h) =>
-          /(aircraft|name|model|equipment|vehicle|vessel|ship|class|system|weapon)/.test(h)
+          /(aircraft|name|model|equipment|vehicle|vessel|ship|class|system|weapon)/.test(
+            h
+          )
         );
         const originCol = headerCells.findIndex((h) =>
           /(origin|country|manufacturer|builder)/.test(h)
         );
-        const typeCol = headerCells.findIndex((h) => /(type|role|category|class)/.test(h));
+        const typeCol = headerCells.findIndex((h) =>
+          /(type|role|category|class)/.test(h)
+        );
         const qtyCol = headerCells.findIndex((h) =>
           /(in service|quantity|number|active|total|inventory)/.test(h)
         );
@@ -234,7 +265,9 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
             !rawName ||
             rawName.length < 2 ||
             rawName.length > 65 ||
-            /^(total|notes|image|name|model|unknown|various|n\/a)/i.test(rawName)
+            /^(total|notes|image|name|model|unknown|various|n\/a)/i.test(
+              rawName
+            )
           ) {
             continue;
           }
@@ -263,7 +296,8 @@ async function syncCountryArsenal(db: D1Database, countryId: string): Promise<nu
 
           const role =
             typeCol >= 0 && typeCol < cells.length && typeCol !== nameIdx
-              ? stripHtml(cells[typeCol]).slice(0, 48) || `${src.branch} Platform`
+              ? stripHtml(cells[typeCol]).slice(0, 48) ||
+                `${src.branch} Platform`
               : `${src.branch} System`;
 
           const qtyRaw =
@@ -419,7 +453,14 @@ async function ensureSeeded(db: D1Database) {
             `INSERT OR IGNORE INTO country_inventory (country_id, equipment_id, branch, quantity, status, note)
             VALUES (?, ?, ?, ?, ?, ?)`
           )
-          .bind(c.id, inv.equipmentId, inv.branch, inv.quantity, inv.status, inv.note ?? null)
+          .bind(
+            c.id,
+            inv.equipmentId,
+            inv.branch,
+            inv.quantity,
+            inv.status,
+            inv.note ?? null
+          )
       );
     }
 
@@ -528,7 +569,8 @@ async function syncLiveRss(db: D1Database): Promise<number> {
       for (const block of itemBlocks.slice(0, 10)) {
         const title = extractTag(block, 'title');
         const desc = extractTag(block, 'description');
-        const pubDate = extractTag(block, 'pubDate') || new Date().toISOString();
+        const pubDate =
+          extractTag(block, 'pubDate') || new Date().toISOString();
         const link = extractTag(block, 'link');
         if (!title) continue;
 
@@ -591,10 +633,7 @@ interface BootstrapOptions {
   equipmentOffset?: number;
 }
 
-async function readBootstrap(
-  db: D1Database,
-  options: BootstrapOptions = {}
-) {
+async function readBootstrap(db: D1Database, options: BootstrapOptions = {}) {
   await ensureSeeded(db);
 
   const equipmentStatement =
@@ -604,17 +643,25 @@ async function readBootstrap(
           .bind(options.equipmentLimit, options.equipmentOffset ?? 0)
       : db.prepare('SELECT * FROM equipment');
 
-  const [eqRows, countryRows, invRows, dealRows, radarRows] = await Promise.all([
-    equipmentStatement.all<Record<string, string>>(),
-    db
-      .prepare('SELECT * FROM countries ORDER BY global_rank ASC')
-      .all<Record<string, string | number>>(),
-    db.prepare('SELECT * FROM country_inventory').all<Record<string, string>>(),
-    db.prepare('SELECT * FROM procurement_deals').all<Record<string, string>>(),
-    db
-      .prepare('SELECT * FROM radar_items ORDER BY published_at DESC LIMIT 30')
-      .all<Record<string, string>>(),
-  ]);
+  const [eqRows, countryRows, invRows, dealRows, radarRows] = await Promise.all(
+    [
+      equipmentStatement.all<Record<string, string>>(),
+      db
+        .prepare('SELECT * FROM countries ORDER BY global_rank ASC')
+        .all<Record<string, string | number>>(),
+      db
+        .prepare('SELECT * FROM country_inventory')
+        .all<Record<string, string>>(),
+      db
+        .prepare('SELECT * FROM procurement_deals')
+        .all<Record<string, string>>(),
+      db
+        .prepare(
+          'SELECT * FROM radar_items ORDER BY published_at DESC LIMIT 30'
+        )
+        .all<Record<string, string>>(),
+    ]
+  );
 
   const equipment: Equipment[] = eqRows.results.map((r) => ({
     id: r.id,

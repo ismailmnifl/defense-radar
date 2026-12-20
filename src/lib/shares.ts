@@ -15,7 +15,9 @@ export function percentShares(counts: number[]): number[] {
     .sort((a, b) => b.fraction - a.fraction);
 
   for (let i = 0; i < byFraction.length && remainder > 0; i += 1) {
-    shares[byFraction[i].index] += 1;
+    const target = byFraction[i];
+    if (!target) continue;
+    shares[target.index] = (shares[target.index] ?? 0) + 1;
     remainder -= 1;
   }
 

@@ -63,7 +63,9 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
   >('All');
   const [viewMode, setViewMode] = useState<'feed' | 'pipeline'>('feed');
   const [heroIndex, setHeroIndex] = useState<number>(0);
-  const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(null);
+  const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(
+    null
+  );
   const [countryFilter, setCountryFilter] = useState<string>('All');
   const [tierFilter, setTierFilter] = useState<string>('All');
   const [confidenceFilter, setConfidenceFilter] = useState<string>('All');
@@ -94,10 +96,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
       if (tierFilter !== 'All' && !item.sourceTier.startsWith(tierFilter)) {
         return false;
       }
-      if (
-        confidenceFilter !== 'All' &&
-        item.confidence !== confidenceFilter
-      ) {
+      if (confidenceFilter !== 'All' && item.confidence !== confidenceFilter) {
         return false;
       }
       if (impactFilter !== 'All' && item.impact !== impactFilter) {
@@ -124,7 +123,10 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
 
   const heroStories = feedItems.slice(0, 3);
   // Clamp when the feed shrinks (sync, filter or fresh data).
-  const safeHeroIndex = Math.min(heroIndex, Math.max(heroStories.length - 1, 0));
+  const safeHeroIndex = Math.min(
+    heroIndex,
+    Math.max(heroStories.length - 1, 0)
+  );
   const activeHero = heroStories[safeHeroIndex] ?? feedItems[0];
   const heroIds = new Set(heroStories.map((story) => story.id));
 
@@ -158,12 +160,14 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
   const getFallbackImage = (countryId: string) =>
     countries.find((c) => c.id === countryId)?.heroImageUrl ?? '';
 
-  const confidenceClasses = (confidence: NonNullable<DealWithContext['confidence']>) =>
+  const confidenceClasses = (
+    confidence: NonNullable<DealWithContext['confidence']>
+  ) =>
     confidence === 'Confirmed'
       ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30'
       : confidence === 'Likely'
-      ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30'
-      : 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30';
+        ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30'
+        : 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30';
 
   return (
     <div className="space-y-6">
@@ -186,9 +190,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
               }`}
             >
               {cat === 'Saved' && <Bookmark className="w-3 h-3" />}
-              <span>
-                {cat === 'Saved' ? `Saved (${savedCount})` : cat}
-              </span>
+              <span>{cat === 'Saved' ? `Saved (${savedCount})` : cat}</span>
             </button>
           ))}
         </div>
@@ -364,7 +366,9 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                       </p>
 
                       <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400">
-                        <span>#{activeHero.countryName.replace(/\s+/g, '')}</span>
+                        <span>
+                          #{activeHero.countryName.replace(/\s+/g, '')}
+                        </span>
                         {activeHero.company && (
                           <span>
                             #{activeHero.company.replace(/[\s/]+/g, '')}
@@ -422,7 +426,10 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                         className="relative w-52 h-52 sm:w-60 sm:h-60 rounded-full p-2 bg-gradient-to-br from-white/90 via-indigo-200/50 to-purple-200/60 dark:from-white/15 dark:via-indigo-500/20 dark:to-purple-500/20 shadow-2xl shadow-indigo-500/15 cursor-pointer"
                       >
                         <SafeImage
-                          src={activeHero.imageUrl ?? getFallbackImage(activeHero.countryId)}
+                          src={
+                            activeHero.imageUrl ??
+                            getFallbackImage(activeHero.countryId)
+                          }
                           alt={activeHero.title}
                           eager
                           className="w-full h-full object-cover rounded-full"
@@ -619,7 +626,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                             item.sourceTier
                           )}`}
                         >
-                          {item.sourceTier.split('·')[0].trim()}
+                          {item.sourceTier.split('·')[0]?.trim()}
                         </span>
                         <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">
                           {radarTime(item)}
@@ -673,9 +680,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
             const stageTotal = stageDeals.reduce(
               (sum, deal) =>
                 sum +
-                (deal.valueBillions ??
-                  parseMoneyToBillions(deal.value) ??
-                  0),
+                (deal.valueBillions ?? parseMoneyToBillions(deal.value) ?? 0),
               0
             );
             return (

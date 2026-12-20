@@ -76,10 +76,7 @@ export async function pruneDataCache(currentVersion: string): Promise<void> {
       const request = store.getAllKeys();
       request.onsuccess = () => {
         for (const key of request.result) {
-          if (
-            typeof key === 'string' &&
-            !key.endsWith(`::${currentVersion}`)
-          ) {
+          if (typeof key === 'string' && !key.endsWith(`::${currentVersion}`)) {
             store.delete(key);
           }
         }

@@ -13,6 +13,9 @@ dist-ssr
 *.local
 .wrangler
 data-quality.md
+coverage
+playwright-report
+test-results
 .dev.vars
 .dev.vars.*
 !.dev.vars.example

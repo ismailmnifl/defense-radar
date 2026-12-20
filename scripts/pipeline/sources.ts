@@ -7,7 +7,8 @@ export const USER_AGENT =
 export interface RssFeed {
   name: string;
   url: string;
-  tier: 'Tier 1 · Official/Sat' | 'Tier 2 · Defense Press' | 'Tier 3 · OSINT Rumor';
+  tier:
+    'Tier 1 · Official/Sat' | 'Tier 2 · Defense Press' | 'Tier 3 · OSINT Rumor';
 }
 
 export const RSS_FEEDS: RssFeed[] = [
@@ -72,23 +73,47 @@ export const WIKI_PAGE_OVERRIDES: Record<
   isr: [
     { branch: 'Air Force', page: 'List_of_aircraft_of_the_Israeli_Air_Force' },
     { branch: 'Navy', page: 'List_of_ships_of_the_Israeli_Navy' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Israel_Defense_Forces' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Israel_Defense_Forces',
+    },
   ],
   mar: [
     { branch: 'Air Force', page: 'Royal_Moroccan_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Royal_Moroccan_Army' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Royal_Moroccan_Army',
+    },
     { branch: 'Navy', page: 'Royal_Moroccan_Navy' },
   ],
   usa: [
-    { branch: 'Air Force', page: 'List_of_active_United_States_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_United_States_Army' },
+    {
+      branch: 'Air Force',
+      page: 'List_of_active_United_States_military_aircraft',
+    },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_United_States_Army',
+    },
     { branch: 'Navy', page: 'List_of_current_ships_of_the_United_States_Navy' },
-    { branch: 'Navy', page: 'List_of_vehicles_of_the_United_States_Marine_Corps' },
+    {
+      branch: 'Navy',
+      page: 'List_of_vehicles_of_the_United_States_Marine_Corps',
+    },
   ],
   chn: [
-    { branch: 'Air Force', page: "List_of_active_People's_Liberation_Army_aircraft" },
-    { branch: 'Ground Troops', page: "List_of_equipment_of_the_People's_Liberation_Army_Ground_Force" },
-    { branch: 'Navy', page: "List_of_ships_of_the_People's_Liberation_Army_Navy" },
+    {
+      branch: 'Air Force',
+      page: "List_of_active_People's_Liberation_Army_aircraft",
+    },
+    {
+      branch: 'Ground Troops',
+      page: "List_of_equipment_of_the_People's_Liberation_Army_Ground_Force",
+    },
+    {
+      branch: 'Navy',
+      page: "List_of_ships_of_the_People's_Liberation_Army_Navy",
+    },
   ],
   fra: [
     { branch: 'Air Force', page: 'List_of_active_French_military_aircraft' },
@@ -96,33 +121,54 @@ export const WIKI_PAGE_OVERRIDES: Record<
     { branch: 'Navy', page: 'List_of_active_French_Navy_ships' },
   ],
   gbr: [
-    { branch: 'Air Force', page: 'List_of_active_United_Kingdom_military_aircraft' },
+    {
+      branch: 'Air Force',
+      page: 'List_of_active_United_Kingdom_military_aircraft',
+    },
     { branch: 'Ground Troops', page: 'List_of_equipment_of_the_British_Army' },
     { branch: 'Navy', page: 'List_of_active_Royal_Navy_ships' },
   ],
   deu: [
     { branch: 'Air Force', page: 'German_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_modern_equipment_of_the_German_Army' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_modern_equipment_of_the_German_Army',
+    },
     { branch: 'Navy', page: 'List_of_active_German_Navy_ships' },
   ],
   jpn: [
     { branch: 'Air Force', page: 'List_of_active_Japanese_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Japan_Ground_Self-Defense_Force' },
-    { branch: 'Navy', page: 'List_of_active_Japan_Maritime_Self-Defense_Force_ships' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Japan_Ground_Self-Defense_Force',
+    },
+    {
+      branch: 'Navy',
+      page: 'List_of_active_Japan_Maritime_Self-Defense_Force_ships',
+    },
   ],
   pol: [
     { branch: 'Air Force', page: 'Polish_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Polish_Land_Forces' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Polish_Land_Forces',
+    },
     { branch: 'Navy', page: 'List_of_ships_of_the_Polish_Navy' },
   ],
   kor: [
     { branch: 'Air Force', page: 'Republic_of_Korea_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Republic_of_Korea_Army' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Republic_of_Korea_Army',
+    },
     { branch: 'Navy', page: 'List_of_ships_of_the_Republic_of_Korea_Navy' },
   ],
   tur: [
     { branch: 'Air Force', page: 'List_of_active_Turkish_Air_Force_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Turkish_Land_Forces' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Turkish_Land_Forces',
+    },
     { branch: 'Navy', page: 'List_of_active_Turkish_Navy_ships' },
   ],
   fin: [
@@ -137,7 +183,10 @@ export const WIKI_PAGE_OVERRIDES: Record<
   ],
   rus: [
     { branch: 'Air Force', page: 'List_of_active_Russian_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Russian_Ground_Forces' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Russian_Ground_Forces',
+    },
     { branch: 'Navy', page: 'List_of_active_Russian_Navy_ships' },
   ],
   ita: [
@@ -147,7 +196,10 @@ export const WIKI_PAGE_OVERRIDES: Record<
   ],
   bra: [
     { branch: 'Air Force', page: 'List_of_active_Brazilian_military_aircraft' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Brazilian_Army' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Brazilian_Army',
+    },
     { branch: 'Navy', page: 'List_of_ships_of_the_Brazilian_Navy' },
   ],
   swe: [
@@ -161,12 +213,18 @@ export const WIKI_PAGE_OVERRIDES: Record<
   ],
   dnk: [
     { branch: 'Air Force', page: 'Royal_Danish_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Royal_Danish_Army' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Royal_Danish_Army',
+    },
     { branch: 'Navy', page: 'List_of_active_Royal_Danish_Navy_ships' },
   ],
   zaf: [
     { branch: 'Air Force', page: 'South_African_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_South_African_Army' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_South_African_Army',
+    },
     { branch: 'Navy', page: 'List_of_active_South_African_Navy_ships' },
   ],
   cze: [
@@ -179,13 +237,22 @@ export const WIKI_PAGE_OVERRIDES: Record<
     { branch: 'Navy', page: 'Mexican_Navy' },
   ],
   phl: [
-    { branch: 'Air Force', page: 'List_of_equipment_of_the_Philippine_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Philippine_Army' },
+    {
+      branch: 'Air Force',
+      page: 'List_of_equipment_of_the_Philippine_Air_Force',
+    },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Philippine_Army',
+    },
     { branch: 'Navy', page: 'List_of_equipment_of_the_Philippine_Navy' },
   ],
   rou: [
     { branch: 'Air Force', page: 'Romanian_Air_Force' },
-    { branch: 'Ground Troops', page: 'List_of_equipment_of_the_Romanian_Armed_Forces' },
+    {
+      branch: 'Ground Troops',
+      page: 'List_of_equipment_of_the_Romanian_Armed_Forces',
+    },
   ],
   mmr: [
     { branch: 'Air Force', page: 'Myanmar_Air_Force' },
@@ -199,7 +266,15 @@ export const WIKI_PAGE_OVERRIDES: Record<
  * names are always matched first, so avoid generic words ("korean").
  */
 export const COUNTRY_MATCH_ALIASES: Record<string, string[]> = {
-  usa: ['u.s.', 'united states', 'pentagon', 'usaf', 'us navy', 'usmc', 'american'],
+  usa: [
+    'u.s.',
+    'united states',
+    'pentagon',
+    'usaf',
+    'us navy',
+    'usmc',
+    'american',
+  ],
   rus: ['russian', 'moscow', 'kremlin'],
   chn: ['chinese', 'beijing', 'pla ', 'plan ', 'plaaf'],
   ind: ['indian army', 'indian navy', 'indian air force', 'new delhi', 'hal '],
@@ -267,7 +342,15 @@ export const FLAGSHIP_MATCHERS: Record<string, RegExp[]> = {
   dza: [/su-30/i, /t-90/i, /kilo/i],
   can: [/f-35/i, /cf-18/i, /halifax/i, /leopard 2/i],
   sgp: [/f-15/i, /f-35/i, /leopard 2/i, /formidable/i],
-  grc: [/rafale/i, /(?<!q)f-16/i, /fremm/i, /leopard 2/i, /mirage/i, /kimon/i, /m1117/i],
+  grc: [
+    /rafale/i,
+    /(?<!q)f-16/i,
+    /fremm/i,
+    /leopard 2/i,
+    /mirage/i,
+    /kimon/i,
+    /m1117/i,
+  ],
   prk: [/hwasong/i, /mig-29/i, /chonma/i],
   arg: [/(?<!q)f-16/i, /pampa/i, /\btam\b/i],
   nga: [/jf-17/i, /meko/i, /t-129/i],

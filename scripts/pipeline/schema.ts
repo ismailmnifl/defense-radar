@@ -1,6 +1,16 @@
 import { z } from 'zod';
+import {
+  BranchSchema as SharedBranchSchema,
+  DealSchema as SharedDealSchema,
+  EconomySchema as SharedEconomySchema,
+  InventoryItemSchema as SharedInventoryItemSchema,
+  ManifestFileSchema as SharedManifestSchema,
+  RadarItemFileSchema as SharedRadarItemSchema,
+  RightTrackSchema as SharedRightTrackSchema,
+} from '../../src/data/schemas';
 
-export const BranchSchema = z.enum(['Air Force', 'Ground Troops', 'Navy']);
+// Common shapes are shared with the app so the two can never drift apart.
+export const BranchSchema = SharedBranchSchema;
 
 export const CategorySchema = z.enum([
   'Fighter Aircraft',
@@ -37,28 +47,9 @@ export const GeneratedEquipmentSchema = z.object({
   description: z.string().optional(),
 });
 
-export const GeneratedInventorySchema = z.object({
-  equipmentId: z.string(),
-  branch: BranchSchema,
-  quantity: z.string(),
-  status: z.enum(['Active', 'On Order', 'Rumored', 'Retiring']),
-  note: z.string().optional(),
-});
+export const GeneratedInventorySchema = SharedInventoryItemSchema;
 
-export const GeneratedDealSchema = z.object({
-  id: z.string(),
-  title: z.string(),
-  supplier: z.string(),
-  stage: z.enum(['Rumor', 'In Talks', 'Signed', 'Delivering', 'Operational']),
-  value: z.string(),
-  /** Normalized value in billions, when it can be parsed. */
-  valueBillions: z.number().nonnegative().optional(),
-  branch: BranchSchema,
-  date: z.string(),
-  summary: z.string(),
-  confidence: z.enum(['Confirmed', 'Likely', 'Unverified']).optional(),
-  source: z.string().optional(),
-});
+export const GeneratedDealSchema = SharedDealSchema;
 
 export const GeneratedCountrySchema = z.object({
   id: z.string().length(3),
@@ -70,43 +61,22 @@ export const GeneratedCountrySchema = z.object({
   heroImageUrl: z.string(),
   activePersonnel: z.string(),
   activePersonnelNum: z.number().nonnegative(),
-  economy: z.object({
-    defenseBudget: z.string(),
-    budgetNumericBillions: z.number().nonnegative(),
-    gdpShare: z.string(),
-    budgetTrend: z.string(),
-    economicHealth: z.enum(['Strong', 'Stable', 'Strained']),
-    summary: z.string(),
-  }),
+  economy: SharedEconomySchema,
   budgetHistory: z.array(
     z.object({
       year: z.string(),
       amountBillions: z.number().nonnegative(),
     })
   ),
-  inventory: z.array(GeneratedInventorySchema),
+  inventory: z.array(SharedInventoryItemSchema),
   suppliers: z.array(
     z.object({
       country: z.string(),
       share: z.number().min(0).max(100),
     })
   ),
-  rightTrack: z.object({
-    score: z.number().min(0).max(100),
-    status: z.enum([
-      'On Track',
-      'Accelerating',
-      'Mixed',
-      'At Risk',
-      'Awaiting Data',
-    ]),
-    modernization: z.number(),
-    forceBalance: z.number(),
-    supplyResilience: z.number(),
-    sustainability: z.number(),
-    analysis: z.string(),
-  }),
-  deals: z.array(GeneratedDealSchema),
+  rightTrack: SharedRightTrackSchema,
+  deals: z.array(SharedDealSchema),
   dataStatus: z.literal('generated'),
   generatedAt: z.string(),
   sources: z.object({
@@ -115,23 +85,9 @@ export const GeneratedCountrySchema = z.object({
   }),
 });
 
-export const RadarItemSchema = z.object({
-  id: z.string(),
-  title: z.string(),
-  category: z.enum(['Purchase', 'Rumor', 'Movement', 'Economy']),
-  countryId: z.string(),
-  countryName: z.string(),
-  countryFlag: z.string(),
-  company: z.string().optional(),
-  source: z.string(),
-  sourceTier: z.string(),
+// The app version allows undated curated items; pipeline items always have a date.
+export const RadarItemSchema = SharedRadarItemSchema.extend({
   publishedAt: z.string(),
-  timestamp: z.string(),
-  confidence: z.enum(['Confirmed', 'Likely', 'Unverified']),
-  impact: z.enum(['High', 'Medium', 'Low']),
-  summary: z.string(),
-  imageUrl: z.string().optional(),
-  link: z.string().optional(),
 });
 
 export const RadarFileSchema = z.object({
@@ -139,8 +95,7 @@ export const RadarFileSchema = z.object({
   items: z.array(RadarItemSchema),
 });
 
-export const ManifestSchema = z.object({
-  // Defaults keep older manifests (before versioning) valid.
+export const ManifestSchema = SharedManifestSchema.extend({
   schemaVersion: z.number().int().positive().default(1),
   generatedAt: z.string(),
   /** Deterministic hash of the dataset (timestamps excluded). */

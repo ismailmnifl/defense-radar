@@ -2,15 +2,12 @@ export type MilitaryBranch = 'Air Force' | 'Ground Troops' | 'Navy';
 
 /** Sections of the country dossier, also used in the URL. */
 export type DossierTab =
-  | 'All'
-  | MilitaryBranch
-  | 'Deals'
-  | 'In Talks'
-  | 'Small Arms';
+  'All' | MilitaryBranch | 'Deals' | 'In Talks' | 'Small Arms';
 
 export type InventoryStatus = 'Active' | 'On Order' | 'Rumored' | 'Retiring';
 
-export type DealStage = 'Rumor' | 'In Talks' | 'Signed' | 'Delivering' | 'Operational';
+export type DealStage =
+  'Rumor' | 'In Talks' | 'Signed' | 'Delivering' | 'Operational';
 
 export type DealConfidence = 'Confirmed' | 'Likely' | 'Unverified';
 
@@ -37,12 +34,11 @@ export type EquipmentCategory =
 
 export type RadarCategory = 'Purchase' | 'Rumor' | 'Movement' | 'Economy';
 
-export type VerdictLabel = 'Excellent' | 'Good' | 'Mixed' | 'Outdated' | 'Unrated';
+export type VerdictLabel =
+  'Excellent' | 'Good' | 'Mixed' | 'Outdated' | 'Unrated';
 
 export type SourceTier =
-  | 'Tier 1 · Official/Sat'
-  | 'Tier 2 · Defense Press'
-  | 'Tier 3 · OSINT Rumor';
+  'Tier 1 · Official/Sat' | 'Tier 2 · Defense Press' | 'Tier 3 · OSINT Rumor';
 
 export interface EquipmentRatings {
   capability: number;
