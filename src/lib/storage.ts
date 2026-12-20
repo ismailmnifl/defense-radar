@@ -17,3 +17,18 @@ export function readStoredStrings(key: string, fallback: string[]): string[] {
     ? value
     : fallback;
 }
+
+/** Read a persisted string map (e.g. per-briefing notes), rejecting corruption. */
+export function readStoredStringRecord(
+  key: string,
+  fallback: Record<string, string>
+): Record<string, string> {
+  const value = readStoredJson<unknown>(key, fallback);
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    return fallback;
+  }
+  const entries = Object.entries(value as Record<string, unknown>).filter(
+    (entry): entry is [string, string] => typeof entry[1] === 'string'
+  );
+  return Object.fromEntries(entries);
+}

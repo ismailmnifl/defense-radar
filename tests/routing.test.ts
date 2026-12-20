@@ -31,6 +31,7 @@ describe('hash routing', () => {
   it('builds canonical hashes', () => {
     expect(buildHash('countries', 'usa')).toBe('#/countries/usa');
     expect(buildHash('countries', 'usa', 'Navy')).toBe('#/countries/usa/navy');
+    expect(buildHash('arsenal', undefined, 'f35a')).toBe('#/arsenal/f35a');
     // The country only belongs in the URL on the countries tab.
     expect(buildHash('radar', 'usa')).toBe('#/radar');
     expect(buildHash('compare')).toBe('#/compare');

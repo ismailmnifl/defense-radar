@@ -7,7 +7,9 @@ import React, {
 } from 'react';
 import {
   Bookmark,
+  Briefcase,
   Crosshair,
+  Database,
   Globe,
   Layers,
   MapPin,
@@ -40,6 +42,8 @@ interface CommandPaletteProps {
   onSelectBriefing: (item: RadarItem) => void;
   onSelectTab: (tab: ActiveTab) => void;
   onToggleTheme: () => void;
+  onOpenMethodology: () => void;
+  onOpenWorkspace: () => void;
 }
 
 type ResultKind = 'country' | 'equipment' | 'briefing' | 'deal' | 'action';
@@ -99,6 +103,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   onSelectBriefing,
   onSelectTab,
   onToggleTheme,
+  onOpenMethodology,
+  onOpenWorkspace,
 }) => {
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
@@ -177,7 +183,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       ),
       value: 'theme',
     };
-    const actions: PaletteResult[] = [
+    const allActions: PaletteResult[] = [
       ...TAB_ACTIONS.map<PaletteResult>((action) => ({
         id: `action:${action.id}`,
         kind: 'action',
@@ -187,7 +193,26 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         value: action.id,
       })),
       themeAction,
-    ].filter((action) => !q || includes(action.label, q));
+      {
+        id: 'action:workspace',
+        kind: 'action',
+        label: 'Open workspace',
+        hint: 'Watchlist, notes & backup',
+        icon: <Briefcase className="w-3.5 h-3.5" />,
+        value: 'workspace',
+      },
+      {
+        id: 'action:methodology',
+        kind: 'action',
+        label: 'Methodology & open data',
+        hint: 'Sources & formulas',
+        icon: <Database className="w-3.5 h-3.5" />,
+        value: 'methodology',
+      },
+    ];
+    const actions = allActions.filter(
+      (action) => !q || includes(action.label, q)
+    );
     if (actions.length > 0) groups.push({ title: 'Actions', items: actions });
 
     const matchedCountries = countryResults(countries);
@@ -299,31 +324,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
           : null;
       }
       if (kind === 'action') {
-        const action = TAB_ACTIONS.find((entry) => entry.id === value);
-        if (action) {
-          return {
-            id,
-            kind: 'action',
-            label: action.label,
-            hint: 'Navigation',
-            icon: action.icon,
-            value: action.id,
-          };
-        }
-        if (value === 'theme') {
-          return {
-            id,
-            kind: 'action',
-            label: isDark ? 'Switch to light theme' : 'Switch to dark theme',
-            hint: 'Appearance',
-            icon: isDark ? (
-              <Sun className="w-3.5 h-3.5" />
-            ) : (
-              <Moon className="w-3.5 h-3.5" />
-            ),
-            value: 'theme',
-          };
-        }
+        return allActions.find((action) => action.id === id) ?? null;
       }
       return null;
     }
@@ -384,6 +385,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         break;
       case 'action':
         if (result.value === 'theme') onToggleTheme();
+        else if (result.value === 'workspace') onOpenWorkspace();
+        else if (result.value === 'methodology') onOpenMethodology();
         else onSelectTab(result.value as ActiveTab);
         break;
     }

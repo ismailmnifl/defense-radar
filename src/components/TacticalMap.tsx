@@ -23,7 +23,11 @@ import {
 import { feature } from 'topojson-client';
 import worldData from 'world-atlas/countries-110m.json';
 import type { CountryDossier, RadarItem } from '../types/defense';
-import { REGISTRY_BY_MAP_NAME, REGISTRY_BY_ID } from '../data/countryRegistry';
+import {
+  REGISTRY_BY_MAP_NAME,
+  REGISTRY_BY_ID,
+  COUNTRY_REGISTRY,
+} from '../data/countryRegistry';
 import { Flag } from './Flag';
 import { radarTime } from '../lib/radar';
 
@@ -36,16 +40,6 @@ interface TacticalMapProps {
 }
 
 type TheaterView = 'global' | 'eu-med' | 'indo-pacific';
-
-const SUPPLY_ARCS: { from: string; to: string; label: string }[] = [
-  { from: 'usa', to: 'mar', label: 'F-16V / HIMARS' },
-  { from: 'fra', to: 'mar', label: 'FREMM / Defense' },
-  { from: 'usa', to: 'pol', label: 'F-35 / Abrams / HIMARS' },
-  { from: 'kor', to: 'pol', label: 'K2 Black Panther' },
-  { from: 'usa', to: 'gbr', label: 'F-35B / Apache' },
-  { from: 'usa', to: 'deu', label: 'F-35A / CH-47F' },
-  { from: 'usa', to: 'jpn', label: 'F-35 / Tomahawk' },
-];
 
 const THEATER_VIEWBOX: Record<TheaterView, string> = {
   global: '0 0 960 480',
@@ -66,6 +60,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
   const [rangeKm, setRangeKm] = useState<number>(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [listView, setListView] = useState(false);
+  const [showArcs, setShowArcs] = useState(true);
   const mapCardRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -227,6 +222,33 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
     );
   }, [rangeKm, activeGeo, pathGenerator]);
 
+  // Arms corridors derived from the catalogued equipment origin mix (not
+  // arms-transfer values - see the methodology note).
+  const supplyArcs = useMemo(() => {
+    const idByName = new Map<string, string>();
+    for (const country of COUNTRY_REGISTRY) {
+      idByName.set(country.name.toLowerCase(), country.id);
+      idByName.set(country.mapName.toLowerCase(), country.id);
+    }
+    const arcs: { from: string; to: string; label: string }[] = [];
+    const seen = new Set<string>();
+    for (const country of countries) {
+      for (const supplier of country.suppliers) {
+        const fromId = idByName.get(supplier.country.trim().toLowerCase());
+        if (!fromId || fromId === country.id) continue;
+        const key = `${fromId}->${country.id}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        arcs.push({
+          from: fromId,
+          to: country.id,
+          label: `${supplier.share}% of ${country.name}'s catalogued equipment`,
+        });
+      }
+    }
+    return arcs;
+  }, [countries]);
+
   const mappedCountries = visibleCountries.filter(
     (country) => geoByCountryId[country.id]
   );
@@ -375,6 +397,20 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
 
           <button
             type="button"
+            onClick={() => setShowArcs((value) => !value)}
+            aria-pressed={showArcs}
+            title="Toggle equipment-origin corridors"
+            className={`px-3 py-1.5 rounded-full text-xs font-medium border transition cursor-pointer ${
+              showArcs
+                ? 'bg-sky-600 text-white border-transparent'
+                : 'bg-white/60 dark:bg-white/[0.05] text-slate-600 dark:text-slate-400 border-white/80 dark:border-white/10'
+            }`}
+          >
+            Supply arcs
+          </button>
+
+          <button
+            type="button"
             onClick={toggleFullscreen}
             aria-label={isFullscreen ? 'Exit fullscreen map' : 'Fullscreen map'}
             title={isFullscreen ? 'Exit fullscreen' : 'Fullscreen'}
@@ -503,39 +539,40 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                   );
                 })}
 
-                {/* Curved Arms-Supply Arcs */}
-                {SUPPLY_ARCS.map((arc, idx) => {
-                  const fromGeo = geoByCountryId[arc.from];
-                  const toGeo = geoByCountryId[arc.to];
-                  if (!fromGeo || !toGeo) return null;
-                  const [x1, y1] = projectPoint(fromGeo.lonLat);
-                  const [x2, y2] = projectPoint(toGeo.lonLat);
-                  const mx = (x1 + x2) / 2;
-                  const my = Math.min(y1, y2) - Math.abs(x2 - x1) * 0.16;
-                  const isRelevant =
-                    arc.from === activeCountry.id ||
-                    arc.to === activeCountry.id;
+                {/* Curved Equipment-Origin Corridors */}
+                {showArcs &&
+                  supplyArcs.map((arc, idx) => {
+                    const fromGeo = geoByCountryId[arc.from];
+                    const toGeo = geoByCountryId[arc.to];
+                    if (!fromGeo || !toGeo) return null;
+                    const [x1, y1] = projectPoint(fromGeo.lonLat);
+                    const [x2, y2] = projectPoint(toGeo.lonLat);
+                    const mx = (x1 + x2) / 2;
+                    const my = Math.min(y1, y2) - Math.abs(x2 - x1) * 0.16;
+                    const isRelevant =
+                      arc.from === activeCountry.id ||
+                      arc.to === activeCountry.id;
 
-                  return (
-                    <path
-                      key={idx}
-                      d={`M ${x1},${y1} Q ${mx},${my} ${x2},${y2}`}
-                      fill="none"
-                      className={
-                        isRelevant
-                          ? 'stroke-sky-500 dark:stroke-sky-400'
-                          : 'stroke-indigo-400/30 dark:stroke-indigo-400/20'
-                      }
-                      strokeWidth={isRelevant ? '1.4' : '0.8'}
-                      strokeDasharray="4 3"
-                    >
-                      <title>
-                        {REGISTRY_BY_ID[arc.from]?.name ?? arc.from} →{' '}
-                        {REGISTRY_BY_ID[arc.to]?.name ?? arc.to}: {arc.label}
-                      </title>
-                    </path>
-                  );
-                })}
+                    return (
+                      <path
+                        key={idx}
+                        d={`M ${x1},${y1} Q ${mx},${my} ${x2},${y2}`}
+                        fill="none"
+                        className={
+                          isRelevant
+                            ? 'stroke-sky-500 dark:stroke-sky-400'
+                            : 'stroke-indigo-400/30 dark:stroke-indigo-400/20'
+                        }
+                        strokeWidth={isRelevant ? '1.4' : '0.8'}
+                        strokeDasharray="4 3"
+                      >
+                        <title>
+                          {REGISTRY_BY_ID[arc.from]?.name ?? arc.from} →{' '}
+                          {REGISTRY_BY_ID[arc.to]?.name ?? arc.to}: {arc.label}
+                        </title>
+                      </path>
+                    );
+                  })}
 
                 {/* Radar Range Rings on Selected Country */}
                 {activePin && (
@@ -696,7 +733,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
               {activeCountry.name}
             </span>
             <span>
-              Dashed Arcs = Active Arms Supply Corridors · Rank #
+              Dashed Arcs = Catalogued Equipment Origin · Rank #
               {activeCountry.globalRank}
             </span>
           </div>

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState, useEffect, useRef } from 'react';
-import { RefreshCw, WifiOff } from 'lucide-react';
+import { RefreshCw, WifiOff, Briefcase } from 'lucide-react';
 import type {
   ActiveTab,
   CountryDossier as CountryDossierType,
@@ -17,7 +17,16 @@ import {
 } from './data/staticData';
 import { formatDate } from './lib/format';
 import { buildHash, parseHash, sectionSlug } from './lib/routing';
-import { readStoredStrings } from './lib/storage';
+import {
+  readStoredJson,
+  readStoredStringRecord,
+  readStoredStrings,
+} from './lib/storage';
+import {
+  computeVisitDelta,
+  createVisitSnapshot,
+  readVisitSnapshot,
+} from './lib/delta';
 import { Navbar } from './components/Navbar';
 import { BootSkeleton } from './components/BootSkeleton';
 import { RadarFeed } from './components/RadarFeed';
@@ -27,6 +36,9 @@ import { BriefingModal } from './components/BriefingModal';
 import { CommandPalette } from './components/CommandPalette';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { PwaUpdateToast } from './components/PwaUpdateToast';
+import { DeltaFeed, type DeltaDeal } from './components/DeltaFeed';
+import { MethodologyModal } from './components/MethodologyModal';
+import { WorkspaceModal } from './components/WorkspaceModal';
 
 // Heavy tabs (map libraries, big comparison views) load on demand.
 const TacticalMap = lazy(() =>
@@ -130,6 +142,25 @@ function App() {
     readStoredStrings('aegis-saved-briefings', ['r1'])
   );
 
+  const [briefingNotes, setBriefingNotes] = useState<Record<string, string>>(
+    () => readStoredStringRecord('aegis-briefing-notes', {})
+  );
+  const [isMethodologyOpen, setIsMethodologyOpen] = useState(false);
+  const [isWorkspaceOpen, setIsWorkspaceOpen] = useState(false);
+  const [countriesHydrated, setCountriesHydrated] = useState(false);
+  const [visitDelta, setVisitDelta] = useState<{
+    seenAt?: string;
+    radar: RadarItem[];
+    deals: DeltaDeal[];
+  } | null>(null);
+  const deltaComputedRef = useRef(false);
+  const [deepLinkedEquipmentId, setDeepLinkedEquipmentId] = useState<
+    string | undefined
+  >(() => {
+    const initial = parseHash(window.location.hash);
+    return initial.tab === 'arsenal' ? initial.section : undefined;
+  });
+
   const applyServerPayload = (data: ServerPayload | null | undefined) => {
     if (!data) return;
     if (Array.isArray(data.countries) && data.countries.length > 0) {
@@ -195,7 +226,10 @@ function App() {
 
       if (cancelled) return;
       setBootReady(true);
-      if (!hasStatic) return;
+      if (!hasStatic) {
+        setCountriesHydrated(true);
+        return;
+      }
 
       // Phase 2 (background hydration): the remaining country dossiers. The
       // 6 MB equipment index loads only when a tab (or search) needs it.
@@ -204,6 +238,7 @@ function App() {
       );
       if (cancelled) return;
       if (remaining?.length) applyCountries(remaining);
+      setCountriesHydrated(true);
     })();
 
     return () => {
@@ -234,6 +269,55 @@ function App() {
       else equipmentRequestedRef.current = false;
     });
   }, [isSearchOpen, activeTab, dataOrigin]);
+
+  // Compare this visit with the previous one (a local snapshot) once the
+  // dossier list has fully hydrated.
+  useEffect(() => {
+    if (!bootReady || !countriesHydrated || deltaComputedRef.current) return;
+    deltaComputedRef.current = true;
+
+    const dealList = countries.flatMap((country) =>
+      country.deals.map((deal) => ({
+        ...deal,
+        countryId: country.id,
+        countryName: country.name,
+      }))
+    );
+    const radarIds = radarItems.map((item) => item.id);
+    const dealIds = dealList.map((deal) => deal.id);
+    const snapshot = readVisitSnapshot(
+      readStoredJson<unknown>('aegis-visit-snapshot', null)
+    );
+
+    if (snapshot) {
+      const delta = computeVisitDelta(snapshot, radarIds, dealIds);
+      setVisitDelta({
+        seenAt: snapshot.seenAt,
+        radar: delta.newRadarIds
+          .map((id) => radarItems.find((item) => item.id === id))
+          .filter((item): item is RadarItem => Boolean(item)),
+        deals: delta.newDealIds
+          .map((id) => dealList.find((deal) => deal.id === id))
+          .filter((deal): deal is NonNullable<typeof deal> => Boolean(deal))
+          .map((deal) => ({
+            id: deal.id,
+            title: deal.title,
+            stage: deal.stage,
+            countryId: deal.countryId,
+            countryName: deal.countryName,
+          })),
+      });
+    }
+
+    try {
+      localStorage.setItem(
+        'aegis-visit-snapshot',
+        JSON.stringify(createVisitSnapshot(radarIds, dealIds))
+      );
+    } catch {
+      // Storage unavailable: the delta simply won't persist.
+    }
+  }, [bootReady, countriesHydrated, countries, radarItems]);
 
   const showSyncNotice = (message: string) => {
     setSyncNotice(message);
@@ -287,8 +371,11 @@ function App() {
   const isFirstRoute = useRef(true);
   useEffect(() => {
     const currentHash = window.location.hash;
-    // The Compare tab keeps its own sub-route (selections) in the hash.
-    if (activeTab === 'compare' && currentHash.startsWith('#/compare')) {
+    // Compare and Arsenal keep their own sub-route in the hash.
+    if (
+      (activeTab === 'compare' && currentHash.startsWith('#/compare')) ||
+      (activeTab === 'arsenal' && currentHash.startsWith('#/arsenal'))
+    ) {
       isFirstRoute.current = false;
       return;
     }
@@ -317,6 +404,11 @@ function App() {
       if (route.country) setSelectedCountryId(route.country);
       if (route.tab === 'countries') {
         setDossierSection(readDossierSection(window.location.hash));
+      }
+      if (route.tab === 'arsenal') {
+        setDeepLinkedEquipmentId(route.section);
+      } else {
+        setDeepLinkedEquipmentId(undefined);
       }
     };
     window.addEventListener('popstate', onRouteChange);
@@ -387,6 +479,10 @@ function App() {
     );
   }, [savedBriefings]);
 
+  useEffect(() => {
+    localStorage.setItem('aegis-briefing-notes', JSON.stringify(briefingNotes));
+  }, [briefingNotes]);
+
   const openSearch = () => {
     searchOpenRef.current = true;
     setIsSearchOpen(true);
@@ -439,6 +535,33 @@ function App() {
     window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
   };
 
+  const openEquipment = (eq: Equipment, deepLink = false) => {
+    setSelectedEquipment(eq);
+    if (deepLink && activeTab === 'arsenal') {
+      window.history.replaceState(
+        null,
+        '',
+        buildHash('arsenal', undefined, eq.id)
+      );
+    }
+  };
+
+  const closeEquipment = () => {
+    setSelectedEquipment(null);
+    setDeepLinkedEquipmentId(undefined);
+    if (
+      activeTab === 'arsenal' &&
+      window.location.hash.startsWith('#/arsenal/')
+    ) {
+      window.history.replaceState(null, '', '#/arsenal');
+    }
+  };
+
+  const deepLinkedEquipment = deepLinkedEquipmentId
+    ? equipment.find((eq) => eq.id === deepLinkedEquipmentId)
+    : undefined;
+  const equipmentToShow = selectedEquipment ?? deepLinkedEquipment ?? null;
+
   return (
     <div className="min-h-screen bg-spatial-canvas text-slate-900 dark:text-slate-100 sm:p-4 lg:p-6 transition-colors">
       <a
@@ -452,6 +575,7 @@ function App() {
           activeTab={activeTab}
           onTabChange={(tab) => {
             setActiveTab(tab);
+            setDeepLinkedEquipmentId(undefined);
             scrollToTop();
           }}
           onOpenSearch={openSearch}
@@ -461,7 +585,12 @@ function App() {
 
         {/* Data source & sync status bar */}
         <div className="px-4 sm:px-8 pt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
-          <span className="inline-flex items-center gap-1.5 text-slate-500 dark:text-slate-400">
+          <button
+            type="button"
+            onClick={() => setIsMethodologyOpen(true)}
+            title="Sources, methodology and open data"
+            className="inline-flex items-center gap-1.5 text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition cursor-pointer"
+          >
             <span
               className={`w-2 h-2 rounded-full ${
                 !bootReady
@@ -478,9 +607,16 @@ function App() {
                 : dataOrigin === 'api'
                   ? `LIVE D1 DATABASE · ${equipment.length} SYSTEMS TRACKED`
                   : `INTEL DATABASE · ${equipment.length} SYSTEMS TRACKED`}
-          </span>
+          </button>
 
           <div className="flex items-center gap-2.5">
+            <button
+              onClick={() => setIsWorkspaceOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/70 dark:bg-white/[0.06] hover:bg-white dark:hover:bg-white/10 border border-white dark:border-white/10 text-slate-700 dark:text-slate-200 transition cursor-pointer"
+            >
+              <Briefcase className="w-3 h-3 text-indigo-500" />
+              Workspace
+            </button>
             {syncNotice && (
               <span
                 aria-live="polite"
@@ -507,8 +643,8 @@ function App() {
         </div>
 
         {(!isOnline || servedFromCache) && (
-          <div
-            role="status"
+          <output
+            aria-live="polite"
             className="mx-4 sm:mx-8 mt-2 rounded-2xl border border-amber-400/40 bg-amber-500/10 px-3 py-1.5 text-[11px] font-mono text-amber-700 dark:text-amber-300 flex flex-wrap items-center gap-2"
           >
             <WifiOff className="w-3.5 h-3.5 shrink-0" />
@@ -517,7 +653,7 @@ function App() {
               {dataTimestamp ? ` from ${formatDate(dataTimestamp)}` : ''} ·
               showing the last downloaded intelligence
             </span>
-          </div>
+          </output>
         )}
 
         {/* Main Content Canvas */}
@@ -533,14 +669,26 @@ function App() {
               <Suspense fallback={<BootSkeleton />}>
                 <>
                   {activeTab === 'radar' && (
-                    <RadarFeed
-                      items={radarItems}
-                      countries={countries}
-                      onSelectCountry={handleSelectCountry}
-                      onSelectBriefing={setSelectedBriefing}
-                      savedIds={savedBriefings}
-                      onToggleSave={toggleSavedBriefing}
-                    />
+                    <div className="space-y-6">
+                      {visitDelta && (
+                        <DeltaFeed
+                          seenAt={visitDelta.seenAt}
+                          newRadar={visitDelta.radar}
+                          newDeals={visitDelta.deals}
+                          onOpenBriefing={setSelectedBriefing}
+                          onOpenCountry={handleSelectCountry}
+                          onDismiss={() => setVisitDelta(null)}
+                        />
+                      )}
+                      <RadarFeed
+                        items={radarItems}
+                        countries={countries}
+                        onSelectCountry={handleSelectCountry}
+                        onSelectBriefing={setSelectedBriefing}
+                        savedIds={savedBriefings}
+                        onToggleSave={toggleSavedBriefing}
+                      />
+                    </div>
                   )}
 
                   {activeTab === 'map' && (
@@ -573,7 +721,7 @@ function App() {
                   {activeTab === 'arsenal' && (
                     <ArsenalCatalog
                       equipmentList={equipment}
-                      onSelectEquipment={setSelectedEquipment}
+                      onSelectEquipment={(eq) => openEquipment(eq, true)}
                     />
                   )}
 
@@ -593,13 +741,13 @@ function App() {
       </div>
 
       <EquipmentModal
-        equipment={selectedEquipment}
+        equipment={equipmentToShow}
         countries={countries}
         onSelectCountry={(countryId) => {
-          setSelectedEquipment(null);
+          closeEquipment();
           handleSelectCountry(countryId);
         }}
-        onClose={() => setSelectedEquipment(null)}
+        onClose={closeEquipment}
       />
 
       <BriefingModal
@@ -629,6 +777,34 @@ function App() {
             scrollToTop();
           }}
           onToggleTheme={toggleTheme}
+          onOpenMethodology={() => setIsMethodologyOpen(true)}
+          onOpenWorkspace={() => setIsWorkspaceOpen(true)}
+        />
+      )}
+
+      {isMethodologyOpen && (
+        <MethodologyModal onClose={() => setIsMethodologyOpen(false)} />
+      )}
+
+      {isWorkspaceOpen && (
+        <WorkspaceModal
+          countries={countries}
+          radarItems={radarItems}
+          watchlist={watchlist}
+          savedIds={savedBriefings}
+          notes={briefingNotes}
+          onNoteChange={(id, note) =>
+            setBriefingNotes((previous) => ({ ...previous, [id]: note }))
+          }
+          onOpenCountry={(countryId) => {
+            setIsWorkspaceOpen(false);
+            handleSelectCountry(countryId);
+          }}
+          onOpenBriefing={(item) => {
+            setIsWorkspaceOpen(false);
+            setSelectedBriefing(item);
+          }}
+          onClose={() => setIsWorkspaceOpen(false)}
         />
       )}
 

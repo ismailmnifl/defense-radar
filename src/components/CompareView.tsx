@@ -6,6 +6,7 @@ import {
   Award,
   ChevronDown,
   Check,
+  Copy,
   Users,
 } from 'lucide-react';
 import type {
@@ -304,6 +305,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
       ? initialRoute.b
       : (equipmentList[1]?.id ?? '')
   );
+  const [copiedMatchup, setCopiedMatchup] = useState(false);
 
   // Coalitions are a small workspace: persist them across visits.
   useEffect(() => {
@@ -556,6 +558,28 @@ export const CompareView: React.FC<CompareViewProps> = ({
     if (candidate) setCountryBId(candidate.country.id);
   };
 
+  const copyMatchup = async () => {
+    if (!countryA || !countryB) return;
+    const text = [
+      `AEGIS matchup: ${countryA.name} vs ${countryB.name}`,
+      `- Global rank: #${countryA.globalRank} vs #${countryB.globalRank}`,
+      `- Defense budget: ${countryA.economy.defenseBudget} vs ${countryB.economy.defenseBudget}`,
+      `- GDP share: ${countryA.economy.gdpShare} vs ${countryB.economy.gdpShare}`,
+      `- Active personnel: ${countryA.activePersonnel} vs ${countryB.activePersonnel}`,
+      `- Right Track: ${countryA.rightTrack.score}/100 vs ${countryB.rightTrack.score}/100`,
+      `- Catalogued systems: ${countryA.inventory.length} vs ${countryB.inventory.length}`,
+      '',
+      `Shared view: ${window.location.href}`,
+    ].join('\n');
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedMatchup(true);
+      window.setTimeout(() => setCopiedMatchup(false), 2000);
+    } catch {
+      // Clipboard unavailable (insecure context).
+    }
+  };
+
   const ratingText = (value: number) =>
     value > 0 ? `${value.toFixed(1)} / 10` : 'Unrated';
   const ratingBar = (value: number) => (value > 0 ? value * 10 : 0);
@@ -688,6 +712,14 @@ export const CompareView: React.FC<CompareViewProps> = ({
                 {preset.label}
               </button>
             ))}
+            <button
+              type="button"
+              onClick={copyMatchup}
+              className="ml-auto inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-white/80 dark:border-white/10 bg-white/60 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/10 transition cursor-pointer"
+            >
+              <Copy className="w-3 h-3" />
+              {copiedMatchup ? 'Copied' : 'Copy matchup'}
+            </button>
           </div>
 
           <div className="glass-card rounded-3xl overflow-hidden">

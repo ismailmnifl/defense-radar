@@ -34,12 +34,15 @@ export function sectionSlug(section: string): string {
   return section.trim().toLowerCase().replace(/\s+/g, '-');
 }
 
-/** Build the canonical hash for a view (country/section only on the countries tab). */
+/** Build the canonical hash for a view (country/section only where supported). */
 export function buildHash(
   tab: ActiveTab,
   countryId?: string,
   section?: string
 ): string {
+  if (tab === 'arsenal') {
+    return `#/arsenal${section ? `/${section}` : ''}`;
+  }
   if (tab !== 'countries') return `#/${tab}`;
   const countryPart = countryId ? `/${countryId}` : '';
   const sectionPart = section ? `/${sectionSlug(section)}` : '';

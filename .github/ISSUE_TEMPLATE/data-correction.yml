@@ -1,0 +1,40 @@
+name: Data correction
+description: Report wrong, missing or misleading data in AEGIS
+title: '[Data] '
+labels: ['data']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the dataset. Please point at a specific
+        record and, when possible, a public source we can verify.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: Country, equipment, briefing or deal id (e.g. mar / F-16V / rss-abc).
+      placeholder: mar
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does AEGIS show today?
+      placeholder: Inventory says 150+ F-16s...
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it be?
+      placeholder: 23 F-16C/D Block 52+ as of 2025...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source
+      description: A URL we can check (official statement, SIPRI, Wikipedia, press).
+      placeholder: https://
+    validations:
+      required: false

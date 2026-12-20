@@ -7,6 +7,7 @@ import {
   ShieldCheck,
   Bookmark,
   Copy,
+  Download,
 } from 'lucide-react';
 import type { RadarItem } from '../types/defense';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
@@ -78,6 +79,34 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
     } catch {
       // Clipboard unavailable (insecure context).
     }
+  };
+
+  /** Download a cited Markdown brief (PDF comes from the browser print dialog). */
+  const exportMarkdown = () => {
+    const lines = [
+      `# ${item.title}`,
+      '',
+      `- **Country:** ${item.countryName}`,
+      `- **Category:** ${item.category}`,
+      `- **Source:** ${item.source} (${item.sourceTier})`,
+      `- **Confidence:** ${item.confidence} · **Impact:** ${item.impact}`,
+      `- **Published:** ${item.publishedAt ?? item.timestamp}`,
+      ...(item.link ? [`- **Link:** ${item.link}`] : []),
+      '',
+      item.summary,
+      '',
+      '---',
+      'Exported from AEGIS // Defense & Economy Intelligence',
+    ];
+    const blob = new Blob([lines.join('\n')], {
+      type: 'text/markdown;charset=utf-8',
+    });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = `aegis-briefing-${item.id}.md`;
+    anchor.click();
+    URL.revokeObjectURL(url);
   };
 
   return createPortal(
@@ -212,6 +241,14 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
               >
                 <Copy className="w-3.5 h-3.5" />
                 {copied ? 'Copied' : 'Copy'}
+              </button>
+              <button
+                onClick={exportMarkdown}
+                title="Download this briefing as Markdown"
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-slate-300/70 dark:border-white/15 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/70 dark:hover:bg-white/[0.06] transition cursor-pointer"
+              >
+                <Download className="w-3.5 h-3.5" />
+                .md
               </button>
             </div>
 
