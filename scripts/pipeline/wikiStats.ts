@@ -1,24 +1,83 @@
 import * as cheerio from 'cheerio';
-import { COUNTRY_REGISTRY } from '../../src/data/countryRegistry';
+import {
+  COUNTRY_REGISTRY,
+  type CountryRegistryEntry,
+} from '../../src/data/countryRegistry';
 import { cleanText } from './normalize';
 import { fetchParsedHtml } from './wikipedia';
+import { USER_AGENT } from './sources';
 
 /**
- * Budget & personnel from Wikipedia's SIPRI-based lists. The World Bank API
- * (also SIPRI-sourced) is currently returning HTTP 502, so these two tables
- * are the reliable fallback: one request each for all countries.
+ * Budget & personnel from Wikipedia's SIPRI-based lists, plus multi-year
+ * military expenditure from the World Bank (also SIPRI-sourced) when it is
+ * reachable. The Wikipedia tables remain the fallback for the latest year.
  */
 
 const SPENDING_PAGE = 'List of countries with highest military expenditures';
 const PERSONNEL_PAGE =
   'List of countries by number of military and paramilitary personnel';
+const WORLD_BANK_API = 'https://api.worldbank.org/v2';
+const MILITARY_EXPENDITURE_INDICATOR = 'MS.MIL.XPND.CD';
 
 export interface CountryStats {
-  /** Latest reported spending; kept as a one-point history for the chart. */
+  /** Multi-year spending history (World Bank) with the latest SIPRI point. */
   budgetHistory: { year: string; amountBillions: number }[];
   latestBudgetBillions: number | null;
   gdpShare: number | null;
   personnel: number | null;
+}
+
+/** Small promise pool so 56 World Bank requests never run at once. */
+async function mapWithConcurrency<T, R>(
+  items: T[],
+  limit: number,
+  fn: (item: T) => Promise<R>
+): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let next = 0;
+  const workers = Array.from(
+    { length: Math.min(limit, items.length) },
+    async () => {
+      while (next < items.length) {
+        const index = next;
+        next += 1;
+        results[index] = await fn(items[index]);
+      }
+    }
+  );
+  await Promise.all(workers);
+  return results;
+}
+
+interface WorldBankRow {
+  date: string;
+  value: number | null;
+}
+
+/** Full military-expenditure history (current US$) for one country. */
+async function fetchWorldBankBudgetHistory(
+  iso2: string
+): Promise<{ year: string; amountBillions: number }[]> {
+  try {
+    const res = await fetch(
+      `${WORLD_BANK_API}/country/${iso2}/indicator/${MILITARY_EXPENDITURE_INDICATOR}?format=json&per_page=12&date=2016:2026`,
+      { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } }
+    );
+    if (!res.ok) return [];
+    const json = (await res.json()) as [unknown, WorldBankRow[] | null];
+    const rows = Array.isArray(json) ? json[1] : null;
+    if (!rows) return [];
+    return rows
+      .filter((row) => typeof row.value === 'number' && row.value > 0)
+      .map((row) => ({
+        year: row.date,
+        amountBillions: Number(((row.value as number) / 1e9).toFixed(1)),
+      }))
+      .sort((a, b) => a.year.localeCompare(b.year));
+  } catch {
+    // Offline or rate-limited: the Wikipedia latest point still works.
+    return [];
+  }
 }
 
 const NAME_ALIASES: Record<string, string> = {
@@ -160,7 +219,9 @@ function parsePersonnel(html: string): Map<string, number> {
   return result;
 }
 
-export async function fetchCountryStats(): Promise<Record<string, CountryStats>> {
+export async function fetchCountryStats(
+  countries: CountryRegistryEntry[] = COUNTRY_REGISTRY
+): Promise<Record<string, CountryStats>> {
   const [spendingHtml, personnelHtml] = [
     await fetchParsedHtml(SPENDING_PAGE),
     await fetchParsedHtml(PERSONNEL_PAGE),
@@ -173,19 +234,45 @@ export async function fetchCountryStats(): Promise<Record<string, CountryStats>>
     ? parsePersonnel(personnelHtml)
     : new Map<string, number>();
 
+  // Real multi-year history (SIPRI values via the World Bank), fetched only
+  // for the countries this run actually processes.
+  const worldBankHistories = await mapWithConcurrency(
+    countries,
+    6,
+    (country) => fetchWorldBankBudgetHistory(country.iso2)
+  );
+
   const stats: Record<string, CountryStats> = {};
-  for (const country of COUNTRY_REGISTRY) {
+  countries.forEach((country, index) => {
     const budget = spending.get(country.id);
     const latest = budget?.spending ?? null;
+
+    const byYear = new Map<string, number>();
+    for (const point of worldBankHistories[index]) {
+      byYear.set(point.year, point.amountBillions);
+    }
+    if (latest !== null) {
+      const year = budget?.year ?? 'Latest';
+      // Prefer the latest SIPRI point; an undated one only when the World
+      // Bank gave us nothing.
+      if (/^\d{4}$/.test(year) || byYear.size === 0) {
+        byYear.set(year, Number(latest.toFixed(1)));
+      }
+    }
+
+    const budgetHistory = [...byYear.entries()]
+      .filter(([year]) => year === 'Latest' || /^\d{4}$/.test(year))
+      .sort(([a], [b]) => a.localeCompare(b))
+      .slice(-8)
+      .map(([year, amountBillions]) => ({ year, amountBillions }));
+
     stats[country.id] = {
-      budgetHistory:
-        latest !== null
-          ? [{ year: budget?.year ?? 'Latest', amountBillions: Number(latest.toFixed(1)) }]
-          : [],
-      latestBudgetBillions: latest,
+      budgetHistory,
+      latestBudgetBillions:
+        latest ?? budgetHistory.at(-1)?.amountBillions ?? null,
       gdpShare: budget?.gdpShare ?? null,
       personnel: personnel.get(country.id) ?? null,
     };
-  }
+  });
   return stats;
 }

@@ -23,6 +23,8 @@ import {
   GeneratedCountrySchema,
   ManifestSchema,
   RadarFileSchema,
+  type GeneratedCountry,
+  type GeneratedDeal,
   type GeneratedEquipment,
   type GeneratedInventory,
 } from './schema';
@@ -56,6 +58,30 @@ function truncateAtSentence(text: string, maxLength: number): string {
 }
 
 /**
+ * Write JSON only when its content changed, ignoring generatedAt: the data
+ * sync runs every 6 hours and must not commit files whose only diff is a
+ * timestamp.
+ */
+async function writeJsonIfChanged(
+  filePath: string,
+  data: unknown
+): Promise<boolean> {
+  const next = JSON.stringify(data, null, 2);
+  const normalize = (value: string) =>
+    value
+      .replace(/\r\n/g, '\n')
+      .replace(/"generatedAt":\s*"[^"]*",?\n?/g, '');
+  try {
+    const current = await readFile(filePath, 'utf8');
+    if (normalize(current) === normalize(next)) return false;
+  } catch {
+    // New file.
+  }
+  await writeFile(filePath, next);
+  return true;
+}
+
+/**
  * Transparent, data-driven baseline assessment. Clearly labeled as
  * algorithmic so it never reads like an analyst verdict.
  */
@@ -79,7 +105,20 @@ function assessRightTrack(
   const score = Math.round(
     (modernization + supplyResilience + sustainability + forceBalance) / 4
   );
-  const status = score >= 70 ? 'On Track' : score >= 50 ? 'Mixed' : 'At Risk';
+  const hasInputs =
+    inventoryCount > 0 ||
+    originCount > 0 ||
+    gdpShare !== null ||
+    budgetBillions !== null;
+  const status = !hasInputs
+    ? 'Awaiting Data'
+    : score >= 75 && modernization >= 70
+    ? 'Accelerating'
+    : score >= 70
+    ? 'On Track'
+    : score >= 50
+    ? 'Mixed'
+    : 'At Risk';
   const analysis = `Algorithmic baseline from open-source data: ${inventoryCount} catalogued systems from ${originCount} supplier nation${
     originCount === 1 ? '' : 's'
   }, defence spending ${
@@ -96,6 +135,19 @@ function assessRightTrack(
     sustainability,
     analysis,
   };
+}
+
+/**
+ * Crude economic-burden read from the defense share of GDP: a very high share
+ * strains the economy, a low one leaves headroom. Unknown data is neutral.
+ */
+function assessEconomicHealth(
+  gdpShare: number | null
+): 'Strong' | 'Stable' | 'Strained' {
+  if (gdpShare === null) return 'Stable';
+  if (gdpShare >= 5) return 'Strained';
+  if (gdpShare >= 3) return 'Stable';
+  return 'Strong';
 }
 
 /** Turn matched news into deal-pipeline entries for generated countries. */
@@ -129,6 +181,21 @@ function dealsFromRadar(countryId: string, items: RadarNewsItem[]) {
       confidence: item.confidence,
       source: item.source,
     }));
+}
+
+/**
+ * Keep older pipeline deals alive after their news item rotates out of the
+ * 250-item radar window. Incoming deals win over stale copies.
+ */
+function mergeDeals(
+  previous: GeneratedDeal[],
+  incoming: GeneratedDeal[]
+): GeneratedDeal[] {
+  const byId = new Map<string, GeneratedDeal>();
+  for (const deal of [...incoming, ...previous]) {
+    if (!byId.has(deal.id)) byId.set(deal.id, deal);
+  }
+  return [...byId.values()].slice(0, 40);
 }
 
 import { CATEGORY_PRIORITY } from '../../src/lib/categories';
@@ -188,7 +255,7 @@ async function main() {
   console.log('→ Budget/personnel (SIPRI via Wikipedia)...');
   let statsById: Record<string, CountryStats> = {};
   try {
-    statsById = await fetchCountryStats();
+    statsById = await fetchCountryStats(countries);
     const withBudget = countries.filter(
       (c) => statsById[c.id]?.latestBudgetBillions
     ).length;
@@ -225,6 +292,9 @@ async function main() {
   // 3) Normalize equipment into one shared catalog + per-country inventory
   const equipmentCatalog = new Map<string, GeneratedEquipment>();
   const inventoryByCountry: Record<string, GeneratedInventory[]> = {};
+  // Origin votes per equipment id: the most-cited origin wins instead of
+  // whichever country happened to be scraped first.
+  const originVotes = new Map<string, Map<string, number>>();
 
   for (const country of countries) {
     const inventory = new Map<string, GeneratedInventory>();
@@ -251,6 +321,11 @@ async function main() {
           sourcePage: row.page,
         });
       }
+      if (row.origin && row.origin !== 'Unknown') {
+        const votes = originVotes.get(equipmentId) ?? new Map<string, number>();
+        votes.set(row.origin, (votes.get(row.origin) ?? 0) + 1);
+        originVotes.set(equipmentId, votes);
+      }
       const key = `${equipmentId}:${branch}`;
       if (!inventory.has(key)) {
         inventory.set(key, {
@@ -265,6 +340,23 @@ async function main() {
       }
     }
     inventoryByCountry[country.id] = [...inventory.values()];
+  }
+
+  // Resolve conflicting origins (same platform cited by several sources).
+  for (const [equipmentId, votes] of originVotes) {
+    const entry = equipmentCatalog.get(equipmentId);
+    if (!entry) continue;
+    const ranked = [...votes.entries()].sort((a, b) => b[1] - a[1]);
+    const [winner] = ranked[0];
+    if (ranked.length > 1) {
+      console.warn(
+        `  origin conflict for ${entry.name}: ${ranked
+          .map(([origin, count]) => `${origin} (${count})`)
+          .join(', ')} -> using ${winner}`
+      );
+    }
+    entry.originCountry = winner;
+    entry.manufacturer = winner;
   }
 
   // 3b) Article descriptions (batched Wikipedia extracts)
@@ -382,21 +474,24 @@ async function main() {
     .slice(0, 250);
 
   // 5) Build & validate country files
-  const previousById: Record<string, { inventory?: GeneratedInventory[]; heroImageUrl?: string }> = {};
+  const previousById: Record<string, GeneratedCountry> = {};
   for (const country of countries) {
     try {
-      previousById[country.id] = JSON.parse(
-        await readFile(
-          path.join(OUT_DIR, 'countries', `${country.id}.json`),
-          'utf8'
+      const parsed = GeneratedCountrySchema.safeParse(
+        JSON.parse(
+          await readFile(
+            path.join(OUT_DIR, 'countries', `${country.id}.json`),
+            'utf8'
+          )
         )
       );
+      if (parsed.success) previousById[country.id] = parsed.data;
     } catch {
       // First run for this country.
     }
   }
 
-  const countryFiles = countries.map((country) => {
+  const buildCountryFile = (country: (typeof countries)[number]) => {
     const stats = statsById[country.id] ?? {
       budgetHistory: [],
       latestBudgetBillions: null,
@@ -423,7 +518,7 @@ async function main() {
         ? (previousById[country.id].inventory as GeneratedInventory[])
         : scrapedInventory;
 
-    // Supplier dependency from the origin countries of fielded equipment.
+    // Equipment origin mix (catalogued platforms, not arms-transfer values).
     const originCounts: Record<string, number> = {};
     for (const entry of inventory) {
       const origin =
@@ -477,7 +572,7 @@ async function main() {
           ? `${stats.gdpShare.toFixed(1)}% of GDP`
           : 'Pending',
         budgetTrend: trend,
-        economicHealth: 'Stable' as const,
+        economicHealth: assessEconomicHealth(stats.gdpShare),
         summary: latest
           ? `SIPRI military expenditure for ${latest.year}: $${latest.amountBillions.toFixed(
               1
@@ -493,17 +588,43 @@ async function main() {
         stats.gdpShare,
         latest?.amountBillions ?? null
       ),
-      deals: dealsFromRadar(country.id, mergedNews),
+      deals: mergeDeals(
+        previousById[country.id]?.deals ?? [],
+        dealsFromRadar(country.id, mergedNews)
+      ),
       dataStatus: 'generated' as const,
       generatedAt,
       sources: {
-        budget: 'SIPRI via Wikipedia military expenditure lists',
+        budget: 'SIPRI via Wikipedia military expenditure lists + World Bank',
         equipment: [
           ...new Set((rowsByCountry[country.id] ?? []).map((row) => row.page)),
         ],
       },
     });
-  });
+  };
+
+  // One malformed country must not discard a whole run's scraping.
+  const countryFiles: GeneratedCountry[] = [];
+  const failedCountries: string[] = [];
+  for (const country of countries) {
+    try {
+      countryFiles.push(buildCountryFile(country));
+    } catch (error) {
+      const previous = previousById[country.id];
+      if (previous) countryFiles.push(previous);
+      failedCountries.push(country.id);
+      console.warn(
+        `  ${country.name} failed${
+          previous ? ' (kept previous file)' : ' (skipped)'
+        }: ${(error as Error).message}`
+      );
+    }
+  }
+  if (failedCountries.length > 0) {
+    console.log(
+      `  ${failedCountries.length} countries kept previous data: ${failedCountries.join(', ')}`
+    );
+  }
 
   console.log(
     `Summary: ${countryFiles.length} country files · ${equipmentCatalog.size} equipment · ${mergedNews.length} radar items`
@@ -514,22 +635,30 @@ async function main() {
     return;
   }
 
-  // 6) Write JSON
+  // 6) Write JSON (only files whose content actually changed)
   await mkdir(path.join(OUT_DIR, 'countries'), { recursive: true });
+  let written = 0;
   for (const file of countryFiles) {
-    await writeFile(
-      path.join(OUT_DIR, 'countries', `${file.id}.json`),
-      JSON.stringify(file, null, 2)
-    );
+    if (
+      await writeJsonIfChanged(
+        path.join(OUT_DIR, 'countries', `${file.id}.json`),
+        file
+      )
+    ) {
+      written += 1;
+    }
   }
-  await writeFile(
-    path.join(OUT_DIR, 'equipment.json'),
-    JSON.stringify({ generatedAt, equipment: [...equipmentCatalog.values()] }, null, 2)
-  );
-  await writeFile(
-    radarPath,
-    JSON.stringify({ generatedAt, items: mergedNews }, null, 2)
-  );
+  if (
+    await writeJsonIfChanged(path.join(OUT_DIR, 'equipment.json'), {
+      generatedAt,
+      equipment: [...equipmentCatalog.values()],
+    })
+  ) {
+    written += 1;
+  }
+  if (await writeJsonIfChanged(radarPath, { generatedAt, items: mergedNews })) {
+    written += 1;
+  }
   const manifest = ManifestSchema.parse({
     generatedAt,
     rankSource: 'Global Firepower 2026' as const,
@@ -539,21 +668,26 @@ async function main() {
       equipment: equipmentCatalog.size,
       radarItems: mergedNews.length,
     },
-    countries: countries.map((country) => ({
-      id: country.id,
-      iso2: country.iso2,
-      name: country.name,
-      region: country.region,
-      gfpRank: country.gfpRank,
-      pinned: Boolean(country.pinned),
-      file: `countries/${country.id}.json`,
-    })),
+    countries: countries
+      .filter((country) =>
+        countryFiles.some((file) => file.id === country.id)
+      )
+      .map((country) => ({
+        id: country.id,
+        iso2: country.iso2,
+        name: country.name,
+        region: country.region,
+        gfpRank: country.gfpRank,
+        pinned: Boolean(country.pinned),
+        file: `countries/${country.id}.json`,
+      })),
   });
-  await writeFile(
-    path.join(OUT_DIR, 'manifest.json'),
-    JSON.stringify(manifest, null, 2)
-  );
-  console.log(`Wrote ${OUT_DIR}`);
+  if (
+    await writeJsonIfChanged(path.join(OUT_DIR, 'manifest.json'), manifest)
+  ) {
+    written += 1;
+  }
+  console.log(`Wrote ${OUT_DIR} (${written} files changed)`);
 }
 
 main().catch((error) => {

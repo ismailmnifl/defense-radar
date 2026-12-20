@@ -535,8 +535,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               </div>
 
               <div className="rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-white dark:border-white/10 p-3.5 flex flex-col justify-between">
-                <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
-                  Arms Supply Dependency
+                <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                  Equipment Origin Mix
+                </p>
+                <p className="text-[9px] font-mono text-slate-400 dark:text-slate-500 mb-2">
+                  Catalogued equipment origins · not arms-transfer values
                 </p>
                 <div className="h-3 w-full rounded-full overflow-hidden flex gap-0.5 my-1">
                   {country.suppliers.map((sup, i) => (

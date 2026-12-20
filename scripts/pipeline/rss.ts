@@ -76,34 +76,96 @@ function stripHtml(input: string): string {
     .replace(/&quot;/g, '"')
     .replace(/&#0?39;/g, "'")
     .replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&apos;/g, "'")
+    .replace(/&hellip;/g, '…')
+    .replace(/&mdash;/g, '—')
+    .replace(/&ndash;/g, '–')
+    .replace(/&#x([0-9a-f]+);/gi, (_, code) =>
+      String.fromCodePoint(parseInt(code, 16))
+    )
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+/** RSS images are often http:// or protocol-relative; the app is https-only. */
+function secureUrl(url?: string): string | undefined {
+  if (!url) return undefined;
+  return url.replace(/^http:\/\//i, 'https://').replace(/^\/\//, 'https://');
 }
 
 function escapeRegExp(input: string): string {
   return input.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-function containsTerm(haystack: string, term: string): boolean {
+function termPattern(term: string): RegExp | null {
   const cleaned = term.trim().toLowerCase();
-  if (!cleaned) return false;
-  return new RegExp(`\\b${escapeRegExp(cleaned)}\\b`).test(haystack);
+  if (!cleaned) return null;
+  // Word boundaries only where the term starts/ends with a word character:
+  // "u.s." must still match even though it ends with a dot.
+  const start = /^\w/.test(cleaned) ? '\\b' : '';
+  const end = /\w$/.test(cleaned) ? '\\b' : '';
+  return new RegExp(`${start}${escapeRegExp(cleaned)}${end}`);
 }
 
-const COUNTRIES_LONGEST_FIRST = [...COUNTRY_REGISTRY].sort(
-  (a, b) => b.name.length - a.name.length
-);
+export function containsTerm(haystack: string, term: string): boolean {
+  const pattern = termPattern(term);
+  return pattern ? pattern.test(haystack) : false;
+}
 
-function matchCountry(text: string) {
+interface CountryMatch {
+  country: (typeof COUNTRY_REGISTRY)[number];
+  inTitle: boolean;
+  position: number;
+}
+
+/**
+ * Attribute a story to one country: mentions in the title beat description
+ * matches, then the earliest mention wins. This keeps joint deals/foreign
+ * sales on the country the headline is actually about.
+ */
+export function matchCountry(text: string, title = '') {
   const lower = text.toLowerCase();
-  for (const country of COUNTRIES_LONGEST_FIRST) {
-    if (containsTerm(lower, country.name)) return country;
+  const titleLower = title.toLowerCase();
+  const matches = new Map<string, CountryMatch>();
+
+  const consider = (
+    country: (typeof COUNTRY_REGISTRY)[number],
+    term: string
+  ) => {
+    const pattern = termPattern(term);
+    if (!pattern) return;
+    const found = lower.match(pattern);
+    if (!found || found.index === undefined) return;
+    const position = found.index;
+    const inTitle = pattern.test(titleLower);
+    const existing = matches.get(country.id);
+    if (
+      !existing ||
+      (!existing.inTitle && inTitle) ||
+      (existing.inTitle === inTitle && position < existing.position)
+    ) {
+      matches.set(country.id, { country, inTitle, position });
+    }
+  };
+
+  for (const country of COUNTRY_REGISTRY) {
+    consider(country, country.name);
   }
   for (const country of COUNTRY_REGISTRY) {
-    const aliases = COUNTRY_MATCH_ALIASES[country.id];
-    if (aliases?.some((alias) => containsTerm(lower, alias))) return country;
+    for (const alias of COUNTRY_MATCH_ALIASES[country.id] ?? []) {
+      consider(country, alias);
+    }
   }
-  return null;
+
+  return (
+    [...matches.values()].sort(
+      (a, b) =>
+        Number(b.inTitle) - Number(a.inTitle) || a.position - b.position
+    )[0]?.country ?? null
+  );
 }
 
 function classifyCategory(text: string): RadarCategory {
@@ -161,7 +223,7 @@ export async function collectRssItems(): Promise<RadarNewsItem[]> {
         if (seen.has(id)) continue;
 
         const combined = `${title} ${description}`;
-        const country = matchCountry(combined);
+        const country = matchCountry(combined, title);
         if (!country) continue;
         seen.add(id);
 
@@ -178,11 +240,13 @@ export async function collectRssItems(): Promise<RadarNewsItem[]> {
         const enclosure = item.enclosure as Record<string, unknown> | undefined;
         const media = item['media:content'] as Record<string, unknown> | undefined;
         const imageFromHtml = description.match(/https?:\/\/[^\s"']+\.(?:jpg|jpeg|png|webp)/i)?.[0];
-        const imageUrl = enclosure?.['@_url']
-          ? String(enclosure['@_url'])
-          : media?.['@_url']
-          ? String(media['@_url'])
-          : imageFromHtml;
+        const imageUrl = secureUrl(
+          enclosure?.['@_url']
+            ? String(enclosure['@_url'])
+            : media?.['@_url']
+            ? String(media['@_url'])
+            : imageFromHtml
+        );
 
         collected.push({
           id,

@@ -161,4 +161,5 @@ export const ManifestSchema = z.object({
 
 export type GeneratedEquipment = z.infer<typeof GeneratedEquipmentSchema>;
 export type GeneratedInventory = z.infer<typeof GeneratedInventorySchema>;
+export type GeneratedDeal = z.infer<typeof GeneratedDealSchema>;
 export type GeneratedCountry = z.infer<typeof GeneratedCountrySchema>;

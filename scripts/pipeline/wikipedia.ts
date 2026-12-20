@@ -29,21 +29,43 @@ const HISTORICAL_PATTERN =
 
 let lastRequestAt = 0;
 
-/** Sequential polite fetch: Wikipedia asks for <= 1 request/second. */
+const sleep = (ms: number) =>
+  new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Honor Retry-After (seconds or HTTP date), capped at one minute. */
+function retryAfterMs(value: string | null): number | null {
+  if (!value) return null;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds)) {
+    return Math.min(Math.max(seconds, 0) * 1000, 60_000);
+  }
+  const date = Date.parse(value);
+  return Number.isNaN(date)
+    ? null
+    : Math.min(Math.max(date - Date.now(), 0), 60_000);
+}
+
+/**
+ * Sequential polite fetch: Wikipedia asks for <= 1 request/second. Retries
+ * 429/5xx with exponential backoff, honoring Retry-After when provided.
+ */
 async function politeFetch(url: string): Promise<Response> {
-  const wait = MIN_INTERVAL_MS - (Date.now() - lastRequestAt);
-  if (wait > 0) await new Promise((resolve) => setTimeout(resolve, wait));
-  lastRequestAt = Date.now();
   const init = {
     headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
   };
-  const res = await fetch(url, init);
-  if (res.status === 429 || res.status >= 500) {
-    await new Promise((resolve) => setTimeout(resolve, 4000));
+  const maxAttempts = 3;
+
+  for (let attempt = 0; ; attempt += 1) {
+    const wait = MIN_INTERVAL_MS - (Date.now() - lastRequestAt);
+    if (wait > 0) await sleep(wait);
     lastRequestAt = Date.now();
-    return fetch(url, init);
+    const res = await fetch(url, init);
+    const retryable = res.status === 429 || res.status >= 500;
+    if (!retryable || attempt >= maxAttempts - 1) return res;
+    const backoff =
+      retryAfterMs(res.headers.get('retry-after')) ?? 4000 * 2 ** attempt;
+    await sleep(backoff);
   }
-  return res;
 }
 
 async function searchPages(query: string, limit = 3): Promise<string[]> {
