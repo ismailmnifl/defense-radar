@@ -63,6 +63,8 @@ export interface Equipment {
   ratings: EquipmentRatings;
   summary: string;
   description?: string;
+  /** Wikipedia page this equipment was catalogued from (attribution). */
+  sourcePage?: string;
   strengths: string[];
   weaknesses: string[];
   specs: EquipmentSpec[];

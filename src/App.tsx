@@ -2,7 +2,6 @@ import {
   useState,
   useEffect,
   useRef,
-  type KeyboardEvent as ReactKeyboardEvent,
 } from 'react';
 import { Search, X, Globe, Crosshair, RefreshCw } from 'lucide-react';
 import type {
@@ -20,6 +19,7 @@ import {
 import { REGISTRY_BY_ID } from './data/countryRegistry';
 import { buildHash, parseHash } from './lib/routing';
 import { readStoredStrings } from './lib/storage';
+import { useDialogA11y } from './lib/useDialogA11y';
 import { Flag } from './components/Flag';
 import { Navbar } from './components/Navbar';
 import { BootSkeleton } from './components/BootSkeleton';
@@ -58,8 +58,6 @@ export function App() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   // Refs let the global keyboard listener stay registered once.
   const searchOpenRef = useRef(false);
-  const searchDialogRef = useRef<HTMLDivElement>(null);
-  const restoreFocusRef = useRef<HTMLElement | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
 
   const [countries, setCountries] = useState<CountryDossierType[]>(ALL_COUNTRIES);
@@ -220,8 +218,14 @@ export function App() {
   // incoming URL with replaceState so it never adds a phantom history entry.
   const isFirstRoute = useRef(true);
   useEffect(() => {
+    const currentHash = window.location.hash;
+    // The Compare tab keeps its own sub-route (selections) in the hash.
+    if (activeTab === 'compare' && currentHash.startsWith('#/compare')) {
+      isFirstRoute.current = false;
+      return;
+    }
     const hash = buildHash(activeTab, selectedCountryId);
-    if (window.location.hash === hash) {
+    if (currentHash === hash) {
       isFirstRoute.current = false;
       return;
     }
@@ -294,10 +298,6 @@ export function App() {
   }, [savedBriefings]);
 
   const openSearch = () => {
-    restoreFocusRef.current =
-      document.activeElement instanceof HTMLElement
-        ? document.activeElement
-        : null;
     searchOpenRef.current = true;
     setIsSearchOpen(true);
   };
@@ -306,9 +306,12 @@ export function App() {
     searchOpenRef.current = false;
     setIsSearchOpen(false);
     setSearchQuery('');
-    restoreFocusRef.current?.focus();
-    restoreFocusRef.current = null;
   };
+
+  // Locks scroll, traps focus, restores focus and closes on Escape.
+  const searchDialogRef = useDialogA11y<HTMLDivElement>(isSearchOpen, {
+    onClose: closeSearch,
+  });
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -317,38 +320,12 @@ export function App() {
         if (searchOpenRef.current) closeSearch();
         else openSearch();
       }
-      if (event.key === 'Escape') {
-        // Only close the top-most layer.
-        if (searchOpenRef.current) closeSearch();
-        else setSelectedEquipment(null);
-      }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
     // openSearch/closeSearch only touch refs and stable setters.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
-  const handleSearchDialogKeyDown = (event: ReactKeyboardEvent) => {
-    if (event.key !== 'Tab') return;
-    const container = searchDialogRef.current;
-    if (!container) return;
-    const focusable = Array.from(
-      container.querySelectorAll<HTMLElement>(
-        'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
-      )
-    ).filter((element) => !element.hasAttribute('disabled'));
-    if (focusable.length === 0) return;
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
-  };
 
   const toggleWatchlist = (countryId: string) => {
     setWatchlist((prev) =>
@@ -499,6 +476,7 @@ export function App() {
                   countries={countries}
                   equipmentList={equipment}
                   onSelectEquipment={setSelectedEquipment}
+                  onSelectCountry={handleSelectCountry}
                 />
               )}
             </>
@@ -527,7 +505,6 @@ export function App() {
             aria-modal="true"
             aria-label="Search countries and equipment"
             onClick={(e) => e.stopPropagation()}
-            onKeyDown={handleSearchDialogKeyDown}
             className="w-full max-w-lg rounded-3xl glass-shell shadow-2xl overflow-hidden"
           >
             <div className="flex items-center gap-3 px-5 py-4 border-b border-slate-200/70 dark:border-white/10">

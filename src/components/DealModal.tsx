@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { createPortal } from 'react-dom';
 import {
   X,
@@ -12,6 +12,7 @@ import {
 import type { ProcurementDeal } from '../types/defense';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
+import { useDialogA11y } from '../lib/useDialogA11y';
 
 export interface DealWithContext extends ProcurementDeal {
   countryId?: string;
@@ -58,14 +59,7 @@ export const DealModal: React.FC<DealModalProps> = ({
   onClose,
   onOpenCountry,
 }) => {
-  useEffect(() => {
-    if (!deal) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [deal, onClose]);
+  const dialogRef = useDialogA11y<HTMLDivElement>(Boolean(deal), { onClose });
 
   if (!deal) return null;
 
@@ -78,8 +72,13 @@ export const DealModal: React.FC<DealModalProps> = ({
       onClick={onClose}
     >
       <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-label={deal.title}
+        tabIndex={-1}
         onClick={(event) => event.stopPropagation()}
-        className="w-full sm:max-w-xl max-h-[88vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl overflow-y-auto"
+        className="w-full sm:max-w-xl max-h-[88vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl overflow-y-auto outline-none"
       >
         <div className="p-5 sm:p-7 space-y-5">
           <div className="flex items-start justify-between gap-3">

@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { createPortal } from 'react-dom';
 import { X, ExternalLink, ArrowUpRight, ShieldCheck } from 'lucide-react';
 import type { RadarItem } from '../types/defense';
@@ -7,6 +7,7 @@ import { Flag } from './Flag';
 import { SafeImage } from './SafeImage';
 import { radarTime } from '../lib/radar';
 import { sourceTierColor } from '../lib/badges';
+import { useDialogA11y } from '../lib/useDialogA11y';
 
 interface BriefingModalProps {
   item: RadarItem | null;
@@ -42,14 +43,7 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
   onClose,
   onOpenCountry,
 }) => {
-  useEffect(() => {
-    if (!item) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [item, onClose]);
+  const dialogRef = useDialogA11y<HTMLDivElement>(Boolean(item), { onClose });
 
   if (!item) return null;
 
@@ -61,8 +55,13 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
       onClick={onClose}
     >
       <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-label={item.title}
+        tabIndex={-1}
         onClick={(event) => event.stopPropagation()}
-        className="w-full sm:max-w-2xl max-h-[90vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl overflow-y-auto"
+        className="w-full sm:max-w-2xl max-h-[90vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl overflow-y-auto outline-none"
       >
         <div className="relative">
           {item.imageUrl && (

@@ -224,6 +224,7 @@ export async function loadStaticEquipment(): Promise<Equipment[] | null> {
       },
       summary: `${eq.name} — ${eq.role} (${eq.originCountry || eq.branch}).`,
       description: eq.description,
+      sourcePage: eq.sourcePage,
       strengths: [],
       weaknesses: ['Ratings pending analyst review'],
       specs,

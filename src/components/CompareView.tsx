@@ -12,11 +12,18 @@ import type { CountryDossier, Equipment, EquipmentCategory } from '../types/defe
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
 import { equipmentPriority, groupForEquipment } from '../lib/categories';
+import {
+  buildCompareHash,
+  parseCompareHash,
+  type CompareMode,
+  type RankingDomain,
+} from '../lib/compareRoute';
 
 interface CompareViewProps {
   countries: CountryDossier[];
   equipmentList: Equipment[];
   onSelectEquipment: (equipment: Equipment) => void;
+  onSelectCountry: (countryId: string) => void;
 }
 
 interface DropdownOption {
@@ -41,8 +48,12 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const containerRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
 
   const selected = options.find((o) => o.id === selectedId) ?? options[0];
+  const hasSearch = options.length > 12;
 
   const filteredOptions = query.trim()
     ? options.filter((option) =>
@@ -65,13 +76,71 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
+  // Move focus into the list when it opens.
+  useEffect(() => {
+    if (!open) return;
+    if (hasSearch) {
+      inputRef.current?.focus();
+      return;
+    }
+    const list = listRef.current;
+    const target =
+      list?.querySelector<HTMLElement>('[aria-selected="true"]') ??
+      list?.querySelector<HTMLElement>('[role="option"]');
+    target?.focus();
+  }, [open, hasSearch]);
+
+  const closeDropdown = (restoreFocus = true) => {
+    setOpen(false);
+    setQuery('');
+    if (restoreFocus) buttonRef.current?.focus();
+  };
+
+  const handleKeyDown = (event: React.KeyboardEvent) => {
+    if (event.key === 'Escape' && open) {
+      event.preventDefault();
+      closeDropdown();
+      return;
+    }
+    if (!open) {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        setOpen(true);
+      }
+      return;
+    }
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      const nodes = Array.from(
+        listRef.current?.querySelectorAll<HTMLElement>('[role="option"]') ?? []
+      );
+      if (nodes.length === 0) return;
+      const current = nodes.indexOf(document.activeElement as HTMLElement);
+      const next =
+        current === -1
+          ? event.key === 'ArrowDown'
+            ? 0
+            : nodes.length - 1
+          : event.key === 'ArrowDown'
+          ? (current + 1) % nodes.length
+          : (current - 1 + nodes.length) % nodes.length;
+      nodes[next]?.focus();
+    }
+  };
+
   return (
-    <div ref={containerRef} className="relative">
+    <div ref={containerRef} onKeyDown={handleKeyDown} className="relative">
       <button
+        ref={buttonRef}
         type="button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
         onClick={() => {
-          setOpen((prev) => !prev);
-          setQuery('');
+          if (open) closeDropdown(false);
+          else {
+            setOpen(true);
+            setQuery('');
+          }
         }}
         className="w-full glass-card rounded-2xl px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-white/80 dark:hover:bg-white/[0.08] transition cursor-pointer"
       >
@@ -101,11 +170,16 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
       </button>
 
       {open && (
-        <div className="absolute left-0 right-0 mt-2 z-30 glass-shell rounded-2xl p-1.5 shadow-2xl max-h-64 overflow-y-auto">
-          {options.length > 12 && (
+        <div
+          ref={listRef}
+          role="listbox"
+          aria-label="Options"
+          className="absolute left-0 right-0 mt-2 z-30 glass-shell rounded-2xl p-1.5 shadow-2xl max-h-64 overflow-y-auto"
+        >
+          {hasSearch && (
             <div className="sticky top-0 z-10 pb-1.5">
               <input
-                autoFocus
+                ref={inputRef}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search..."
@@ -119,10 +193,12 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
               <button
                 key={opt.id}
                 type="button"
+                role="option"
+                aria-selected={isActive}
+                tabIndex={-1}
                 onClick={() => {
                   onSelect(opt.id);
-                  setOpen(false);
-                  setQuery('');
+                  closeDropdown();
                 }}
                 className={`w-full flex items-center justify-between gap-3 px-3 py-2.5 rounded-xl text-left transition cursor-pointer ${
                   isActive
@@ -167,21 +243,98 @@ export const CompareView: React.FC<CompareViewProps> = ({
   countries,
   equipmentList,
   onSelectEquipment,
+  onSelectCountry,
 }) => {
-  const [mode, setMode] = useState<
-    'countries' | 'coalition' | 'equipment' | 'rankings'
-  >('countries');
-  const [rankingDomain, setRankingDomain] = useState<
-    'overall' | 'air' | 'navy' | 'land' | 'airdef' | 'drones' | 'budget'
-  >('overall');
-  const [countryAId, setCountryAId] = useState<string>(countries[0]?.id ?? '');
-  const [countryBId, setCountryBId] = useState<string>(
-    countries[3]?.id ?? countries[1]?.id ?? ''
+  const initialRoute = React.useMemo(
+    () => parseCompareHash(window.location.hash),
+    []
   );
-  const [coalitionA, setCoalitionA] = useState<string[]>(['mar', 'fra']);
-  const [coalitionB, setCoalitionB] = useState<string[]>(['pol', 'kor']);
-  const [equipAId, setEquipAId] = useState<string>(equipmentList[0]?.id ?? '');
-  const [equipBId, setEquipBId] = useState<string>(equipmentList[1]?.id ?? '');
+
+  const [mode, setMode] = useState<CompareMode>(
+    initialRoute?.mode ?? 'countries'
+  );
+  const [rankingDomain, setRankingDomain] = useState<RankingDomain>(
+    initialRoute?.mode === 'rankings'
+      ? initialRoute.domain ?? 'overall'
+      : 'overall'
+  );
+  const [countryAId, setCountryAId] = useState<string>(
+    initialRoute?.mode === 'countries' && initialRoute.a
+      ? initialRoute.a
+      : countries[0]?.id ?? ''
+  );
+  const [countryBId, setCountryBId] = useState<string>(
+    initialRoute?.mode === 'countries' && initialRoute.b
+      ? initialRoute.b
+      : countries[3]?.id ?? countries[1]?.id ?? ''
+  );
+  const [coalitionA, setCoalitionA] = useState<string[]>(
+    initialRoute?.mode === 'coalition' && initialRoute.listA?.length
+      ? initialRoute.listA
+      : ['mar', 'fra']
+  );
+  const [coalitionB, setCoalitionB] = useState<string[]>(
+    initialRoute?.mode === 'coalition' && initialRoute.listB?.length
+      ? initialRoute.listB
+      : ['pol', 'kor']
+  );
+  const [equipAId, setEquipAId] = useState<string>(
+    initialRoute?.mode === 'equipment' && initialRoute.a
+      ? initialRoute.a
+      : equipmentList[0]?.id ?? ''
+  );
+  const [equipBId, setEquipBId] = useState<string>(
+    initialRoute?.mode === 'equipment' && initialRoute.b
+      ? initialRoute.b
+      : equipmentList[1]?.id ?? ''
+  );
+
+  // Keep the compare state in the URL so any matchup can be shared.
+  useEffect(() => {
+    const hash = buildCompareHash({
+      mode,
+      a: mode === 'equipment' ? equipAId : countryAId,
+      b: mode === 'equipment' ? equipBId : countryBId,
+      listA: coalitionA,
+      listB: coalitionB,
+      domain: rankingDomain,
+    });
+    if (window.location.hash !== hash) {
+      window.history.replaceState(null, '', hash);
+    }
+  }, [
+    mode,
+    countryAId,
+    countryBId,
+    coalitionA,
+    coalitionB,
+    equipAId,
+    equipBId,
+    rankingDomain,
+  ]);
+
+  // Restore state from back/forward navigation or a pasted deep link.
+  useEffect(() => {
+    const onHashChange = () => {
+      const route = parseCompareHash(window.location.hash);
+      if (!route) return;
+      setMode(route.mode);
+      if (route.mode === 'countries') {
+        if (route.a) setCountryAId(route.a);
+        if (route.b) setCountryBId(route.b);
+      } else if (route.mode === 'equipment') {
+        if (route.a) setEquipAId(route.a);
+        if (route.b) setEquipBId(route.b);
+      } else if (route.mode === 'coalition') {
+        if (route.listA?.length) setCoalitionA(route.listA);
+        if (route.listB?.length) setCoalitionB(route.listB);
+      } else if (route.domain) {
+        setRankingDomain(route.domain);
+      }
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
 
   const countryA = countries.find((c) => c.id === countryAId) ?? countries[0];
   const countryB = countries.find((c) => c.id === countryBId) ?? countries[1];
@@ -227,17 +380,27 @@ export const CompareView: React.FC<CompareViewProps> = ({
       (acc, c) => acc + c.activePersonnelNum,
       0
     );
-    const avgTrack = members.length
+    // Stubs with a 0 score have no assessment yet - averaging them in would
+    // make a coalition with pending data look weak.
+    const scored = members.filter((c) => c.rightTrack.score > 0);
+    const avgTrack = scored.length
       ? Math.round(
-          members.reduce((acc, c) => acc + c.rightTrack.score, 0) /
-            members.length
+          scored.reduce((acc, c) => acc + c.rightTrack.score, 0) /
+            scored.length
         )
       : 0;
     const totalSystems = members.reduce(
       (acc, c) => acc + c.inventory.length,
       0
     );
-    return { members, totalBudget, totalTroops, avgTrack, totalSystems };
+    return {
+      members,
+      totalBudget,
+      totalTroops,
+      avgTrack,
+      scoredCount: scored.length,
+      totalSystems,
+    };
   };
 
   const equipById = React.useMemo(
@@ -245,58 +408,103 @@ export const CompareView: React.FC<CompareViewProps> = ({
     [equipmentList]
   );
 
-  const domainCounts = (country: CountryDossier) => {
-    let air = 0;
-    let navy = 0;
-    let land = 0;
-    let airDef = 0;
-    let drones = 0;
-    let fighters = 0;
-    let tanks = 0;
-    const isCat = (cat: EquipmentCategory | undefined, target: EquipmentCategory) =>
-      cat === target;
+  const domainCounts = React.useCallback(
+    (country: CountryDossier) => {
+      let air = 0;
+      let navy = 0;
+      let land = 0;
+      let airDef = 0;
+      let drones = 0;
+      let fighters = 0;
+      let tanks = 0;
+      const isCat = (cat: EquipmentCategory | undefined, target: EquipmentCategory) =>
+        cat === target;
 
-    for (const item of country.inventory) {
-      const eq = equipById.get(item.equipmentId);
-      const cat = eq?.category;
-      const grp = groupForEquipment(cat, item.branch);
-      if (grp === 'Air Force') air++;
-      else if (grp === 'Navy') navy++;
-      else if (grp === 'Ground Troops') land++;
-      if (isCat(cat, 'Air Defense') || isCat(cat, 'MANPADS')) airDef++;
-      if (isCat(cat, 'Drones & UAVs')) drones++;
-      if (isCat(cat, 'Fighter Aircraft')) fighters++;
-      if (isCat(cat, 'Main Battle Tanks')) tanks++;
-    }
-    return { air, navy, land, airDef, drones, fighters, tanks };
-  };
-
-  const cADomains = countryA ? domainCounts(countryA) : null;
-  const cBDomains = countryB ? domainCounts(countryB) : null;
-
-  const rankedCountries = [...countries]
-    .map((c) => ({ country: c, counts: domainCounts(c) }))
-    .sort((a, b) => {
-      switch (rankingDomain) {
-        case 'air':
-          return b.counts.air - a.counts.air;
-        case 'navy':
-          return b.counts.navy - a.counts.navy;
-        case 'land':
-          return b.counts.land - a.counts.land;
-        case 'airdef':
-          return b.counts.airDef - a.counts.airDef;
-        case 'drones':
-          return b.counts.drones - a.counts.drones;
-        case 'budget':
-          return b.country.economy.budgetNumericBillions - a.country.economy.budgetNumericBillions;
-        default:
-          return a.country.globalRank - b.country.globalRank;
+      for (const item of country.inventory) {
+        const eq = equipById.get(item.equipmentId);
+        const cat = eq?.category;
+        const grp = groupForEquipment(cat, item.branch);
+        if (grp === 'Air Force') air++;
+        else if (grp === 'Navy') navy++;
+        else if (grp === 'Ground Troops') land++;
+        if (isCat(cat, 'Air Defense') || isCat(cat, 'MANPADS')) airDef++;
+        if (isCat(cat, 'Drones & UAVs')) drones++;
+        if (isCat(cat, 'Fighter Aircraft')) fighters++;
+        if (isCat(cat, 'Main Battle Tanks')) tanks++;
       }
-    });
+      return { air, navy, land, airDef, drones, fighters, tanks };
+    },
+    [equipById]
+  );
+
+  // Computed once per dataset, not on every render.
+  const countsById = React.useMemo(() => {
+    const map = new Map<string, ReturnType<typeof domainCounts>>();
+    for (const country of countries) map.set(country.id, domainCounts(country));
+    return map;
+  }, [countries, domainCounts]);
+
+  const cADomains = countryA ? countsById.get(countryA.id) ?? null : null;
+  const cBDomains = countryB ? countsById.get(countryB.id) ?? null : null;
+
+  const rankedCountries = React.useMemo(
+    () =>
+      [...countries]
+        .map((c) => ({ country: c, counts: countsById.get(c.id)! }))
+        .sort((a, b) => {
+          switch (rankingDomain) {
+            case 'air':
+              return b.counts.air - a.counts.air || a.country.globalRank - b.country.globalRank;
+            case 'navy':
+              return b.counts.navy - a.counts.navy || a.country.globalRank - b.country.globalRank;
+            case 'land':
+              return b.counts.land - a.counts.land || a.country.globalRank - b.country.globalRank;
+            case 'airdef':
+              return b.counts.airDef - a.counts.airDef || a.country.globalRank - b.country.globalRank;
+            case 'drones':
+              return b.counts.drones - a.counts.drones || a.country.globalRank - b.country.globalRank;
+            case 'budget':
+              return (
+                b.country.economy.budgetNumericBillions -
+                  a.country.economy.budgetNumericBillions ||
+                a.country.globalRank - b.country.globalRank
+              );
+            default:
+              return a.country.globalRank - b.country.globalRank;
+          }
+        }),
+    [countries, countsById, rankingDomain]
+  );
 
   const cAStats = sumCoalition(coalitionA);
   const cBStats = sumCoalition(coalitionB);
+
+  const ratingText = (value: number) =>
+    value > 0 ? `${value.toFixed(1)} / 10` : 'Unrated';
+  const ratingBar = (value: number) => (value > 0 ? value * 10 : 0);
+
+  const rankingValue = (
+    country: CountryDossier,
+    counts: ReturnType<typeof domainCounts>
+  ) => {
+    if (rankingDomain === 'overall') return `GFP #${country.globalRank}`;
+    if (rankingDomain === 'budget') {
+      return country.economy.budgetNumericBillions > 0
+        ? country.economy.defenseBudget
+        : 'No data';
+    }
+    const value =
+      rankingDomain === 'air'
+        ? counts.air
+        : rankingDomain === 'navy'
+        ? counts.navy
+        : rankingDomain === 'land'
+        ? counts.land
+        : rankingDomain === 'airdef'
+        ? counts.airDef
+        : counts.drones;
+    return value > 0 ? `${value} types` : 'No data';
+  };
 
   return (
     <div className="space-y-6">
@@ -421,27 +629,27 @@ export const CompareView: React.FC<CompareViewProps> = ({
               ...(cADomains && cBDomains
                 ? [
                     {
-                      label: 'Air Force Platforms',
+                      label: 'Air Force Types',
                       a: `${cADomains.air} (${cADomains.fighters} fighters)`,
                       b: `${cBDomains.air} (${cBDomains.fighters} fighters)`,
                     },
                     {
-                      label: 'Naval Fleet Classes',
-                      a: `${cADomains.navy} classes`,
-                      b: `${cBDomains.navy} classes`,
+                      label: 'Naval Fleet Types',
+                      a: `${cADomains.navy} types`,
+                      b: `${cBDomains.navy} types`,
                     },
                     {
-                      label: 'Ground & Armor',
+                      label: 'Ground & Armor Types',
                       a: `${cADomains.land} (${cADomains.tanks} MBTs)`,
                       b: `${cBDomains.land} (${cBDomains.tanks} MBTs)`,
                     },
                     {
-                      label: 'Air Defense & MANPADS',
+                      label: 'Air Defense Systems',
                       a: `${cADomains.airDef} systems`,
                       b: `${cBDomains.airDef} systems`,
                     },
                     {
-                      label: 'Drones & UAVs',
+                      label: 'Drone Types',
                       a: `${cADomains.drones} systems`,
                       b: `${cBDomains.drones} systems`,
                     },
@@ -517,11 +725,18 @@ export const CompareView: React.FC<CompareViewProps> = ({
             ))}
           </div>
 
+          <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+            Ranked by catalogued equipment types for the selected domain - not unit counts.
+          </p>
+
           <div className="glass-card rounded-3xl overflow-hidden">
             {rankedCountries.map(({ country: c, counts }, idx) => (
-              <div
+              <button
                 key={c.id}
-                className={`px-4 sm:px-6 py-3 flex items-center justify-between gap-4 text-xs sm:text-sm ${
+                type="button"
+                onClick={() => onSelectCountry(c.id)}
+                aria-label={`Open ${c.name} dossier`}
+                className={`w-full text-left px-4 sm:px-6 py-3 flex items-center justify-between gap-4 text-xs sm:text-sm transition hover:bg-white/60 dark:hover:bg-white/[0.05] cursor-pointer ${
                   idx !== 0
                     ? 'border-t border-slate-200/60 dark:border-white/10'
                     : ''
@@ -554,23 +769,17 @@ export const CompareView: React.FC<CompareViewProps> = ({
                   <span className="hidden sm:inline text-emerald-600 dark:text-emerald-400">
                     Land {counts.land}
                   </span>
-                  <span className="px-2.5 py-1 rounded-full bg-slate-900/5 dark:bg-white/10 font-bold text-slate-900 dark:text-white">
-                    {rankingDomain === 'overall'
-                      ? `GFP #${c.globalRank}`
-                      : rankingDomain === 'budget'
-                      ? c.economy.defenseBudget
-                      : rankingDomain === 'air'
-                      ? `${counts.air} Air`
-                      : rankingDomain === 'navy'
-                      ? `${counts.navy} Navy`
-                      : rankingDomain === 'land'
-                      ? `${counts.land} Land`
-                      : rankingDomain === 'airdef'
-                      ? `${counts.airDef} AD`
-                      : `${counts.drones} UAV`}
+                  <span
+                    className={`px-2.5 py-1 rounded-full font-bold ${
+                      rankingValue(c, counts) === 'No data'
+                        ? 'bg-slate-500/10 text-slate-400 dark:text-slate-500'
+                        : 'bg-slate-900/5 dark:bg-white/10 text-slate-900 dark:text-white'
+                    }`}
+                  >
+                    {rankingValue(c, counts)}
                   </span>
                 </div>
-              </div>
+              </button>
             ))}
           </div>
         </div>
@@ -649,8 +858,8 @@ export const CompareView: React.FC<CompareViewProps> = ({
               },
               {
                 label: 'Avg. Right Track Score',
-                a: `${cAStats.avgTrack} / 100`,
-                b: `${cBStats.avgTrack} / 100`,
+                a: cAStats.scoredCount ? `${cAStats.avgTrack} / 100` : 'No data',
+                b: cBStats.scoredCount ? `${cBStats.avgTrack} / 100` : 'No data',
                 barA: cAStats.avgTrack,
                 barB: cBStats.avgTrack,
               },
@@ -707,12 +916,20 @@ export const CompareView: React.FC<CompareViewProps> = ({
             <CustomDropdown
               options={equipmentOptions}
               selectedId={equipA.id}
-              onSelect={setEquipAId}
+              onSelect={(id) => {
+                // Picking the other side's system swaps them instead of
+                // comparing a system with itself.
+                if (id === equipBId) setEquipBId(equipAId);
+                setEquipAId(id);
+              }}
             />
             <CustomDropdown
               options={equipmentOptions}
               selectedId={equipB.id}
-              onSelect={setEquipBId}
+              onSelect={(id) => {
+                if (id === equipAId) setEquipAId(equipBId);
+                setEquipBId(id);
+              }}
             />
           </div>
 
@@ -741,7 +958,9 @@ export const CompareView: React.FC<CompareViewProps> = ({
                     </div>
                     <span className="px-2.5 py-1 rounded-full bg-white/20 border border-white/25 backdrop-blur-md font-mono text-xs font-bold text-white flex items-center gap-1">
                       <Award className="w-3.5 h-3.5 text-emerald-300" />
-                      {eq.ratings.overall.toFixed(1)}
+                      {eq.ratings.overall > 0
+                        ? eq.ratings.overall.toFixed(1)
+                        : 'NR'}
                     </span>
                   </div>
                 </div>
@@ -755,31 +974,31 @@ export const CompareView: React.FC<CompareViewProps> = ({
               { label: 'Verdict', a: equipA.verdict, b: equipB.verdict },
               {
                 label: 'Capability',
-                a: `${equipA.ratings.capability.toFixed(1)} / 10`,
-                b: `${equipB.ratings.capability.toFixed(1)} / 10`,
-                barA: equipA.ratings.capability * 10,
-                barB: equipB.ratings.capability * 10,
+                a: ratingText(equipA.ratings.capability),
+                b: ratingText(equipB.ratings.capability),
+                barA: ratingBar(equipA.ratings.capability),
+                barB: ratingBar(equipB.ratings.capability),
               },
               {
                 label: 'Reliability',
-                a: `${equipA.ratings.reliability.toFixed(1)} / 10`,
-                b: `${equipB.ratings.reliability.toFixed(1)} / 10`,
-                barA: equipA.ratings.reliability * 10,
-                barB: equipB.ratings.reliability * 10,
+                a: ratingText(equipA.ratings.reliability),
+                b: ratingText(equipB.ratings.reliability),
+                barA: ratingBar(equipA.ratings.reliability),
+                barB: ratingBar(equipB.ratings.reliability),
               },
               {
                 label: 'Cost Efficiency',
-                a: `${equipA.ratings.costEfficiency.toFixed(1)} / 10`,
-                b: `${equipB.ratings.costEfficiency.toFixed(1)} / 10`,
-                barA: equipA.ratings.costEfficiency * 10,
-                barB: equipB.ratings.costEfficiency * 10,
+                a: ratingText(equipA.ratings.costEfficiency),
+                b: ratingText(equipB.ratings.costEfficiency),
+                barA: ratingBar(equipA.ratings.costEfficiency),
+                barB: ratingBar(equipB.ratings.costEfficiency),
               },
               {
                 label: 'Combat Proven',
-                a: `${equipA.ratings.combatProven.toFixed(1)} / 10`,
-                b: `${equipB.ratings.combatProven.toFixed(1)} / 10`,
-                barA: equipA.ratings.combatProven * 10,
-                barB: equipB.ratings.combatProven * 10,
+                a: ratingText(equipA.ratings.combatProven),
+                b: ratingText(equipB.ratings.combatProven),
+                barA: ratingBar(equipA.ratings.combatProven),
+                barB: ratingBar(equipB.ratings.combatProven),
               },
             ].map((row, idx) => (
               <div

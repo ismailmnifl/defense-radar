@@ -1,9 +1,10 @@
-import React, { useState, useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   MapPin,
   Star,
   ArrowRight,
   TrendingUp,
+  TrendingDown,
   Minus,
   ShieldCheck,
   Crosshair,
@@ -14,6 +15,7 @@ import {
   geoGraticule10,
   geoCentroid,
   geoCircle,
+  geoArea,
 } from 'd3-geo';
 import { feature } from 'topojson-client';
 import worldData from 'world-atlas/countries-110m.json';
@@ -64,18 +66,31 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
     ? countries.filter((c) => watchlist.includes(c.id))
     : countries;
 
-  const activeCountry =
-    countries.find((c) => c.id === activeId) ?? countries[0];
+  // When the watchlist filter is on, the panel must show a watchlisted
+  // country (or the empty state) - never a country that was filtered out.
+  const activeCountry = filterWatchlist
+    ? countries.find((c) => c.id === activeId && watchlist.includes(c.id)) ??
+      countries.find((c) => watchlist.includes(c.id))
+    : countries.find((c) => c.id === activeId) ?? countries[0];
 
-  const countryAlerts = radarItems.filter(
-    (item) => item.countryId === activeCountry.id
-  );
+  const countryAlerts = activeCountry
+    ? radarItems.filter((item) => item.countryId === activeCountry.id)
+    : [];
 
-  const isStarred = watchlist.includes(activeCountry.id);
+  const isStarred = activeCountry
+    ? watchlist.includes(activeCountry.id)
+    : false;
 
   // Build Natural Earth vector paths, country geography & graticule once
-  const { countryPaths, graticulePath, projectPoint, pathGenerator, geoByCountryId, trackedIso } =
-    useMemo(() => {
+  const {
+    countryPaths,
+    graticulePath,
+    projectPoint,
+    pathGenerator,
+    geoByCountryId,
+    countryIdByIso,
+    trackedIso,
+  } = useMemo(() => {
       const topology = worldData as unknown as Parameters<typeof feature>[0] & {
         objects: { countries: Parameters<typeof feature>[1] };
       };
@@ -112,6 +127,35 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
         return coords ? [coords[0], coords[1]] : [0, 0];
       };
 
+      // Pin at the centroid of the largest landmass: a plain centroid puts
+      // France in the Atlantic (French Guiana) or Norway near Svalbard.
+      const pinForFeature = (f: GeoJSON.Feature): [number, number] => {
+        const geometry = f.geometry;
+        if (
+          geometry &&
+          geometry.type === 'MultiPolygon' &&
+          geometry.coordinates.length > 1
+        ) {
+          let largest = geometry.coordinates[0];
+          let largestArea = -1;
+          for (const polygon of geometry.coordinates) {
+            const area = geoArea({ type: 'Polygon', coordinates: polygon });
+            if (area > largestArea) {
+              largestArea = area;
+              largest = polygon;
+            }
+          }
+          const [lon, lat] = geoCentroid({
+            type: 'Feature',
+            properties: {},
+            geometry: { type: 'Polygon', coordinates: largest },
+          });
+          return [lon, lat];
+        }
+        const [lon, lat] = geoCentroid(f);
+        return [lon, lat];
+      };
+
       // Derive pin coordinates and map feature ids from the registry, so new
       // countries only need a registry entry (no manual lon/lat table).
       const geoMap: Record<
@@ -122,12 +166,15 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
         const name = String(f.properties?.name ?? '').toLowerCase();
         const entry = REGISTRY_BY_MAP_NAME[name];
         if (!entry) continue;
-        const [lon, lat] = geoCentroid(f as GeoJSON.Feature);
         geoMap[entry.id] = {
-          lonLat: [lon, lat],
+          lonLat: pinForFeature(f as GeoJSON.Feature),
           isoNumeric: String(f.id),
         };
       }
+
+      const idByIso: Record<string, string> = Object.fromEntries(
+        Object.entries(geoMap).map(([id, entry]) => [entry.isoNumeric, id])
+      );
 
       return {
         countryPaths: paths,
@@ -135,13 +182,16 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
         projectPoint: proj,
         pathGenerator: pathGen,
         geoByCountryId: geoMap,
+        countryIdByIso: idByIso,
         trackedIso: new Set(
           Object.values(geoMap).map((entry) => entry.isoNumeric)
         ),
       };
     }, []);
 
-  const activeGeo = geoByCountryId[activeCountry.id];
+  const activeGeo = activeCountry
+    ? geoByCountryId[activeCountry.id]
+    : undefined;
   const activeIso = activeGeo?.isoNumeric;
   const activePin = activeGeo ? projectPoint(activeGeo.lonLat) : null;
   const rangePath = useMemo(() => {
@@ -149,6 +199,48 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
     const deg = (rangeKm / 6371) * (180 / Math.PI);
     return pathGenerator(geoCircle().center(activeGeo.lonLat).radius(deg)()) ?? null;
   }, [rangeKm, activeGeo, pathGenerator]);
+
+  const mappedCountries = visibleCountries.filter(
+    (country) => geoByCountryId[country.id]
+  );
+
+  // Group pins that would overlap on screen (Europe/Asia at global zoom) so
+  // the map stays readable instead of stacking markers on top of each other.
+  const pinClusters = useMemo(() => {
+    const threshold = theater === 'global' ? 11 : 5;
+    const clusters: {
+      key: string;
+      x: number;
+      y: number;
+      countries: CountryDossier[];
+    }[] = [];
+
+    for (const country of visibleCountries) {
+      const geo = geoByCountryId[country.id];
+      if (!geo) continue;
+      const [x, y] = projectPoint(geo.lonLat);
+      const target = clusters.find(
+        (cluster) => Math.hypot(cluster.x - x, cluster.y - y) < threshold
+      );
+      if (target) target.countries.push(country);
+      else clusters.push({ key: country.id, x, y, countries: [country] });
+    }
+
+    return clusters.map((cluster) => ({
+      ...cluster,
+      label: cluster.countries.map((country) => country.name).join(', '),
+    }));
+  }, [visibleCountries, geoByCountryId, projectPoint, theater]);
+
+  if (!activeCountry) {
+    return (
+      <div className="glass-card rounded-3xl p-10 text-center">
+        <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
+          No country data available.
+        </p>
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6">
@@ -249,7 +341,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
             </span>
             <span className="flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              {visibleCountries.length} TRACKED NODES · ARMS SUPPLY ARCS
+              {mappedCountries.length} TRACKED NODES · ARMS SUPPLY ARCS
             </span>
           </div>
 
@@ -286,13 +378,17 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                   <path
                     key={cp.id}
                     d={cp.d}
-                    className={
+                    onClick={() => {
+                      const countryId = countryIdByIso[cp.id];
+                      if (countryId) setActiveId(countryId);
+                    }}
+                    className={`${
                       isSelectedCountry
                         ? 'fill-indigo-500/45 dark:fill-indigo-500/40 stroke-indigo-600 dark:stroke-indigo-300 transition-colors'
                         : isTracked
                         ? 'fill-slate-400/35 dark:fill-slate-600/45 stroke-white/80 dark:stroke-slate-500/40'
                         : 'fill-slate-300/55 dark:fill-slate-800/70 stroke-white/70 dark:stroke-slate-700/45'
-                    }
+                    } ${countryIdByIso[cp.id] ? 'cursor-pointer' : ''}`}
                     strokeWidth={isSelectedCountry ? '1.1' : '0.45'}
                   />
                 );
@@ -349,64 +445,96 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                 </g>
               )}
 
-              {/* Interactive Country Marker Pins */}
-              {visibleCountries.map((c) => {
-                const geo = geoByCountryId[c.id];
-                if (!geo) return null;
-                const [px, py] = projectPoint(geo.lonLat);
-                const isSelected = c.id === activeCountry.id;
-                const isPinStarred = watchlist.includes(c.id);
-                const scaleFactor = theater === 'global' ? 1 : 0.45;
+              {/* Interactive Country Marker Pins (clustered when overlapping) */}
+              {pinClusters.map((cluster) => {
+                const isSelected = cluster.countries.some(
+                  (country) => country.id === activeCountry.id
+                );
+                const isPinStarred = cluster.countries.some((country) =>
+                  watchlist.includes(country.id)
+                );
+                const isCluster = cluster.countries.length > 1;
+                const representative = cluster.countries[0];
 
                 return (
                   <g
-                    key={c.id}
-                    transform={`translate(${px}, ${py}) scale(${scaleFactor})`}
-                    onClick={() => setActiveId(c.id)}
-                    className="cursor-pointer"
+                    key={cluster.key}
+                    transform={`translate(${cluster.x}, ${cluster.y})`}
+                    tabIndex={0}
+                    role="button"
+                    aria-label={
+                      isCluster
+                        ? `${cluster.countries.length} countries: ${cluster.label}`
+                        : cluster.label
+                    }
+                    onClick={() => setActiveId(representative.id)}
+                    onKeyDown={(event) => {
+                      if (event.key === 'Enter' || event.key === ' ') {
+                        event.preventDefault();
+                        setActiveId(representative.id);
+                      }
+                    }}
+                    className="cursor-pointer outline-none focus-visible:opacity-70"
                   >
-                    {isSelected && (
-                      <circle
-                        r="14"
-                        className="fill-indigo-500/30 animate-ping"
-                      />
+                    <title>{cluster.label}</title>
+                    {isSelected && !isCluster && (
+                      <circle r="14" className="fill-indigo-500/30 animate-ping" />
                     )}
                     <circle
-                      r={isSelected ? '7' : isPinStarred ? '4.5' : '3.2'}
+                      r={
+                        isCluster
+                          ? 6
+                          : isSelected
+                          ? 7
+                          : isPinStarred
+                          ? 4.5
+                          : 3.2
+                      }
                       className={
                         isSelected
                           ? 'fill-indigo-600 dark:fill-white stroke-white dark:stroke-indigo-500'
+                          : isCluster
+                          ? 'fill-amber-500 dark:fill-amber-400 stroke-white dark:stroke-slate-950'
                           : 'fill-slate-900 dark:fill-sky-400 stroke-white dark:stroke-slate-950'
                       }
                       strokeWidth="2"
                     />
-                    {(isSelected || isPinStarred) && (
-                      <g transform="translate(0, -14)">
-                      <rect
-                        x="-22"
-                        y="-11"
-                        width="44"
-                        height="16"
-                        rx="8"
-                        className={
-                          isSelected
-                            ? 'fill-slate-900 dark:fill-white'
-                            : 'fill-white/90 dark:fill-[#0d1222]/90 stroke-slate-300 dark:stroke-white/20'
-                        }
-                        strokeWidth="0.8"
-                      />
+                    {isCluster && (
                       <text
                         textAnchor="middle"
-                        y="0"
-                        className={`text-[9px] font-mono font-bold ${
-                          isSelected
-                            ? 'fill-white dark:fill-slate-900'
-                            : 'fill-slate-800 dark:fill-slate-100'
-                        }`}
+                        y="2.5"
+                        className="fill-white text-[7px] font-mono font-bold pointer-events-none"
                       >
-                        {c.code}
-                        {isPinStarred ? ' ★' : ''}
+                        {cluster.countries.length}
                       </text>
+                    )}
+                    {!isCluster && (isSelected || isPinStarred) && (
+                      <g transform="translate(0, -14)">
+                        <rect
+                          x="-22"
+                          y="-11"
+                          width="44"
+                          height="16"
+                          rx="8"
+                          className={
+                            isSelected
+                              ? 'fill-slate-900 dark:fill-white'
+                              : 'fill-white/90 dark:fill-[#0d1222]/90 stroke-slate-300 dark:stroke-white/20'
+                          }
+                          strokeWidth="0.8"
+                        />
+                        <text
+                          textAnchor="middle"
+                          y="0"
+                          className={`text-[9px] font-mono font-bold ${
+                            isSelected
+                              ? 'fill-white dark:fill-slate-900'
+                              : 'fill-slate-800 dark:fill-slate-100'
+                          }`}
+                        >
+                          {representative.code}
+                          {isPinStarred ? ' ★' : ''}
+                        </text>
                       </g>
                     )}
                   </g>
@@ -440,9 +568,19 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                   </h2>
                   <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
                     Rank #{activeCountry.globalRank} ·{' '}
-                    <span className="inline-flex items-center gap-0.5 text-emerald-600 dark:text-emerald-400 font-semibold">
+                    <span
+                      className={`inline-flex items-center gap-0.5 font-semibold ${
+                        activeCountry.powerTrend === 'Up'
+                          ? 'text-emerald-600 dark:text-emerald-400'
+                          : activeCountry.powerTrend === 'Down'
+                          ? 'text-rose-600 dark:text-rose-400'
+                          : 'text-slate-500 dark:text-slate-400'
+                      }`}
+                    >
                       {activeCountry.powerTrend === 'Up' ? (
                         <TrendingUp className="w-3 h-3" />
+                      ) : activeCountry.powerTrend === 'Down' ? (
+                        <TrendingDown className="w-3 h-3" />
                       ) : (
                         <Minus className="w-3 h-3" />
                       )}
@@ -508,6 +646,11 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                   </p>
                 </div>
               ))}
+              {countryAlerts.length === 0 && (
+                <p className="rounded-2xl border border-dashed border-slate-300/70 dark:border-white/10 py-4 text-center text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                  No recent intelligence for {activeCountry.name}.
+                </p>
+              )}
             </div>
           </div>
 

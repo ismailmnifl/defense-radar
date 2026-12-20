@@ -13,6 +13,8 @@ import { SafeImage } from './SafeImage';
 import { upgradeImageWidth } from '../lib/images';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
+import { getWikiSummary, type WikiSummary } from '../lib/wiki';
+import { useDialogA11y } from '../lib/useDialogA11y';
 
 interface EquipmentModalProps {
   equipment: Equipment | null;
@@ -21,11 +23,8 @@ interface EquipmentModalProps {
   onClose: () => void;
 }
 
-interface LiveWikiInfo {
+interface LiveWikiInfo extends WikiSummary {
   id: string;
-  extract?: string;
-  imageUrl?: string;
-  pageUrl?: string;
   year?: string;
 }
 
@@ -44,8 +43,14 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
   onSelectCountry,
   onClose,
 }) => {
-  const [liveWiki, setLiveWiki] = useState<LiveWikiInfo | null>(null);
-  const [settledId, setSettledId] = useState<string | null>(null);
+  const [wikiLookup, setWikiLookup] = useState<{
+    id: string;
+    data: WikiSummary | null;
+    offline: boolean;
+  } | null>(null);
+  const dialogRef = useDialogA11y<HTMLDivElement>(Boolean(equipment), {
+    onClose,
+  });
 
   useEffect(() => {
     if (!equipment || (equipment.description && equipment.imageUrl)) {
@@ -53,57 +58,10 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
     }
 
     let cancelled = false;
-
-    (async () => {
-      try {
-        const fetchSummary = async (title: string) => {
-          const res = await fetch(
-            `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(
-              title
-            )}`
-          );
-          if (!res.ok) return null;
-          return (await res.json()) as {
-            extract?: string;
-            originalimage?: { source?: string };
-            thumbnail?: { source?: string };
-            content_urls?: { desktop?: { page?: string } };
-          };
-        };
-
-        let data = await fetchSummary(equipment.name);
-        if (!data?.extract) {
-          const searchRes = await fetch(
-            `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(
-              equipment.name
-            )}&srlimit=1&origin=*&format=json&formatversion=2`
-          );
-          if (searchRes.ok) {
-            const searchJson = (await searchRes.json()) as {
-              query?: { search?: { title: string }[] };
-            };
-            const topTitle = searchJson.query?.search?.[0]?.title;
-            if (topTitle) data = await fetchSummary(topTitle);
-          }
-        }
-
-        if (!cancelled && data) {
-          const imageUrl =
-            data.originalimage?.source ?? data.thumbnail?.source;
-          setLiveWiki({
-            id: equipment.id,
-            extract: data.extract,
-            imageUrl,
-            pageUrl: data.content_urls?.desktop?.page,
-            year: extractYearFromText(data.extract),
-          });
-        }
-      } catch {
-        // Offline or blocked: keep existing equipment metadata.
-      } finally {
-        if (!cancelled) setSettledId(equipment.id);
-      }
-    })();
+    getWikiSummary(equipment.name).then(({ data, offline }) => {
+      if (cancelled) return;
+      setWikiLookup({ id: equipment.id, data, offline });
+    });
 
     return () => {
       cancelled = true;
@@ -114,23 +72,42 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
 
   const operators = countries
     .map((c) => {
-      const match = c.inventory.find((item) => item.equipmentId === equipment.id);
-      return match ? { country: c, item: match } : null;
+      const items = c.inventory.filter(
+        (item) => item.equipmentId === equipment.id
+      );
+      return items.length ? { country: c, items } : null;
     })
     .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
     .sort((a, b) => a.country.globalRank - b.country.globalRank);
 
+  const wikiForEquipment =
+    wikiLookup?.id === equipment.id ? wikiLookup : null;
   const isLookingUp =
-    (!equipment.description || !equipment.imageUrl) &&
-    settledId !== equipment.id;
+    (!equipment.description || !equipment.imageUrl) && wikiForEquipment === null;
+  // Network failures get an explicit message; "no article" stays quiet.
+  const wikiUnavailable =
+    Boolean(wikiForEquipment?.offline) && !equipment.description;
 
-  const activeWiki = liveWiki?.id === equipment.id ? liveWiki : null;
+  const activeWiki: LiveWikiInfo | null = wikiForEquipment?.data
+    ? {
+        id: equipment.id,
+        ...wikiForEquipment.data,
+        year: extractYearFromText(wikiForEquipment.data.extract),
+      }
+    : null;
   const resolvedImageUrl = upgradeImageWidth(
     equipment.imageUrl || activeWiki?.imageUrl || '',
     1280
   );
   const resolvedDescription =
     equipment.description ?? activeWiki?.extract ?? equipment.summary;
+  const wikiPageUrl =
+    activeWiki?.pageUrl ??
+    (equipment.sourcePage
+      ? `https://en.wikipedia.org/wiki/${encodeURIComponent(
+          equipment.sourcePage
+        )}`
+      : undefined);
   const hasRatings = equipment.ratings.overall > 0;
   const resolvedSpecs =
     activeWiki?.year &&
@@ -176,8 +153,13 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
       onClick={onClose}
     >
       <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-label={`${equipment.name} details`}
+        tabIndex={-1}
         onClick={(e) => e.stopPropagation()}
-        className="w-full sm:max-w-4xl max-h-[90vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl flex flex-col overflow-hidden"
+        className="w-full sm:max-w-4xl max-h-[90vh] rounded-t-3xl sm:rounded-3xl glass-shell shadow-2xl flex flex-col overflow-hidden outline-none"
       >
         <div className="overflow-y-auto flex-1">
           {/* Spacious Hero Photo */}
@@ -277,18 +259,23 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                   Looking up Wikipedia dossier...
                 </span>
               )}
+              {wikiUnavailable && (
+                <span className="ml-2 text-xs font-mono text-slate-400 dark:text-slate-500">
+                  Live lookup unavailable offline - showing local data.
+                </span>
+              )}
             </p>
 
-            {(equipment.description || activeWiki?.extract) && (
+            {(equipment.description || activeWiki?.extract || equipment.sourcePage) && (
               <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400 dark:text-slate-500 -mt-3">
                 <span>
                   {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
                 </span>
-                {activeWiki?.pageUrl && (
+                {wikiPageUrl && (
                   <a
-                    href={activeWiki.pageUrl}
+                    href={wikiPageUrl}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-indigo-500 hover:text-indigo-400"
                   >
                     Read on Wikipedia <ExternalLink className="w-3 h-3" />
@@ -442,11 +429,14 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                   Known Operators ({operators.length} tracked nations)
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {operators.map(({ country, item }) => (
+                  {operators.map(({ country, items }) => (
                     <button
                       key={country.id}
                       type="button"
                       onClick={() => onSelectCountry?.(country.id)}
+                      title={items
+                        .map((item) => `${item.branch}: ${item.quantity}`)
+                        .join(' · ')}
                       className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.06] hover:bg-indigo-500/15 border border-white dark:border-white/10 text-xs transition cursor-pointer"
                     >
                       <Flag
@@ -457,7 +447,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                         {country.name}
                       </span>
                       <span className="text-[10px] font-mono text-emerald-600 dark:text-emerald-400">
-                        {item.quantity}
+                        {[...new Set(items.map((item) => item.quantity))].join(' · ')}
                       </span>
                     </button>
                   ))}
