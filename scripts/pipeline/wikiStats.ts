@@ -78,12 +78,19 @@ function headerCells($: cheerio.CheerioAPI, table: cheerio.Element): string[] {
     .get();
 }
 
-function parseSpending(html: string): Map<
-  string,
-  { spending: number | null; gdpShare: number | null }
-> {
+function yearFromText(text: string): string | null {
+  return text.match(/\b(19|20)\d{2}\b/)?.[0] ?? null;
+}
+
+interface SpendingRow {
+  spending: number | null;
+  gdpShare: number | null;
+  year: string | null;
+}
+
+function parseSpending(html: string): Map<string, SpendingRow> {
   const $ = cheerio.load(html);
-  const result = new Map<string, { spending: number | null; gdpShare: number | null }>();
+  const result = new Map<string, SpendingRow>();
 
   $('table').each((_, table) => {
     const headers = headerCells($, table);
@@ -93,6 +100,12 @@ function parseSpending(html: string): Map<
     );
     const gdpCol = headers.findIndex((h) => h.includes('% of gdp'));
     if (countryCol === -1 || spendingCol === -1) return;
+
+    // The table header (or its section heading) usually names the SIPRI year.
+    const year =
+      headers.map(yearFromText).find(Boolean) ??
+      yearFromText($(table).prevAll('h2, h3, h4').first().text()) ??
+      null;
 
     $(table)
       .find('tr')
@@ -114,6 +127,7 @@ function parseSpending(html: string): Map<
         result.set(id, {
           spending: previous?.spending ?? spending,
           gdpShare: previous?.gdpShare ?? gdpShare,
+          year: previous?.year ?? year,
         });
       });
   });
@@ -154,7 +168,7 @@ export async function fetchCountryStats(): Promise<Record<string, CountryStats>>
 
   const spending = spendingHtml
     ? parseSpending(spendingHtml)
-    : new Map<string, { spending: number | null; gdpShare: number | null }>();
+    : new Map<string, SpendingRow>();
   const personnel = personnelHtml
     ? parsePersonnel(personnelHtml)
     : new Map<string, number>();
@@ -166,7 +180,7 @@ export async function fetchCountryStats(): Promise<Record<string, CountryStats>>
     stats[country.id] = {
       budgetHistory:
         latest !== null
-          ? [{ year: '2025', amountBillions: Number(latest.toFixed(1)) }]
+          ? [{ year: budget?.year ?? 'Latest', amountBillions: Number(latest.toFixed(1)) }]
           : [],
       latestBudgetBillions: latest,
       gdpShare: budget?.gdpShare ?? null,

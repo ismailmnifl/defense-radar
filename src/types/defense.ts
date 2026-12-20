@@ -152,11 +152,16 @@ export interface RadarItem {
   company?: string;
   source: string;
   sourceTier: SourceTier;
+  /** Real publish date (ISO) for pipeline/RSS items; curated samples may omit it. */
+  publishedAt?: string;
+  /** Preformatted label, kept only as a fallback for undated items. */
   timestamp: string;
   confidence: 'Confirmed' | 'Likely' | 'Unverified';
   impact: 'High' | 'Medium' | 'Low';
   summary: string;
   imageUrl?: string;
+  /** Original article URL from the RSS feed. */
+  link?: string;
 }
 
 export type ActiveTab = 'radar' | 'map' | 'countries' | 'arsenal' | 'compare';

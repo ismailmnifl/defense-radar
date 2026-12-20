@@ -32,6 +32,7 @@ import {
   equipmentPriority,
   groupForEquipment,
 } from '../lib/categories';
+import { percentShares } from '../lib/shares';
 
 interface CountryDossierProps {
   countries: CountryDossierType[];
@@ -80,10 +81,25 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   const country =
     countries.find((c) => c.id === selectedCountryId) ?? countries[0];
 
+  if (!country) {
+    return (
+      <div className="glass-card rounded-3xl p-10 text-center">
+        <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
+          No country data available.
+        </p>
+      </div>
+    );
+  }
+
   const isStarred = watchlist.includes(country.id);
 
   const getEquipment = (id: string) =>
     equipmentList.find((e) => e.id === id);
+
+  /** Inventory the grid can actually render (equipment present in the catalog). */
+  const knownInventory = country.inventory.filter((item) =>
+    Boolean(getEquipment(item.equipmentId))
+  );
 
   /**
    * Exclusive display group per inventory item: an item appears in exactly one
@@ -140,10 +156,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   );
 
   const tabCount = (tab: DossierTab): number => {
-    if (tab === 'All') return country.inventory.length;
+    if (tab === 'All') return knownInventory.length;
     if (tab === 'Deals') return country.deals.length;
     if (tab === 'In Talks') return rumorDeals.length;
-    return country.inventory.filter((item) => groupOf(item) === tab).length;
+    return knownInventory.filter((item) => groupOf(item) === tab).length;
   };
 
   // Only paginate the unfiltered "All Branches" view; specific branches,
@@ -168,6 +184,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
     ...country.budgetHistory.map((b) => b.amountBillions),
     1
   );
+  const latestBudget = country.budgetHistory.at(-1);
+  const supplierTotal = Math.max(
+    country.suppliers.reduce((sum, supplier) => sum + supplier.share, 0),
+    1
+  );
 
   const supplierColors = [
     'bg-indigo-500',
@@ -186,6 +207,22 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
       case 'Rumored':
       case 'Rumor':
         return 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30';
+      default:
+        return 'bg-slate-500/15 text-slate-600 dark:text-slate-300 border-slate-500/30';
+    }
+  };
+
+  const trackStatusBadge = (
+    status: CountryDossierType['rightTrack']['status']
+  ) => {
+    switch (status) {
+      case 'On Track':
+      case 'Accelerating':
+        return 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30';
+      case 'Mixed':
+        return 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30';
+      case 'At Risk':
+        return 'bg-rose-500/15 text-rose-700 dark:text-rose-400 border-rose-500/30';
       default:
         return 'bg-slate-500/15 text-slate-600 dark:text-slate-300 border-slate-500/30';
     }
@@ -309,6 +346,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                 onClick={() => {
                   setActiveTab(tab.id);
                   setSelectedCategory('All');
+                  setInventoryQuery('');
                 }}
                 className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap border transition cursor-pointer ${
                   isActive
@@ -330,7 +368,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           })}
         </div>
 
-        {canSyncArsenal && country.dataStatus !== 'generated' && (
+        {canSyncArsenal && (
           <button
             onClick={() => onSyncArsenal(country.id)}
             disabled={isSyncingArsenal}
@@ -415,7 +453,8 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             <div className="grid grid-cols-3 gap-3">
               <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
                 <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
-                  <Coins className="w-3 h-3 text-indigo-500" /> 2026 Budget
+                  <Coins className="w-3 h-3 text-indigo-500" />{' '}
+                  {latestBudget ? `${latestBudget.year} Budget` : 'Latest Budget'}
                 </p>
                 <p className="text-sm sm:text-base font-mono font-bold text-slate-900 dark:text-white mt-1">
                   {country.economy.defenseBudget}
@@ -442,38 +481,57 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
               <div className="rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-white dark:border-white/10 p-3.5">
                 <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
-                  5-Year Defense Spending ($B)
+                  {country.budgetHistory.length > 1
+                    ? `Defense Spending History (${country.budgetHistory.length}y, $B)`
+                    : 'Defense Spending ($B)'}
                 </p>
-                <div className="flex items-end justify-between gap-2 h-20 pt-2">
-                  {country.budgetHistory.map((pt, i) => {
-                    const heightPct = Math.max(
-                      18,
-                      Math.round((pt.amountBillions / maxBudget) * 100)
-                    );
-                    const isLast = i === country.budgetHistory.length - 1;
-                    return (
-                      <div
-                        key={pt.year}
-                        className="flex-1 flex flex-col items-center gap-1 h-full justify-end"
-                      >
-                        <span className="text-[9px] font-mono font-semibold text-slate-700 dark:text-slate-300">
-                          ${pt.amountBillions}
-                        </span>
+                {country.budgetHistory.length > 1 ? (
+                  <div className="flex items-end justify-between gap-2 h-20 pt-2">
+                    {country.budgetHistory.map((pt, i) => {
+                      const heightPct = Math.max(
+                        18,
+                        Math.round((pt.amountBillions / maxBudget) * 100)
+                      );
+                      const isLast = i === country.budgetHistory.length - 1;
+                      return (
                         <div
-                          className={`w-full rounded-t-lg transition-all ${
-                            isLast
-                              ? 'bg-indigo-500'
-                              : 'bg-indigo-500/35 dark:bg-indigo-400/30'
-                          }`}
-                          style={{ height: `${heightPct}%` }}
-                        />
-                        <span className="text-[9px] font-mono text-slate-400">
-                          {pt.year.slice(2)}
-                        </span>
-                      </div>
-                    );
-                  })}
-                </div>
+                          key={`${pt.year}-${i}`}
+                          className="flex-1 flex flex-col items-center gap-1 h-full justify-end"
+                        >
+                          <span className="text-[9px] font-mono font-semibold text-slate-700 dark:text-slate-300">
+                            ${pt.amountBillions}
+                          </span>
+                          <div
+                            className={`w-full rounded-t-lg transition-all ${
+                              isLast
+                                ? 'bg-indigo-500'
+                                : 'bg-indigo-500/35 dark:bg-indigo-400/30'
+                            }`}
+                            style={{ height: `${heightPct}%` }}
+                          />
+                          <span className="text-[9px] font-mono text-slate-400">
+                            {pt.year}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                ) : latestBudget ? (
+                  <div className="h-20 flex flex-col justify-center">
+                    <p className="text-lg font-mono font-bold text-slate-900 dark:text-white">
+                      ${latestBudget.amountBillions}B
+                    </p>
+                    <p className="text-[10px] font-mono text-slate-400 dark:text-slate-500">
+                      {latestBudget.year} · multi-year history pending
+                    </p>
+                  </div>
+                ) : (
+                  <div className="h-20 flex items-center justify-center">
+                    <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                      No budget history yet.
+                    </p>
+                  </div>
+                )}
               </div>
 
               <div className="rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-white dark:border-white/10 p-3.5 flex flex-col justify-between">
@@ -487,7 +545,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                       className={`h-full ${
                         supplierColors[i % supplierColors.length]
                       }`}
-                      style={{ width: `${sup.share}%` }}
+                      style={{ width: `${(sup.share / supplierTotal) * 100}%` }}
                       title={`${sup.country}: ${sup.share}%`}
                     />
                   ))}
@@ -542,7 +600,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               <h2 className="text-lg font-bold text-slate-900 dark:text-white mt-0.5">
                 Is {country.name} on the Right Track?
               </h2>
-              <span className="inline-block mt-2 px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30">
+              <span
+                className={`inline-block mt-2 px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${trackStatusBadge(
+                  country.rightTrack.status
+                )}`}
+              >
                 Status: {country.rightTrack.status}
               </span>
             </div>
@@ -614,23 +676,25 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
       </div>
 
       {/* Force Composition Breakdown Bar */}
-      {country.inventory.length > 0 && (() => {
+      {knownInventory.length > 0 && (() => {
         const air = tabCount('Air Force');
         const ground = tabCount('Ground Troops');
         const navy = tabCount('Navy');
         const arms = tabCount('Small Arms');
         const total = Math.max(air + ground + navy + arms, 1);
+        // Integer shares that always sum to 100 (no "101%" labels).
+        const shares = percentShares([air, ground, navy, arms]);
         const segments = [
-          { label: 'Air Force', count: air, pct: Math.round((air / total) * 100), color: 'bg-sky-500' },
-          { label: 'Ground', count: ground, pct: Math.round((ground / total) * 100), color: 'bg-emerald-500' },
-          { label: 'Navy', count: navy, pct: Math.round((navy / total) * 100), color: 'bg-indigo-500' },
-          { label: 'Small Arms', count: arms, pct: Math.round((arms / total) * 100), color: 'bg-amber-500' },
+          { label: 'Air Force', count: air, pct: shares[0], color: 'bg-sky-500' },
+          { label: 'Ground', count: ground, pct: shares[1], color: 'bg-emerald-500' },
+          { label: 'Navy', count: navy, pct: shares[2], color: 'bg-indigo-500' },
+          { label: 'Small Arms', count: arms, pct: shares[3], color: 'bg-amber-500' },
         ];
         return (
           <div className="glass-card rounded-2xl px-4 py-3 space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
               <span className="uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                Force Composition ({country.inventory.length} systems)
+                Force Composition ({knownInventory.length} systems)
               </span>
               <div className="flex flex-wrap items-center gap-3">
                 {segments.map((s) => (
@@ -658,9 +722,17 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 
       {/* Content Area */}
       {activeTab === 'Deals' ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {country.deals.map(renderDealCard)}
-        </div>
+        country.deals.length === 0 ? (
+          <div className="glass-card rounded-3xl p-10 text-center">
+            <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
+              No procurement deals logged for {country.name} yet.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {country.deals.map(renderDealCard)}
+          </div>
+        )
       ) : activeTab === 'In Talks' ? (
         <div className="space-y-4">
           <div className="rounded-3xl border border-amber-400/40 bg-amber-500/10 p-4 flex items-start gap-3">
@@ -691,7 +763,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
       ) : baseTabInventory.length === 0 ? (
         <div className="glass-card rounded-3xl p-10 text-center space-y-3">
           <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
-            No {activeTab} systems logged yet. Click &ldquo;Sync Full {country.name} Arsenal&rdquo; above to pull live inventory from Wikipedia!
+            No {activeTab} systems logged for {country.name} yet.{' '}
+            {canSyncArsenal
+              ? 'Click "Sync Full Arsenal" above to pull live inventory from Wikipedia.'
+              : 'Data appears here as the pipeline publishes it.'}
           </p>
         </div>
       ) : (
@@ -750,7 +825,16 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             return (
               <div
                 key={`${item.equipmentId}-${idx}`}
+                role="button"
+                tabIndex={0}
+                aria-label={`Inspect ${eq.name}`}
                 onClick={() => onSelectEquipment(eq)}
+                onKeyDown={(event) => {
+                  if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    onSelectEquipment(eq);
+                  }
+                }}
                 className="group glass-card rounded-3xl overflow-hidden flex flex-col cursor-pointer hover:shadow-xl transition"
               >
                 <div className="relative h-44 overflow-hidden">

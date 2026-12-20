@@ -20,6 +20,7 @@ import worldData from 'world-atlas/countries-110m.json';
 import type { CountryDossier, RadarItem } from '../types/defense';
 import { REGISTRY_BY_MAP_NAME, REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
+import { radarTime } from '../lib/radar';
 
 interface TacticalMapProps {
   countries: CountryDossier[];
@@ -500,7 +501,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                       <ShieldCheck className="w-3 h-3" />
                       {alert.sourceTier}
                     </span>
-                    <span className="text-slate-400">{alert.timestamp}</span>
+                    <span className="text-slate-400">{radarTime(alert)}</span>
                   </div>
                   <p className="text-xs font-semibold text-slate-800 dark:text-slate-100 leading-snug">
                     {alert.title}

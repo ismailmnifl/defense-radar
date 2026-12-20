@@ -132,6 +132,7 @@ function dealsFromRadar(countryId: string, items: RadarNewsItem[]) {
 }
 
 import { CATEGORY_PRIORITY } from '../../src/lib/categories';
+import { percentShares } from '../../src/lib/shares';
 
 function pickHeroImage(
   countryId: string,
@@ -431,18 +432,26 @@ async function main() {
         originCounts[origin] = (originCounts[origin] ?? 0) + 1;
       }
     }
-    const originTotal = Object.values(originCounts).reduce((a, b) => a + b, 0);
-    const suppliers = Object.entries(originCounts)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 4)
-      .map(([name, count]) => ({
-        country: name,
-        share: Math.round((count / originTotal) * 100),
-      }));
-    const coveredShare = suppliers.reduce((sum, s) => sum + s.share, 0);
-    if (Object.keys(originCounts).length > suppliers.length && coveredShare < 100) {
-      suppliers.push({ country: 'Other suppliers', share: 100 - coveredShare });
-    }
+    // Integer shares that always sum to 100 (largest remainder), with the
+    // long tail folded into "Other suppliers".
+    const originEntries = Object.entries(originCounts).sort(
+      ([, a], [, b]) => b - a
+    );
+    const topOrigins = originEntries.slice(0, 4);
+    const otherCount = originEntries
+      .slice(4)
+      .reduce((sum, [, count]) => sum + count, 0);
+    const supplierBuckets: [string, number][] =
+      otherCount > 0
+        ? [...topOrigins, ['Other suppliers', otherCount]]
+        : topOrigins;
+    const supplierShares = percentShares(
+      supplierBuckets.map(([, count]) => count)
+    );
+    const suppliers = supplierBuckets.map(([name], index) => ({
+      country: name,
+      share: supplierShares[index],
+    }));
 
     const heroImageUrl =
       pickHeroImage(country.id, inventory, equipmentCatalog) ||

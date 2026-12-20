@@ -693,11 +693,13 @@ async function readBootstrap(db: D1Database) {
     company: r.company || undefined,
     source: r.source,
     sourceTier: r.source_tier as RadarItem['sourceTier'],
+    publishedAt: r.published_at,
     timestamp: formatRelativeTime(r.published_at) || r.timestamp_label,
     confidence: r.confidence as RadarItem['confidence'],
     impact: r.impact as RadarItem['impact'],
     summary: r.summary,
     imageUrl: r.image_url || undefined,
+    link: r.link || undefined,
   }));
 
   return { countries, equipment, radarItems };
