@@ -84,7 +84,7 @@ export const DealModal: React.FC<DealModalProps> = ({
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-center gap-2 flex-wrap">
               <span
-                className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase border ${stageColor(
+                className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold uppercase border ${stageColor(
                   deal.stage
                 )}`}
               >
@@ -92,7 +92,7 @@ export const DealModal: React.FC<DealModalProps> = ({
               </span>
               {deal.confidence && (
                 <span
-                  className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border ${confidenceColor(
+                  className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${confidenceColor(
                     deal.confidence
                   )}`}
                 >
@@ -130,7 +130,7 @@ export const DealModal: React.FC<DealModalProps> = ({
 
           <div className="grid grid-cols-2 gap-2.5">
             <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-              <p className="text-[9px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
+              <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
                 <DollarSign className="w-3 h-3" /> Value
               </p>
               <p className="text-sm font-mono font-bold text-emerald-600 dark:text-emerald-400 mt-0.5">
@@ -138,7 +138,7 @@ export const DealModal: React.FC<DealModalProps> = ({
               </p>
             </div>
             <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-              <p className="text-[9px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
+              <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
                 <Calendar className="w-3 h-3" /> Date
               </p>
               <p className="text-sm font-mono font-bold text-slate-900 dark:text-white mt-0.5">
@@ -146,7 +146,7 @@ export const DealModal: React.FC<DealModalProps> = ({
               </p>
             </div>
             <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-              <p className="text-[9px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
+              <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
                 <Factory className="w-3 h-3" /> Supplier
               </p>
               <p className="text-xs font-semibold text-slate-900 dark:text-white mt-0.5 truncate">
@@ -154,7 +154,7 @@ export const DealModal: React.FC<DealModalProps> = ({
               </p>
             </div>
             <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-              <p className="text-[9px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
+              <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
                 <Shield className="w-3 h-3" /> Branch
               </p>
               <p className="text-xs font-semibold text-slate-900 dark:text-white mt-0.5">
@@ -177,7 +177,7 @@ export const DealModal: React.FC<DealModalProps> = ({
                   {deal.countryName ?? 'Unknown country'}
                 </p>
                 {deal.source && (
-                  <p className="text-[10px] font-mono text-slate-400 dark:text-slate-500 truncate">
+                  <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500 truncate">
                     Source: {deal.source}
                   </p>
                 )}

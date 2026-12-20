@@ -28,6 +28,7 @@ interface GeneratedCountryFile {
   suppliers: CountryDossier['suppliers'];
   rightTrack: CountryDossier['rightTrack'];
   deals: CountryDossier['deals'];
+  generatedAt?: string;
 }
 
 interface GeneratedEquipmentFile {
@@ -132,6 +133,7 @@ function mergeDossier(
     inventory,
     deals,
     dataStatus: base.dataStatus === 'pending' ? 'generated' : base.dataStatus,
+    generatedAt: generated.generatedAt ?? base.generatedAt,
   };
 }
 

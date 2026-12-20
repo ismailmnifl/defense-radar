@@ -14,11 +14,13 @@ import {
   RefreshCw,
   Radio,
   Search,
+  Printer,
+  Newspaper,
 } from 'lucide-react';
 import type {
   CountryDossier as CountryDossierType,
+  DossierTab,
   Equipment,
-  MilitaryBranch,
   ProcurementDeal,
 } from '../types/defense';
 import { CountrySwitcher } from './CountrySwitcher';
@@ -33,6 +35,9 @@ import {
   groupForEquipment,
 } from '../lib/categories';
 import { percentShares } from '../lib/shares';
+import { formatDate } from '../lib/format';
+import { ratingLabel } from '../lib/badges';
+import { Badge, Button, EmptyState, InfoNote } from './ui';
 
 interface CountryDossierProps {
   countries: CountryDossierType[];
@@ -46,9 +51,9 @@ interface CountryDossierProps {
   isSyncingArsenal: boolean;
   /** The legacy sync API is only reachable when the app is backed by it. */
   canSyncArsenal: boolean;
+  activeTab: DossierTab;
+  onTabChange: (tab: DossierTab) => void;
 }
-
-type DossierTab = 'All' | MilitaryBranch | 'Deals' | 'In Talks' | 'Small Arms';
 
 const TABS: { id: DossierTab; label: string; icon: React.ReactNode }[] = [
   { id: 'All', label: 'All Branches', icon: <Layers className="w-3.5 h-3.5" /> },
@@ -71,8 +76,9 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   onSyncArsenal,
   isSyncingArsenal,
   canSyncArsenal,
+  activeTab,
+  onTabChange,
 }) => {
-  const [activeTab, setActiveTab] = useState<DossierTab>('All');
   const [inventoryQuery, setInventoryQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [expandedInventory, setExpandedInventory] = useState<Record<string, number>>({});
@@ -278,7 +284,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <div className="flex items-center gap-1.5">
             <span
-              className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border ${statusBadge(
+              className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${statusBadge(
                 deal.stage
               )}`}
             >
@@ -286,7 +292,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             </span>
             {deal.confidence && (
               <span
-                className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border ${confidenceBadge(
+                className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${confidenceBadge(
                   deal.confidence
                 )}`}
               >
@@ -305,7 +311,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           {deal.summary}
         </p>
         {deal.source && (
-          <p className="text-[10px] font-mono text-slate-400 dark:text-slate-500">
+          <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500">
             Source: {deal.source}
           </p>
         )}
@@ -327,7 +333,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         selectedId={country.id}
         onSelect={(id) => {
           onSelectCountry(id);
-          setActiveTab('All');
+          onTabChange('All');
           setSelectedCategory('All');
           setInventoryQuery('');
         }}
@@ -344,7 +350,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               <button
                 key={tab.id}
                 onClick={() => {
-                  setActiveTab(tab.id);
+                  onTabChange(tab.id);
                   setSelectedCategory('All');
                   setInventoryQuery('');
                 }}
@@ -357,7 +363,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                 {tab.icon}
                 <span>{tab.label}</span>
                 <span
-                  className={`px-1.5 rounded-full text-[10px] font-mono ${
+                  className={`px-1.5 rounded-full text-[11px] font-mono ${
                     isActive ? 'bg-white/20 dark:bg-slate-900/15' : 'bg-slate-500/10'
                   }`}
                 >
@@ -368,22 +374,91 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           })}
         </div>
 
-        {canSyncArsenal && (
-          <button
-            onClick={() => onSyncArsenal(country.id)}
-            disabled={isSyncingArsenal}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-500/20 transition cursor-pointer disabled:opacity-50 self-start sm:self-auto shrink-0"
+        <div className="flex items-center gap-2 self-start sm:self-auto shrink-0">
+          {canSyncArsenal && (
+            <button
+              onClick={() => onSyncArsenal(country.id)}
+              disabled={isSyncingArsenal}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-md shadow-indigo-500/20 transition cursor-pointer disabled:opacity-50"
+            >
+              <RefreshCw
+                className={`w-3.5 h-3.5 ${isSyncingArsenal ? 'animate-spin' : ''}`}
+              />
+              <span>
+                {isSyncingArsenal
+                  ? `Pulling ${country.name} Arsenal...`
+                  : `Sync Full ${country.name} Arsenal (${country.inventory.length})`}
+              </span>
+            </button>
+          )}
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={() => window.print()}
+            title="Print or save this dossier as a briefing"
           >
-            <RefreshCw
-              className={`w-3.5 h-3.5 ${isSyncingArsenal ? 'animate-spin' : ''}`}
-            />
-            <span>
-              {isSyncingArsenal
-                ? `Pulling ${country.name} Arsenal...`
-                : `Sync Full ${country.name} Arsenal (${country.inventory.length})`}
-            </span>
-          </button>
+            <Printer className="w-3.5 h-3.5" />
+            Brief
+          </Button>
+        </div>
+      </div>
+
+      {/* Provenance: where this dossier's data comes from */}
+      <div className="flex flex-wrap items-center gap-1.5">
+        <Badge tone={country.dataStatus === 'generated' ? 'indigo' : 'slate'}>
+          {country.dataStatus === 'generated'
+            ? 'Pipeline dataset'
+            : country.dataStatus === 'pending'
+            ? 'Awaiting sync'
+            : 'Curated dataset'}
+        </Badge>
+        {country.generatedAt && (
+          <Badge tone="slate" title="Last automated verification">
+            Verified {formatDate(country.generatedAt)}
+          </Badge>
         )}
+        <Badge
+          tone="emerald"
+          title="Budget: SIPRI figures via Wikipedia and the World Bank"
+        >
+          Budget: SIPRI / World Bank
+        </Badge>
+        <Badge
+          tone="amber"
+          title="Right Track is a computed indicator, not an analyst verdict"
+        >
+          Right Track: computed
+        </Badge>
+        <span className="text-[11px] font-mono text-slate-400 dark:text-slate-500">
+          Sources:{' '}
+          <a
+            href="https://www.sipri.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-indigo-500"
+          >
+            SIPRI
+          </a>
+          {' · '}
+          <a
+            href="https://data.worldbank.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-indigo-500"
+          >
+            World Bank
+          </a>
+          {' · '}
+          <a
+            href="https://www.wikipedia.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-indigo-500"
+          >
+            Wikipedia
+          </a>{' '}
+          (CC BY-SA)
+        </span>
       </div>
 
       {/* Bento Hero: Country Overview + Economy + Right Track HUD */}
@@ -437,7 +512,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-2xl bg-white/15 border border-white/20 backdrop-blur-md">
                 <Users className="w-4 h-4 text-sky-300" />
                 <div>
-                  <p className="text-[9px] font-mono uppercase text-slate-200">
+                  <p className="text-[10px] font-mono uppercase text-slate-200">
                     Active Troops
                   </p>
                   <p className="text-xs font-mono font-bold text-white">
@@ -452,7 +527,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           <div className="p-5 flex-1 flex flex-col justify-between gap-5">
             <div className="grid grid-cols-3 gap-3">
               <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-                <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
+                <p className="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400 flex items-center gap-1">
                   <Coins className="w-3 h-3 text-indigo-500" />{' '}
                   {latestBudget ? `${latestBudget.year} Budget` : 'Latest Budget'}
                 </p>
@@ -461,7 +536,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                 </p>
               </div>
               <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-                <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+                <p className="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">
                   GDP Share
                 </p>
                 <p className="text-sm sm:text-base font-mono font-bold text-indigo-600 dark:text-indigo-400 mt-1">
@@ -469,7 +544,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                 </p>
               </div>
               <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-                <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+                <p className="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">
                   YoY Trend
                 </p>
                 <p className="text-sm sm:text-base font-mono font-bold text-emerald-600 dark:text-emerald-400 mt-1">
@@ -480,7 +555,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
               <div className="rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-white dark:border-white/10 p-3.5">
-                <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
                   {country.budgetHistory.length > 1
                     ? `Defense Spending History (${country.budgetHistory.length}y, $B)`
                     : 'Defense Spending ($B)'}
@@ -498,7 +573,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                           key={`${pt.year}-${i}`}
                           className="flex-1 flex flex-col items-center gap-1 h-full justify-end"
                         >
-                          <span className="text-[9px] font-mono font-semibold text-slate-700 dark:text-slate-300">
+                          <span className="text-[10px] font-mono font-semibold text-slate-700 dark:text-slate-300">
                             ${pt.amountBillions}
                           </span>
                           <div
@@ -509,7 +584,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                             }`}
                             style={{ height: `${heightPct}%` }}
                           />
-                          <span className="text-[9px] font-mono text-slate-400">
+                          <span className="text-[10px] font-mono text-slate-400">
                             {pt.year}
                           </span>
                         </div>
@@ -521,7 +596,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                     <p className="text-lg font-mono font-bold text-slate-900 dark:text-white">
                       ${latestBudget.amountBillions}B
                     </p>
-                    <p className="text-[10px] font-mono text-slate-400 dark:text-slate-500">
+                    <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500">
                       {latestBudget.year} · multi-year history pending
                     </p>
                   </div>
@@ -535,10 +610,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               </div>
 
               <div className="rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-white dark:border-white/10 p-3.5 flex flex-col justify-between">
-                <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   Equipment Origin Mix
                 </p>
-                <p className="text-[9px] font-mono text-slate-400 dark:text-slate-500 mb-2">
+                <p className="text-[10px] font-mono text-slate-400 dark:text-slate-500 mb-2">
                   Catalogued equipment origins · not arms-transfer values
                 </p>
                 <div className="h-3 w-full rounded-full overflow-hidden flex gap-0.5 my-1">
@@ -557,7 +632,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                   {country.suppliers.map((sup, i) => (
                     <div
                       key={sup.country}
-                      className="flex items-center gap-1.5 text-[10px] font-mono text-slate-600 dark:text-slate-300 truncate"
+                      className="flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 truncate"
                     >
                       <span
                         className={`w-2 h-2 rounded-full shrink-0 ${
@@ -579,7 +654,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                 {country.economy.summary}
               </p>
               <span
-                className={`shrink-0 px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold border ${
+                className={`shrink-0 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold border ${
                   country.economy.economicHealth === 'Strong'
                     ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30'
                     : country.economy.economicHealth === 'Stable'
@@ -597,7 +672,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         <div className="lg:col-span-5 glass-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between gap-4">
           <div className="flex items-center justify-between gap-4">
             <div>
-              <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              <p className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                 Strategic Buildup Assessment
               </p>
               <h2 className="text-lg font-bold text-slate-900 dark:text-white mt-0.5">
@@ -636,9 +711,9 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
                 <span className="text-2xl font-bold font-mono text-slate-900 dark:text-white">
-                  {country.rightTrack.score}
+                  {country.rightTrack.score > 0 ? country.rightTrack.score : '–'}
                 </span>
-                <span className="text-[9px] font-mono text-slate-500 dark:text-slate-400 uppercase">
+                <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
                   / 100
                 </span>
               </div>
@@ -653,13 +728,15 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                     {axis.label}
                   </span>
                   <span className="font-mono font-bold text-slate-900 dark:text-white">
-                    {axis.value}/100
+                    {axis.value > 0 ? `${axis.value}/100` : 'No data'}
                   </span>
                 </div>
                 <div className="h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
                   <div
                     className={`h-full rounded-full ${
-                      axis.value >= 85
+                      axis.value === 0
+                        ? 'bg-slate-400/50'
+                        : axis.value >= 85
                         ? 'bg-emerald-500'
                         : axis.value >= 75
                         ? 'bg-indigo-500'
@@ -675,6 +752,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed pt-2 border-t border-slate-200/60 dark:border-white/10">
             {country.rightTrack.analysis}
           </p>
+          <InfoNote>
+            Computed indicator from open-source counts, budget and supplier
+            diversity - not an analyst verdict.
+          </InfoNote>
         </div>
       </div>
 
@@ -726,11 +807,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
       {/* Content Area */}
       {activeTab === 'Deals' ? (
         country.deals.length === 0 ? (
-          <div className="glass-card rounded-3xl p-10 text-center">
-            <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
-              No procurement deals logged for {country.name} yet.
-            </p>
-          </div>
+          <EmptyState
+            icon={<Newspaper className="w-5 h-5" />}
+            title="No procurement deals logged"
+            description={`Signed, delivering and operational deals for ${country.name} will appear here as they are reported.`}
+          />
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {country.deals.map(renderDealCard)}
@@ -752,11 +833,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             </div>
           </div>
           {rumorDeals.length === 0 ? (
-            <div className="glass-card rounded-3xl p-10 text-center">
-              <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
-                No in-talks or rumor items logged for {country.name} yet.
-              </p>
-            </div>
+            <EmptyState
+              icon={<Radio className="w-5 h-5" />}
+              title="No in-talks or rumor items"
+              description={`Nothing unconfirmed is logged for ${country.name} yet. Rumor-stage deals appear here with their confidence labels.`}
+            />
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {rumorDeals.map(renderDealCard)}
@@ -764,14 +845,15 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           )}
         </div>
       ) : baseTabInventory.length === 0 ? (
-        <div className="glass-card rounded-3xl p-10 text-center space-y-3">
-          <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
-            No {activeTab} systems logged for {country.name} yet.{' '}
-            {canSyncArsenal
-              ? 'Click "Sync Full Arsenal" above to pull live inventory from Wikipedia.'
-              : 'Data appears here as the pipeline publishes it.'}
-          </p>
-        </div>
+        <EmptyState
+          icon={<Layers className="w-5 h-5" />}
+          title={`No ${activeTab} systems logged`}
+          description={
+            canSyncArsenal
+              ? `Use "Sync Full Arsenal" above to pull ${country.name}'s live inventory from Wikipedia.`
+              : `${country.name}'s arsenal will fill in as the data pipeline publishes it.`
+          }
+        />
       ) : (
         <div className="space-y-4">
           {/* In-Country Quick Search & Category Filter */}
@@ -806,12 +888,29 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             )}
           </div>
 
+          <InfoNote>
+            Counts are catalogued equipment types, not unit totals - quantities
+            come from the source pages.
+          </InfoNote>
+
           {filteredInventory.length === 0 ? (
-            <div className="glass-card rounded-3xl p-8 text-center">
-              <p className="text-xs font-mono text-slate-500 dark:text-slate-400">
-                No {country.name} systems match that filter.
-              </p>
-            </div>
+            <EmptyState
+              icon={<Search className="w-5 h-5" />}
+              title="No systems match that filter"
+              description={`Nothing in ${country.name}'s catalog matches the current search or category.`}
+              action={
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => {
+                    setInventoryQuery('');
+                    setSelectedCategory('All');
+                  }}
+                >
+                  Clear filters
+                </Button>
+              }
+            />
           ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {filteredInventory.slice(0, visibleInventory).map((item, idx) => {
@@ -850,11 +949,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
 
                   <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
+                    <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
                       {groupOf(item) === 'Small Arms' ? 'Small Arms' : item.branch}
                     </span>
                     <span
-                      className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border backdrop-blur-md bg-white/90 dark:bg-black/60 ${statusBadge(
+                      className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border backdrop-blur-md bg-white/90 dark:bg-black/60 ${statusBadge(
                         item.status
                       )}`}
                     >
@@ -869,7 +968,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 
                 <div className="p-4 flex-1 flex flex-col justify-between gap-3">
                   <div>
-                    <p className="text-[10px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                    <p className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {eq.manufacturer}
                     </p>
                     <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition mt-0.5">
@@ -880,11 +979,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                     </p>
                     <div className="flex flex-wrap gap-1 mt-1.5">
                       {eq.category && (
-                        <span className="px-2 py-0.5 rounded-full text-[9px] font-mono uppercase bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 border border-indigo-500/25">
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-mono uppercase bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 border border-indigo-500/25">
                           {eq.category}
                         </span>
                       )}
-                      <span className="px-2 py-0.5 rounded-full text-[9px] font-mono uppercase bg-white/70 dark:bg-white/[0.06] text-slate-600 dark:text-slate-300 border border-white dark:border-white/10">
+                      <span className="px-2 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/70 dark:bg-white/[0.06] text-slate-600 dark:text-slate-300 border border-white dark:border-white/10">
                         {item.branch}
                       </span>
                     </div>
@@ -902,8 +1001,8 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                   <div className="grid grid-cols-4 gap-2 pt-2 border-t border-slate-200/60 dark:border-white/10">
                     {miniBars.map((b) => (
                       <div key={b.k} className="space-y-1">
-                        <div className="flex justify-between text-[9px] font-mono text-slate-500 dark:text-slate-400">
-                          <span>{b.k}</span>
+                        <div className="flex justify-between text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                          <span title={ratingLabel(b.k)}>{b.k}</span>
                           <span className="font-bold text-slate-800 dark:text-slate-200">
                             {b.v > 0 ? b.v.toFixed(0) : '–'}
                           </span>

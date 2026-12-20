@@ -43,6 +43,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
   onSelectCountry,
   onClose,
 }) => {
+  const [copied, setCopied] = useState(false);
   const [wikiLookup, setWikiLookup] = useState<{
     id: string;
     data: WikiSummary | null;
@@ -149,6 +150,24 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
     `${cx - costR},${cy}`,
   ].join(' ');
 
+  const copyBrief = async () => {
+    const brief = [
+      `${equipment.name} - ${equipment.role}`,
+      `${equipment.manufacturer} (${equipment.originCountry})`,
+      resolvedDescription,
+      wikiPageUrl ? `Source: ${wikiPageUrl}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+    try {
+      await navigator.clipboard.writeText(brief);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard unavailable (insecure context): nothing to do.
+    }
+  };
+
   return (
     <div
       className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-md p-0 sm:p-6"
@@ -195,7 +214,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
 
               <div className="text-right shrink-0">
                 <div className="px-4 py-2 rounded-2xl bg-white/15 border border-white/25 backdrop-blur-md">
-                  <p className="text-[10px] font-mono text-slate-200 uppercase">
+                  <p className="text-[11px] font-mono text-slate-200 uppercase">
                     Overall Score
                   </p>
                   <p className="text-2xl font-bold font-mono text-white">
@@ -218,7 +237,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
               <div className="glass-card rounded-2xl p-3.5 flex items-center gap-3">
                 <Factory className="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0" />
                 <div>
-                  <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
+                  <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 uppercase">
                     Manufacturer
                   </p>
                   <p className="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">
@@ -230,7 +249,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
               <div className="glass-card rounded-2xl p-3.5 flex items-center gap-3">
                 <DollarSign className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <div>
-                  <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
+                  <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 uppercase">
                     Est. Unit Cost
                   </p>
                   <p className="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white font-mono">
@@ -242,7 +261,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
               <div className="glass-card rounded-2xl p-3.5 flex items-center gap-3">
                 <Shield className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0" />
                 <div>
-                  <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
+                  <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 uppercase">
                     Verdict
                   </p>
                   <span
@@ -273,25 +292,37 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                 <span>
                   {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
                 </span>
-                {wikiPageUrl && (
-                  <a
-                    href={wikiPageUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-indigo-500 hover:text-indigo-400"
+                <span className="flex items-center gap-3">
+                  <button
+                    onClick={copyBrief}
+                    className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-indigo-500 cursor-pointer"
                   >
-                    Read on Wikipedia <ExternalLink className="w-3 h-3" />
-                  </a>
-                )}
+                    {copied ? 'Copied' : 'Copy brief'}
+                  </button>
+                  {wikiPageUrl && (
+                    <a
+                      href={wikiPageUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-indigo-500 hover:text-indigo-400"
+                    >
+                      Read on Wikipedia <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                </span>
               </div>
             )}
 
             {/* Tactical Telemetry: SVG Diamond Radar + 4-Axis Bars (only for rated platforms) */}
             {hasRatings && (
             <div className="glass-card rounded-3xl p-5 sm:p-6">
-              <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+              <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
                 Multi-Axis Capability Telemetry
               </h3>
+              <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500 mb-4">
+                Analyst-entered 0-10 scores · unrated systems stay blank
+                instead of guessed
+              </p>
 
               <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                 <div className="md:col-span-5 flex justify-center">
@@ -363,7 +394,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                       x={cx}
                       y="22"
                       textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[10px] font-mono font-semibold"
+                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
                     >
                       CAP {equipment.ratings.capability.toFixed(1)}
                     </text>
@@ -371,7 +402,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                       x="196"
                       y={cy + 4}
                       textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[10px] font-mono font-semibold"
+                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
                     >
                       REL
                     </text>
@@ -379,7 +410,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                       x={cx}
                       y="205"
                       textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[10px] font-mono font-semibold"
+                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
                     >
                       CMB {equipment.ratings.combatProven.toFixed(1)}
                     </text>
@@ -387,7 +418,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                       x="22"
                       y={cy + 4}
                       textAnchor="middle"
-                      className="fill-slate-600 dark:fill-slate-300 text-[10px] font-mono font-semibold"
+                      className="fill-slate-600 dark:fill-slate-300 text-[11px] font-mono font-semibold"
                     >
                       CST
                     </text>
@@ -448,7 +479,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                       <span className="font-semibold text-slate-900 dark:text-white">
                         {country.name}
                       </span>
-                      <span className="text-[10px] font-mono text-emerald-600 dark:text-emerald-400">
+                      <span className="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
                         {[...new Set(items.map((item) => item.quantity))].join(' · ')}
                       </span>
                     </button>
@@ -462,7 +493,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {resolvedSpecs.map((spec) => (
                   <div key={spec.label} className="glass-card rounded-2xl p-3.5">
-                    <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
+                    <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 uppercase">
                       {spec.label}
                     </p>
                     <p className="text-xs sm:text-sm font-mono font-semibold text-slate-900 dark:text-white mt-1">

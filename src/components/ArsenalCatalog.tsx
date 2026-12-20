@@ -5,6 +5,7 @@ import type {
   EquipmentCategory,
 } from '../types/defense';
 import { SafeImage } from './SafeImage';
+import { ratingLabel } from '../lib/badges';
 import {
   CATEGORY_PRIORITY,
   equipmentPriority,
@@ -66,6 +67,22 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
     selectedCategory !== 'All' && categories.includes(selectedCategory)
       ? selectedCategory
       : 'All';
+
+  // Counts per category for the current branch (facets stay visible).
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<EquipmentCategory, number>();
+    for (const eq of equipmentList) {
+      if (
+        selectedBranch !== 'All' &&
+        groupForEquipment(eq.category, eq.branch) !== selectedBranch
+      ) {
+        continue;
+      }
+      if (!eq.category) continue;
+      counts.set(eq.category, (counts.get(eq.category) ?? 0) + 1);
+    }
+    return counts;
+  }, [equipmentList, selectedBranch]);
 
   const filtered = equipmentList.filter((eq) => {
     const matchesBranch =
@@ -175,7 +192,9 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
               >
                 {category === 'All'
                   ? 'All Categories'
-                  : CATEGORY_LABELS[category] ?? category}
+                  : `${CATEGORY_LABELS[category] ?? category} (${
+                      categoryCounts.get(category as EquipmentCategory) ?? 0
+                    })`}
               </button>
             )
           )}
@@ -229,11 +248,11 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
 
                 <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
+                  <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
                     {eq.category === 'Small Arms' ? 'Small Arms' : eq.branch}
                   </span>
                   {eq.category && (
-                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-indigo-500/30 text-indigo-100 border border-indigo-300/30 backdrop-blur-md">
+                    <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono uppercase bg-indigo-500/30 text-indigo-100 border border-indigo-300/30 backdrop-blur-md">
                       {eq.category}
                     </span>
                   )}
@@ -246,7 +265,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
 
               <div className="p-4 flex-1 flex flex-col justify-between gap-3">
                 <div>
-                  <div className="flex items-center justify-between gap-2 text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+                  <div className="flex items-center justify-between gap-2 text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">
                     <span>{eq.manufacturer}</span>
                     <span>{eq.originCountry}</span>
                   </div>
@@ -262,8 +281,8 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 <div className="grid grid-cols-4 gap-2 pt-2 border-t border-slate-200/60 dark:border-white/10">
                   {miniBars.map((b) => (
                     <div key={b.k} className="space-y-1">
-                      <div className="flex justify-between text-[9px] font-mono text-slate-500 dark:text-slate-400">
-                        <span>{b.k}</span>
+                      <div className="flex justify-between text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                        <span title={ratingLabel(b.k)}>{b.k}</span>
                         <span className="font-bold text-slate-800 dark:text-slate-200">
                           {b.v > 0 ? b.v.toFixed(0) : '–'}
                         </span>

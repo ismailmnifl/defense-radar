@@ -121,17 +121,17 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
                 {current.name}
               </h2>
               {isPrimary && (
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] font-mono font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
                   <Star className="w-2.5 h-2.5 fill-current" /> Primary
                 </span>
               )}
               {isPending && (
-                <span className="px-2 py-0.5 rounded-full text-[9px] font-mono font-bold uppercase tracking-wider bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
                   Awaiting Sync
                 </span>
               )}
             </div>
-            <p className="text-[10px] sm:text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">
+            <p className="text-[11px] sm:text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">
               #{current.globalRank} / 145 GFP · {current.region}
             </p>
           </div>
@@ -139,19 +139,19 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
 
         <div className="hidden lg:flex items-center gap-5 shrink-0 text-right">
           <div>
-            <p className="text-[9px] font-mono uppercase text-slate-400">Right Track</p>
+            <p className="text-[10px] font-mono uppercase text-slate-400">Right Track</p>
             <p className="text-sm font-mono font-bold text-indigo-600 dark:text-indigo-300">
               {isPending ? '–' : `${current.rightTrack.score}/100`}
             </p>
           </div>
           <div>
-            <p className="text-[9px] font-mono uppercase text-slate-400">Budget</p>
+            <p className="text-[10px] font-mono uppercase text-slate-400">Budget</p>
             <p className="text-sm font-mono font-bold text-slate-800 dark:text-slate-100">
               {current.economy.defenseBudget}
             </p>
           </div>
           <div>
-            <p className="text-[9px] font-mono uppercase text-slate-400">Active</p>
+            <p className="text-[10px] font-mono uppercase text-slate-400">Active</p>
             <p className="text-sm font-mono font-bold text-slate-800 dark:text-slate-100">
               {current.activePersonnel}
             </p>
@@ -220,7 +220,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
           <LayoutGrid className="w-3.5 h-3.5" />
           {gridOpen ? 'Hide' : 'Browse'} all {sorted.length} countries
         </button>
-        <span className="hidden sm:inline text-[10px] font-mono text-slate-400 dark:text-slate-500">
+        <span className="hidden sm:inline text-[11px] font-mono text-slate-400 dark:text-slate-500">
           ← → keys · swipe on mobile
         </span>
       </div>
@@ -264,7 +264,7 @@ export const CountrySwitcher: React.FC<CountrySwitcherProps> = ({
                   <span className="text-[11px] font-medium truncate">
                     {country.name}
                   </span>
-                  <span className="ml-auto text-[9px] font-mono text-slate-400 shrink-0">
+                  <span className="ml-auto text-[10px] font-mono text-slate-400 shrink-0">
                     #{country.globalRank}
                   </span>
                 </button>

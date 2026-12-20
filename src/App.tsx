@@ -3,10 +3,11 @@ import {
   useEffect,
   useRef,
 } from 'react';
-import { Search, X, Globe, Crosshair, RefreshCw } from 'lucide-react';
+import { RefreshCw } from 'lucide-react';
 import type {
   ActiveTab,
   CountryDossier as CountryDossierType,
+  DossierTab,
   Equipment,
   RadarItem,
 } from './types/defense';
@@ -16,11 +17,8 @@ import {
   loadStaticCountries,
   loadStaticEquipment,
 } from './data/staticData';
-import { REGISTRY_BY_ID } from './data/countryRegistry';
-import { buildHash, parseHash } from './lib/routing';
+import { buildHash, parseHash, sectionSlug } from './lib/routing';
 import { readStoredStrings } from './lib/storage';
-import { useDialogA11y } from './lib/useDialogA11y';
-import { Flag } from './components/Flag';
 import { Navbar } from './components/Navbar';
 import { BootSkeleton } from './components/BootSkeleton';
 import { RadarFeed } from './components/RadarFeed';
@@ -29,6 +27,9 @@ import { CountryDossier } from './components/CountryDossier';
 import { ArsenalCatalog } from './components/ArsenalCatalog';
 import { CompareView } from './components/CompareView';
 import { EquipmentModal } from './components/EquipmentModal';
+import { BriefingModal } from './components/BriefingModal';
+import { CommandPalette } from './components/CommandPalette';
+import { ErrorBoundary } from './components/ErrorBoundary';
 
 interface ServerPayload {
   countries?: CountryDossierType[];
@@ -36,12 +37,33 @@ interface ServerPayload {
   radarItems?: RadarItem[];
 }
 
+const DOSSIER_SECTIONS: DossierTab[] = [
+  'All',
+  'Air Force',
+  'Ground Troops',
+  'Navy',
+  'Small Arms',
+  'In Talks',
+  'Deals',
+];
+
+const readDossierSection = (hash: string): DossierTab => {
+  const section = parseHash(hash).section;
+  return (
+    DOSSIER_SECTIONS.find((candidate) => sectionSlug(candidate) === section) ??
+    'All'
+  );
+};
+
 export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>(
     () => parseHash(window.location.hash).tab
   );
   const [selectedCountryId, setSelectedCountryId] = useState<string>(
     () => parseHash(window.location.hash).country ?? 'mar'
+  );
+  const [dossierSection, setDossierSection] = useState<DossierTab>(() =>
+    readDossierSection(window.location.hash)
   );
   // The boot sequence only needs the country that was in the URL at mount.
   const bootCountryRef = useRef(selectedCountryId);
@@ -55,10 +77,12 @@ export function App() {
   const [selectedEquipment, setSelectedEquipment] = useState<Equipment | null>(
     null
   );
+  const [selectedBriefing, setSelectedBriefing] = useState<RadarItem | null>(
+    null
+  );
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   // Refs let the global keyboard listener stay registered once.
   const searchOpenRef = useRef(false);
-  const [searchQuery, setSearchQuery] = useState('');
 
   const [countries, setCountries] = useState<CountryDossierType[]>(ALL_COUNTRIES);
   const [equipment, setEquipment] = useState<Equipment[]>(EQUIPMENT);
@@ -224,7 +248,11 @@ export function App() {
       isFirstRoute.current = false;
       return;
     }
-    const hash = buildHash(activeTab, selectedCountryId);
+    const hash = buildHash(
+      activeTab,
+      selectedCountryId,
+      activeTab === 'countries' ? dossierSection : undefined
+    );
     if (currentHash === hash) {
       isFirstRoute.current = false;
       return;
@@ -235,7 +263,7 @@ export function App() {
       window.history.pushState(null, '', hash);
     }
     isFirstRoute.current = false;
-  }, [activeTab, selectedCountryId]);
+  }, [activeTab, selectedCountryId, dossierSection]);
 
   // Back/forward navigation (popstate) and manual hash edits (hashchange).
   useEffect(() => {
@@ -243,6 +271,9 @@ export function App() {
       const route = parseHash(window.location.hash);
       setActiveTab(route.tab);
       if (route.country) setSelectedCountryId(route.country);
+      if (route.tab === 'countries') {
+        setDossierSection(readDossierSection(window.location.hash));
+      }
     };
     window.addEventListener('popstate', onRouteChange);
     window.addEventListener('hashchange', onRouteChange);
@@ -305,13 +336,7 @@ export function App() {
   const closeSearch = () => {
     searchOpenRef.current = false;
     setIsSearchOpen(false);
-    setSearchQuery('');
   };
-
-  // Locks scroll, traps focus, restores focus and closes on Escape.
-  const searchDialogRef = useDialogA11y<HTMLDivElement>(isSearchOpen, {
-    onClose: closeSearch,
-  });
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -343,24 +368,10 @@ export function App() {
 
   const handleSelectCountry = (countryId: string) => {
     setSelectedCountryId(countryId);
+    setDossierSection('All');
     setActiveTab('countries');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
-
-  const matchedCountries = countries.filter((c) =>
-    c.name.toLowerCase().includes(searchQuery.toLowerCase())
-  );
-  const matchedEquipment = equipment
-    .filter(
-      (eq) =>
-        eq.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        eq.manufacturer.toLowerCase().includes(searchQuery.toLowerCase())
-    )
-    .sort((a, b) => {
-      const ra = (a.ratings.overall > 0 ? 20 : 0) + (a.imageUrl ? 5 : 0);
-      const rb = (b.ratings.overall > 0 ? 20 : 0) + (b.imageUrl ? 5 : 0);
-      return rb - ra;
-    });
 
   return (
     <div className="min-h-screen bg-spatial-canvas text-slate-900 dark:text-slate-100 sm:p-4 lg:p-6 transition-colors">
@@ -428,12 +439,14 @@ export function App() {
           {!bootReady ? (
             <BootSkeleton />
           ) : (
-            <>
+            <ErrorBoundary key={activeTab}>
+              <>
               {activeTab === 'radar' && (
                 <RadarFeed
                   items={radarItems}
                   countries={countries}
                   onSelectCountry={handleSelectCountry}
+                  onSelectBriefing={setSelectedBriefing}
                   savedIds={savedBriefings}
                   onToggleSave={toggleSavedBriefing}
                 />
@@ -461,6 +474,8 @@ export function App() {
                   onSyncArsenal={handleSyncCountryArsenal}
                   isSyncingArsenal={isSyncingArsenal}
                   canSyncArsenal={dataOrigin === 'api'}
+                  activeTab={dossierSection}
+                  onTabChange={setDossierSection}
                 />
               )}
 
@@ -479,7 +494,8 @@ export function App() {
                   onSelectCountry={handleSelectCountry}
                 />
               )}
-            </>
+              </>
+            </ErrorBoundary>
           )}
         </main>
       </div>
@@ -494,107 +510,34 @@ export function App() {
         onClose={() => setSelectedEquipment(null)}
       />
 
+      <BriefingModal
+        item={selectedBriefing}
+        onClose={() => setSelectedBriefing(null)}
+        onOpenCountry={handleSelectCountry}
+        saved={
+          selectedBriefing
+            ? savedBriefings.includes(selectedBriefing.id)
+            : false
+        }
+        onToggleSave={toggleSavedBriefing}
+      />
+
       {isSearchOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 bg-slate-950/50 backdrop-blur-md px-4"
-          onClick={closeSearch}
-        >
-          <div
-            ref={searchDialogRef}
-            role="dialog"
-            aria-modal="true"
-            aria-label="Search countries and equipment"
-            onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-lg rounded-3xl glass-shell shadow-2xl overflow-hidden"
-          >
-            <div className="flex items-center gap-3 px-5 py-4 border-b border-slate-200/70 dark:border-white/10">
-              <Search className="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0" />
-              <input
-                type="text"
-                autoFocus
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Jump to a country, fighter jet, tank, or manufacturer..."
-                className="w-full bg-transparent text-sm text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none"
-              />
-              <button
-                onClick={closeSearch}
-                aria-label="Close search"
-                className="text-slate-400 hover:text-slate-900 dark:hover:text-white cursor-pointer"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-
-            <div className="max-h-80 overflow-y-auto p-3 space-y-4">
-              {matchedCountries.length > 0 && (
-                <div>
-                  <p className="px-2 pb-1.5 text-[10px] font-mono uppercase tracking-wider text-slate-500">
-                    Countries
-                  </p>
-                  <div className="space-y-1">
-                    {matchedCountries.map((c) => (
-                      <button
-                        key={c.id}
-                        onClick={() => {
-                          setSelectedCountryId(c.id);
-                          setActiveTab('countries');
-                          closeSearch();
-                        }}
-                        className="w-full flex items-center justify-between px-3 py-2 rounded-2xl hover:bg-white/70 dark:hover:bg-white/[0.06] text-left transition cursor-pointer"
-                      >
-                        <span className="flex items-center gap-2.5 text-sm text-slate-900 dark:text-white">
-                          <Flag
-                            iso2={REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN'}
-                            className="w-5 h-3.5 rounded-[2px]"
-                          />
-                          <span>{c.name}</span>
-                        </span>
-                        <span className="flex items-center gap-1 text-[11px] font-mono text-emerald-600 dark:text-emerald-400 font-semibold">
-                          <Globe className="w-3 h-3" /> #{c.globalRank} · {c.rightTrack.score}/100
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {matchedEquipment.length > 0 && (
-                <div>
-                  <p className="px-2 pb-1.5 text-[10px] font-mono uppercase tracking-wider text-slate-500">
-                    Equipment &amp; Systems
-                  </p>
-                  <div className="space-y-1">
-                    {matchedEquipment.slice(0, 20).map((eq) => (
-                      <button
-                        key={eq.id}
-                        onClick={() => {
-                          setSelectedEquipment(eq);
-                          closeSearch();
-                        }}
-                        className="w-full flex items-center justify-between px-3 py-2 rounded-2xl hover:bg-white/70 dark:hover:bg-white/[0.06] text-left transition cursor-pointer"
-                      >
-                        <span className="flex items-center gap-2.5 text-sm text-slate-900 dark:text-white">
-                          <Crosshair className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
-                          <span>{eq.name}</span>
-                        </span>
-                        <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
-                          {eq.manufacturer}
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {matchedCountries.length === 0 && matchedEquipment.length === 0 && (
-                <p className="text-xs font-mono text-slate-500 text-center py-6">
-                  No matching countries or equipment found.
-                </p>
-              )}
-            </div>
-          </div>
-        </div>
+        <CommandPalette
+          countries={countries}
+          equipment={equipment}
+          radarItems={radarItems}
+          isDark={isDark}
+          onClose={closeSearch}
+          onSelectCountry={handleSelectCountry}
+          onSelectEquipment={setSelectedEquipment}
+          onSelectBriefing={setSelectedBriefing}
+          onSelectTab={(tab) => {
+            setActiveTab(tab);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+          onToggleTheme={toggleTheme}
+        />
       )}
     </div>
   );

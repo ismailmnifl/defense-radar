@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import {
   COUNTRY_REGISTRY,
@@ -55,6 +56,13 @@ function truncateAtSentence(text: string, maxLength: number): string {
   return lastStop > 200
     ? cut.slice(0, lastStop + 1)
     : `${cut.trimEnd()}...`;
+}
+
+/** JSON with volatile timestamps removed, for content hashing. */
+function stableStringify(value: unknown): string {
+  return JSON.stringify(value, (key, nested) =>
+    key === 'generatedAt' ? undefined : nested
+  );
 }
 
 /**
@@ -470,6 +478,14 @@ async function main() {
 
   const mergedNews = [...freshNews, ...existingNews]
     .filter((item, index, all) => all.findIndex((x) => x.id === item.id) === index)
+    // Expire by age as well as by count so old items don't linger forever.
+    .filter((item) => {
+      const published = Date.parse(item.publishedAt);
+      return (
+        Number.isNaN(published) ||
+        published >= Date.now() - 120 * 24 * 60 * 60 * 1000
+      );
+    })
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, 250);
 
@@ -660,7 +676,19 @@ async function main() {
     written += 1;
   }
   const manifest = ManifestSchema.parse({
+    schemaVersion: 3,
     generatedAt,
+    // Deterministic content hash for cache busting (timestamps excluded).
+    contentHash: createHash('sha256')
+      .update(
+        stableStringify({
+          countries: countryFiles,
+          equipment: [...equipmentCatalog.values()],
+          radar: mergedNews,
+        })
+      )
+      .digest('hex')
+      .slice(0, 16),
     rankSource: 'Global Firepower 2026' as const,
     maxTrackedRank: MAX_TRACKED_RANK,
     counts: {

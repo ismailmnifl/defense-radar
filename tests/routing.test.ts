@@ -30,8 +30,19 @@ describe('hash routing', () => {
 
   it('builds canonical hashes', () => {
     expect(buildHash('countries', 'usa')).toBe('#/countries/usa');
+    expect(buildHash('countries', 'usa', 'Navy')).toBe('#/countries/usa/navy');
     // The country only belongs in the URL on the countries tab.
     expect(buildHash('radar', 'usa')).toBe('#/radar');
     expect(buildHash('compare')).toBe('#/compare');
+  });
+
+  it('parses an optional dossier section', () => {
+    expect(parseHash('#/countries/mar/in-talks')).toEqual({
+      tab: 'countries',
+      country: 'mar',
+      section: 'in-talks',
+    });
+    expect(parseHash('#/countries/mar/Deals').section).toBe('Deals');
+    expect(parseHash('#/countries/mar').section).toBeUndefined();
   });
 });

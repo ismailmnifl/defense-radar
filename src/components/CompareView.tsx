@@ -12,6 +12,8 @@ import type { CountryDossier, Equipment, EquipmentCategory } from '../types/defe
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
 import { equipmentPriority, groupForEquipment } from '../lib/categories';
+import { formatBillions, formatPersonnel } from '../lib/format';
+import { readStoredStrings } from '../lib/storage';
 import {
   buildCompareHash,
   parseCompareHash,
@@ -219,7 +221,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
                     <p className="text-xs sm:text-sm font-semibold truncate">
                       {opt.label}
                     </p>
-                    <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 truncate">
+                    <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">
                       {opt.sublabel}
                     </p>
                   </div>
@@ -268,15 +270,15 @@ export const CompareView: React.FC<CompareViewProps> = ({
       ? initialRoute.b
       : countries[3]?.id ?? countries[1]?.id ?? ''
   );
-  const [coalitionA, setCoalitionA] = useState<string[]>(
+  const [coalitionA, setCoalitionA] = useState<string[]>(() =>
     initialRoute?.mode === 'coalition' && initialRoute.listA?.length
       ? initialRoute.listA
-      : ['mar', 'fra']
+      : readStoredStrings('aegis-coalition-a', ['mar', 'fra'])
   );
-  const [coalitionB, setCoalitionB] = useState<string[]>(
+  const [coalitionB, setCoalitionB] = useState<string[]>(() =>
     initialRoute?.mode === 'coalition' && initialRoute.listB?.length
       ? initialRoute.listB
-      : ['pol', 'kor']
+      : readStoredStrings('aegis-coalition-b', ['pol', 'kor'])
   );
   const [equipAId, setEquipAId] = useState<string>(
     initialRoute?.mode === 'equipment' && initialRoute.a
@@ -288,6 +290,16 @@ export const CompareView: React.FC<CompareViewProps> = ({
       ? initialRoute.b
       : equipmentList[1]?.id ?? ''
   );
+
+  // Coalitions are a small workspace: persist them across visits.
+  useEffect(() => {
+    try {
+      localStorage.setItem('aegis-coalition-a', JSON.stringify(coalitionA));
+      localStorage.setItem('aegis-coalition-b', JSON.stringify(coalitionB));
+    } catch {
+      // Private mode: they still live in memory.
+    }
+  }, [coalitionA, coalitionB]);
 
   // Keep the compare state in the URL so any matchup can be shared.
   useEffect(() => {
@@ -344,7 +356,9 @@ export const CompareView: React.FC<CompareViewProps> = ({
   const countryOptions: DropdownOption[] = countries.map((c) => ({
     id: c.id,
     label: c.name,
-    sublabel: `Rank #${c.globalRank} · Track ${c.rightTrack.score}/100 · ${c.economy.defenseBudget}`,
+    sublabel: `Rank #${c.globalRank} · ${
+      c.rightTrack.score > 0 ? `Track ${c.rightTrack.score}/100` : 'No track data'
+    } · ${c.economy.defenseBudget}`,
     flagIso2: REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN',
   }));
 
@@ -479,6 +493,33 @@ export const CompareView: React.FC<CompareViewProps> = ({
   const cAStats = sumCoalition(coalitionA);
   const cBStats = sumCoalition(coalitionB);
 
+  const swapCountries = () => {
+    if (!countryA || !countryB) return;
+    setCountryAId(countryB.id);
+    setCountryBId(countryA.id);
+  };
+
+  const applyPreset = (kind: 'rank' | 'region' | 'budget') => {
+    if (!countryA) return;
+    const [candidate] = countries
+      .filter((country) => country.id !== countryA.id)
+      .map((country) => ({
+        country,
+        score:
+          kind === 'rank'
+            ? Math.abs(country.globalRank - countryA.globalRank)
+            : kind === 'region'
+            ? (country.region === countryA.region ? 0 : 1000) +
+              Math.abs(country.globalRank - countryA.globalRank) / 100
+            : Math.abs(
+                country.economy.budgetNumericBillions -
+                  countryA.economy.budgetNumericBillions
+              ),
+      }))
+      .sort((a, b) => a.score - b.score);
+    if (candidate) setCountryBId(candidate.country.id);
+  };
+
   const ratingText = (value: number) =>
     value > 0 ? `${value.toFixed(1)} / 10` : 'Unrated';
   const ratingBar = (value: number) => (value > 0 ? value * 10 : 0);
@@ -570,17 +611,46 @@ export const CompareView: React.FC<CompareViewProps> = ({
 
       {mode === 'countries' && countryA && countryB && (
         <div className="space-y-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] gap-2 sm:gap-3 items-center">
             <CustomDropdown
               options={countryOptions}
               selectedId={countryA.id}
               onSelect={setCountryAId}
             />
+            <button
+              type="button"
+              onClick={swapCountries}
+              aria-label="Swap countries"
+              title="Swap sides"
+              className="justify-self-center w-8 h-8 rounded-full bg-white/80 dark:bg-white/[0.06] border border-white dark:border-white/10 flex items-center justify-center text-slate-500 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10 transition cursor-pointer"
+            >
+              <ArrowLeftRight className="w-3.5 h-3.5" />
+            </button>
             <CustomDropdown
               options={countryOptions}
               selectedId={countryB.id}
               onSelect={setCountryBId}
             />
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400">
+            <span>Quick matchup:</span>
+            {(
+              [
+                { id: 'rank', label: 'Closest rank' },
+                { id: 'region', label: 'Same region' },
+                { id: 'budget', label: 'Nearest budget' },
+              ] as const
+            ).map((preset) => (
+              <button
+                key={preset.id}
+                type="button"
+                onClick={() => applyPreset(preset.id)}
+                className="px-2.5 py-1 rounded-full border border-white/80 dark:border-white/10 bg-white/60 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/10 transition cursor-pointer"
+              >
+                {preset.label}
+              </button>
+            ))}
           </div>
 
           <div className="glass-card rounded-3xl overflow-hidden">
@@ -592,8 +662,14 @@ export const CompareView: React.FC<CompareViewProps> = ({
               },
               {
                 label: 'Right Track Score',
-                a: `${countryA.rightTrack.score} / 100`,
-                b: `${countryB.rightTrack.score} / 100`,
+                a:
+                  countryA.rightTrack.score > 0
+                    ? `${countryA.rightTrack.score} / 100`
+                    : 'No data',
+                b:
+                  countryB.rightTrack.score > 0
+                    ? `${countryB.rightTrack.score} / 100`
+                    : 'No data',
                 barA: countryA.rightTrack.score,
                 barB: countryB.rightTrack.score,
               },
@@ -754,7 +830,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
                     <p className="font-semibold text-slate-900 dark:text-white truncate">
                       {c.name}
                     </p>
-                    <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                    <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
                       GFP #{c.globalRank} · {c.economy.defenseBudget} · {c.activePersonnel} troops
                     </p>
                   </div>
@@ -856,13 +932,13 @@ export const CompareView: React.FC<CompareViewProps> = ({
             {[
               {
                 label: 'Combined Defense Budget',
-                a: `$${cAStats.totalBudget.toFixed(1)}B`,
-                b: `$${cBStats.totalBudget.toFixed(1)}B`,
+                a: formatBillions(cAStats.totalBudget),
+                b: formatBillions(cBStats.totalBudget),
               },
               {
                 label: 'Combined Active Troops',
-                a: cAStats.totalTroops.toLocaleString(),
-                b: cBStats.totalTroops.toLocaleString(),
+                a: formatPersonnel(cAStats.totalTroops),
+                b: formatPersonnel(cBStats.totalTroops),
               },
               {
                 label: 'Avg. Right Track Score',
@@ -957,7 +1033,7 @@ export const CompareView: React.FC<CompareViewProps> = ({
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-4 right-4 flex items-end justify-between">
                     <div>
-                      <p className="text-[10px] font-mono text-indigo-300 uppercase">
+                      <p className="text-[11px] font-mono text-indigo-300 uppercase">
                         {eq.manufacturer}
                       </p>
                       <h3 className="text-base font-bold text-white">

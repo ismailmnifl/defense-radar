@@ -5,6 +5,8 @@
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
 }
 
 @layer base {
@@ -66,6 +68,46 @@
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.09);
   box-shadow: 0 8px 30px -10px rgba(0, 0, 0, 0.35);
+}
+
+/* Stacked blurs are expensive on phones; keep the frosted look but cheaper. */
+@media (max-width: 640px) {
+  .glass-shell {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .glass-card {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+}
+
+/* Print a briefing cleanly: drop chrome, keep the content. */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .bg-spatial-canvas,
+  .glass-shell,
+  .glass-card {
+    background: #fff !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  header,
+  nav,
+  button,
+  [data-print-hide] {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+  .print-expand {
+    display: block !important;
+  }
 }
 
 /* Sleek custom rounded scrollbar (Light & Dark cohesive) */

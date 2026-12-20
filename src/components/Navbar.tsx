@@ -79,9 +79,12 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="flex items-center gap-2.5">
             <button
               onClick={onOpenSearch}
-              className="flex items-center justify-between gap-3 w-36 sm:w-64 px-3.5 py-2 rounded-full bg-white/80 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.08] border border-slate-200/80 dark:border-white/10 text-slate-500 dark:text-slate-400 text-xs transition cursor-pointer shadow-xs"
+              aria-label="Open search"
+              className="flex items-center justify-center sm:justify-between gap-3 w-9 h-9 sm:w-64 sm:h-auto px-0 sm:px-3.5 py-0 sm:py-2 rounded-full bg-white/80 dark:bg-white/[0.05] hover:bg-white dark:hover:bg-white/[0.08] border border-slate-200/80 dark:border-white/10 text-slate-500 dark:text-slate-400 text-xs transition cursor-pointer shadow-xs"
             >
-              <span className="truncate">Country, jet, deal...</span>
+              <span className="hidden sm:inline truncate">
+                Country, jet, deal...
+              </span>
               <Search className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             </button>
 
@@ -105,7 +108,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <button
                 key={item.id}
                 onClick={() => onTabChange(item.id)}
-                className={`flex flex-col items-center justify-center gap-1 py-2 rounded-xl text-[10px] font-medium transition cursor-pointer ${
+                className={`flex flex-col items-center justify-center gap-1 py-2 rounded-xl text-[11px] font-medium transition cursor-pointer ${
                   isActive
                     ? 'bg-indigo-500/12 dark:bg-indigo-500/20 text-indigo-600 dark:text-indigo-300'
                     : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'

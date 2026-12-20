@@ -1,5 +1,13 @@
 export type MilitaryBranch = 'Air Force' | 'Ground Troops' | 'Navy';
 
+/** Sections of the country dossier, also used in the URL. */
+export type DossierTab =
+  | 'All'
+  | MilitaryBranch
+  | 'Deals'
+  | 'In Talks'
+  | 'Small Arms';
+
 export type InventoryStatus = 'Active' | 'On Order' | 'Rumored' | 'Retiring';
 
 export type DealStage = 'Rumor' | 'In Talks' | 'Signed' | 'Delivering' | 'Operational';
@@ -84,6 +92,8 @@ export interface ProcurementDeal {
   supplier: string;
   stage: DealStage;
   value: string;
+  /** In USD-equivalent billions, when the value could be parsed. */
+  valueBillions?: number;
   branch: MilitaryBranch;
   date: string;
   summary: string;
@@ -142,6 +152,8 @@ export interface CountryDossier {
   deals: ProcurementDeal[];
   /** 'pending' = registry stub, 'generated' = filled by the data pipeline. */
   dataStatus?: 'curated' | 'pending' | 'generated';
+  /** ISO date of the last pipeline verification, when generated. */
+  generatedAt?: string;
 }
 
 export interface RadarItem {

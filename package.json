@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "data:sync": "tsx scripts/pipeline/run.ts",
-    "data:test": "tsx scripts/pipeline/run.ts --limit=2 --dry --image-limit=2"
+    "data:test": "tsx scripts/pipeline/run.ts --limit=2 --dry --image-limit=2",
+    "data:validate": "tsx scripts/pipeline/validate.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

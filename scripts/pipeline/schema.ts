@@ -51,6 +51,8 @@ export const GeneratedDealSchema = z.object({
   supplier: z.string(),
   stage: z.enum(['Rumor', 'In Talks', 'Signed', 'Delivering', 'Operational']),
   value: z.string(),
+  /** Normalized value in billions, when it can be parsed. */
+  valueBillions: z.number().nonnegative().optional(),
   branch: BranchSchema,
   date: z.string(),
   summary: z.string(),
@@ -138,7 +140,11 @@ export const RadarFileSchema = z.object({
 });
 
 export const ManifestSchema = z.object({
+  // Defaults keep older manifests (before versioning) valid.
+  schemaVersion: z.number().int().positive().default(1),
   generatedAt: z.string(),
+  /** Deterministic hash of the dataset (timestamps excluded). */
+  contentHash: z.string().default('legacy'),
   rankSource: z.literal('Global Firepower 2026'),
   maxTrackedRank: z.number().int().positive(),
   counts: z.object({

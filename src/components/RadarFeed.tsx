@@ -19,14 +19,16 @@ import { Flag } from './Flag';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { DealModal, type DealWithContext } from './DealModal';
 import { SafeImage } from './SafeImage';
-import { BriefingModal } from './BriefingModal';
 import { radarTime } from '../lib/radar';
 import { sourceTierColor } from '../lib/badges';
+import { formatBillions, parseMoneyToBillions } from '../lib/format';
+import { Button, EmptyState } from './ui';
 
 interface RadarFeedProps {
   items: RadarItem[];
   countries: CountryDossier[];
   onSelectCountry: (countryId: string) => void;
+  onSelectBriefing: (item: RadarItem) => void;
   savedIds: string[];
   onToggleSave: (id: string) => void;
 }
@@ -52,6 +54,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
   items,
   countries,
   onSelectCountry,
+  onSelectBriefing,
   savedIds,
   onToggleSave,
 }) => {
@@ -61,28 +64,72 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
   const [viewMode, setViewMode] = useState<'feed' | 'pipeline'>('feed');
   const [heroIndex, setHeroIndex] = useState<number>(0);
   const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(null);
-  const [selectedBriefing, setSelectedBriefing] = useState<RadarItem | null>(
-    null
-  );
+  const [countryFilter, setCountryFilter] = useState<string>('All');
+  const [tierFilter, setTierFilter] = useState<string>('All');
+  const [confidenceFilter, setConfidenceFilter] = useState<string>('All');
+  const [impactFilter, setImpactFilter] = useState<string>('All');
+  const [sortBy, setSortBy] = useState<'newest' | 'impact'>('newest');
 
   const flagFor = (countryId: string) =>
     REGISTRY_BY_ID[countryId]?.iso2 ?? 'UN';
 
-  const filteredItems =
-    selectedCategory === 'All'
-      ? items
-      : selectedCategory === 'Saved'
-      ? items.filter((item) => savedIds.includes(item.id))
-      : items.filter((item) => item.category === selectedCategory);
+  const impactWeight = (item: RadarItem) =>
+    item.impact === 'High' ? 3 : item.impact === 'Medium' ? 2 : 1;
 
-  const heroStories = items.slice(0, 3);
+  const feedItems = items
+    .filter((item) => {
+      if (selectedCategory === 'Saved' && !savedIds.includes(item.id)) {
+        return false;
+      }
+      if (
+        selectedCategory !== 'All' &&
+        selectedCategory !== 'Saved' &&
+        item.category !== selectedCategory
+      ) {
+        return false;
+      }
+      if (countryFilter !== 'All' && item.countryId !== countryFilter) {
+        return false;
+      }
+      if (tierFilter !== 'All' && !item.sourceTier.startsWith(tierFilter)) {
+        return false;
+      }
+      if (
+        confidenceFilter !== 'All' &&
+        item.confidence !== confidenceFilter
+      ) {
+        return false;
+      }
+      if (impactFilter !== 'All' && item.impact !== impactFilter) {
+        return false;
+      }
+      return true;
+    })
+    .sort((a, b) =>
+      sortBy === 'impact' ? impactWeight(b) - impactWeight(a) : 0
+    );
+
+  const hasActiveFilters =
+    countryFilter !== 'All' ||
+    tierFilter !== 'All' ||
+    confidenceFilter !== 'All' ||
+    impactFilter !== 'All';
+
+  const clearFilters = () => {
+    setCountryFilter('All');
+    setTierFilter('All');
+    setConfidenceFilter('All');
+    setImpactFilter('All');
+  };
+
+  const heroStories = feedItems.slice(0, 3);
   // Clamp when the feed shrinks (sync, filter or fresh data).
   const safeHeroIndex = Math.min(heroIndex, Math.max(heroStories.length - 1, 0));
-  const activeHero = heroStories[safeHeroIndex] ?? items[0];
+  const activeHero = heroStories[safeHeroIndex] ?? feedItems[0];
   const heroIds = new Set(heroStories.map((story) => story.id));
 
   // The hero and the recommended rail must never show the same story.
-  const nonHeroItems = items.filter((item) => !heroIds.has(item.id));
+  const nonHeroItems = feedItems.filter((item) => !heroIds.has(item.id));
   const recommendedTop =
     nonHeroItems.find((item) => item.imageUrl) ?? nonHeroItems[0];
   const recommendedList = nonHeroItems
@@ -93,8 +140,8 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
   // everything else. Every other filter lists all its matches.
   const gridItems =
     selectedCategory === 'All'
-      ? filteredItems.filter((item) => !heroIds.has(item.id))
-      : filteredItems;
+      ? feedItems.filter((item) => !heroIds.has(item.id))
+      : feedItems;
 
   // Saved ids can outlive the rotating feed; only count what is present.
   const savedCount = items.filter((item) => savedIds.includes(item.id)).length;
@@ -110,6 +157,13 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
 
   const getFallbackImage = (countryId: string) =>
     countries.find((c) => c.id === countryId)?.heroImageUrl ?? '';
+
+  const confidenceClasses = (confidence: NonNullable<DealWithContext['confidence']>) =>
+    confidence === 'Confirmed'
+      ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30'
+      : confidence === 'Likely'
+      ? 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30'
+      : 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30';
 
   return (
     <div className="space-y-6">
@@ -163,6 +217,97 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
         </div>
       </div>
 
+      {viewMode === 'feed' && (
+        <div className="flex flex-wrap items-center gap-2">
+          {[
+            {
+              label: 'Country',
+              value: countryFilter,
+              onChange: setCountryFilter,
+              options: [
+                { value: 'All', label: 'All countries' },
+                ...[...countries]
+                  .sort((a, b) => a.name.localeCompare(b.name))
+                  .map((country) => ({
+                    value: country.id,
+                    label: country.name,
+                  })),
+              ],
+            },
+            {
+              label: 'Source tier',
+              value: tierFilter,
+              onChange: setTierFilter,
+              options: [
+                { value: 'All', label: 'All tiers' },
+                { value: 'Tier 1', label: 'Tier 1 · Official' },
+                { value: 'Tier 2', label: 'Tier 2 · Defense press' },
+                { value: 'Tier 3', label: 'Tier 3 · OSINT rumor' },
+              ],
+            },
+            {
+              label: 'Confidence',
+              value: confidenceFilter,
+              onChange: setConfidenceFilter,
+              options: [
+                { value: 'All', label: 'Any confidence' },
+                { value: 'Confirmed', label: 'Confirmed' },
+                { value: 'Likely', label: 'Likely' },
+                { value: 'Unverified', label: 'Unverified' },
+              ],
+            },
+            {
+              label: 'Impact',
+              value: impactFilter,
+              onChange: setImpactFilter,
+              options: [
+                { value: 'All', label: 'Any impact' },
+                { value: 'High', label: 'High' },
+                { value: 'Medium', label: 'Medium' },
+                { value: 'Low', label: 'Low' },
+              ],
+            },
+            {
+              label: 'Sort',
+              value: sortBy,
+              onChange: (value: string) =>
+                setSortBy(value === 'impact' ? 'impact' : 'newest'),
+              options: [
+                { value: 'newest', label: 'Newest first' },
+                { value: 'impact', label: 'Highest impact' },
+              ],
+            },
+          ].map((filter) => (
+            <select
+              key={filter.label}
+              aria-label={filter.label}
+              value={filter.value}
+              onChange={(event) => filter.onChange(event.target.value)}
+              className="rounded-full bg-white/70 dark:bg-white/[0.05] border border-white dark:border-white/10 px-3 py-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 focus:outline-none focus:border-indigo-400 cursor-pointer"
+            >
+              {filter.options.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          ))}
+
+          {hasActiveFilters && (
+            <button
+              onClick={clearFilters}
+              className="text-[11px] font-mono text-indigo-600 dark:text-indigo-400 hover:underline cursor-pointer"
+            >
+              Clear filters
+            </button>
+          )}
+
+          <span className="ml-auto text-[11px] font-mono text-slate-500 dark:text-slate-400">
+            {feedItems.length} briefings
+          </span>
+        </div>
+      )}
+
       {viewMode === 'feed' ? (
         <div className="space-y-6">
           {/* Editorial Split Showcase (Show when on 'All') */}
@@ -176,12 +321,12 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                   <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center relative z-10">
                     <div className="md:col-span-7 space-y-4">
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-500/10 dark:bg-indigo-500/20 text-indigo-700 dark:text-indigo-300 text-[10px] font-mono font-bold uppercase tracking-widest">
+                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-500/10 dark:bg-indigo-500/20 text-indigo-700 dark:text-indigo-300 text-[11px] font-mono font-bold uppercase tracking-widest">
                           <Sparkles className="w-3 h-3" />
                           Priority Intel
                         </span>
                         <span
-                          className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-[10px] font-mono font-semibold ${sourceTierColor(
+                          className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-[11px] font-mono font-semibold ${sourceTierColor(
                             activeHero.sourceTier
                           )}`}
                         >
@@ -239,7 +384,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                         </button>
 
                         <button
-                          onClick={() => setSelectedBriefing(activeHero)}
+                          onClick={() => onSelectBriefing(activeHero)}
                           title="Read briefing"
                           aria-label="Read briefing"
                           className="w-9 h-9 rounded-full bg-white/80 dark:bg-white/10 border border-white dark:border-white/15 flex items-center justify-center text-slate-700 dark:text-white hover:scale-105 transition cursor-pointer shadow-xs"
@@ -267,7 +412,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                     {/* Soft Framed Hardware Orb */}
                     <div className="md:col-span-5 flex justify-center">
                       <button
-                        onClick={() => setSelectedBriefing(activeHero)}
+                        onClick={() => onSelectBriefing(activeHero)}
                         aria-label={`Read: ${activeHero.title}`}
                         className="relative w-52 h-52 sm:w-60 sm:h-60 rounded-full p-2 bg-gradient-to-br from-white/90 via-indigo-200/50 to-purple-200/60 dark:from-white/15 dark:via-indigo-500/20 dark:to-purple-500/20 shadow-2xl shadow-indigo-500/15 cursor-pointer"
                       >
@@ -277,7 +422,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                           eager
                           className="w-full h-full object-cover rounded-full"
                         />
-                        <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-white/90 dark:bg-[#0d1222]/90 border border-white dark:border-white/15 shadow-lg text-[10px] font-mono font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">
+                        <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-white/90 dark:bg-[#0d1222]/90 border border-white dark:border-white/15 shadow-lg text-[11px] font-mono font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">
                           {activeHero.confidence} · {activeHero.impact} Impact
                         </div>
                       </button>
@@ -303,7 +448,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                               }`}
                             />
                           </div>
-                          <p className="text-[10px] font-medium text-indigo-600 dark:text-indigo-400">
+                          <p className="text-[11px] font-medium text-indigo-600 dark:text-indigo-400">
                             {story.category} · {radarTime(story)}
                           </p>
                           <p
@@ -338,7 +483,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
 
                 {recommendedTop && (
                   <button
-                    onClick={() => setSelectedBriefing(recommendedTop)}
+                    onClick={() => onSelectBriefing(recommendedTop)}
                     className="relative h-40 rounded-2xl overflow-hidden group cursor-pointer shadow-md text-left"
                   >
                     <SafeImage
@@ -351,7 +496,7 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent" />
                     <div className="absolute bottom-3 left-3.5 right-3.5">
-                      <span className="text-[10px] font-mono text-sky-300">
+                      <span className="text-[11px] font-mono text-sky-300">
                         <Flag
                           iso2={flagFor(recommendedTop.countryId)}
                           className="inline-block w-3.5 h-2.5 rounded-[2px] mr-1 align-[-1px]"
@@ -369,11 +514,11 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                   {recommendedList.map((item) => (
                     <button
                       key={item.id}
-                      onClick={() => setSelectedBriefing(item)}
+                      onClick={() => onSelectBriefing(item)}
                       className="w-full flex items-center justify-between gap-3 p-2 -mx-2 rounded-2xl hover:bg-white/70 dark:hover:bg-white/[0.05] transition cursor-pointer group text-left"
                     >
                       <div className="min-w-0 space-y-1">
-                        <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium">
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
                           <span className="text-indigo-600 dark:text-indigo-400">
                             {item.category}
                           </span>{' '}
@@ -415,26 +560,46 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
             )}
 
             {gridItems.length === 0 ? (
-              <div className="glass-card rounded-3xl p-10 text-center">
-                <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
-                  {selectedCategory === 'Saved'
+              <EmptyState
+                icon={<Newspaper className="w-5 h-5" />}
+                title={
+                  selectedCategory === 'Saved'
                     ? savedCount === 0
-                      ? 'No saved briefings in the current feed. Click the bookmark icon on any story to save it!'
-                      : 'Your saved briefings have rotated out of the current feed.'
-                    : 'No briefings in this category yet.'}
-                </p>
-              </div>
+                      ? 'No saved briefings yet'
+                      : 'Saved briefings rotated out'
+                    : 'No briefings match'
+                }
+                description={
+                  selectedCategory === 'Saved'
+                    ? savedCount === 0
+                      ? 'Bookmark any story and it will show up here.'
+                      : 'Your saved stories left the rotating feed. New items arrive on the next data sync.'
+                    : 'Try another category, or clear the country/tier/confidence filters.'
+                }
+                action={
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    onClick={() => {
+                      setSelectedCategory('All');
+                      clearFilters();
+                    }}
+                  >
+                    Show all briefings
+                  </Button>
+                }
+              />
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {gridItems.map((item) => (
                   <article
                     key={item.id}
-                    onClick={() => setSelectedBriefing(item)}
+                    onClick={() => onSelectBriefing(item)}
                     className="glass-card rounded-2xl p-4 flex items-start justify-between gap-3 hover:shadow-lg transition cursor-pointer"
                   >
                     <div className="space-y-1.5 min-w-0">
                       <div className="flex flex-wrap items-center gap-1.5">
-                        <span className="text-[10px] font-mono font-semibold text-indigo-600 dark:text-indigo-400 uppercase">
+                        <span className="text-[11px] font-mono font-semibold text-indigo-600 dark:text-indigo-400 uppercase">
                           <Flag
                             iso2={flagFor(item.countryId)}
                             className="inline-block w-3.5 h-2.5 rounded-[2px] mr-1 align-[-1px]"
@@ -442,13 +607,13 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                           {item.category}
                         </span>
                         <span
-                          className={`px-1.5 py-0.5 rounded text-[9px] font-mono border ${sourceTierColor(
+                          className={`px-1.5 py-0.5 rounded text-[10px] font-mono border ${sourceTierColor(
                             item.sourceTier
                           )}`}
                         >
                           {item.sourceTier.split('·')[0].trim()}
                         </span>
-                        <span className="text-[9px] font-mono text-slate-400 dark:text-slate-500">
+                        <span className="text-[10px] font-mono text-slate-400 dark:text-slate-500">
                           {radarTime(item)}
                         </span>
                       </div>
@@ -496,7 +661,17 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
         /* Deal Pipeline Columns */
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-4">
           {DEAL_STAGES.map((stage) => {
-            const stageDeals = allDeals.filter((d) => d.stage === stage);
+            const stageDeals = allDeals
+              .filter((d) => d.stage === stage)
+              .sort((a, b) => b.date.localeCompare(a.date));
+            const stageTotal = stageDeals.reduce(
+              (sum, deal) =>
+                sum +
+                (deal.valueBillions ??
+                  parseMoneyToBillions(deal.value) ??
+                  0),
+              0
+            );
             return (
               <div
                 key={stage}
@@ -510,6 +685,12 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                     {stageDeals.length}
                   </span>
                 </div>
+
+                {stageTotal > 0 && (
+                  <p className="text-[10px] font-mono text-emerald-600 dark:text-emerald-400 -mt-1">
+                    ≈ {formatBillions(stageTotal)} disclosed
+                  </p>
+                )}
 
                 {stageDeals.length === 0 ? (
                   <p className="text-xs text-slate-400 py-6 text-center font-mono">
@@ -537,10 +718,19 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
                       <h4 className="text-xs font-semibold text-slate-900 dark:text-white leading-snug">
                         {deal.title}
                       </h4>
-                      <div className="flex items-center justify-between text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                      <div className="flex items-center justify-between text-[11px] font-mono text-slate-500 dark:text-slate-400">
                         <span>{deal.supplier}</span>
                         <span>{deal.date}</span>
                       </div>
+                      {deal.confidence && (
+                        <span
+                          className={`inline-block px-1.5 py-0.5 rounded border text-[10px] font-mono font-semibold ${confidenceClasses(
+                            deal.confidence
+                          )}`}
+                        >
+                          {deal.confidence}
+                        </span>
+                      )}
                     </div>
                   ))
                 )}
@@ -550,15 +740,24 @@ export const RadarFeed: React.FC<RadarFeedProps> = ({
         </div>
       )}
 
+      {viewMode === 'pipeline' && (
+        <div className="flex flex-wrap items-center gap-3 text-[10px] font-mono text-slate-500 dark:text-slate-400">
+          <span>Confidence:</span>
+          <span className="inline-flex items-center gap-1">
+            <span className="w-2 h-2 rounded-full bg-emerald-500" /> Confirmed
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <span className="w-2 h-2 rounded-full bg-indigo-500" /> Likely
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <span className="w-2 h-2 rounded-full bg-amber-500" /> Unverified
+          </span>
+        </div>
+      )}
+
       <DealModal
         deal={selectedDeal}
         onClose={() => setSelectedDeal(null)}
-        onOpenCountry={onSelectCountry}
-      />
-
-      <BriefingModal
-        item={selectedBriefing}
-        onClose={() => setSelectedBriefing(null)}
         onOpenCountry={onSelectCountry}
       />
     </div>

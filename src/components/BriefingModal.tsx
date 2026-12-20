@@ -1,6 +1,13 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
-import { X, ExternalLink, ArrowUpRight, ShieldCheck } from 'lucide-react';
+import {
+  X,
+  ExternalLink,
+  ArrowUpRight,
+  ShieldCheck,
+  Bookmark,
+  Copy,
+} from 'lucide-react';
 import type { RadarItem } from '../types/defense';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
@@ -13,6 +20,8 @@ interface BriefingModalProps {
   item: RadarItem | null;
   onClose: () => void;
   onOpenCountry?: (countryId: string) => void;
+  saved?: boolean;
+  onToggleSave?: (id: string) => void;
 }
 
 const confidenceColor = (confidence: RadarItem['confidence']) => {
@@ -42,12 +51,34 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
   item,
   onClose,
   onOpenCountry,
+  saved = false,
+  onToggleSave,
 }) => {
+  const [copied, setCopied] = useState(false);
   const dialogRef = useDialogA11y<HTMLDivElement>(Boolean(item), { onClose });
 
   if (!item) return null;
 
   const iso2 = REGISTRY_BY_ID[item.countryId]?.iso2 ?? 'UN';
+
+  const copyBriefing = async () => {
+    const briefing = [
+      item.title,
+      `${item.countryName} · ${item.category} · ${radarTime(item)}`,
+      `Source: ${item.source} (${item.sourceTier})`,
+      item.summary,
+      item.link ? `Read more: ${item.link}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+    try {
+      await navigator.clipboard.writeText(briefing);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard unavailable (insecure context).
+    }
+  };
 
   return createPortal(
     <div
@@ -86,11 +117,11 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
 
         <div className="p-5 sm:p-7 space-y-4">
           <div className="flex flex-wrap items-center gap-1.5">
-            <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-500/30">
+            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold uppercase bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-500/30">
               {item.category}
             </span>
             <span
-              className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border text-[10px] font-mono font-semibold ${sourceTierColor(
+              className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border text-[11px] font-mono font-semibold ${sourceTierColor(
                 item.sourceTier
               )}`}
             >
@@ -98,14 +129,14 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
               {item.sourceTier}
             </span>
             <span
-              className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border ${confidenceColor(
+              className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${confidenceColor(
                 item.confidence
               )}`}
             >
               {item.confidence}
             </span>
             <span
-              className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border ${impactColor(
+              className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${impactColor(
                 item.impact
               )}`}
             >
@@ -163,6 +194,30 @@ export const BriefingModal: React.FC<BriefingModalProps> = ({
             ) : (
               <span />
             )}
+
+            <div className="flex items-center gap-2">
+              {onToggleSave && (
+                <button
+                  onClick={() => onToggleSave(item.id)}
+                  aria-pressed={saved}
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-slate-300/70 dark:border-white/15 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/70 dark:hover:bg-white/[0.06] transition cursor-pointer"
+                >
+                  <Bookmark
+                    className={`w-3.5 h-3.5 ${
+                      saved ? 'fill-indigo-500 text-indigo-500' : ''
+                    }`}
+                  />
+                  {saved ? 'Saved' : 'Save'}
+                </button>
+              )}
+              <button
+                onClick={copyBriefing}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-slate-300/70 dark:border-white/15 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/70 dark:hover:bg-white/[0.06] transition cursor-pointer"
+              >
+                <Copy className="w-3.5 h-3.5" />
+                {copied ? 'Copied' : 'Copy'}
+              </button>
+            </div>
 
             {item.link && (
               <a

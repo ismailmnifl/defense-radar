@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   MapPin,
   Star,
@@ -8,6 +8,8 @@ import {
   Minus,
   ShieldCheck,
   Crosshair,
+  Maximize2,
+  Minimize2,
 } from 'lucide-react';
 import {
   geoNaturalEarth1,
@@ -61,6 +63,24 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
   const [filterWatchlist, setFilterWatchlist] = useState(false);
   const [theater, setTheater] = useState<TheaterView>('global');
   const [rangeKm, setRangeKm] = useState<number>(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const mapCardRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const onChange = () =>
+      setIsFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('fullscreenchange', onChange);
+    return () => document.removeEventListener('fullscreenchange', onChange);
+  }, []);
+
+  const toggleFullscreen = async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await mapCardRef.current?.requestFullscreen();
+    } catch {
+      // Fullscreen is unsupported or blocked; the map still works inline.
+    }
+  };
 
   const visibleCountries = filterWatchlist
     ? countries.filter((c) => watchlist.includes(c.id))
@@ -327,13 +347,32 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
               Watchlist ({watchlist.length})
             </button>
           </div>
+
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            aria-label={isFullscreen ? 'Exit fullscreen map' : 'Fullscreen map'}
+            title={isFullscreen ? 'Exit fullscreen' : 'Fullscreen'}
+            className="w-8 h-8 rounded-full bg-white/60 dark:bg-white/[0.05] border border-white/80 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10 transition cursor-pointer"
+          >
+            {isFullscreen ? (
+              <Minimize2 className="w-3.5 h-3.5" />
+            ) : (
+              <Maximize2 className="w-3.5 h-3.5" />
+            )}
+          </button>
         </div>
       </div>
 
       {/* Main Map + Right-Hand Briefing Panel */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
         {/* Interactive Vector World Map */}
-        <div className="lg:col-span-8 glass-card rounded-3xl p-4 sm:p-5 relative overflow-hidden flex flex-col justify-between">
+        <div
+          ref={mapCardRef}
+          className={`lg:col-span-8 glass-card rounded-3xl p-4 sm:p-5 relative overflow-hidden flex flex-col justify-between ${
+            isFullscreen ? 'h-screen w-screen rounded-none bg-spatial-canvas' : ''
+          }`}
+        >
           <div className="flex items-center justify-between text-[11px] font-mono text-slate-500 dark:text-slate-400 pb-2">
             <span className="flex items-center gap-1.5">
               <Crosshair className="w-3.5 h-3.5 text-indigo-500" />
@@ -390,7 +429,13 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                         : 'fill-slate-300/55 dark:fill-slate-800/70 stroke-white/70 dark:stroke-slate-700/45'
                     } ${countryIdByIso[cp.id] ? 'cursor-pointer' : ''}`}
                     strokeWidth={isSelectedCountry ? '1.1' : '0.45'}
-                  />
+                  >
+                    {countryIdByIso[cp.id] && (
+                      <title>
+                        {REGISTRY_BY_ID[countryIdByIso[cp.id]]?.name ?? cp.id}
+                      </title>
+                    )}
+                  </path>
                 );
               })}
 
@@ -418,7 +463,12 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                     }
                     strokeWidth={isRelevant ? '1.4' : '0.8'}
                     strokeDasharray="4 3"
-                  />
+                  >
+                    <title>
+                      {REGISTRY_BY_ID[arc.from]?.name ?? arc.from} →{' '}
+                      {REGISTRY_BY_ID[arc.to]?.name ?? arc.to}: {arc.label}
+                    </title>
+                  </path>
                 );
               })}
 
@@ -526,7 +576,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                         <text
                           textAnchor="middle"
                           y="0"
-                          className={`text-[9px] font-mono font-bold ${
+                          className={`text-[10px] font-mono font-bold ${
                             isSelected
                               ? 'fill-white dark:fill-slate-900'
                               : 'fill-slate-800 dark:fill-slate-100'
@@ -541,6 +591,29 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                 );
               })}
             </svg>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3 text-[10px] font-mono text-slate-500 dark:text-slate-400 pt-2">
+            <span className="inline-flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-indigo-600 dark:bg-white" />
+              Selected
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-sky-400" />
+              Tracked
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-amber-400" />
+              Cluster
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="w-4 border-t border-dashed border-indigo-400" />
+              Arms corridor
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="w-3 h-3 rounded-full border border-dashed border-rose-500 bg-rose-500/10" />
+              Range ring
+            </span>
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400 pt-3">
@@ -612,7 +685,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
 
             <div className="grid grid-cols-2 gap-2.5">
               <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-                <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+                <p className="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">
                   Budget
                 </p>
                 <p className="text-sm font-mono font-bold text-slate-900 dark:text-white mt-0.5">
@@ -620,7 +693,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                 </p>
               </div>
               <div className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3">
-                <p className="text-[10px] font-mono uppercase text-slate-500 dark:text-slate-400">
+                <p className="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">
                   Right Track
                 </p>
                 <p className="text-sm font-mono font-bold text-indigo-600 dark:text-indigo-400 mt-0.5">
@@ -639,7 +712,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                   key={alert.id}
                   className="rounded-2xl bg-white/70 dark:bg-white/[0.04] border border-white dark:border-white/10 p-3 space-y-1.5"
                 >
-                  <div className="flex items-center justify-between text-[10px] font-mono">
+                  <div className="flex items-center justify-between text-[11px] font-mono">
                     <span className="text-indigo-600 dark:text-indigo-400 font-semibold flex items-center gap-1">
                       <ShieldCheck className="w-3 h-3" />
                       {alert.sourceTier}
