@@ -65,12 +65,36 @@ npm run deploy       # build + wrangler deploy
 src/data/countryRegistry.ts   ← single source of truth for tracked countries
 src/data/mockData.ts         ← curated dossiers, equipment, radar items (+ registry stubs)
 src/components/              ← UI (Command Deck, map, dossier, arsenal, compare)
-worker/index.ts              ← legacy API (bootstrap, RSS sync, Wikipedia arsenal sync)
+worker/index.ts              ← optional API (bootstrap, RSS sync, Wikipedia arsenal sync)
 ```
 
-Planned data pipeline (Phase 2): GitHub Actions fetches RSS + Wikipedia on a schedule,
-normalizes equipment, validates JSON (Zod) and publishes per-country JSON files so the
-frontend is fully static (Cloudflare static hosting / GitHub Pages friendly).
+The project is deliberately two halves:
+
+- **Backend / data: GitHub.** GitHub Actions runs the pipeline on a schedule, validates
+  it and commits the generated JSON under `public/data` (via a pull request).
+  GitHub is the source of truth, not a runtime.
+- **Frontend: Cloudflare.** The built SPA and the generated JSON are deployed as
+  Cloudflare Workers static assets (`wrangler.jsonc`). No database or server is
+  needed to serve the app - the free tier is enough.
+
+The legacy API worker (Hono + D1, `wrangler.api.jsonc`) is optional and deployed
+separately; the frontend never requires it.
+
+### Deployment
+
+Live: **https://aegis-defense-radar.ismailmnifil.workers.dev**
+
+```bash
+npm run deploy       # build + deploy the static app to Cloudflare
+npm run deploy:api   # optional: deploy the D1-backed API worker
+npm run worker:dev   # optional: run the API worker locally
+```
+
+The `Deploy Cloudflare` workflow redeploys on every push to `main` once these
+repository secrets exist (an interactive `wrangler login` cannot be used in CI):
+
+- `CLOUDFLARE_API_TOKEN` - token with Workers Scripts: Edit
+- `CLOUDFLARE_ACCOUNT_ID` - your account id
 
 ## Data & attribution
 

@@ -3,11 +3,15 @@ import type { Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { CONTENT_SECURITY_POLICY } from './src/lib/security.ts';
+import {
+  CONTENT_SECURITY_POLICY,
+  SECURITY_HEADERS,
+} from './src/lib/security.ts';
 
 /**
- * Inject the CSP meta tag into the production HTML only: Vite's dev client
- * (inline scripts, websockets) is not meant to run under the strict policy.
+ * Inject the CSP meta tag into the production HTML (Vite's dev client is not
+ * meant to run under the strict policy) and emit a `_headers` file so static
+ * hosting gets the same security headers without the worker.
  */
 function injectContentSecurityPolicy(): Plugin {
   return {
@@ -24,6 +28,23 @@ function injectContentSecurityPolicy(): Plugin {
           injectTo: 'head-prepend',
         },
       ];
+    },
+    generateBundle() {
+      const headerLines = [
+        '/*',
+        ...Object.entries(SECURITY_HEADERS).map(
+          ([name, value]) => `  ${name}: ${value}`
+        ),
+        '',
+        '/data/*',
+        '  Cache-Control: public, max-age=300, stale-while-revalidate=600',
+        '',
+      ];
+      this.emitFile({
+        type: 'asset',
+        fileName: '_headers',
+        source: headerLines.join('\n'),
+      });
     },
   };
 }

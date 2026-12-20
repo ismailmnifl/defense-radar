@@ -34,10 +34,11 @@ interface Fetcher {
 
 type Bindings = {
   DB?: D1Database;
-  ASSETS: Fetcher;
+  /** Only present when this worker is deployed together with the static app. */
+  ASSETS?: Fetcher;
   /** Bearer token required by the sync endpoints outside localhost. */
   SYNC_TOKEN?: string;
-  /** Optional Cloudflare rate-limiting binding (see wrangler.jsonc). */
+  /** Optional Cloudflare rate-limiting binding (see wrangler.api.jsonc). */
   API_RATE_LIMITER?: {
     limit(input: { key: string }): Promise<{ success: boolean }>;
   };
@@ -794,6 +795,8 @@ app.post('/api/sync-arsenal/:countryId', async (c) => {
 });
 
 app.all('*', async (c) => {
+  // API-only deployments have no static assets to fall back to.
+  if (!c.env.ASSETS) return c.json({ error: 'Not found' }, 404);
   const response = await c.env.ASSETS.fetch(c.req.raw);
   const headers = new Headers(response.headers);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {

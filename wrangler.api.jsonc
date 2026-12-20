@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Optional API/backend worker (legacy D1 bridge + cron sync). The frontend
+  // does not need it: it reads the static JSON generated on GitHub. Deploy
+  // separately with: npx wrangler deploy -c wrangler.api.jsonc
+  "name": "aegis-defense-radar-api",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-19",
+  // Real secrets never live in this file: use `wrangler secret put` (prod) or
+  // `.dev.vars` (local). The sync endpoints require SYNC_TOKEN in production.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aegis-radar-db",
+      "database_id": "ea01b095-277c-46c6-9630-cc290dc03ea9",
+    },
+  ],
+  "triggers": {
+    "crons": ["0 */4 * * *"],
+  },
+}
