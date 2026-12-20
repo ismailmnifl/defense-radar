@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   X,
   CheckCircle2,
@@ -6,21 +6,137 @@ import {
   Factory,
   DollarSign,
   Shield,
+  ExternalLink,
 } from 'lucide-react';
-import type { Equipment } from '../types/defense';
+import type { CountryDossier, Equipment } from '../types/defense';
 import { SafeImage } from './SafeImage';
 import { upgradeImageWidth } from '../lib/images';
+import { REGISTRY_BY_ID } from '../data/countryRegistry';
+import { Flag } from './Flag';
 
 interface EquipmentModalProps {
   equipment: Equipment | null;
+  countries?: CountryDossier[];
+  onSelectCountry?: (countryId: string) => void;
   onClose: () => void;
+}
+
+interface LiveWikiInfo {
+  id: string;
+  extract?: string;
+  imageUrl?: string;
+  pageUrl?: string;
+  year?: string;
+}
+
+function extractYearFromText(text?: string): string | undefined {
+  if (!text) return undefined;
+  const match =
+    text.match(
+      /(?:entered service|introduced|commissioned|built|launched|first flight|in service|adopted|deployed|designed)[^.]{0,40}?(\b(?:19|20)\d{2}\b)/i
+    ) ?? text.match(/(\b(?:19|20)\d{2}\b)\s*[–-]\s*present/i);
+  return match?.[1];
 }
 
 export const EquipmentModal: React.FC<EquipmentModalProps> = ({
   equipment,
+  countries = [],
+  onSelectCountry,
   onClose,
 }) => {
+  const [liveWiki, setLiveWiki] = useState<LiveWikiInfo | null>(null);
+  const [settledId, setSettledId] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!equipment || (equipment.description && equipment.imageUrl)) {
+      return;
+    }
+
+    let cancelled = false;
+
+    (async () => {
+      try {
+        const fetchSummary = async (title: string) => {
+          const res = await fetch(
+            `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(
+              title
+            )}`
+          );
+          if (!res.ok) return null;
+          return (await res.json()) as {
+            extract?: string;
+            originalimage?: { source?: string };
+            thumbnail?: { source?: string };
+            content_urls?: { desktop?: { page?: string } };
+          };
+        };
+
+        let data = await fetchSummary(equipment.name);
+        if (!data?.extract) {
+          const searchRes = await fetch(
+            `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(
+              equipment.name
+            )}&srlimit=1&origin=*&format=json&formatversion=2`
+          );
+          if (searchRes.ok) {
+            const searchJson = (await searchRes.json()) as {
+              query?: { search?: { title: string }[] };
+            };
+            const topTitle = searchJson.query?.search?.[0]?.title;
+            if (topTitle) data = await fetchSummary(topTitle);
+          }
+        }
+
+        if (!cancelled && data) {
+          const imageUrl =
+            data.originalimage?.source ?? data.thumbnail?.source;
+          setLiveWiki({
+            id: equipment.id,
+            extract: data.extract,
+            imageUrl,
+            pageUrl: data.content_urls?.desktop?.page,
+            year: extractYearFromText(data.extract),
+          });
+        }
+      } catch {
+        // Offline or blocked: keep existing equipment metadata.
+      } finally {
+        if (!cancelled) setSettledId(equipment.id);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [equipment]);
+
   if (!equipment) return null;
+
+  const operators = countries
+    .map((c) => {
+      const match = c.inventory.find((item) => item.equipmentId === equipment.id);
+      return match ? { country: c, item: match } : null;
+    })
+    .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
+    .sort((a, b) => a.country.globalRank - b.country.globalRank);
+
+  const isLookingUp =
+    (!equipment.description || !equipment.imageUrl) &&
+    settledId !== equipment.id;
+
+  const activeWiki = liveWiki?.id === equipment.id ? liveWiki : null;
+  const resolvedImageUrl = upgradeImageWidth(
+    equipment.imageUrl || activeWiki?.imageUrl || '',
+    1280
+  );
+  const resolvedDescription =
+    equipment.description ?? activeWiki?.extract ?? equipment.summary;
+  const hasRatings = equipment.ratings.overall > 0;
+  const resolvedSpecs =
+    activeWiki?.year &&
+    !equipment.specs.some((s) => s.label === 'In Service / Built')
+      ? [...equipment.specs, { label: 'In Service / Built', value: activeWiki.year }]
+      : equipment.specs;
 
   const verdictColor =
     equipment.verdict === 'Excellent'
@@ -67,7 +183,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
           {/* Spacious Hero Photo */}
           <div className="relative h-60 sm:h-72 w-full overflow-hidden">
             <SafeImage
-              src={upgradeImageWidth(equipment.imageUrl)}
+              src={resolvedImageUrl}
               alt={equipment.name}
               className="w-full h-full object-cover"
             />
@@ -84,7 +200,9 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
             <div className="absolute bottom-5 left-6 right-6 flex items-end justify-between gap-4">
               <div>
                 <span className="inline-block px-3 py-1 rounded-full text-[11px] font-mono uppercase tracking-wider bg-indigo-500/35 text-indigo-100 border border-indigo-300/40 mb-2 backdrop-blur-md">
-                  {equipment.branch} · {equipment.role}
+                  {equipment.branch}
+                  {equipment.category ? ` · ${equipment.category}` : ''} ·{' '}
+                  {equipment.role}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white leading-tight">
                   {equipment.name}
@@ -153,16 +271,34 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
             </div>
 
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              {equipment.description ?? equipment.summary}
+              {resolvedDescription}
+              {isLookingUp && !equipment.description && (
+                <span className="ml-2 text-xs font-mono text-indigo-500">
+                  Looking up Wikipedia dossier...
+                </span>
+              )}
             </p>
 
-            {equipment.description && (
-              <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500 -mt-3">
-                {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
-              </p>
+            {(equipment.description || activeWiki?.extract) && (
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400 dark:text-slate-500 -mt-3">
+                <span>
+                  {equipment.name} · {equipment.role} · Source: Wikipedia (CC BY-SA)
+                </span>
+                {activeWiki?.pageUrl && (
+                  <a
+                    href={activeWiki.pageUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 text-indigo-500 hover:text-indigo-400"
+                  >
+                    Read on Wikipedia <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
+              </div>
             )}
 
-            {/* Tactical Telemetry: SVG Diamond Radar + 4-Axis Bars */}
+            {/* Tactical Telemetry: SVG Diamond Radar + 4-Axis Bars (only for rated platforms) */}
+            {hasRatings && (
             <div className="glass-card rounded-3xl p-5 sm:p-6">
               <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
                 Multi-Axis Capability Telemetry
@@ -297,22 +433,56 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                 </div>
               </div>
             </div>
+            )}
+
+            {/* Tracked Operators */}
+            {operators.length > 0 && (
+              <div className="glass-card rounded-3xl p-4 sm:p-5 space-y-3">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                  Known Operators ({operators.length} tracked nations)
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {operators.map(({ country, item }) => (
+                    <button
+                      key={country.id}
+                      type="button"
+                      onClick={() => onSelectCountry?.(country.id)}
+                      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.06] hover:bg-indigo-500/15 border border-white dark:border-white/10 text-xs transition cursor-pointer"
+                    >
+                      <Flag
+                        iso2={REGISTRY_BY_ID[country.id]?.iso2 ?? 'UN'}
+                        className="w-4 h-3 rounded-[2px]"
+                      />
+                      <span className="font-semibold text-slate-900 dark:text-white">
+                        {country.name}
+                      </span>
+                      <span className="text-[10px] font-mono text-emerald-600 dark:text-emerald-400">
+                        {item.quantity}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Key Specs */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              {equipment.specs.map((spec) => (
-                <div key={spec.label} className="glass-card rounded-2xl p-3.5">
-                  <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
-                    {spec.label}
-                  </p>
-                  <p className="text-xs sm:text-sm font-mono font-semibold text-slate-900 dark:text-white mt-1">
-                    {spec.value}
-                  </p>
-                </div>
-              ))}
-            </div>
+            {resolvedSpecs.length > 0 && (
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                {resolvedSpecs.map((spec) => (
+                  <div key={spec.label} className="glass-card rounded-2xl p-3.5">
+                    <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase">
+                      {spec.label}
+                    </p>
+                    <p className="text-xs sm:text-sm font-mono font-semibold text-slate-900 dark:text-white mt-1">
+                      {spec.value}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            )}
 
             {/* Strengths vs Weaknesses */}
+            {(equipment.strengths.length > 0 || hasRatings) && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="rounded-3xl bg-emerald-500/[0.08] border border-emerald-500/20 p-5 space-y-3">
                 <h4 className="text-xs font-mono uppercase tracking-wider text-emerald-700 dark:text-emerald-400 font-semibold flex items-center gap-1.5">
@@ -354,6 +524,7 @@ export const EquipmentModal: React.FC<EquipmentModalProps> = ({
                 </ul>
               </div>
             </div>
+            )}
           </div>
         </div>
       </div>

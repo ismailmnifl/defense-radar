@@ -5,7 +5,7 @@
   "region": "North America",
   "globalRank": 1,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/192d%20FW%20F-22%20Raptor.jpg?width=250",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
   "activePersonnel": "1,315,600",
   "activePersonnelNum": 1315600,
   "economy": {
@@ -675,7 +675,7 @@
       "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
     },
     {
-      "equipmentId": "eq-mil-mi-8-mi-17",
+      "equipmentId": "eq-mil-mi-8",
       "branch": "Air Force",
       "quantity": "10",
       "status": "Active",
@@ -734,13 +734,6 @@
       "equipmentId": "eq-mh-65e-dolphin",
       "branch": "Air Force",
       "quantity": "90",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-f-a-18c-hornet",
-      "branch": "Navy",
-      "quantity": "186",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
     },
@@ -878,7 +871,7 @@
       "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
     },
     {
-      "equipmentId": "eq-cq-24ak-max",
+      "equipmentId": "eq-cq-24a-k-max",
       "branch": "Navy",
       "quantity": "2",
       "status": "Active",
@@ -916,13 +909,6 @@
       "equipmentId": "eq-x2d",
       "branch": "Navy",
       "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
-    },
-    {
-      "equipmentId": "eq-f-a-18e-f-super-hornet",
-      "branch": "Navy",
-      "quantity": "549",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
     },
@@ -1074,6 +1060,188 @@
       "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
     },
     {
+      "equipmentId": "eq-uh-60a-l-blackhawk",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mh-60r-seahawk",
+      "branch": "Navy",
+      "quantity": "270",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mh-60s-seahawk",
+      "branch": "Navy",
+      "quantity": "256",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-th-67-creek",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-uh-72a-lakota",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-th-73a-thrasher",
+      "branch": "Navy",
+      "quantity": "59",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-p-3c-orion",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-np-3c-d-orion",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-p-8a-poseidon",
+      "branch": "Navy",
+      "quantity": "118",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-4c-triton",
+      "branch": "Navy",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-8c-fire-scout",
+      "branch": "Navy",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rq-21a-blackjack",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-25a-stingray",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-27b-scaneagle",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-6a-b-texan-ii",
+      "branch": "Navy",
+      "quantity": "294",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-34c-mentor",
+      "branch": "Navy",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-38-talon",
+      "branch": "Navy",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-44c-pegasus",
+      "branch": "Navy",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-45c-goshawk",
+      "branch": "Navy",
+      "quantity": "189",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-t-54a-marlin-ii",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-nu-1b-otter",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-u-6a-beaver",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-uv-18a-twin-otter",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cmv-22b-osprey",
+      "branch": "Navy",
+      "quantity": "41+6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-x-26a-frigate-glider",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-x-37b",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_United_States_military_aircraft)."
+    },
+    {
       "equipmentId": "eq-sig-sauer-m17",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -1214,7 +1382,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
     },
     {
-      "equipmentId": "eq-m110a1-sdmr-csass",
+      "equipmentId": "eq-m110a1-sdmr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1249,14 +1417,14 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
     },
     {
-      "equipmentId": "eq-mk-22-asr-psr",
+      "equipmentId": "eq-mk-22-asr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
     },
     {
-      "equipmentId": "eq-m82-m107-lrsr",
+      "equipmentId": "eq-m82",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1431,7 +1599,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
     },
     {
-      "equipmentId": "eq-lrhw-long-range-hypersonic-weapon",
+      "equipmentId": "eq-lrhw",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1614,7 +1782,7 @@
     },
     {
       "equipmentId": "eq-cougar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
@@ -2118,6 +2286,13 @@
     },
     {
       "equipmentId": "eq-next-generation-squad-weapon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
+    },
+    {
+      "equipmentId": "eq-integrated-visual-augmentation-system",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -3174,6 +3349,706 @@
       "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
     },
     {
+      "equipmentId": "eq-uss-new-orleans",
+      "branch": "Navy",
+      "quantity": "LPD-18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-new-york",
+      "branch": "Navy",
+      "quantity": "LPD-21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-nimitz",
+      "branch": "Navy",
+      "quantity": "CVN-68",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-nitze",
+      "branch": "Navy",
+      "quantity": "DDG-94",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-north-carolina",
+      "branch": "Navy",
+      "quantity": "SSN-777",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-north-dakota",
+      "branch": "Navy",
+      "quantity": "SSN-784",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-o-kane",
+      "branch": "Navy",
+      "quantity": "DDG-77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-oak-hill",
+      "branch": "Navy",
+      "quantity": "LSD-51",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-oakland",
+      "branch": "Navy",
+      "quantity": "LCS-24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ohio",
+      "branch": "Navy",
+      "quantity": "SSGN-726",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-omaha",
+      "branch": "Navy",
+      "quantity": "LCS-12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-oregon",
+      "branch": "Navy",
+      "quantity": "SSN-793",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-oscar-austin",
+      "branch": "Navy",
+      "quantity": "DDG-79",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pasadena",
+      "branch": "Navy",
+      "quantity": "SSN-752",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-patriot",
+      "branch": "Navy",
+      "quantity": "MCM-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-paul-hamilton",
+      "branch": "Navy",
+      "quantity": "DDG-60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-paul-ignatius",
+      "branch": "Navy",
+      "quantity": "DDG-117",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pearl-harbor",
+      "branch": "Navy",
+      "quantity": "LSD-52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pennsylvania",
+      "branch": "Navy",
+      "quantity": "SSBN-735",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pierre",
+      "branch": "Navy",
+      "quantity": "LCS-38",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pinckney",
+      "branch": "Navy",
+      "quantity": "DDG-91",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pioneer",
+      "branch": "Navy",
+      "quantity": "MCM-9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-porter",
+      "branch": "Navy",
+      "quantity": "DDG-78",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-portland",
+      "branch": "Navy",
+      "quantity": "LPD-27",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-preble",
+      "branch": "Navy",
+      "quantity": "DDG-88",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-princeton",
+      "branch": "Navy",
+      "quantity": "CG-59",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-pueblo",
+      "branch": "Navy",
+      "quantity": "AGER-2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-rafael-peralta",
+      "branch": "Navy",
+      "quantity": "DDG-115",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ralph-johnson",
+      "branch": "Navy",
+      "quantity": "DDG-114",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ramage",
+      "branch": "Navy",
+      "quantity": "DDG-61",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-rhode-island",
+      "branch": "Navy",
+      "quantity": "SSBN-740",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-richard-m-mccool-jr",
+      "branch": "Navy",
+      "quantity": "LPD-29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-robert-smalls",
+      "branch": "Navy",
+      "quantity": "CG-62",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ronald-reagan",
+      "branch": "Navy",
+      "quantity": "CVN-76",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-roosevelt",
+      "branch": "Navy",
+      "quantity": "DDG-80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ross",
+      "branch": "Navy",
+      "quantity": "DDG-71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-rushmore",
+      "branch": "Navy",
+      "quantity": "LSD-47",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-russell",
+      "branch": "Navy",
+      "quantity": "DDG-59",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-sampson",
+      "branch": "Navy",
+      "quantity": "DDG-102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-san-antonio",
+      "branch": "Navy",
+      "quantity": "LPD-17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-san-diego",
+      "branch": "Navy",
+      "quantity": "LPD-22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-santa-barbara",
+      "branch": "Navy",
+      "quantity": "LCS-32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-santa-fe",
+      "branch": "Navy",
+      "quantity": "SSN-763",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-savannah",
+      "branch": "Navy",
+      "quantity": "LCS-28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-scranton",
+      "branch": "Navy",
+      "quantity": "SSN-756",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-seawolf",
+      "branch": "Navy",
+      "quantity": "SSN-21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-shoup",
+      "branch": "Navy",
+      "quantity": "DDG-86",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-somerset",
+      "branch": "Navy",
+      "quantity": "LPD-25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-south-dakota",
+      "branch": "Navy",
+      "quantity": "SSN-790",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-springfield",
+      "branch": "Navy",
+      "quantity": "SSN-761",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-spruance",
+      "branch": "Navy",
+      "quantity": "DDG-111",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-st-louis",
+      "branch": "Navy",
+      "quantity": "LCS-19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-sterett",
+      "branch": "Navy",
+      "quantity": "DDG-104",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-stethem",
+      "branch": "Navy",
+      "quantity": "DDG-63",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-stockdale",
+      "branch": "Navy",
+      "quantity": "DDG-106",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-stout",
+      "branch": "Navy",
+      "quantity": "DDG-55",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-tennessee",
+      "branch": "Navy",
+      "quantity": "SSBN-734",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-texas",
+      "branch": "Navy",
+      "quantity": "SSN-775",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-ted-stevens",
+      "branch": "Navy",
+      "quantity": "DDG-128",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-the-sullivans",
+      "branch": "Navy",
+      "quantity": "DDG-68",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-theodore-roosevelt",
+      "branch": "Navy",
+      "quantity": "CVN-71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-thomas-hudner",
+      "branch": "Navy",
+      "quantity": "DDG-116",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-toledo",
+      "branch": "Navy",
+      "quantity": "SSN-769",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-tortuga",
+      "branch": "Navy",
+      "quantity": "LSD-46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-tripoli",
+      "branch": "Navy",
+      "quantity": "LHA-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-truxtun",
+      "branch": "Navy",
+      "quantity": "DDG-103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-tucson",
+      "branch": "Navy",
+      "quantity": "SSN-770",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-tulsa",
+      "branch": "Navy",
+      "quantity": "LCS-16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-vermont",
+      "branch": "Navy",
+      "quantity": "SSN-792",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-virginia",
+      "branch": "Navy",
+      "quantity": "SSN-774",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-warrior",
+      "branch": "Navy",
+      "quantity": "MCM-10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-washington",
+      "branch": "Navy",
+      "quantity": "SSN-787",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-wasp",
+      "branch": "Navy",
+      "quantity": "LHD-1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-wayne-e-meyer",
+      "branch": "Navy",
+      "quantity": "DDG-108",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-west-virginia",
+      "branch": "Navy",
+      "quantity": "SSBN-736",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-william-p-lawrence",
+      "branch": "Navy",
+      "quantity": "DDG-110",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-winston-s-churchill",
+      "branch": "Navy",
+      "quantity": "DDG-81",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-wichita",
+      "branch": "Navy",
+      "quantity": "LCS-13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-wyoming",
+      "branch": "Navy",
+      "quantity": "SSBN-742",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-uss-zumwalt",
+      "branch": "Navy",
+      "quantity": "DDG-1000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-1st-lt-jack-lummus",
+      "branch": "Navy",
+      "quantity": "T-AK-3011",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-able",
+      "branch": "Navy",
+      "quantity": "T-AGOS-20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-alan-shepard",
+      "branch": "Navy",
+      "quantity": "T-AKE-3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-amelia-earhart",
+      "branch": "Navy",
+      "quantity": "T-AKE-6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-apalachicola",
+      "branch": "Navy",
+      "quantity": "T-EPF-13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-arctic",
+      "branch": "Navy",
+      "quantity": "T-AOE-8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-arrowhead",
+      "branch": "Navy",
+      "quantity": "T-AGSE-4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-black-powder",
+      "branch": "Navy",
+      "quantity": "T-AGSE-1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-bowditch",
+      "branch": "Navy",
+      "quantity": "T-AGS-62",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-bruce-c-heezen",
+      "branch": "Navy",
+      "quantity": "T-AGS-64",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-brunswick",
+      "branch": "Navy",
+      "quantity": "T-EPF-6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-burlington",
+      "branch": "Navy",
+      "quantity": "T-EPF-10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-carl-brashear",
+      "branch": "Navy",
+      "quantity": "T-AKE-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-carson-city",
+      "branch": "Navy",
+      "quantity": "T-EPF-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-catawba",
+      "branch": "Navy",
+      "quantity": "T-ATF-168",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-cesar-chavez",
+      "branch": "Navy",
+      "quantity": "T-AKE-14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-charles-drew",
+      "branch": "Navy",
+      "quantity": "T-AKE-10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-city-of-bismarck",
+      "branch": "Navy",
+      "quantity": "T-EPF-9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-cody",
+      "branch": "Navy",
+      "quantity": "T-EPF-14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
+      "equipmentId": "eq-usns-comfort",
+      "branch": "Navy",
+      "quantity": "T-AH-20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_current_ships_of_the_United_States_Navy)."
+    },
+    {
       "equipmentId": "eq-acv",
       "branch": "Navy",
       "quantity": "352 ACV-P 29 ACV-C",
@@ -3338,33 +4213,33 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 34
+      "share": 32
     },
     {
       "country": "Boeing",
-      "share": 7
+      "share": 8
     },
     {
       "country": "Lockheed Martin",
-      "share": 6
+      "share": 5
     },
     {
-      "country": "Gulfstream",
+      "country": "Beechcraft",
       "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 51
     }
   ],
   "rightTrack": {
     "score": 87,
     "status": "On Track",
-    "modernization": 89,
+    "modernization": 92,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 77,
-    "analysis": "Algorithmic baseline from open-source data: 473 catalogued systems from 70 supplier nations, defence spending 3.1% of GDP (~$954.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 598 catalogued systems from 72 supplier nations, defence spending 3.1% of GDP (~$954.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -3429,7 +4304,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

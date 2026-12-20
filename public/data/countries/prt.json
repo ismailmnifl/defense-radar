@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 38,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/N990MM%20Dassault%20Breguet%20Falcon%2050%20FA50%20(18698869395).jpg?width=250",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
   "activePersonnel": "26,050",
   "activePersonnelNum": 26050,
   "economy": {
@@ -1062,14 +1062,462 @@
       "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
     },
     {
-      "equipmentId": "eq-scssoldier-combat-system",
+      "equipmentId": "eq-agustawestland-super-lynx-mk-95a",
+      "branch": "Air Force",
+      "quantity": "1993",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-tekever-ar3",
+      "branch": "Air Force",
+      "quantity": "2015",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-uavision-ogassa-ogs42-v",
+      "branch": "Air Force",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beyond-vision-vtone",
+      "branch": "Air Force",
+      "quantity": "2023",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beyond-vision-heifu",
+      "branch": "Air Force",
+      "quantity": "2023",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-autel-evo-ii-dual-640t-enterprise-v2",
+      "branch": "Air Force",
+      "quantity": "2023",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-20-puma",
+      "branch": "Air Force",
+      "quantity": "2024",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-maurice-farman-type-1911-1912",
+      "branch": "Air Force",
+      "quantity": "1912",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-deperdussin-type-b",
+      "branch": "Air Force",
+      "quantity": "1912",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-maurice-farman-mf-11",
+      "branch": "Air Force",
+      "quantity": "1912",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-farman-f-40",
+      "branch": "Air Force",
+      "quantity": "1916",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-h",
+      "branch": "Air Force",
+      "quantity": "1916",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-caudron-g-iii",
+      "branch": "Air Force",
+      "quantity": "1916",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-nieuport-ni-83",
+      "branch": "Air Force",
+      "quantity": "1917",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-caudron-g-iv",
+      "branch": "Air Force",
+      "quantity": "1918",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-breguet-14-a-2",
+      "branch": "Air Force",
+      "quantity": "1919",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-breguet-14-t-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-spad-s-vii-c-1",
+      "branch": "Air Force",
+      "quantity": "1919",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-martinsyde-f-4-buzzard",
+      "branch": "Air Force",
+      "quantity": "1919",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-nieuport-ni-21",
+      "branch": "Air Force",
+      "quantity": "1920",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-nieuport-ni-80",
+      "branch": "Air Force",
+      "quantity": "1920",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-breguet-16-bn-2",
+      "branch": "Air Force",
+      "quantity": "1921",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-vickers-valparaiso-ii",
+      "branch": "Air Force",
+      "quantity": "1923",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-vickers-valparaiso-i",
+      "branch": "Air Force",
+      "quantity": "1924",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-caudron-c-59",
+      "branch": "Air Force",
+      "quantity": "1924",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-fairey-iiid",
+      "branch": "Air Force",
+      "quantity": "1924",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-avro-548-ax-airdisco",
+      "branch": "Air Force",
+      "quantity": "1924",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-dornier-wal",
+      "branch": "Air Force",
+      "quantity": "1927",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-potez-25-bidon",
+      "branch": "Air Force",
+      "quantity": "1928",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-potez-25-a-2",
+      "branch": "Air Force",
+      "quantity": "1931",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-junkers-w-34l",
+      "branch": "Air Force",
+      "quantity": "1928",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-farman-f-191",
+      "branch": "Air Force",
+      "quantity": "1929",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-ms-130",
+      "branch": "Air Force",
+      "quantity": "1931",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-ms-133",
+      "branch": "Air Force",
+      "quantity": "1931",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-ms-233",
+      "branch": "Air Force",
+      "quantity": "1931",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-junkers-a50ce-junior",
+      "branch": "Air Force",
+      "quantity": "1931",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-vickers-valparaiso-iii",
+      "branch": "Air Force",
+      "quantity": "1933",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dh-85-leopard-moth",
+      "branch": "Air Force",
+      "quantity": "1934",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-avro-631-cadet",
+      "branch": "Air Force",
+      "quantity": "1934",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-caproni-ca-100-caproncino",
+      "branch": "Air Force",
+      "quantity": "1934",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-caproni-ca-113-farfalla",
+      "branch": "Air Force",
+      "quantity": "1934",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-fury-i",
+      "branch": "Air Force",
+      "quantity": "1934",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-avro-626-tutor",
+      "branch": "Air Force",
+      "quantity": "1936",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dh-84-dragon",
+      "branch": "Air Force",
+      "quantity": "1937",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-hind",
+      "branch": "Air Force",
+      "quantity": "1937",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dh-88-comet",
+      "branch": "Air Force",
+      "quantity": "1937",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-junkers-ju-86k-7",
+      "branch": "Air Force",
+      "quantity": "1938",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-gloster-gladiator-ii",
+      "branch": "Air Force",
+      "quantity": "1938",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-breda-ba-65bis",
+      "branch": "Air Force",
+      "quantity": "1939",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-75a-4-mohawk",
+      "branch": "Air Force",
+      "quantity": "1941",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-38f-lightning",
+      "branch": "Air Force",
+      "quantity": "1942",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-supermarine-spitfire-i",
+      "branch": "Air Force",
+      "quantity": "1942",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bell-p-400-airacobra",
+      "branch": "Air Force",
+      "quantity": "1942",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bell-p-39l-airacobra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-consolidated-b-24-pb4y-1-liberator",
+      "branch": "Air Force",
+      "quantity": "1943",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-hornet-moth",
+      "branch": "Air Force",
+      "quantity": "1943",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-blenheim-iv",
+      "branch": "Air Force",
+      "quantity": "1943",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-blenheim-v",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-hudson-iii-vi",
+      "branch": "Air Force",
+      "quantity": "1943",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-westland-lysander-iiia",
+      "branch": "Air Force",
+      "quantity": "1943",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-vickers-wellington-x",
+      "branch": "Air Force",
+      "quantity": "1943",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-bonanza",
+      "branch": "Air Force",
+      "quantity": "1947",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-at-6a-texan",
+      "branch": "Air Force",
+      "quantity": "1947",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-douglas-sc-54-hc-54-searchmaster",
+      "branch": "Air Force",
+      "quantity": "1947",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of the Portuguese Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-scs-soldier-combat-system",
       "branch": "Ground Troops",
       "quantity": "> 12,000",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-pasgtpersonnel-armor-system-for-ground-troops",
+      "equipmentId": "eq-pasgt-personnel-armor-system-for-ground-troops",
       "branch": "Ground Troops",
       "quantity": "> 30,000",
       "status": "Active",
@@ -1153,7 +1601,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-galaxy-s20-te-atakandroid-tactical-assault-kit",
+      "equipmentId": "eq-galaxy-s20-te-atak-android-tactical-assault-kit",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1377,7 +1825,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-an-peq-16b-mipimmini-integrated-pointing-illumination-module",
+      "equipmentId": "eq-an-peq-16b-mipim-mini-integrated-pointing-illumination-modul",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1531,7 +1979,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-an-tpq-36-firefinder-hmmwv-m1097a2",
+      "equipmentId": "eq-an-tpq-36-firefinder",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1545,7 +1993,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-raytheon-afatdsadvanced-field-artillery-tactical-data-system",
+      "equipmentId": "eq-raytheon-afatds-advanced-field-artillery-tactical-data-syste",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1587,7 +2035,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-pandur-ii-atgmanti-tank-guided-missile",
+      "equipmentId": "eq-pandur-ii-atgm-anti-tank-guided-missile",
       "branch": "Ground Troops",
       "quantity": "5",
       "status": "Active",
@@ -1601,7 +2049,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-m113a1-m113a2",
+      "equipmentId": "eq-m113a1",
       "branch": "Ground Troops",
       "quantity": "145",
       "status": "Active",
@@ -1615,7 +2063,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-pandur-ii-recreconnaissance",
+      "equipmentId": "eq-pandur-ii-rec-reconnaissance",
       "branch": "Ground Troops",
       "quantity": "4",
       "status": "Active",
@@ -1664,14 +2112,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-pandur-ii-cpvcommand-post-vehicle",
+      "equipmentId": "eq-pandur-ii-cpv-command-post-vehicle",
       "branch": "Ground Troops",
       "quantity": "16",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-pandur-ii-cvcommunications-vehicle",
+      "equipmentId": "eq-pandur-ii-cv-communications-vehicle",
       "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
@@ -1685,7 +2133,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-pandur-ii-mev-ambmedevac-ambulance",
+      "equipmentId": "eq-pandur-ii-mev-amb-medevac-ambulance",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
@@ -1762,7 +2210,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     },
     {
-      "equipmentId": "eq-q-150d-es",
+      "equipmentId": "eq-q-150d",
       "branch": "Ground Troops",
       "quantity": "10",
       "status": "Active",
@@ -1802,42 +2250,987 @@
       "quantity": "23",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-40-12",
+      "branch": "Ground Troops",
+      "quantity": "~ 120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-40-10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-unimog-1100",
+      "branch": "Ground Troops",
+      "quantity": "~ 10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-unimog-1300l",
+      "branch": "Ground Troops",
+      "quantity": "~ 200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-unimog-1750l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-man-10-224",
+      "branch": "Ground Troops",
+      "quantity": "~ 50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rmmv-tgs-18-440-bb-ch",
+      "branch": "Ground Troops",
+      "quantity": "31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-4-4-armoured-communications-truck",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rmmv-tgs-26-440-bb-ch",
+      "branch": "Ground Troops",
+      "quantity": "77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-6-6-armoured-truck",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-daf-ya-4440d",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-90-17",
+      "branch": "Ground Troops",
+      "quantity": "~ 70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-renault-kerax",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-eurocargo-65e12",
+      "branch": "Ground Troops",
+      "quantity": "~ 20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-man-kat1",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-atego-715",
+      "branch": "Ground Troops",
+      "quantity": "~ 80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-1013-1213-1217-1222",
+      "branch": "Ground Troops",
+      "quantity": "~ 40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sk-2024",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-scania-p114-cb-hz340",
+      "branch": "Ground Troops",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-fmx-420",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-fmx-540",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-fh-12-380",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-daf-cf-85-460",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-stralis-np-350",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-man-33-362-dfgt",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rmmv-tgx-18-420",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-actros-2041",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-actros-1840",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-m969",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-plataforma-semi-reboque",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-manitou-mht-10180",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-manitou-mvt-660",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-manitou-1340-slt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-komatsu-fd150",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-manitou-mz50-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-manitou-me420",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-m60a1-avlb",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-m88a1",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-m88a2g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-m578",
+      "branch": "Ground Troops",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-pandur-ii-rv-recovery-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-gdels-ribbon-bridge",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-bailey-m2-ds",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-14-5-meter-treadway-bridge",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-fmx-380",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-m816-wrecker",
+      "branch": "Ground Troops",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-sibcra",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-spir-id",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-bertin-environics-chemprox",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-telerob-teodor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-scopex-avenger-2-0",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-nexter-nerva-xx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-qinetiq-dragon-runner-20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-grove-at400",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-john-deere-5r",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-new-holland",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-komatsu-d65ex-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-d6h",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-d5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-komatsu-pc350-nlc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-ec-220e",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-hitachi-22u",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-kato-hd27",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-110w",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-komatsu-wb-93r",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-hidromek-k4-102b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mst",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-3-cx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-1-cx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-938g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-4400",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-l90d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-l90h",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-hamm-3000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-a25g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-champion-g710-g720",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-120",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-k-rcher-mfk-2-96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-sert-cr-500l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-pcm-300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-arpa",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rd-3000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-ambienti-d-interni",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-l-e-m-s-r-l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-zeppelin-mobile-systeme-hospital",
+      "branch": "Ground Troops",
+      "quantity": "1 field hospital",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-volkswagen-crafter",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sprinter-w903",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-efaflu-bombas-e-ventiladores",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-bms-c2-battlefield-management-system-command-and-control",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-sic-t-tactical-information-and-communications-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-4g-5g-tactical-mobile-network",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-starlink",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-eid-twh-104r4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-eid-prc-525",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rohde-schwarz-soveron-hr5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rohde-schwarz-soveron-vr5000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-thales-an-prc-148-jem",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-eid-icc-201",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-eid-icc-251",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-eid-icc-401-ip",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-marwin-bw12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-an-ppq-2-pstar-portable-search-and-target-acquisition-radar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-thales-ground-master-200",
+      "branch": "Ground Troops",
+      "quantity": "1 + 1 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger",
+      "branch": "Ground Troops",
+      "quantity": "40(launchers)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-mk-20-rh-202",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-swatter-portable-gun",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-jupiterdynamic-ugv",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-modular-x",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-vigilant",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-unitree-robotics-go2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-uvision-hero-30",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-geprc-vapor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-11-raven",
+      "branch": "Air Force",
+      "quantity": "12 systems36 aircraft",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-skydio-x10d",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-parrot-anafi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-strike-1-0",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-ads-fura-bardos",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-ads-a-or",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-sky-hero-loki-mk2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-myflydream-nimbus-tricopter-1800",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-autel-dragonfish",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-dji-matrice-300-rtk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-dji-avata-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-iflight-protek35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-uavision-elanus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-beyond-vision-bvq407",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-beyond-vision-bvq418",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-raven",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-griffon-aerospace-mqm-170-outlaw",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-ads-garajau",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-sensefly-ebee-x",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-dji-flycart-30",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-dji-agras-t50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-mercury-500",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
+    },
+    {
+      "equipmentId": "eq-vanguard-marine",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Portuguese Army)."
     }
   ],
   "suppliers": [
     {
-      "country": "USA",
-      "share": 19
-    },
-    {
       "country": "United States",
-      "share": 13
+      "share": 12
     },
     {
-      "country": "UK",
+      "country": "USA",
       "share": 11
     },
     {
-      "country": "Germany",
-      "share": 7
+      "country": "France",
+      "share": 11
+    },
+    {
+      "country": "UK",
+      "share": 10
     },
     {
       "country": "Other suppliers",
-      "share": 50
+      "share": 56
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 78,
     "status": "On Track",
-    "modernization": 80,
+    "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 255 catalogued systems from 53 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 454 catalogued systems from 72 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

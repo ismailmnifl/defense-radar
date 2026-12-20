@@ -5,7 +5,7 @@
   "region": "North Africa",
   "globalRank": 27,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/T-90Algeria.jpg/500px-T-90Algeria.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sukhoi_Su-30SM_in_flight_2014.jpg/1280px-Sukhoi_Su-30SM_in_flight_2014.jpg",
   "activePersonnel": "139,000",
   "activePersonnelNum": 139000,
   "economy": {
@@ -1088,7 +1088,7 @@
       "note": "Synced from Wikipedia (Algerian Air Force)."
     },
     {
-      "equipmentId": "eq-advanced-trainer-light-attack-aircraft",
+      "equipmentId": "eq-advanced-trainer",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -1354,7 +1354,7 @@
       "note": "Synced from Wikipedia (Algerian National Navy)."
     },
     {
-      "equipmentId": "eq-kebir-patrol-boat-fr",
+      "equipmentId": "eq-kebir-patrol-boat",
       "branch": "Navy",
       "quantity": "14",
       "status": "Active",
@@ -1368,7 +1368,7 @@
       "note": "Synced from Wikipedia (Algerian National Navy)."
     },
     {
-      "equipmentId": "eq-alusafe-2000-es",
+      "equipmentId": "eq-alusafe-2000",
       "branch": "Navy",
       "quantity": "12",
       "status": "Active",
@@ -1434,11 +1434,11 @@
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 25
+      "share": 23
     },
     {
       "country": "Russia",
-      "share": 13
+      "share": 15
     },
     {
       "country": "China",
@@ -1460,11 +1460,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 56 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 58 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

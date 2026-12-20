@@ -5,7 +5,7 @@
   "region": "Western Europe",
   "globalRank": 34,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F-35%20at%20Edwards.jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
   "activePersonnel": "33,650",
   "activePersonnelNum": 33650,
   "economy": {
@@ -32,14 +32,14 @@
     },
     {
       "equipmentId": "eq-f-35-lightning-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "52 (+ 5 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-saab-globaleye",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "0",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
@@ -53,14 +53,14 @@
     },
     {
       "equipmentId": "eq-c-130-hercules",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-c-130h-30",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
@@ -102,35 +102,35 @@
     },
     {
       "equipmentId": "eq-as532-cougar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "12",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-h225m-caracal",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "0 (+ 12 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-pilatus-pc-7",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "13",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-pc-7-mkx",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
     },
     {
       "equipmentId": "eq-mq-9a-reaper",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (Royal Netherlands Air and Space Force)."
@@ -269,42 +269,42 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-alkmaar-tripartite-minehunter",
+      "equipmentId": "eq-alkmaar",
       "branch": "Navy",
       "quantity": "3",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-zierikzee-nl",
+      "equipmentId": "eq-zierikzee",
       "branch": "Navy",
       "quantity": "M862",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-willemstad-nl",
+      "equipmentId": "eq-willemstad",
       "branch": "Navy",
       "quantity": "M864",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frisc-bc-nl",
+      "equipmentId": "eq-frisc-bc",
       "branch": "Navy",
       "quantity": "19",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frisc-rc-nl",
+      "equipmentId": "eq-frisc-rc",
       "branch": "Navy",
       "quantity": "17",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frisc-sc-nl",
+      "equipmentId": "eq-frisc-sc",
       "branch": "Navy",
       "quantity": "12",
       "status": "Active",
@@ -563,14 +563,14 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-terschelling-nl",
+      "equipmentId": "eq-terschelling",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-frans-naerebout-nl",
+      "equipmentId": "eq-frans-naerebout",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -626,7 +626,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-arie-visser-nl",
+      "equipmentId": "eq-arie-visser",
       "branch": "Navy",
       "quantity": "10",
       "status": "Active",
@@ -650,13 +650,6 @@
       "equipmentId": "eq-koopmansdank",
       "branch": "Navy",
       "quantity": "Jan 2001",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
-    },
-    {
-      "equipmentId": "eq-arie-visser",
-      "branch": "Navy",
-      "quantity": "Jan 1999",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
@@ -696,7 +689,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-johannes-frederik-nl",
+      "equipmentId": "eq-johannes-frederik",
       "branch": "Navy",
       "quantity": "5",
       "status": "Active",
@@ -731,14 +724,14 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-damen-sar-1906-de",
+      "equipmentId": "eq-damen-sar-1906",
       "branch": "Navy",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-valentijn-de",
+      "equipmentId": "eq-valentijn",
       "branch": "Navy",
       "quantity": "10",
       "status": "Active",
@@ -808,7 +801,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-valentijn-2000-de",
+      "equipmentId": "eq-valentijn-2000",
       "branch": "Navy",
       "quantity": "7",
       "status": "Active",
@@ -878,7 +871,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-nikolaas-i-nl",
+      "equipmentId": "eq-nikolaas-i",
       "branch": "Navy",
       "quantity": "8",
       "status": "Active",
@@ -934,7 +927,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-nikolaas-ii-nl",
+      "equipmentId": "eq-nikolaas-ii",
       "branch": "Navy",
       "quantity": "9",
       "status": "Active",
@@ -997,7 +990,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-atlantic-75-nl",
+      "equipmentId": "eq-atlantic-75",
       "branch": "Navy",
       "quantity": "19",
       "status": "Active",
@@ -1123,7 +1116,7 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-float-500-nl",
+      "equipmentId": "eq-float-500",
       "branch": "Navy",
       "quantity": "6",
       "status": "Active",
@@ -1193,21 +1186,133 @@
       "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-m19-nfp-multitone",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-aswf-anti-submarine-warfare-frigate",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-m19-nfp-green",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-lac",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
     },
     {
-      "equipmentId": "eq-m19-nfp-tan",
+      "equipmentId": "eq-lcm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vlissingen-city",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-scheveningen",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ijmuiden",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-harlingen",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-delfzijl",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-schiedam",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-usv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ffi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-eurotugs-3010",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-stan-patrols-5009",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-interceptor-1102",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-future-air-defender",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ats-programme-amfibische-transport-schip",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-auxiliary-ship-replacement-programme-offshore",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-auxiliary-ship-replacement-programme-coastal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Royal Netherlands Navy ships)."
+    },
+    {
+      "equipmentId": "eq-m19-nfp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1492,12 +1597,411 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-dynamit-nobel-defence-dynarange",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-fn-fcu-mk3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-compm4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-compm2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-aimpoint-3-mag",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-schmidt-bender-3-12-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-schmidt-bender-5-25-56-pmii-lp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-munos-ws-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-knights-an-pvs26-lrlp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-flir-sniper",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-lm-d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-llm01",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-tl-missionlight",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-b-t-vertical-grip-and-tripod",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-xact-nv32-micro",
+      "branch": "Ground Troops",
+      "quantity": "4,300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-thales-lf28a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-moskito-ti",
+      "branch": "Ground Troops",
+      "quantity": "980",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-jim-compact",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-safran-vectronix-sterna",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-leica-vector-21b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-swarovski",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-2a6ma2",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-cv9035nl-mk-iiic",
+      "branch": "Ground Troops",
+      "quantity": "128",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-boxer",
+      "branch": "Ground Troops",
+      "quantity": "200 (+106 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-bushmaster",
+      "branch": "Ground Troops",
+      "quantity": "102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-manticore",
+      "branch": "Ground Troops",
+      "quantity": "200 (delivered as of October 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-fennek",
+      "branch": "Ground Troops",
+      "quantity": "345",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-tpz-fuchs",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-defenture-vector",
+      "branch": "Ground Troops",
+      "quantity": "116",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-caracal",
+      "branch": "Air Force",
+      "quantity": "Few (total 504 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-g280-cdi",
+      "branch": "Ground Troops",
+      "quantity": "140",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-mrzr-d4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-g-g350d",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-volkswagen-amarok",
+      "branch": "Ground Troops",
+      "quantity": "1,667",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-g290gd-wolf",
+      "branch": "Ground Troops",
+      "quantity": "~1,700",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-land-cruiser",
+      "branch": "Ground Troops",
+      "quantity": "~120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-luchtmobiel-speciaal-voertuig",
+      "branch": "Ground Troops",
+      "quantity": "122",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-defenture-mdq",
+      "branch": "Ground Troops",
+      "quantity": "~275 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-suzuki-king-quad-750-axi-4-4",
+      "branch": "Ground Troops",
+      "quantity": "~50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-ktm-lc4",
+      "branch": "Ground Troops",
+      "quantity": "~100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-ktm-350-exc-f",
+      "branch": "Ground Troops",
+      "quantity": "~100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-milrem-themis",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-puls",
+      "branch": "Ground Troops",
+      "quantity": "4 (delivered as of February 20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-pantserhouwitser-2000nl",
+      "branch": "Ground Troops",
+      "quantity": "46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-25-pounder",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-hirtenberger-m6-c-640-mk-1",
+      "branch": "Ground Troops",
+      "quantity": "155",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-hirtenberger-m8-r-1365",
+      "branch": "Ground Troops",
+      "quantity": "122",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-l16a2",
+      "branch": "Ground Troops",
+      "quantity": "63",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-mo-120-hb",
+      "branch": "Ground Troops",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-bergepanzer-b-ffel-3",
+      "branch": "Ground Troops",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-ypr-806-prbrg",
+      "branch": "Ground Troops",
+      "quantity": "~60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-daf-ybb-95-480",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-daf-ybz-3300",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-g-ltm-1090-4-2",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-ltm-1055-3-2",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-van-bouwel-spidercrane",
+      "branch": "Ground Troops",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
+    },
+    {
+      "equipmentId": "eq-aev-3-kodiak",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Netherlands Army)."
     }
   ],
   "suppliers": [
     {
       "country": "Netherlands",
-      "share": 33
+      "share": 28
     },
     {
       "country": "United States",
@@ -1505,29 +2009,29 @@
     },
     {
       "country": "Germany",
-      "share": 4
+      "share": 7
     },
     {
-      "country": "–",
+      "country": "France",
       "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 52
+      "share": 54
     }
   ],
   "rightTrack": {
-    "score": 86,
+    "score": 87,
     "status": "On Track",
-    "modernization": 77,
+    "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 210 catalogued systems from 61 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 282 catalogued systems from 82 supplier nations, defence spending 2.2% of GDP (~$28.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

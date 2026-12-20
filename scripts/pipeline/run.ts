@@ -7,6 +7,7 @@ import {
 import {
   collectCountryEquipment,
   fetchArticleExtracts,
+  fetchPageImages,
   type WikiEquipmentRow,
 } from './wikipedia';
 import { fetchCountryStats, type CountryStats } from './wikiStats';
@@ -130,41 +131,40 @@ function dealsFromRadar(countryId: string, items: RadarNewsItem[]) {
     }));
 }
 
-/** Pick the hero banner image: explicit flagship first, then category weight. */
-const HERO_CATEGORY_WEIGHT: Record<string, number> = {
-  'Combat Aircraft': 100,
-  Naval: 95,
-  Helicopters: 80,
-  Armor: 70,
-  Missiles: 65,
-  'Air Defense': 60,
-  Drones: 55,
-  Artillery: 50,
-  Support: 20,
-  'Small Arms': 10,
-};
+import { CATEGORY_PRIORITY } from '../../src/lib/categories';
 
 function pickHeroImage(
   countryId: string,
   inventory: GeneratedInventory[],
   catalog: Map<string, GeneratedEquipment>
 ): string {
-  const candidates = inventory
+  const allCandidates = inventory
     .map((entry) => catalog.get(entry.equipmentId))
     .filter((entry): entry is GeneratedEquipment => Boolean(entry?.imageUrl));
-  if (candidates.length === 0) return '';
+  if (allCandidates.length === 0) return '';
+
+  // Never use a rifle/pistol/truck as the country's hero banner if any
+  // combat platform (aircraft, warship, tank, air defense, etc.) has an image.
+  const combatCandidates = allCandidates.filter(
+    (entry) =>
+      entry.category !== 'Small Arms' && entry.category !== 'Support & Logistics'
+  );
+  const candidates =
+    combatCandidates.length > 0 ? combatCandidates : allCandidates;
 
   const flagship = FLAGSHIP_MATCHERS[countryId];
   if (flagship) {
-    const match = candidates.find((entry) => flagship.test(entry.name));
-    if (match?.imageUrl) return match.imageUrl;
+    for (const pattern of flagship) {
+      const match = candidates.find((entry) => pattern.test(entry.name));
+      if (match?.imageUrl) return match.imageUrl;
+    }
   }
 
   const best = candidates
     .map((entry) => ({
       entry,
       score:
-        (HERO_CATEGORY_WEIGHT[entry.category] ?? 30) +
+        (CATEGORY_PRIORITY[entry.category] ?? 30) +
         (/(f-35|f-22|su-57|j-20|rafale|typhoon|f-15|f-16|gripen|carrier|destroyer|frigate|submarine|abrams|leopard|\bk2\b|t-90|s-400|patriot|himars)/i.test(
           entry.name
         )
@@ -290,7 +290,34 @@ async function main() {
   }
   console.log(`  ${describedCount}/${equipmentCatalog.size} descriptions`);
 
-  // 3c) Enrich missing images from Wikidata/Commons (cached across runs)
+  // 3c) Enrich missing images from Wikipedia pageimages (batched 50/req),
+  // then Wikidata/Commons (cached across runs)
+  console.log('→ Wikipedia pageimages...');
+  const missingImageTitles = new Map<string, string>();
+  for (const entry of equipmentCatalog.values()) {
+    if (!entry.imageUrl) {
+      missingImageTitles.set(
+        entry.id,
+        titleByEquipment.get(entry.id) ?? entry.name
+      );
+    }
+  }
+  const pageImages = await fetchPageImages([
+    ...new Set(missingImageTitles.values()),
+  ]);
+  let pageImageCount = 0;
+  for (const entry of equipmentCatalog.values()) {
+    if (!entry.imageUrl) {
+      const title = missingImageTitles.get(entry.id);
+      const src = title ? pageImages.get(title) : undefined;
+      if (src) {
+        entry.imageUrl = src;
+        pageImageCount++;
+      }
+    }
+  }
+  console.log(`  ${pageImageCount} images added via pageimages`);
+
   console.log('→ Wikidata/Commons image enrichment...');
   const cacheDir = path.resolve('scripts/pipeline/cache');
   const cachePath = path.join(cacheDir, 'wikidata-images.json');
@@ -303,7 +330,7 @@ async function main() {
   const imageLimitArg = args.find((arg) => arg.startsWith('--image-limit='));
   const imageLimit = imageLimitArg
     ? Number(imageLimitArg.split('=')[1]) || 0
-    : 150;
+    : 300;
   const { images, cache } = await enrichMissingImages(
     [...equipmentCatalog.values()].map((entry) => ({
       id: entry.id,

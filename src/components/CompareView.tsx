@@ -8,9 +8,10 @@ import {
   Check,
   Users,
 } from 'lucide-react';
-import type { CountryDossier, Equipment } from '../types/defense';
+import type { CountryDossier, Equipment, EquipmentCategory } from '../types/defense';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { Flag } from './Flag';
+import { equipmentPriority, groupForEquipment } from '../lib/categories';
 
 interface CompareViewProps {
   countries: CountryDossier[];
@@ -167,9 +168,12 @@ export const CompareView: React.FC<CompareViewProps> = ({
   equipmentList,
   onSelectEquipment,
 }) => {
-  const [mode, setMode] = useState<'countries' | 'coalition' | 'equipment'>(
-    'countries'
-  );
+  const [mode, setMode] = useState<
+    'countries' | 'coalition' | 'equipment' | 'rankings'
+  >('countries');
+  const [rankingDomain, setRankingDomain] = useState<
+    'overall' | 'air' | 'navy' | 'land' | 'airdef' | 'drones' | 'budget'
+  >('overall');
   const [countryAId, setCountryAId] = useState<string>(countries[0]?.id ?? '');
   const [countryBId, setCountryBId] = useState<string>(
     countries[3]?.id ?? countries[1]?.id ?? ''
@@ -191,13 +195,15 @@ export const CompareView: React.FC<CompareViewProps> = ({
     flagIso2: REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN',
   }));
 
-  const equipmentOptions: DropdownOption[] = equipmentList.map((eq) => ({
-    id: eq.id,
-    label: eq.name,
-    sublabel: `${eq.branch} · ${eq.manufacturer} · ${
-      eq.ratings.overall > 0 ? `${eq.ratings.overall.toFixed(1)}/10` : 'Unrated'
-    }`,
-  }));
+  const equipmentOptions: DropdownOption[] = [...equipmentList]
+    .sort((a, b) => equipmentPriority(b) - equipmentPriority(a))
+    .map((eq) => ({
+      id: eq.id,
+      label: eq.name,
+      sublabel: `${eq.category ?? eq.branch} · ${eq.role} · ${
+        eq.ratings.overall > 0 ? `${eq.ratings.overall.toFixed(1)}/10` : 'Unrated'
+      }`,
+    }));
 
   const toggleCoalitionMember = (
     list: string[],
@@ -233,6 +239,61 @@ export const CompareView: React.FC<CompareViewProps> = ({
     );
     return { members, totalBudget, totalTroops, avgTrack, totalSystems };
   };
+
+  const equipById = React.useMemo(
+    () => new Map(equipmentList.map((e) => [e.id, e])),
+    [equipmentList]
+  );
+
+  const domainCounts = (country: CountryDossier) => {
+    let air = 0;
+    let navy = 0;
+    let land = 0;
+    let airDef = 0;
+    let drones = 0;
+    let fighters = 0;
+    let tanks = 0;
+    const isCat = (cat: EquipmentCategory | undefined, target: EquipmentCategory) =>
+      cat === target;
+
+    for (const item of country.inventory) {
+      const eq = equipById.get(item.equipmentId);
+      const cat = eq?.category;
+      const grp = groupForEquipment(cat, item.branch);
+      if (grp === 'Air Force') air++;
+      else if (grp === 'Navy') navy++;
+      else if (grp === 'Ground Troops') land++;
+      if (isCat(cat, 'Air Defense') || isCat(cat, 'MANPADS')) airDef++;
+      if (isCat(cat, 'Drones & UAVs')) drones++;
+      if (isCat(cat, 'Fighter Aircraft')) fighters++;
+      if (isCat(cat, 'Main Battle Tanks')) tanks++;
+    }
+    return { air, navy, land, airDef, drones, fighters, tanks };
+  };
+
+  const cADomains = countryA ? domainCounts(countryA) : null;
+  const cBDomains = countryB ? domainCounts(countryB) : null;
+
+  const rankedCountries = [...countries]
+    .map((c) => ({ country: c, counts: domainCounts(c) }))
+    .sort((a, b) => {
+      switch (rankingDomain) {
+        case 'air':
+          return b.counts.air - a.counts.air;
+        case 'navy':
+          return b.counts.navy - a.counts.navy;
+        case 'land':
+          return b.counts.land - a.counts.land;
+        case 'airdef':
+          return b.counts.airDef - a.counts.airDef;
+        case 'drones':
+          return b.counts.drones - a.counts.drones;
+        case 'budget':
+          return b.country.economy.budgetNumericBillions - a.country.economy.budgetNumericBillions;
+        default:
+          return a.country.globalRank - b.country.globalRank;
+      }
+    });
 
   const cAStats = sumCoalition(coalitionA);
   const cBStats = sumCoalition(coalitionB);
@@ -284,6 +345,17 @@ export const CompareView: React.FC<CompareViewProps> = ({
           >
             <Crosshair className="w-3.5 h-3.5" />
             Equipment
+          </button>
+          <button
+            onClick={() => setMode('rankings')}
+            className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium transition cursor-pointer ${
+              mode === 'rankings'
+                ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-xs'
+                : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+            }`}
+          >
+            <Award className="w-3.5 h-3.5" />
+            Rankings
           </button>
         </div>
       </div>
@@ -346,6 +418,35 @@ export const CompareView: React.FC<CompareViewProps> = ({
                 barA: countryA.rightTrack.supplyResilience,
                 barB: countryB.rightTrack.supplyResilience,
               },
+              ...(cADomains && cBDomains
+                ? [
+                    {
+                      label: 'Air Force Platforms',
+                      a: `${cADomains.air} (${cADomains.fighters} fighters)`,
+                      b: `${cBDomains.air} (${cBDomains.fighters} fighters)`,
+                    },
+                    {
+                      label: 'Naval Fleet Classes',
+                      a: `${cADomains.navy} classes`,
+                      b: `${cBDomains.navy} classes`,
+                    },
+                    {
+                      label: 'Ground & Armor',
+                      a: `${cADomains.land} (${cADomains.tanks} MBTs)`,
+                      b: `${cBDomains.land} (${cBDomains.tanks} MBTs)`,
+                    },
+                    {
+                      label: 'Air Defense & MANPADS',
+                      a: `${cADomains.airDef} systems`,
+                      b: `${cBDomains.airDef} systems`,
+                    },
+                    {
+                      label: 'Drones & UAVs',
+                      a: `${cADomains.drones} systems`,
+                      b: `${cBDomains.drones} systems`,
+                    },
+                  ]
+                : []),
             ].map((row, idx) => (
               <div
                 key={row.label}
@@ -382,6 +483,93 @@ export const CompareView: React.FC<CompareViewProps> = ({
                     </div>
                   </div>
                 )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {mode === 'rankings' && (
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center gap-2">
+            {(
+              [
+                { id: 'overall', label: 'Overall Power (GFP)' },
+                { id: 'air', label: 'Air Force' },
+                { id: 'navy', label: 'Naval Fleet' },
+                { id: 'land', label: 'Ground & Armor' },
+                { id: 'airdef', label: 'Air Defense & MANPADS' },
+                { id: 'drones', label: 'Drones & UAVs' },
+                { id: 'budget', label: 'Defense Budget ($B)' },
+              ] as const
+            ).map((d) => (
+              <button
+                key={d.id}
+                onClick={() => setRankingDomain(d.id)}
+                className={`px-3.5 py-1.5 rounded-full text-xs font-mono border transition cursor-pointer ${
+                  rankingDomain === d.id
+                    ? 'bg-indigo-600 text-white border-transparent shadow-xs'
+                    : 'glass-card text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-white/10'
+                }`}
+              >
+                {d.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="glass-card rounded-3xl overflow-hidden">
+            {rankedCountries.map(({ country: c, counts }, idx) => (
+              <div
+                key={c.id}
+                className={`px-4 sm:px-6 py-3 flex items-center justify-between gap-4 text-xs sm:text-sm ${
+                  idx !== 0
+                    ? 'border-t border-slate-200/60 dark:border-white/10'
+                    : ''
+                }`}
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="w-7 text-right font-mono font-bold text-slate-400">
+                    #{idx + 1}
+                  </span>
+                  <Flag
+                    iso2={REGISTRY_BY_ID[c.id]?.iso2 ?? 'UN'}
+                    className="w-6 h-4 rounded-[2px] shrink-0"
+                  />
+                  <div className="min-w-0">
+                    <p className="font-semibold text-slate-900 dark:text-white truncate">
+                      {c.name}
+                    </p>
+                    <p className="text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                      GFP #{c.globalRank} · {c.economy.defenseBudget} · {c.activePersonnel} troops
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-4 font-mono text-xs shrink-0">
+                  <span className="hidden sm:inline text-sky-600 dark:text-sky-400">
+                    Air {counts.air}
+                  </span>
+                  <span className="hidden sm:inline text-indigo-600 dark:text-indigo-400">
+                    Navy {counts.navy}
+                  </span>
+                  <span className="hidden sm:inline text-emerald-600 dark:text-emerald-400">
+                    Land {counts.land}
+                  </span>
+                  <span className="px-2.5 py-1 rounded-full bg-slate-900/5 dark:bg-white/10 font-bold text-slate-900 dark:text-white">
+                    {rankingDomain === 'overall'
+                      ? `GFP #${c.globalRank}`
+                      : rankingDomain === 'budget'
+                      ? c.economy.defenseBudget
+                      : rankingDomain === 'air'
+                      ? `${counts.air} Air`
+                      : rankingDomain === 'navy'
+                      ? `${counts.navy} Navy`
+                      : rankingDomain === 'land'
+                      ? `${counts.land} Land`
+                      : rankingDomain === 'airdef'
+                      ? `${counts.airDef} AD`
+                      : `${counts.drones} UAV`}
+                  </span>
+                </div>
               </div>
             ))}
           </div>

@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 49,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Defense.gov%20News%20Photo%20070720-F-5502S-003.jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
   "activePersonnel": "68,500",
   "activePersonnelNum": 68500,
   "economy": {
@@ -397,7 +397,7 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-type-209-1400-l-thomson",
+      "equipmentId": "eq-type-209-1400-l",
       "branch": "Navy",
       "quantity": "2",
       "status": "Active",
@@ -411,14 +411,14 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-type-22-batch-2-boxer",
+      "equipmentId": "eq-type-22-batch-2",
       "branch": "Navy",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-type-23-duke",
+      "equipmentId": "eq-type-23",
       "branch": "Navy",
       "quantity": "3",
       "status": "Active",
@@ -453,7 +453,7 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-karel-doorman-m",
+      "equipmentId": "eq-karel-doorman",
       "branch": "Navy",
       "quantity": "2",
       "status": "Active",
@@ -523,7 +523,7 @@
       "note": "Synced from Wikipedia (List of active ships of the Chilean Navy)."
     },
     {
-      "equipmentId": "eq-sa-ar-4-reshef",
+      "equipmentId": "eq-sa-ar-4",
       "branch": "Navy",
       "quantity": "3",
       "status": "Active",
@@ -1041,7 +1041,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Air Force)."
     },
     {
-      "equipmentId": "eq-m113-m163-vads",
+      "equipmentId": "eq-m113",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -1727,14 +1727,14 @@
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
-      "equipmentId": "eq-spike-lr-spike-er",
+      "equipmentId": "eq-spike-lr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
     },
     {
-      "equipmentId": "eq-m109a3-cl-m109a5-cl",
+      "equipmentId": "eq-m109a3-cl",
       "branch": "Ground Troops",
       "quantity": "48",
       "status": "Active",
@@ -1774,49 +1774,708 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-lar-160",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-slm-mlrs",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-denel-g5",
+      "branch": "Ground Troops",
+      "quantity": "28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m101",
+      "branch": "Ground Troops",
+      "quantity": "136",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-oto-melara-m-56-14-p",
+      "branch": "Ground Troops",
+      "quantity": "< 53",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-m-71",
+      "branch": "Ground Troops",
+      "quantity": "< 60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m29",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-m-65",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-tt6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-cardom",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-1v",
+      "branch": "Ground Troops",
+      "quantity": "< 200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-2a4chl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m113a1",
+      "branch": "Ground Troops",
+      "quantity": "≃ 408",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m108-vbcl",
+      "branch": "Ground Troops",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-mowag-piranha",
+      "branch": "Ground Troops",
+      "quantity": "≃ 177",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m1151a1-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "565 (includes M1097A2 variant)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-humvee-m1025",
+      "branch": "Ground Troops",
+      "quantity": "318",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-humvee-m1165",
+      "branch": "Ground Troops",
+      "quantity": "81",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-humvee-m1151",
+      "branch": "Ground Troops",
+      "quantity": "63",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-hunter-tr-12-24",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-aifv-b",
+      "branch": "Ground Troops",
+      "quantity": "169",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-marder-1a3",
+      "branch": "Ground Troops",
+      "quantity": "180 to 270",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-copper-2-8-tdi-4-4",
+      "branch": "Ground Troops",
+      "quantity": "70",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-fj45",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m240-storm-i",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-land-rover-defender-90-110-130",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-land-rover-toqui-a-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-honda-xr250-tornado",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m1097a2-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-honda-cb250-twister",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-can-am-outlander",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-mack-granite",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-nissan-np300-navara",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-chevrolet-colorado-lt-mt-4wd",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-international-lt625",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-m113a2-plus",
+      "branch": "Ground Troops",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-brpz-biber-avlb",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-pipz-1-aev",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-bergepanzer-2000",
+      "branch": "Ground Troops",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-leguan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-pionierpanzer-2-dachs",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-viablft",
+      "branch": "Ground Troops",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-vipp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-mw-370",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-bozena-5",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-sifting-excavator",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-demining-loader",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-hamm-3410",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-zodiac",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-pumar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-lancha-de-transporte-de-pasajeros",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Army)."
+    },
+    {
+      "equipmentId": "eq-colt-45-caliber",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-iwi-jericho-941",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk33a2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk33sg1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-colt-m4a1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-l",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-fn-scar-h",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-barrett-m82a1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-barrett-model-98b",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-l43a1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-browning-m2-hb",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mg4",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mg5",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-fn-mag",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-mk-19",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-fn40gl-l",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-m81",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kh-178",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-g-4",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-excalibur",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-bv-206d-m-973",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-fv101-scorpion",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-m1151-m1152-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-lav-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-kltv181-182",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-420",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-m998-hmmwv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-polaris-sportsman-500",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-honda-xr250",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-m-35-a2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-250",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-450",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-500",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-255",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-451",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-kia-km-502",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-zetros-mb-1833",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-international-dt-4600",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-cherc-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-mavic-pro",
+      "branch": "Navy",
+      "quantity": "4 units acquired between 2018",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
+    },
+    {
+      "equipmentId": "eq-mavic-2-enterprise-dual",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of current equipment of the Chilean Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 22
+      "share": 17
     },
     {
       "country": "US",
-      "share": 6
+      "share": 11
     },
     {
       "country": "France",
-      "share": 6
+      "share": 4
     },
     {
-      "country": "Israel",
+      "country": "DE",
       "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 62
+      "share": 64
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 77,
     "status": "On Track",
-    "modernization": 80,
+    "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 251 catalogued systems from 79 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 345 catalogued systems from 94 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of active Chile military aircraft",
       "List of active ships of the Chilean Navy",
       "List of current equipment of the Chilean Air Force",
-      "List of current equipment of the Chilean Army"
+      "List of current equipment of the Chilean Army",
+      "List of current equipment of the Chilean Navy"
     ]
   }
 }

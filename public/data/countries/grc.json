@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 30,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/OH-58D_1st_Squadron%2C_17th_Cavalry_Regiment_%28cropped%29.jpg/500px-OH-58D_1st_Squadron%2C_17th_Cavalry_Regiment_%28cropped%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AGM-114_and_Hydra_70.jpeg/1280px-AGM-114_and_Hydra_70.jpeg",
   "activePersonnel": "132,000",
   "activePersonnelNum": 132000,
   "economy": {
@@ -914,7 +914,7 @@
     },
     {
       "equipmentId": "eq-msp-350-margot-xxl",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
@@ -1072,6 +1072,188 @@
       "quantity": "2674",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-bell-206",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-bell-212",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-schweizer-s300",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-c-12-huron",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-185-skywagon-ii",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-sagem-sperwer",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-aeronautics-defense-orbiter",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-shield-ai-v-bat",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-20-puma",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-matrice-300",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-safran-patroller",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-empusa-6",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-atlas-204",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-ucandrone-mera",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-helion-x",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-fpv-306",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-arpyia",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-leopard-2a7",
+      "branch": "Ground Troops",
+      "quantity": "123",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-kf41-lynx",
+      "branch": "Ground Troops",
+      "quantity": "205",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-stryker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-vbci",
+      "branch": "Ground Troops",
+      "quantity": "370",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-puls",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-rm-70-vampire",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-spike-sr",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-akeron-mp",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-switchblade",
+      "branch": "Air Force",
+      "quantity": "590",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Hellenic Army)."
     }
   ],
   "suppliers": [
@@ -1080,16 +1262,16 @@
       "share": 30
     },
     {
-      "country": "Germany",
-      "share": 12
+      "country": "Greece",
+      "share": 11
     },
     {
-      "country": "Greece",
+      "country": "Germany",
       "share": 9
     },
     {
       "country": "Germany / Greece",
-      "share": 5
+      "share": 6
     },
     {
       "country": "Other suppliers",
@@ -1099,11 +1281,11 @@
   "rightTrack": {
     "score": 83,
     "status": "On Track",
-    "modernization": 72,
+    "modernization": 75,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 78,
-    "analysis": "Algorithmic baseline from open-source data: 150 catalogued systems from 39 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 176 catalogued systems from 41 supplier nations, defence spending 3.0% of GDP (~$8.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1120,7 +1302,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

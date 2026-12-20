@@ -5,7 +5,7 @@
   "region": "South Asia",
   "globalRank": 4,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Arjun_MK1_Republic_day_parade_2023.jpg/500px-Arjun_MK1_Republic_day_parade_2023.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/1280px-Rafale_-_RIAT_2009_%283751416421%29.jpg",
   "activePersonnel": "1,475,750",
   "activePersonnelNum": 1475750,
   "economy": {
@@ -24,1677 +24,3154 @@
   ],
   "inventory": [
     {
+      "equipmentId": "eq-dassault-mirage-2000",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-rafale",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-rafale-dh",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-tejas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tejas-mk-1a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mikoyan-mig-29",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mig-29upg",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mig-29ub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-30mki",
+      "branch": "Air Force",
+      "quantity": "12 on order, 84 to be upgraded",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sepecat-jaguar",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-jaguar-is",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-tejas-mk-1a-trainer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-beriev-a-50",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-145i",
+      "branch": "Air Force",
+      "quantity": "6 planned",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a321",
+      "branch": "Air Force",
+      "quantity": "6 ex-Air India aircraft, to be",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-5000",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-707",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-737",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-g100",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-kc-135",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-78",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-kc-767",
+      "branch": "Air Force",
+      "quantity": "6 Planned. Pre-owned aircraft",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-777",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-legacy-600",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-c-295",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-32",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-an-32",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dornier-228",
+      "branch": "Air Force",
+      "quantity": "6 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hawker-siddeley-hs-748",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-c-130j",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-17",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-alouette-iii",
+      "branch": "Air Force",
+      "quantity": "79",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cheetal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-sa-315b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-dhruv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-light-utility-helicopter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-ah-64",
+      "branch": "Air Force",
+      "quantity": "22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-prachand",
+      "branch": "Air Force",
+      "quantity": "66 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-rudra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-24",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Air Force",
+      "quantity": "102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-kiran",
+      "branch": "Air Force",
+      "quantity": "77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-htt-40",
+      "branch": "Air Force",
+      "quantity": "67 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pipistrel-virus",
+      "branch": "Air Force",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-searcher",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mq-9-reaper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-asteria-at",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-drdo-nishant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-ift-switch",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-johnnette-jf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-newspace-beluga-nimbus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-endure-sabal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-raphe-mphibr-mr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-gati",
+      "branch": "Air Force",
+      "quantity": "20 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-900",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dassault-rafale",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mikoyan-mig-29k",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-mig-29kub",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-boeing-p-8",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-britten-norman-bn-2",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dornier-228",
+      "branch": "Navy",
+      "quantity": "31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-alouette-iii",
+      "branch": "Navy",
+      "quantity": "42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-dhruv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dhruv-mk-iii-mr",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kamov-ka-27",
+      "branch": "Navy",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-westland-sea-king",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-utility",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-kamov-ka-31",
+      "branch": "Navy",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-sh-60",
+      "branch": "Navy",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Navy",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hal-kiran",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-pipistrel-virus",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-900",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-general-atomics-mq-9-reaper",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-dhruv-mk-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_military_aircraft)."
+    },
+    {
       "equipmentId": "eq-arjun-mk-1arjun-mk-1a",
       "branch": "Ground Troops",
       "quantity": "124 (Mk 1) 2 (Mk 1A)",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-t-90s-bhishma-t-90s-bhishma-mk-2-t-90-bhishma-mk-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-t-72m1-ajeyat-72-ajeya-mk-2-t-72-combat-improved-ajeya",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-zorawar",
       "branch": "Ground Troops",
       "quantity": "59 (on order)",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bmp-2-sarath",
       "branch": "Ground Troops",
       "quantity": "2,400",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tata-kestrel",
       "branch": "Ground Troops",
       "quantity": "15",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-namica",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-nbc-reconnaissance-vehicle",
       "branch": "Ground Troops",
       "quantity": "16",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-carrier-mortar-tracked",
       "branch": "Ground Troops",
       "quantity": "220",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-drdo-armoured-ambulance",
       "branch": "Ground Troops",
       "quantity": "275",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-kalyani-m4",
       "branch": "Ground Troops",
       "quantity": "126",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-quick-reaction-fighting-vehicle",
       "branch": "Ground Troops",
       "quantity": "36",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-straton-plus",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-casspir",
       "branch": "Ground Troops",
       "quantity": "200",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ofb-aditya",
       "branch": "Ground Troops",
       "quantity": "1,600",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-armado",
       "branch": "Air Force",
       "quantity": "1,300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-airawat",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-marksman",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-rakshak",
       "branch": "Air Force",
       "quantity": "1,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-renault-sherpa",
       "branch": "Ground Troops",
       "quantity": "14",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-drdo-prahaar-510",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-force-gurkha-4-4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tata-safari-storme",
       "branch": "Ground Troops",
       "quantity": "1,300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tata-xenon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-royal-enfield-bullet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tata-sumo",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-toyota-hilux",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-scorpio",
       "branch": "Air Force",
       "quantity": "3300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-scorpio-pik-up",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mahindra-550",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-maruti-suzuki-gypsy",
       "branch": "Ground Troops",
       "quantity": "35000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-toyota-fortuner",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mitsubishi-pajero",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-ashok-leyland-short-chassis-4-2",
+      "equipmentId": "eq-ashok-leyland",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-polaris-sportsman-6x6-atv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-polaris-ranger",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-polaris-mrzr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-arctic-cat-alterra-tbx-700",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-jsw-kapidhwaj",
       "branch": "Ground Troops",
       "quantity": "96",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bsv10-sindhu",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ashok-leyland-4-4-ambulance",
       "branch": "Ground Troops",
       "quantity": "825",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ashok-leyland-4x4-refueling-tanker",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tata-lpta-713-tc",
       "branch": "Ground Troops",
       "quantity": "15,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tata-lpta-2038-hmv",
       "branch": "Ground Troops",
       "quantity": "1,239",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ashok-leyland-stallion",
       "branch": "Ground Troops",
       "quantity": "70,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-beml-tatra",
       "branch": "Ground Troops",
       "quantity": "10,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ashok-leyland-topchi",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-ashok-leyland-fat-6-6-gun-towing-vehicle-6-6",
+      "equipmentId": "eq-ashok-leyland-fat-6-6",
       "branch": "Ground Troops",
       "quantity": "450",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-scania-sba111",
       "branch": "Ground Troops",
       "quantity": "660",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-kraz-255",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-wzt-3m",
       "branch": "Ground Troops",
       "quantity": "352",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-vt-72b",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-armoured-vehicle-tracked-light-repair",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-armoured-engineer-reconnaissance-vehicle",
       "branch": "Ground Troops",
       "quantity": "16",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mechanical-minefield-marking-equipment-mk-ii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-hydrema",
       "branch": "Ground Troops",
       "quantity": "24",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bridge-laying-tank-t-72",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-pontoonova-mostova-subravia",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-arjun-blt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-kartik-blt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-drdo-sarvatra",
       "branch": "Ground Troops",
       "quantity": "50",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-l-t-modular-bridge",
       "branch": "Ground Troops",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-axiscades-tank-transporter-trailer",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-cl-70-mat-ground-surfacing",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-themis",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-drdo-daksh",
       "branch": "Ground Troops",
       "quantity": "250",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-vision-60-robotic-mule",
       "branch": "Ground Troops",
       "quantity": "100",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-krushna",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-all-terrain-tactical-haulers",
       "branch": "Ground Troops",
       "quantity": "300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-k9-vajra-t",
       "branch": "Ground Troops",
       "quantity": "100",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bae-systems-m777",
       "branch": "Ground Troops",
       "quantity": "145",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-amogh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-dhanush",
       "branch": "Ground Troops",
       "quantity": ">36",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-haubits-fh77-b02",
       "branch": "Ground Troops",
       "quantity": "~300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-d-30",
       "branch": "Ground Troops",
       "quantity": "520",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-m-46-soltam",
       "branch": "Ground Troops",
       "quantity": "180",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-iob-sharang",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ofb-indian-field-gun-mk-1-2-3",
       "branch": "Ground Troops",
       "quantity": "2,400",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-m-46",
       "branch": "Ground Troops",
       "quantity": "<1,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-vijayanta-mbt",
       "branch": "Ground Troops",
       "quantity": "200",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-t-55-mbt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-towed-gun-system",
       "branch": "Ground Troops",
       "quantity": "1st order: 400 Total: 1200",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-mounted-gun-system",
       "branch": "Ground Troops",
       "quantity": "814",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-agnibaan",
       "branch": "Ground Troops",
       "quantity": "150 launchers",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-pinaka-mbrl",
       "branch": "Ground Troops",
       "quantity": "126+ launchers (as of 2026)",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-smerch-9k58-mbrl",
       "branch": "Ground Troops",
       "quantity": "42 launchers",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-suryastra",
       "branch": "Ground Troops",
       "quantity": "2 launchers",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-abhra",
       "branch": "Ground Troops",
       "quantity": "5 regiments (40 launchers)",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-akash",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-anant-shastra",
       "branch": "Ground Troops",
       "quantity": "5-6 regiments",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-9k33-osa",
       "branch": "Ground Troops",
       "quantity": "80",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-s-125",
       "branch": "Ground Troops",
       "quantity": "25 Squadrons for IAF",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-kub",
       "branch": "Ground Troops",
       "quantity": "180",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-9k35-strela-10",
       "branch": "Ground Troops",
       "quantity": "200 (as of 2012)",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-zsu-23-4m-shilka",
       "branch": "Air Force",
       "quantity": "75",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-2k22-tunguska",
       "branch": "Air Force",
       "quantity": "80",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-zu-23-2",
       "branch": "Air Force",
       "quantity": "320",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bofors-l-70-bofors-l-70-upgraded",
       "branch": "Air Force",
       "quantity": "~1720 200",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bofors-l-60",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-ak-630",
       "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-carrier-air-defence-tracked",
       "branch": "Air Force",
       "quantity": "90",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-sudarshan-ciws",
       "branch": "Air Force",
       "quantity": "~200 (to be ordered)",
       "status": "On Order",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-drdo-air-defence-tactical-control-radar",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-rajendra",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-indra-i-ii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-rohini",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bharani",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-low-level-light-weight-radars",
       "branch": "Ground Troops",
       "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bel-battle-field-surveillance-radar",
       "branch": "Ground Troops",
       "quantity": "1400",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-bel-atulya",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-flycatcher",
       "branch": "Ground Troops",
       "quantity": "260",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-swathi-weapon-locating-radar",
       "branch": "Ground Troops",
       "quantity": "49 (Operational) 43 Mk.1 6 Mk",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-an-tpq-37-firefinder",
       "branch": "Ground Troops",
       "quantity": "12",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-akashteer",
       "branch": "Ground Troops",
       "quantity": "107 in service. Total 455 on o",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-sanjay",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-advanced-radio-frequency-monitoring-system",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-tarang-shakti-ew-system",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-dharashakti-integrated-electronic-warfare-system",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-drone-jammer-system",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-axiscades-man-portable-counter-drone-systems",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-indian-army-snow-camouflage",
+      "equipmentId": "eq-9m119-svir",
       "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-new-coat-combat",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-pc-dpm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-bhabha-kavach",
-      "branch": "Ground Troops",
-      "quantity": "<30,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-smpp-vest",
-      "branch": "Ground Troops",
-      "quantity": "2,36,138 (236,138)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-tata-360-ballistic-vest",
-      "branch": "Ground Troops",
-      "quantity": "62,500",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-advanced-ballistics-for-high-energy-defeat",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-cbrn-suit",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-bomb-blast-protection-suit",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-patka",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mku-mukut",
-      "branch": "Ground Troops",
-      "quantity": "1,58,279 (158,279)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-smpp-ballistic-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-tata-advanced-combat-helmet",
-      "branch": "Ground Troops",
-      "quantity": "10,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-or-201",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-exfil-high-cut-ballistic-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-galvion-viper-p2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-m9-bayonet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-glock-knife",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-naga-dao",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-khukri",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-kirpan",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-pistol-auto-9mm-1a",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-glock",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-beretta-px4-storm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-shootedge",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-drdo-csws",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-12-bore-pag",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-sss-defense-t12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-iwi-micro-uzi-tivra",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-mp5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-br-gger-thomet-mp9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-saf-carbine-2a1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-asmi",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-taurus-t9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-drdo-close-quarter-battle-carbine",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-iwi-galil-ace-adani-jeet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-1b1-insas",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-203",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-sig-716i",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-imi-iwi-tavor-tar-x95-zittara-abhay",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-imi-iwi-tavor-tar-21-arka",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-m4-carbine",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ar-m1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-akm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mpi-kms-72",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-pistol-mitralier-model-1963-1965",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ak-63",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-type-56-assault-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-vz-58",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-dragunov-svd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-imi-galil-7-62-sniper-archook",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-psg1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-sig-sauer-ssg-3000",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-sako-trg-42",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-beretta-scorpio-tgt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-barrett-m82",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-barrett-m95",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-osv-96",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-denel-ntw-20",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-vidhwansak",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-fn-minimi",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-insas-lmg",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-imi-negev-ng5-arun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-iwi-negev-ng7-prahar",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mg-2a1-mg-5a-mg-6a",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-mk-48-machine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-pk-machine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-type-80-machine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-nsv-machine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-m2-browning",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-joint-venture-protective-carbine",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-rifle-grenade",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-shivalik",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-arde-40mm-ubgl",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-multi-grenade-launcher-40-mm",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ags-30",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-at4cs-ast",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-carl-gustav-rcl-m2-m3-m4",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-b-300-shipon",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-rpo-a-shmel",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-c90-cr-rb",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-51-mm-e1-mortar",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-l16-81mm-mortar",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-nmm-14",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-nipun",
-      "branch": "Ground Troops",
-      "quantity": "20 lots",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-ulka",
-      "branch": "Ground Troops",
-      "quantity": "100,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-parth",
-      "branch": "Ground Troops",
-      "quantity": "100,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-prachand",
-      "branch": "Ground Troops",
-      "quantity": "100,000",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-vibhav",
-      "branch": "Ground Troops",
-      "quantity": "600",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-vishal",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-fim-92-stinger",
-      "branch": "Ground Troops",
-      "quantity": "245",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-9k38-igla-9k338-igla-s",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "25,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-starstreak",
+      "equipmentId": "eq-samho",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-martlet",
+      "equipmentId": "eq-lightweight-multirole-missile",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
       "equipmentId": "eq-9m113-konkurs-m",
       "branch": "Ground Troops",
       "quantity": "25,000",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-mpatgm",
+      "equipmentId": "eq-nag",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-prahaar",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-milan-2t",
+      "equipmentId": "eq-prithvi-ii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-9m133-kornet",
+      "equipmentId": "eq-pralay",
+      "branch": "Ground Troops",
+      "quantity": "370 ordered",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-brahmos",
+      "branch": "Ground Troops",
+      "quantity": "120 launchers",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-agni-i",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-spike-spike-lr-ii",
+      "equipmentId": "eq-nirbhay",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-amogha-missile",
+      "equipmentId": "eq-shaurya",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-fgm-148-javelin",
-      "branch": "Ground Troops",
-      "quantity": "25 launchers & 100 missiles",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of infantry equipment of the Indian Army)."
-    },
-    {
-      "equipmentId": "eq-brigadier",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-major-general",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-lieutenant-general",
-      "branch": "Ground Troops",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-general",
-      "branch": "Ground Troops",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-field-marshal",
-      "branch": "Ground Troops",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-fabric-material",
+      "equipmentId": "eq-agni-ii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-colour",
+      "equipmentId": "eq-agni-iii",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-design-cut",
+      "equipmentId": "eq-agni-iv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-sizes",
+      "equipmentId": "eq-agni-v",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-usage",
+      "equipmentId": "eq-aquarius-flat-bottomed-boat",
+      "branch": "Ground Troops",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-gsl-fast-patrol-boat",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-tempest-35-swat-patrol-craft",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-indian-navy",
+      "equipmentId": "eq-harop",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
     },
     {
-      "equipmentId": "eq-indian-air-force",
+      "equipmentId": "eq-berkut-bm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Uniforms of the Indian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-harpy",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-skystriker",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-tasl-als-mk-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-nibe-vayu-astra-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-warmate",
+      "branch": "Ground Troops",
+      "quantity": ">100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-nagastra-1-nagastra-1r",
+      "branch": "Ground Troops",
+      "quantity": "480450",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-johnnette-jm-1",
+      "branch": "Ground Troops",
+      "quantity": ">150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-l-spike-1x",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-hoverbee",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Indian_Army)."
+    },
+    {
+      "equipmentId": "eq-unknown",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kaundinya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-arihant",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-arighaat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-aridhaman",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kalvari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-khanderi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-karanj",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vela",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vagir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vagsheer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sindhughosh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhuratna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhukesari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhukirti",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhuvijay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sindhurashtra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-shishumar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shankush",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shalki",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shankul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-unknown",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-vikrant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kiev",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-austin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-shardul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kesari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-airavat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-magar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mk-iv-lcu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-52",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-53",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-54",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-55",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-56",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-57",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-lcu-58",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-visakhapatnam",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mormugao",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-imphal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-surat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kolkata",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kochi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-chennai",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-delhi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mysore",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mumbai",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rajput",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ranvir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ranvijay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nilgiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-himgiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-udaygiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-taragiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-dunagiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mahendragiri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-shivalik",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-satpura",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sahyadri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-talwar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-trishul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tabar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-teg",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tarkash",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-trikand",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tushil",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tamal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-brahmaputra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-betwa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-beas",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-arnala",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-androth",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-anjadip",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-agray",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-amini",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mahe",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-malwan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-mangrol",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kamorta",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kadmatt",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kiltan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kavaratti",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kora",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kirch",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kulish",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-karmuk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-khukri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-khanjar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-veer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vipul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vinash",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-vidyut",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-nashak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-pralaya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-prabal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-saryu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sunayna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sumedha",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sumitra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sukanya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-subhadra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-suvarna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-savitri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sharda",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sujata",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-car-nicobar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-chetlat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-cora-divh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-cheriyam",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-cankaraso",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kondul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kalpeni",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kabra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-koswari",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-karuva",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tillanchang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tarasa",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bangaram",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-bitra",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-batti-malv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-baratang",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-trinkat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tarmugli",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-immediate-support-vessel",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-83rd-isv-squadron-t-35-t-36-t-37",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-84th-isv-squadron-t-38-t-39-t-40",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-super-dvora-mk-ii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-solas-marine-fic",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-couach-type-1300-fic",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-deepak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shakti",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-jyoti",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-aditya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-anvesh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dhruv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sandhayak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-nirdeshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ikshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sanshodhak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-makar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-jamuna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sutlej",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-darshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sarvekshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sagardhwani",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-astradharani",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nistar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-nipun",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-diving-support-craft",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-dsc-a21",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-dsc-a22",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nireekshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dsar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dsar-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tarangini",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sudarshini",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-varuna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mhadei",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-insv-tarini",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bhishm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ojas",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-gaj",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-irs",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-dhiraj",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sahas",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-veeran",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-madan-singh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-shambhu-singh",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bhim",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-balshil",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ajral",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nakul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-arjun",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-b-c-dutt",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-tarafdar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-arga",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-bali",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-anup",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-148",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-149",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-150",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-buland",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-balwan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sahayak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sarthi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-manoram",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-shalimar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-floating-dock-navy",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-irs-actcm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-lsam-15-to-24",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hooghly",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ambika",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-modest",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-puran",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-poshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-vipul",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-pulakesin-1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-ambuda",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-corporated",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sb-ii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sb-v",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sb-vii",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-amrit-victualling-barge",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-pankaj",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sahayak-hopper-barge",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-sevak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dredger-1",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-khadan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nikaraksha",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ins-kichodhara",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-matangi-asv",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
     }
   ],
   "suppliers": [
     {
       "country": "India",
-      "share": 48
+      "share": 41
     },
     {
       "country": "United States",
-      "share": 6
+      "share": 7
     },
     {
       "country": "Soviet Union",
+      "share": 4
+    },
+    {
+      "country": "Israel",
       "share": 3
     },
     {
-      "country": "Sweden",
-      "share": 2
-    },
-    {
       "country": "Other suppliers",
-      "share": 41
+      "share": 45
     }
   ],
   "rightTrack": {
-    "score": 86,
+    "score": 88,
     "status": "On Track",
-    "modernization": 79,
+    "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 233 catalogued systems from 71 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 444 catalogued systems from 72 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Indian Army",
-      "List of infantry equipment of the Indian Army",
-      "Uniforms of the Indian Armed Forces"
+      "List_of_active_Indian_military_aircraft",
+      "List_of_equipment_of_the_Indian_Army",
+      "List_of_active_Indian_Navy_ships"
     ]
   }
 }

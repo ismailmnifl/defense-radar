@@ -5,7 +5,7 @@
   "region": "Middle East",
   "globalRank": 25,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/M1a2sepv3.jpg/500px-M1a2sepv3.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg/1280px-F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg",
   "activePersonnel": "257,000",
   "activePersonnelNum": 257000,
   "economy": {
@@ -24,21 +24,21 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-m1-helmet-all-purpose-lightweight-individual-carrying-equipm",
+      "equipmentId": "eq-m1-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     },
     {
-      "equipmentId": "eq-pasgt-mich-fast-otv-spc",
+      "equipmentId": "eq-pasgt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     },
     {
-      "equipmentId": "eq-fast-spc",
+      "equipmentId": "eq-fast",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -325,7 +325,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Saudi Arabian Army)."
     },
     {
-      "equipmentId": "eq-bgm-71-tow-bgm-71c-itow-bgm-71d-tow-2-bgm-71e-tow-2a",
+      "equipmentId": "eq-bgm-71-tow",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -979,23 +979,23 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 37
+      "share": 36
     },
     {
       "country": "France",
-      "share": 12
-    },
-    {
-      "country": "United Kingdom",
-      "share": 4
+      "share": 13
     },
     {
       "country": "Saudi Arabia",
       "share": 4
     },
     {
+      "country": "Russia",
+      "share": 3
+    },
+    {
       "country": "Other suppliers",
-      "share": 43
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -1005,7 +1005,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 36,
-    "analysis": "Algorithmic baseline from open-source data: 136 catalogued systems from 48 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 136 catalogued systems from 49 supplier nations, defence spending 6.5% of GDP (~$83.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1022,7 +1022,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

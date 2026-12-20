@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 39,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F-35%20at%20Edwards.jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
   "activePersonnel": "25,400",
   "activePersonnelNum": 25400,
   "economy": {
@@ -304,7 +304,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-wisent-2-arv-nor-de",
+      "equipmentId": "eq-wisent-2-arv-nor",
       "branch": "Ground Troops",
       "quantity": "8 (+ 4 on order)",
       "status": "On Order",
@@ -332,7 +332,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-wisent-2-aev-nor-de",
+      "equipmentId": "eq-wisent-2-aev-nor",
       "branch": "Ground Troops",
       "quantity": "6 (+ 11 on order)",
       "status": "On Order",
@@ -353,21 +353,21 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-hydrema-mcv-910-da",
+      "equipmentId": "eq-hydrema-mcv-910",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-biber-avlb-de",
+      "equipmentId": "eq-biber-avlb",
       "branch": "Ground Troops",
       "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-leopard-2-leguan-bridge-layer-de",
+      "equipmentId": "eq-leopard-2-leguan-bridge-layer",
       "branch": "Ground Troops",
       "quantity": "5 (+ 3 remaining for delivery)",
       "status": "Active",
@@ -472,28 +472,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-brp-lynx-yeti-pro-v800",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
-    },
-    {
-      "equipmentId": "eq-brp-lynx-5900",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
-    },
-    {
-      "equipmentId": "eq-brp-lynx-6900",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
-    },
-    {
-      "equipmentId": "eq-brp-lynx-commander-800r-e-tec",
+      "equipmentId": "eq-brp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -598,6 +577,230 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
+      "equipmentId": "eq-nasams-iii-iv",
+      "branch": "Ground Troops",
+      "quantity": "3 batteries + 4 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nomads",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-saab-arthur",
+      "branch": "Ground Troops",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-ground-master-200-mm-c",
+      "branch": "Ground Troops",
+      "quantity": "8 ordered",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-raytheon-mpq-64f1-sentinel",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-weibel-scientific-xenta-m-mfsr-2100-33",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-thales-squire",
+      "branch": "Ground Troops",
+      "quantity": "44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-black-hornet-nano",
+      "branch": "Air Force",
+      "quantity": "5000-10000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-12a-wasp-iv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-20b-puma-ae-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-indago-3-drone",
+      "branch": "Air Force",
+      "quantity": "10 (+ 30 in option)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-skydio-x10d",
+      "branch": "Air Force",
+      "quantity": "1000 in service 1500–2000 on o",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-meteomatics-mm-b4-o",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-sky-watch-rq-35-heidrun",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-k9-hero",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-norsk-skog",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-rkenkamuflasje",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-m23-n08-norsk-skog",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-m23-first-entry",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-m23-vinterkamuflasje",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-kevlarhjelm-soldat-2000-b-tte-hjelmen",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-ops-core-fast-stridshjelm-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-galvion-batlskin-caiman-stridshjelm-m24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nfm-ba-m07",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nfm-thor-mcvs-m22",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nfm-bear-2-ba-stridsvest-m10",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-m13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nfm-m08",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nfm-trym-qrs-m11",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-nfm-heidrun-m14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-m270-multiple-launch-rocket-system",
+      "branch": "Ground Troops",
+      "quantity": "1 (mothballed)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
+      "equipmentId": "eq-m109a3gn",
+      "branch": "Ground Troops",
+      "quantity": "33 in storage (2023)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
+    },
+    {
       "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
       "branch": "Air Force",
       "quantity": "44",
@@ -626,7 +829,7 @@
       "note": "Synced from Wikipedia (Royal Norwegian Air Force)."
     },
     {
-      "equipmentId": "eq-sar-utility",
+      "equipmentId": "eq-sar",
       "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
@@ -734,37 +937,37 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 19
+      "share": 23
+    },
+    {
+      "country": "Norway",
+      "share": 10
     },
     {
       "country": "Germany",
-      "share": 9
+      "share": 7
     },
     {
       "country": "Sweden",
-      "share": 8
-    },
-    {
-      "country": "West Germany",
-      "share": 6
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 58
+      "share": 53
     }
   ],
   "rightTrack": {
-    "score": 80,
+    "score": 81,
     "status": "On Track",
-    "modernization": 67,
+    "modernization": 70,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 42 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 130 catalogued systems from 48 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

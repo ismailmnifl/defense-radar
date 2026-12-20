@@ -5,7 +5,7 @@
   "region": "Southern Europe",
   "globalRank": 18,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Leopardo_2E._zaragoza_1.jpg/500px-Leopardo_2E._zaragoza_1.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/08.05.11_Las_Palmas_001.JPG/1280px-08.05.11_Las_Palmas_001.JPG",
   "activePersonnel": "122,200",
   "activePersonnelNum": 122200,
   "economy": {
@@ -346,14 +346,14 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-dual-eimos-es",
+      "equipmentId": "eq-dual-eimos",
       "branch": "Ground Troops",
       "quantity": "89 (for the Army) (116 in the",
       "status": "Active",
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-an-tpq-36-firefinder",
+      "equipmentId": "eq-an-tpq-36",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -409,7 +409,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-rpas-tucan-fr",
+      "equipmentId": "eq-rpas-tucan",
       "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
@@ -423,7 +423,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-leopard-2e-leopard-2a6",
+      "equipmentId": "eq-leopard-2e",
       "branch": "Ground Troops",
       "quantity": "219",
       "status": "Active",
@@ -444,14 +444,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-leopard-2e",
-      "branch": "Ground Troops",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
-    },
-    {
-      "equipmentId": "eq-b-ffel-arv-es-leopard-2e-crec",
+      "equipmentId": "eq-b-ffel-arv",
       "branch": "Ground Troops",
       "quantity": "16",
       "status": "Active",
@@ -556,7 +549,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-piranha-iv-8-8-piranha-iv-hmc-10-10",
+      "equipmentId": "eq-piranha-iv-8-8",
       "branch": "Ground Troops",
       "quantity": "86",
       "status": "Active",
@@ -612,7 +605,7 @@
       "note": "Synced from Wikipedia (Equipment of the Spanish Army)."
     },
     {
-      "equipmentId": "eq-kcb-77-m1-de",
+      "equipmentId": "eq-kcb-77-m1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1131,7 +1124,7 @@
     },
     {
       "equipmentId": "eq-arquimea-q-slam-40",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
@@ -1163,47 +1156,426 @@
       "quantity": "27 planned",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Spanish Army)."
+    },
+    {
+      "equipmentId": "eq-galerna",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-isaac-peral",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-juan-carlos-i",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-galicia",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-castilla",
+      "branch": "Navy",
+      "quantity": "L52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lvaro-de-baz-n",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-almirante-juan-de-borb-n",
+      "branch": "Navy",
+      "quantity": "F102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-blas-de-lezo",
+      "branch": "Navy",
+      "quantity": "F103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-m-ndez-n-ez",
+      "branch": "Navy",
+      "quantity": "F104",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-crist-bal-col-n",
+      "branch": "Navy",
+      "quantity": "F105",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-santa-mar-a",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-victoria",
+      "branch": "Navy",
+      "quantity": "F82",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-numancia",
+      "branch": "Navy",
+      "quantity": "F83",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-reina-sof-a",
+      "branch": "Navy",
+      "quantity": "F84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-navarra",
+      "branch": "Navy",
+      "quantity": "F85",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-canarias",
+      "branch": "Navy",
+      "quantity": "F86",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rayo",
+      "branch": "Navy",
+      "quantity": "P42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rel-mpago",
+      "branch": "Navy",
+      "quantity": "P43",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tornado",
+      "branch": "Navy",
+      "quantity": "P44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-audaz",
+      "branch": "Navy",
+      "quantity": "P45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-furor",
+      "branch": "Navy",
+      "quantity": "P46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chilreu",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-arnomendi",
+      "branch": "Navy",
+      "quantity": "P63",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tarifa",
+      "branch": "Navy",
+      "quantity": "P64",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-serviola",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-centinela",
+      "branch": "Navy",
+      "quantity": "P72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-vig-a",
+      "branch": "Navy",
+      "quantity": "P73",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-atalaya",
+      "branch": "Navy",
+      "quantity": "P74",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-anaga",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-medas",
+      "branch": "Navy",
+      "quantity": "P26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tabarca",
+      "branch": "Navy",
+      "quantity": "P28",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-toralla",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rodman-101",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-rodman-66",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-cabo-fradera",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-aresa-pvc-160",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-segura",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sella",
+      "branch": "Navy",
+      "quantity": "M32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tambre",
+      "branch": "Navy",
+      "quantity": "M33",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-turia",
+      "branch": "Navy",
+      "quantity": "M34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-duero",
+      "branch": "Navy",
+      "quantity": "M35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tajo",
+      "branch": "Navy",
+      "quantity": "M36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pati-o",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-suardiaz-galicia",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-darss",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-amatista-mod",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-havyard-hy820",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-salt-450-ssv",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-amatista",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-punta-amer",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-malaspina",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-tofi-o",
+      "branch": "Navy",
+      "quantity": "A32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-astrolabio",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
+    },
+    {
+      "equipmentId": "eq-escandallo",
+      "branch": "Navy",
+      "quantity": "A92",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Spanish Navy ships)."
     }
   ],
   "suppliers": [
     {
       "country": "Spain",
-      "share": 28
+      "share": 29
     },
     {
       "country": "Germany",
-      "share": 16
+      "share": 12
     },
     {
       "country": "United States",
-      "share": 13
+      "share": 10
     },
     {
-      "country": "Germany / Spain",
-      "share": 4
+      "country": "United Kingdom",
+      "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 39
+      "share": 46
     }
   ],
   "rightTrack": {
-    "score": 85,
+    "score": 86,
     "status": "On Track",
-    "modernization": 74,
+    "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 39 supplier nations, defence spending 2.1% of GDP (~$40.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 72 supplier nations, defence spending 2.1% of GDP (~$40.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "Equipment of the Spanish Army",
-      "List of equipment of the Spanish Army"
+      "List of equipment of the Spanish Army",
+      "List of active Spanish Navy ships"
     ]
   }
 }

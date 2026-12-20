@@ -18,12 +18,12 @@ function nextSmallerWidth(url: string): string | null {
  * bundled placeholder.
  */
 export const SafeImage: React.FC<
-  React.ImgHTMLAttributes<HTMLImageElement>
-> = ({ src, alt = '', ...props }) => (
+  React.ImgHTMLAttributes<HTMLImageElement> & { eager?: boolean }
+> = ({ src, alt = '', eager = false, ...props }) => (
   <img
     src={src || placeholderUrl}
     alt={alt}
-    loading="lazy"
+    loading={eager ? 'eager' : 'lazy'}
     onError={(event) => {
       const img = event.currentTarget;
       const smaller = nextSmallerWidth(img.src);

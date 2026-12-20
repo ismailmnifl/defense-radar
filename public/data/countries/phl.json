@@ -5,7 +5,7 @@
   "region": "Southeast Asia",
   "globalRank": 41,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/BRP_Jose_Rizal_at_RIMPAC_2020_005.jpg/1280px-BRP_Jose_Rizal_at_RIMPAC_2020_005.jpg",
   "activePersonnel": "146,250",
   "activePersonnelNum": 146250,
   "economy": {
@@ -17,22 +17,2491 @@
     "summary": "Budget data pending from SIPRI-based sources."
   },
   "budgetHistory": [],
-  "inventory": [],
-  "suppliers": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-t-50-golden-eagle",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-314",
+      "branch": "Air Force",
+      "quantity": "6 (+6)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-208",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-atr-72",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ptdi-nc-212",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-casa-c-295",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "- (+3)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gulfstream-g280",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-800",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-210",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-205",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pzl-w-3",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-76",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-md-500-defender",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-aw109",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-tai-t129",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-chinook-ch-47",
+      "branch": "Air Force",
+      "quantity": "- (+6)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-t-41",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-siai-marchetti-sf-260",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-siai-marchetti-s-211",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hermes-900",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hermes-450",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-blue-horizon",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-insitu-scaneagle",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-military-air-ordnance-inflictor",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-paragon-quadcopter-drone",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-air-military-ordnance-carrier",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fixed-wing-armed-drone",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-skywalker",
+      "branch": "Air Force",
+      "quantity": "1 1 1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-long-range-armed-wing-integrated-network-drone",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-spyder-philippine-air-defense-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m39-cannon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iai-elta-elm-2106ng-atar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-electric-j-fps-3me",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-electric-j-tps-p14me",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cadillac-gage-commando-4-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kia-kltv",
+      "branch": "Ground Troops",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kovico-kmpv",
+      "branch": "Ground Troops",
+      "quantity": "- (+2)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kia-km450",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kia-km250",
+      "branch": "Ground Troops",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m35",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-isuzu-n",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-isuzu-f",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-fuso-canter",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-tatra-t815-7",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sinotruk-howo",
+      "branch": "Ground Troops",
+      "quantity": "6 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nissan-navara",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-toyota-hi-lux",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-strada",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-toyota-innova",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-toyota-corolla",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ford-e350",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-solar-air-conditioned-vehicle-electric-recycled-system",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hyundai-70df-7-tailift-fd-30-jac-cpcd30h",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sany-stc250",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-doosan-dx",
+      "branch": "Ground Troops",
+      "quantity": "4 2 6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sany-956",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ud-quester-gwe",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-shaanxi-shacman-f200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sany-ssr",
+      "branch": "Ground Troops",
+      "quantity": "3 7 4 2 1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sany-smg-200",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9l-i-1-sidewinder",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-air-to-air-stinger",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-agm-65g2-maverick",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-roketsan-cirit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-l-umtas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-guided-advanced-tactical-rocket",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-advanced-precision-kill-weapon-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-joint-direct-attack-munition",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lizard-3-lizard-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-12-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-49-enhanced-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-i-derby-mr",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-python-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-folding-fin-aerial-rocket",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hydra-70",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-zuni",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mark-80",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m117-tritonal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bdu-33",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m197",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dillon-aero",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m60d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fn-m2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fn-herstal-hmp",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-elta-el-m-2032",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-raytheon-phantomstrike",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-an-aps-143",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-leonardo-gabbiano-t200",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-litton-an-aps-5042",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-honeywell-primus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-honeywell-rdr-1400",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-an-apn-241",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rockwell-collins-wxr-2100",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-special-airborne-mission-installation-and-response-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rafael-bnet-tactical-data-link-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-link-16",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sniper-advanced-targeting-pod",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sabrah",
+      "branch": "Ground Troops",
+      "quantity": "19 (+9)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m113-fsv",
+      "branch": "Ground Troops",
+      "quantity": "18 34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fv101-scorpion",
+      "branch": "Ground Troops",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-aifv",
+      "branch": "Ground Troops",
+      "quantity": "3813",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fmc-m113-ifv",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-gkn-simba",
+      "branch": "Ground Troops",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-acv-15",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m113",
+      "branch": "Ground Troops",
+      "quantity": "150 65 50 21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-guarani",
+      "branch": "Ground Troops",
+      "quantity": "14 (+14)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-gkn-fs100-simba-4-4",
+      "branch": "Ground Troops",
+      "quantity": "146",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-cs-vp3-mrap",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-am-general",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-steelcraft-mx-8-armored-escort-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-gdels-ascod",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m934-command-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-aifv-arv",
+      "branch": "Ground Troops",
+      "quantity": "101",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-merkava-4-avlb-tagash",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-norinco-gql-111",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-wfel-dry-support-bridge",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fnss-kunduz",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-armtrac-100-350",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ukurova-4x4x4",
+      "branch": "Ground Troops",
+      "quantity": "-(+6)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-jonyang-gdg130",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-case-1650l",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-kawasaki-teryx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-can-am-defender",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-maxi-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "49",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-baw-bj2022",
+      "branch": "Ground Troops",
+      "quantity": "49",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-gaz-sadko",
+      "branch": "Ground Troops",
+      "quantity": "90",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dongfeng-eq2082",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dongfeng-eq2102",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dongfeng-df1180",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sinotruk-homan-h3",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-kia-km500",
+      "branch": "Ground Troops",
+      "quantity": "612",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m939",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m809",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m54",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ural-4320",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-man-military-vehicles-tg-mil",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-freightliner-m915",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-scania-g",
+      "branch": "Ground Troops",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-daewoo-novus",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-hino-dutro",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-hiace",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ford-transit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-honda-crf-150l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ktm-duke-390",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-scania-g500",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-682",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-hyundai-trago",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-isuzu-giga",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-shaanxi-shacman-f2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fiori-db",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sany-sy",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-vibromax-1102",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sany-stg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-case-845b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sany-stc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sany-syl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-liugong-clg355",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-sdk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-case-w24",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-jlg-ps",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-540",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-liugong-clg766",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-xgma-xg765",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-3cx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-js",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-samsung-se210",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-shantui-dh",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-hbxg-sd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sinomach-t120n",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-case-1650",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-case-d7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dresser-dt20",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m6-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m224-mortar",
+      "branch": "Ground Troops",
+      "quantity": ">44",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m75",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m8-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m69-mortar",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m29-mortar",
+      "branch": "Ground Troops",
+      "quantity": "400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-cardom",
+      "branch": "Ground Troops",
+      "quantity": "6 15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m101",
+      "branch": "Ground Troops",
+      "quantity": "11812",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m102",
+      "branch": "Ground Troops",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-oto-melara-model-56-14-pack-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "100",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m114",
+      "branch": "Ground Troops",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-soltam-m-71",
+      "branch": "Ground Troops",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-atmos-2000",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m39-cannon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-short-330",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-421",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-206",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-172",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-150",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mbb-bo-105",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-robinson-r44",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-450",
+      "branch": "Air Force",
+      "quantity": "4 UAVs in 1 system",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-skylark-3",
+      "branch": "Air Force",
+      "quantity": "21 UAVs in 7 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-skylark-i",
+      "branch": "Air Force",
+      "quantity": "129 UAVs in 43 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-thor",
+      "branch": "Air Force",
+      "quantity": "1006 UAVs in 503 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-tarot-x4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dji-phantom",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mavic",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dji-spark",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-airboat",
+      "branch": "Ground Troops",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-orient-craft-790-scout-boat",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-assault-watercraft",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-condor-scout-boats",
+      "branch": "Ground Troops",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-condor-support-boats",
+      "branch": "Ground Troops",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-motorized-banca",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-orient-craft-1200-support-craft",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-riverine-patrol-boat",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-flight-suit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-advanced-combat-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fast",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mku-kavro-hch",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-cvch",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-modular-integrated-communications-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-personal-armor-system-for-ground-troops-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-steel-helmet-model-1968",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m1-helmet",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-philippine-army-military-body-armor-model-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-scalable-plate-carrier",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-interceptor-body-armor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-alice-equipment",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-philippine-army-maneuverable-canopy-model-1-haribon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mc-1c-parachute",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mc-4-free-fall-parachute",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m1911-pistol",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-rock-island-armory-1911",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-glock-17",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-bul-cherokee",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-beretta-92",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-mp5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ferfrans-soar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-iwi-uzi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-remington-model-870",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-remington-r4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-united-states",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-taurus-t4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-sigm400",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-dasan-dsar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-akm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ar-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-heckler-koch-hk416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-car-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m16-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ga-16-mid-length-carbine-5-56mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-steyr-aug",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ar-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m14-rifle",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ga-socom-16",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m1-garand",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m1-carbine",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ga-squad-designated-marksman-rifle-5-56mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-sauer-sig716-dmr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-knight-s-armament-company-sr-25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m24-sniper-weapon-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-norinco",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-zastava-m93-black-arrow",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-barrett-50-cal-m82",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-m-87",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-daewoo-precision-industries-k3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-minimi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-arsenal-mg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-fn-m240",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m1919-browning-machine-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m2-browning",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m134-minigun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m203-grenade-launcher",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m320-grenade-launcher-module",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-stk-40-agl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-rippel-effect-xrgl-40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-rpg-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-armbrust",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m72-law",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-hispano-mpw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m67",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m40",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-bgm-71-tow",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-at-1k-raybolt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-systems-torch-x",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-systems-combat-ng",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-e-lynx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-rf-7800-falcon-iii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-rf-5800-falcon-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-motorola-apx-p25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-inrico-t320",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-inrico-t199",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-motorola-gm338",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-motorola-cp1660",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-entel-ht700",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mlx-manpack-loudspeakers",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-insight-technology-an-pvs-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-l3-technologies-an-pvs-7",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-aselsan-a100",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-mku-netro-nm-3000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-an-peq-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-aselsan-infrared-aiming-device",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-beamshot-trizm-multipurpose-infrared-aiming-device",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-systems-coral",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-gill-dsp-27-goldie",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-ceia-cmd",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-schiebel-mimid",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Army)."
+    },
+    {
+      "equipmentId": "eq-displacement-3-200-tonnes-length-118-4-meters-complement-tbc",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-miguel-malvar",
+      "branch": "Navy",
+      "quantity": "2 (+2 )",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-diego-silang",
+      "branch": "Navy",
+      "quantity": "FFG-7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-tbc",
+      "branch": "Navy",
+      "quantity": "FFG-8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-jose-rizal",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-antonio-luna",
+      "branch": "Navy",
+      "quantity": "FFG-15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-displacement-1-200-tonnes-length-88-3-meters-complement-95",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-conrado-yap",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-rajah-sulayman",
+      "branch": "Navy",
+      "quantity": "2 (+4)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-rajah-lakandula",
+      "branch": "Navy",
+      "quantity": "PS-21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-rajah-humabon",
+      "branch": "Navy",
+      "quantity": "PS-22",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-sultan-kudarat",
+      "branch": "Navy",
+      "quantity": "PS-23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-datu-marikudo",
+      "branch": "Navy",
+      "quantity": "PS-24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-datu-sikatuna",
+      "branch": "Navy",
+      "quantity": "PS-25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-gregorio-del-pilar",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-ramon-alcaraz",
+      "branch": "Navy",
+      "quantity": "PS-41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-andres-bonifacio",
+      "branch": "Navy",
+      "quantity": "PS-42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-emilio-jacinto",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-apolinario-mabini",
+      "branch": "Navy",
+      "quantity": "PS-36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-artemio-ricarte",
+      "branch": "Navy",
+      "quantity": "PS-37",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-tarlac",
+      "branch": "Navy",
+      "quantity": "2 (+2)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-davao-del-sur",
+      "branch": "Navy",
+      "quantity": "LD-602",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-laoag-city",
+      "branch": "Navy",
+      "quantity": "LD-603",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-leyte",
+      "branch": "Navy",
+      "quantity": "LD-604",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-bacolod-city",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-dagupan-city",
+      "branch": "Navy",
+      "quantity": "LS-551",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-laguna",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-benguet",
+      "branch": "Navy",
+      "quantity": "LS-507",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-sierra-madre",
+      "branch": "Navy",
+      "quantity": "LS-57",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-displacement-579-tonnes-length-51-43-meters-complement-15",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-tagbanua",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-ivatan",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-batak",
+      "branch": "Navy",
+      "quantity": "LC-825",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-waray",
+      "branch": "Navy",
+      "quantity": "LC-820",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-iwak",
+      "branch": "Navy",
+      "quantity": "LC-821",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-agta",
+      "branch": "Navy",
+      "quantity": "LC-822",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-manobo",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    },
+    {
+      "equipmentId": "eq-displacement-415-tonnes-length-41-10-meters-complement-14",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Philippine_Navy)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 34
+    },
+    {
+      "country": "China",
+      "share": 10
+    },
+    {
+      "country": "Israel",
+      "share": 8
+    },
+    {
+      "country": "Philippines",
+      "share": 7
+    },
+    {
+      "country": "Other suppliers",
+      "share": 41
+    }
+  ],
   "rightTrack": {
-    "score": 25,
-    "status": "At Risk",
-    "modernization": 10,
-    "forceBalance": 25,
-    "supplyResilience": 20,
+    "score": 78,
+    "status": "On Track",
+    "modernization": 85,
+    "forceBalance": 90,
+    "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 0 catalogued systems from 0 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 349 catalogued systems from 56 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
-    "equipment": []
+    "equipment": [
+      "List_of_equipment_of_the_Philippine_Air_Force",
+      "List_of_equipment_of_the_Philippine_Army",
+      "List_of_equipment_of_the_Philippine_Navy"
+    ]
   }
 }

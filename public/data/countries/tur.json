@@ -5,7 +5,7 @@
   "region": "Middle East / Europe",
   "globalRank": 9,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Teknofest%20%C4%B0stanbul%202023%20(cropped).jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/IMG-TAI-TFX.jpg/1280px-IMG-TAI-TFX.jpg",
   "activePersonnel": "355,200",
   "activePersonnelNum": 355200,
   "economy": {
@@ -955,7 +955,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
     },
     {
-      "equipmentId": "eq-mkek-commando-mortar",
+      "equipmentId": "eq-mkek",
       "branch": "Ground Troops",
       "quantity": "Maximum Range: 1500m Modernize",
       "status": "Active",
@@ -1068,6 +1068,930 @@
     },
     {
       "equipmentId": "eq-sr6m-and-sr10-st",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-altay",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-t2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-leopard-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-2a4t1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-2a4tm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-leopard-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-a3t1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m60t",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m60-patton",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m48-patton",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-t-155-f-rt-na",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-t-155-tta",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m52",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m44",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mke-boran",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m101",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m114",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m115",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-t-107-mbrl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-t-122-sakarya",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-trg-230",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-t-300-kas-rga",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-j-600t-y-ld-r-m",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bora",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-tayfun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-cenk",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-atmaca",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-acv-15",
+      "branch": "Ground Troops",
+      "quantity": "511",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-25mm-nefer-turret",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-altu",
+      "branch": "Ground Troops",
+      "quantity": "First batch delivery of 29 veh",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fnss-pars",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sancak-rcws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-kirpi",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-vuran",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-nurol-ejder",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-otokar-cobra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m113",
+      "branch": "Ground Troops",
+      "quantity": "Upgraded to M113T1 and T2s for",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fnss-kaplan-sta",
+      "branch": "Ground Troops",
+      "quantity": "Equipped with 9M133 Kornet and",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fnss-acv-15",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m125",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m106",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fnss-kunduz",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-tosun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mematt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bo-ena-5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-husky-vmmd",
+      "branch": "Ground Troops",
+      "quantity": "2 - 2G Mounted Mine Detection",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fnss-samur",
+      "branch": "Ground Troops",
+      "quantity": "52",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-leguan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m48-avlb",
+      "branch": "Ground Troops",
+      "quantity": "On M48 Patton chassis",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-knds-dsb-dry-support-bridge",
+      "branch": "Ground Troops",
+      "quantity": "2 Systems (3 carrier vehicles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bergepanzer-2",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m48a5t5-tamay",
+      "branch": "Ground Troops",
+      "quantity": "On M48 Patton chassis",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m88a1",
+      "branch": "Ground Troops",
+      "quantity": "On M60 Patton chassis",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mpg-m4k",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-poyraz",
+      "branch": "Ground Troops",
+      "quantity": "71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-yener",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mkek-tamkar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mke-tamge",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-meti",
+      "branch": "Ground Troops",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-etmts-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-etmts-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ozan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ind-mtc-60",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ind-mc-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-tunnel-boring-machine",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-toyota-hilux",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-otokar-engerek",
+      "branch": "Ground Troops",
+      "quantity": "Based on Land Rover Defender 1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-land-rover-defender",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-jeep-wrangler",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "AN/TPQ-36 Firefinder radar car",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-best-grup-armored-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-i-ndeks-ind-km-800",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-i-ndeks-utv-km-800",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-polaris-rzr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-koluman-derman",
+      "branch": "Ground Troops",
+      "quantity": "29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-anadolu-isuzu-seyit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-palletized-load-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hemtt",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-man-lx-and-fx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-380-26-z",
+      "branch": "Ground Troops",
+      "quantity": "403",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-fatih-280",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-235-16-p",
+      "branch": "Ground Troops",
+      "quantity": "16-ton class 4x4 (or 4x2)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-185-09-b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-unimog",
+      "branch": "Ground Troops",
+      "quantity": "Produced by ]. 478 more on ord",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-zetros",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-actros",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-axor",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-ng",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-scania-hema-r420",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-koluman-pta",
+      "branch": "Ground Troops",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-tu-ra",
+      "branch": "Ground Troops",
+      "quantity": "The delivery of 72 pieces was",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-mzkt-volat-74295",
+      "branch": "Ground Troops",
+      "quantity": "130",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-aktan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-water-tanker",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kaplan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-elektroland-tmr-i-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-elektroland-minirov",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ertu-rul",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-acrob",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-komodo",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ukap",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-barkan-i-ii",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-aslan",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-han-er",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bo-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-shadow-rider",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-siper-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hisar-o",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-hisar-a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-atilgan-pmss",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-z-pk-n-pmads",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-bmc-vuran",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-acv-30-korkut",
+      "branch": "Air Force",
+      "quantity": "14 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-l-60-and-l-70-bofors",
+      "branch": "Air Force",
+      "quantity": "803",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-20-mm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-20-mm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-m45-quadmount",
+      "branch": "Air Force",
+      "quantity": "160",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-sungur",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-fim-92a-c-stinger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-i-hasavartm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kapan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-ahin-40mm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-aselsan-ihtar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-i-lter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-falcon-dad",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-herikks",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-acar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-air-defense-fire-control-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-aselsan-mar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-kalkan-400g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Turkish_Land_Forces)."
+    },
+    {
+      "equipmentId": "eq-aselsan-alp-700g",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -2122,42 +3046,525 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-osman-gazi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-nl125-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-nl125-3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-nl125-4",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-derya",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-akar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-yarbay-kudret-g-ng-r",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-y-zba-g-ng-r-durmu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-ste-men-arif-ekmek-i",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-i-skenderun",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mv-savarona",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-alemdar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-albay-hakk-burak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-yzb-i-hsan-tulunay",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-yak-t",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-yak-t-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-yak-t-3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-yak-t-4",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ubuklu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-e-me",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ufuk",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-i-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-ak-n",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-akba",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dar-ca",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nder",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-nc",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-zgev",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-dev",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-zg",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-i-nebolu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-k-z-i-rmak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-ye-il-rmak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-a",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-a-6",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dalg",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-dalg-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-e",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-4",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-5",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-6",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-7",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-e-8",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-merih",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-albatros-k",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-albatros-t",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-marlin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-albatros-s",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-albatros-kamikaze",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sancar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-salvo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ulaq",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tufan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-yaktu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-aka",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-project-name",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-national-aircraft-carrier",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tcg-trakya-l401",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tepe-destroyer",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-istanbul-frigate",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-at-lay-submarine",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nukden",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-turkish-type-fac",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-new-generation-minehunter-ships",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-new-type-landing-crafts",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mir",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dering-z",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Turkish_Navy_ships)."
     }
   ],
   "suppliers": [
     {
       "country": "Turkey",
-      "share": 16
+      "share": 21
     },
     {
       "country": "United States",
-      "share": 10
+      "share": 9
     },
     {
       "country": "Germany",
-      "share": 4
+      "share": 3
     },
     {
-      "country": "Soviet Union",
-      "share": 4
+      "country": "United States / Turkey",
+      "share": 2
     },
     {
       "country": "Other suppliers",
-      "share": 66
+      "share": 65
     }
   ],
   "rightTrack": {
-    "score": 87,
+    "score": 89,
     "status": "On Track",
-    "modernization": 82,
+    "modernization": 90,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 300 catalogued systems from 83 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 501 catalogued systems from 126 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

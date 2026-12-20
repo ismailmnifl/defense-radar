@@ -5,7 +5,7 @@
   "region": "South Asia",
   "globalRank": 37,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Yakovlev_Yak-_130_%28modify%29.jpg/500px-Yakovlev_Yak-_130_%28modify%29.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/VVS_100th_IMG_0691_%287727464290%29_%28cropped%29.jpg/1280px-VVS_100th_IMG_0691_%287727464290%29_%28cropped%29.jpg",
   "activePersonnel": "171,250",
   "activePersonnelNum": 171250,
   "economy": {
@@ -209,7 +209,7 @@
     },
     {
       "equipmentId": "eq-casa-c-295",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
@@ -251,7 +251,7 @@
     },
     {
       "equipmentId": "eq-baykar-bayraktar-tb2",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of active Bangladesh military aircraft)."
@@ -1000,7 +1000,7 @@
     },
     {
       "equipmentId": "eq-trg-300-tiger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "18–36 (sources vary)",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
@@ -1174,6 +1174,111 @@
       "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
     },
     {
+      "equipmentId": "eq-cessna-152-aerobat",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-da40ng",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-airbus-c-295w",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-208b-grand-caravan",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-mi-171sh",
+      "branch": "Air Force",
+      "quantity": "5-6 (sources vary)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as365-dauphin",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bell-407-gxi",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-tb2",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-rq-21-blackjack",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-type-c",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-shakti-sanchar",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-bs-jahangir",
+      "branch": "Ground Troops",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-kingfisher-29",
+      "branch": "Ground Troops",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-metal-shark-boat",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
+      "equipmentId": "eq-sea-horse-13",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Bangladesh Army)."
+    },
+    {
       "equipmentId": "eq-antonov-an-12",
       "branch": "Air Force",
       "quantity": "4",
@@ -1312,48 +1417,371 @@
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (List of historic Bangladesh military aircraft)."
+    },
+    {
+      "equipmentId": "eq-type-035g",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-ulsan",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-053h3",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-053h2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-hamilton",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-056-shadhinota",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-castle",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-island",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-durjoy",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sea-dragon",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-padma",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-meghna",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-021-missile-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-haizhui-submarine-chaser",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-021-gun-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-chamsuri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-river",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-010",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-x12-fast-patrol-craft",
+      "branch": "Navy",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-metal-shark-boats",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-defender-boat",
+      "branch": "Navy",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-dolphin",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-swandwip",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lcu-1512",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-shah-amanat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-lct",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-yuch-in",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-l1011",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sundarban",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-roebuck",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-darshak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-agradoot",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-jarip-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-khan-jahan-ali",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-imam-ghazzali",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mfv-55",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-mfv-66",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-shanket",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-shah-jalal",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-pankouri",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-type-837",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sebak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-damen-stan-tug-3008",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-halda",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-sahayak",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
+    },
+    {
+      "equipmentId": "eq-balaban",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of active Bangladesh Navy ships)."
     }
   ],
   "suppliers": [
     {
       "country": "China",
-      "share": 22
+      "share": 21
     },
     {
       "country": "United States",
-      "share": 12
+      "share": 13
+    },
+    {
+      "country": "Bangladesh",
+      "share": 10
     },
     {
       "country": "Italy",
-      "share": 6
-    },
-    {
-      "country": "Japan",
-      "share": 4
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 56
+      "share": 51
     }
   ],
   "rightTrack": {
-    "score": 75,
+    "score": 76,
     "status": "On Track",
-    "modernization": 75,
+    "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 185 catalogued systems from 52 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 246 catalogued systems from 63 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of active Bangladesh military aircraft",
       "List of equipment of the Bangladesh Army",
-      "List of historic Bangladesh military aircraft"
+      "List of historic Bangladesh military aircraft",
+      "List of active Bangladesh Navy ships"
     ]
   }
 }

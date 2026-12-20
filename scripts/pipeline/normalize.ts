@@ -14,39 +14,149 @@ export function classifyEquipmentCategory(
 ): EquipmentCategory {
   const text = `${name} ${role}`.toLowerCase();
   const sectionLower = section.toLowerCase();
+  const isVehicleOrHeavy =
+    /(vehicle|carrier|\btank\b|\bifv\b|\bapc\b|\bmrap\b|self-propelled|tracked|wheeled|armoured car|truck|\bship\b|\bvessel\b|\bboat\b|submarine|aircraft|helicopter|howitzer)/.test(
+      text
+    );
+
+  // Portable air defense (Stinger, Igla, Mistral, Starstreak, Piorun, etc.)
+  if (
+    /(manpads|portable air defen[cs]e|\bstinger\b|\bigla\b|\bstrela\b|\bmistral\b|\bstarstreak\b|\bpiorun\b|\bgrom\b|\brbs 70\b|\bverba\b|\bchiron\b|\bqw-\d|\bfn-6\b)/.test(
+      text
+    ) &&
+    !isVehicleOrHeavy
+  )
+    return 'MANPADS';
 
   // A section heading from the source list is the strongest signal: gear in
   // "Small arms" or "Infantry equipment" is never a vehicle.
   if (
-    /(small arms|infantry (equipment|weapons)|personal equipment|individual equipment|optics|protective equipment|camouflage|uniforms?|clothing|apparel|personal gear)/.test(
+    /(small arms|infantry (equipment|weapons)|personal equipment|individual equipment|optics|protective equipment|camouflage|uniforms?|clothing|apparel|personal gear|pistols?|rifles?|machine guns?|shotguns?|grenades?|anti-tank weapons?)/.test(
       sectionLower
     ) &&
-    !/(vehicle|armou?r|artillery|aircraft|helicopter|naval|ship)/.test(sectionLower)
+    !/(vehicle|armou?r|artillery|aircraft|helicopter|naval|ship|self-propelled)/.test(
+      sectionLower
+    )
   )
     return 'Small Arms';
 
   if (
-    /(rifle|machine gun|submachine|pistol|shotgun|grenade|sniper|manpads|rocket launcher|\brpg\b|anti-tank missile|mortar|optic|sight|scope|red dot|holographic|eotech|aimpoint|trijicon|leupold|\bacog\b|night vision|\bnvg\b|\bpvs-|helmet|gallet|camouflage|webbing|holster|bayonet|binocular|goggles?|\bmich\b|pasgt|ops-core|\botv\b|\bspc\b)/.test(
+    /(rifle|carbine|machine gun|submachine|pistol|revolver|sidearm|handgun|shotgun|grenade|sniper|anti-materiel|rocket launcher|\brpg\b|optic|sight|scope|red dot|holographic|eotech|aimpoint|trijicon|leupold|\bacog\b|night vision|\bnvg\b|\bpvs-|helmet|gallet|camouflage|webbing|holster|bayonet|binocular|goggles?|\bmich\b|pasgt|ops-core|\botv\b|\bspc\b|body armor|plate carrier|suppressor|rangefinder)/.test(
       text
     )
   )
     return 'Small Arms';
-  if (branch === 'Navy') return 'Naval';
+
   if (
-    /(helicopter|rotorcraft|apache|black hawk|chinook|osprey|seahawk|cobra|hind|\bmi-\d|\buh-\d|\bah-\d|\bch-\d|\bsh-\d|\bka-\d)/.test(
+    /(anti-tank missile|\batgm\b|recoilless|mortar)/.test(text) &&
+    !isVehicleOrHeavy
+  )
+    return 'Anti-Tank & Missiles';
+
+  // Naval subcategories
+  if (branch === 'Navy') {
+    if (
+      /(aircraft carrier|helicopter carrier|amphibious assault|\blhd\b|\blha\b|queen elizabeth|nimitz|gerald r\. ford|charles de gaulle|liaoning|shandong|fujian|vikrant|vikramaditya|cavour|kuznetsov|anadolu|juan carlos|izumo)/.test(
+        text
+      )
+    )
+      return 'Aircraft Carriers';
+    if (
+      /(submarine|\bssn\b|\bssbn\b|\bssk\b|\bu-boat|\bkilo\b|virginia|los angeles|astute|vanguard|barracuda|scorpène|type 212|type 214|type 209|dolphin|oyashio|soryu|taigei|borei|yasen)/.test(
+        text
+      )
+    )
+      return 'Submarines';
+    if (
+      /(destroyer|cruiser|\bddg\b|\bcg\b|arleigh burke|type 055|type 052|type 45|hobart|sejong|atago|maya|kongo|zumwalt|kirov|slava)/.test(
+        text
+      )
+    )
+      return 'Destroyers & Cruisers';
+    if (
+      /(frigate|corvette|\bffg\b|\bffm\b|fremm|mogami|type 23|type 26|horizon|brandenburg|sachsen|baden-württemberg|ivar huitfeldt|fridtjof|visby|braunschweig|hamina|admiral gorshkov)/.test(
+        text
+      )
+    )
+      return 'Frigates & Corvettes';
+    return 'Patrol & Support Ships';
+  }
+
+  // Air Force / Aviation subcategories
+  if (
+    /(helicopter|rotorcraft|apache|black hawk|chinook|osprey|seahawk|cobra|hind|nh90|nh-90|tiger|ec135|ec145|h135|h145|aw101|aw139|aw149|cougar|super puma|caracal|wildcat|merlin|sea king|alouette|gazelle|\bmi-\d|\buh-\d|\bah-\d|\bch-\d|\bsh-\d|\bka-\d)/.test(
       text
     )
   )
     return 'Helicopters';
-  if (/(drone|\buav\b|unmanned aerial)/.test(text)) return 'Drones';
-  if (/(air defen[cs]e|\bsam\b|surface-to-air)/.test(text)) return 'Air Defense';
-  if (/missile/.test(text)) return 'Missiles';
-  if (/(tank|armou?red|\bifv\b|\bapc\b|\bmrap\b|infantry fighting)/.test(text))
-    return 'Armor';
+
+  if (
+    /(drone|\buav\b|\buas\b|\bucav\b|unmanned aerial|loitering munition|bayraktar|predator|reaper|global hawk|heron|hermes|orbiter|switchblade|shahed|lancet|scaneagle)/.test(
+      text
+    )
+  )
+    return 'Drones & UAVs';
+
+  // Air defense & missiles
+  if (
+    /(air defen[cs]e|\bsam\b|surface-to-air|anti-aircraft|\baa gun\b|flak|ciws|shorad|patriot|s-300|s-400|nasams|iris-t|samp\/t|iron dome|thaad|\bbuk\b|\btor\b|pantsir)/.test(
+      text
+    )
+  )
+    return 'Air Defense';
+
+  if (/missile/.test(text)) return 'Anti-Tank & Missiles';
+
+  // Aircraft subcategories
+  if (
+    /(bomber|ground attack|close air support|\bb-2\b|\bb-52\b|\bb-1b\b|\bb-21\b|tu-160|tu-95|tu-22|\bh-6\b|su-25|a-10)/.test(
+      text
+    )
+  )
+    return 'Bombers & Attack';
+
+  if (
+    /(transport aircraft|cargo aircraft|airlifter|aerial refueling|\btanker\b|c-130|c-17|\bc-5\b|a400m|kc-390|kc-135|kc-46|a330 mrtt|an-124|il-76|il-78|y-20|c-295|cn-235)/.test(
+      text
+    )
+  )
+    return 'Transport & Tankers';
+
+  if (
+    /(trainer|training aircraft|awacs|aew&c|early warning|reconnaissance|surveillance|maritime patrol|t-38|t-50|m-346|l-39|l-159|yak-130|pc-21|pc-7|pampa|super tucano|e-3|e-2|e-7|p-8|p-3)/.test(
+      text
+    )
+  )
+    return 'Trainers & Recon';
+
+  if (
+    branch === 'Air Force' ||
+    /(fighter|interceptor|multirole|f-35|f-16|f-15|f\/a-18|f-18|f-22|gripen|rafale|typhoon|eurofighter|mirage|su-\d|mig-\d|\bj-\d|jf-17|kf-21|tejas|kaan)/.test(
+      text
+    )
+  )
+    return 'Fighter Aircraft';
+
+  // Ground Armor & Artillery
+  if (
+    /(main battle tank|\bmbt\b|abrams|leopard 2|leopard 1|challenger|leclerc|merkava|\bk2\b|t-90|t-80|t-72|t-64|t-55|type 99|type 10|ariete|altay|arjun)/.test(
+      text
+    ) &&
+    !/(engineering|recovery|bridge|mine clearing)/.test(text)
+  )
+    return 'Main Battle Tanks';
+
+  if (
+    /(tank|armou?red|\bifv\b|\bapc\b|\bmrap\b|infantry fighting|personnel carrier)/.test(
+      text
+    )
+  )
+    return 'Armored Vehicles';
+
   if (/(artillery|howitzer|\bmlrs\b|rocket artillery|gun\b)/.test(text))
-    return 'Artillery';
-  if (branch === 'Air Force') return 'Combat Aircraft';
-  return 'Support';
+    return 'Artillery & MLRS';
+
+  return 'Support & Logistics';
 }
 
 /** Map an equipment category to the service branch that operates it. */
@@ -55,12 +165,22 @@ export function branchForCategory(
 ): MilitaryBranch | null {
   if (!category) return null;
   if (
-    category === 'Combat Aircraft' ||
+    category === 'Fighter Aircraft' ||
+    category === 'Bombers & Attack' ||
+    category === 'Transport & Tankers' ||
+    category === 'Trainers & Recon' ||
     category === 'Helicopters' ||
-    category === 'Drones'
+    category === 'Drones & UAVs'
   )
     return 'Air Force';
-  if (category === 'Naval') return 'Navy';
+  if (
+    category === 'Aircraft Carriers' ||
+    category === 'Submarines' ||
+    category === 'Destroyers & Cruisers' ||
+    category === 'Frigates & Corvettes' ||
+    category === 'Patrol & Support Ships'
+  )
+    return 'Navy';
   return null;
 }
 

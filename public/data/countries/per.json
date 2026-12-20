@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 50,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FN_F2000S_noBG.png/500px-FN_F2000S_noBG.png",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FN_F2000S_noBG.png/1280px-FN_F2000S_noBG.png",
   "activePersonnel": "81,000",
   "activePersonnelNum": 81000,
   "economy": {
@@ -40,7 +40,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
     },
     {
-      "equipmentId": "eq-ach-helmet-scalable-plate-carrier",
+      "equipmentId": "eq-ach-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -173,7 +173,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
     },
     {
-      "equipmentId": "eq-fal-50-00fal-50-41-falo",
+      "equipmentId": "eq-fal-50-00-fal-50-41-falo",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -292,7 +292,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
     },
     {
-      "equipmentId": "eq-browning-m1919a4browning-m1919a4a6",
+      "equipmentId": "eq-browning-m1919a4-browning-m1919a4a6",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -313,7 +313,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
     },
     {
-      "equipmentId": "eq-pkpkm",
+      "equipmentId": "eq-pk-pkm",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -591,42 +591,175 @@
       "quantity": "300",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-9k310-igla-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-9k32-strela-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-9k36-strela-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-zsu-23-4",
+      "branch": "Air Force",
+      "quantity": "~35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-zu-23-2",
+      "branch": "Ground Troops",
+      "quantity": "~80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-zu-23",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-an-32",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-beech-1900",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-208",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-citation-xls",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-king-air-350",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-aw109",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mi-8",
+      "branch": "Air Force",
+      "quantity": "43",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mi-17",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mi-171",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-mi-2",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-enstrom-280",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-enstrom-f-28",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
+    },
+    {
+      "equipmentId": "eq-r44",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Peruvian Army)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 23
+      "share": 20
     },
     {
       "country": "Soviet Union",
-      "share": 12
-    },
-    {
-      "country": "Belgium",
-      "share": 8
+      "share": 16
     },
     {
       "country": "Israel",
-      "share": 8
+      "share": 6
+    },
+    {
+      "country": "Belgium",
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 54
     }
   ],
   "rightTrack": {
-    "score": 72,
+    "score": 73,
     "status": "On Track",
-    "modernization": 64,
+    "modernization": 67,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 82 catalogued systems from 31 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 101 catalogued systems from 40 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

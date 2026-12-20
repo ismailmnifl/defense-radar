@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 43,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pzj_Tow_PIRANHA_-_Schweizer_Armee_-_Steel_Parade_2006.jpg/500px-Pzj_Tow_PIRANHA_-_Schweizer_Armee_-_Steel_Parade_2006.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg/1280px-National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
   "activePersonnel": "269,000",
   "activePersonnelNum": 269000,
   "economy": {
@@ -542,7 +542,7 @@
       "note": "Synced from Wikipedia (List of equipment of the National Army of Colombia)."
     },
     {
-      "equipmentId": "eq-uh-1-iroquois-uh-1n-twin-huey",
+      "equipmentId": "eq-uh-1-iroquois",
       "branch": "Air Force",
       "quantity": "64",
       "status": "Active",
@@ -571,7 +571,7 @@
     },
     {
       "equipmentId": "eq-jas-39-gripen",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -592,7 +592,7 @@
     },
     {
       "equipmentId": "eq-emb-314-super-tucano",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -613,7 +613,7 @@
     },
     {
       "equipmentId": "eq-casa-cn-235",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "1",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -641,7 +641,7 @@
     },
     {
       "equipmentId": "eq-c-130-hercules",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "9",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -655,7 +655,7 @@
     },
     {
       "equipmentId": "eq-casa-c-295",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "7",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -732,49 +732,49 @@
     },
     {
       "equipmentId": "eq-bell-206",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "47",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-cessna-t-37",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "17",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-emb-312-tucano",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "14",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-beechcraft-t-6-texan-ii",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "8",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-boeing-insitu-scaneagle",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-elbit-hermes-450",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
     },
     {
       "equipmentId": "eq-elbit-hermes-900",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "2",
       "status": "Active",
       "note": "Synced from Wikipedia (Colombian Aerospace Force)."
@@ -1172,11 +1172,11 @@
     },
     {
       "country": "Israel",
-      "share": 8
+      "share": 7
     },
     {
       "country": "Brazil",
-      "share": 6
+      "share": 5
     },
     {
       "country": "France",
@@ -1184,7 +1184,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 37
+      "share": 39
     }
   ],
   "rightTrack": {
@@ -1194,7 +1194,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 76,
-    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 37 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 163 catalogued systems from 38 supplier nations, defence spending 3.2% of GDP (~$14.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1211,7 +1211,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

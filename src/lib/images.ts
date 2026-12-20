@@ -6,6 +6,10 @@ const WIDTH_BUCKETS = [1280, 500, 330, 250];
  * which steps back down if the larger bucket does not exist for that file.
  */
 export function upgradeImageWidth(url: string, target = 1280): string {
+  if (!url) return url;
+  if (/[?&]width=\d+/i.test(url)) {
+    return url.replace(/([?&]width=)\d+/i, `$1${target}`);
+  }
   const match = url.match(/\/(\d+)px-/);
   if (!match) return url;
   const current = Number(match[1]);

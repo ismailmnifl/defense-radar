@@ -5,7 +5,7 @@
   "region": "Central Europe",
   "globalRank": 46,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/IMFT_6_2015_840_%28cropped%29.jpeg/500px-IMFT_6_2015_840_%28cropped%29.jpeg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
   "activePersonnel": "21,300",
   "activePersonnelNum": 21300,
   "economy": {
@@ -24,1214 +24,2355 @@
   ],
   "inventory": [
     {
+      "equipmentId": "eq-f-a-18-hornet",
+      "branch": "Air Force",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-5-tiger",
+      "branch": "Air Force",
+      "quantity": "98",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-6-porter",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bombardier-challenger-600",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-900",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-express",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-7",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-21",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-super-king-air",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-diamond-da42",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-12",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as332-super-puma-swiss-designation-th-89-06",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-as-332m1-super-puma-flir-forward-looking-infrared",
+      "branch": "Air Force",
+      "quantity": "2013",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as532-cougar-swiss-designation-th-98-18",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-vip-transport-helicopter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec635-swiss-designation-th-05",
+      "branch": "Air Force",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-elbit-hermes-900",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aw139",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-mirage-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-hunter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mk-58a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-venom",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-d-h-112-mk-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-51-mustang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-vampire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-united-kingdom",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt-bf-109",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bf-109-e-1-e-3a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bf-109-e-3a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bf-109-g-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-m-s-406",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-potez-25",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dewoitine-d-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hanriot-hd-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nieuport-28",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-twin-bonanza",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-51d-mustang",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-piper-super-cub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ekw-c-36",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fieseler-fi-156",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt-bf-108",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ekw-c-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fokker-c-v",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-h-feli-dh-5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-h-feli-dh-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-h-feli-dh-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dornier-do-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-junkers-ju-52",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-model-18",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-siebel-si-204",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt-m-18",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-24",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-citation-excel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-1900",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-learjet-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bae-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-d-h-115-mk-55",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-p-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-3-05",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-p-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-2-05",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-north-american-t-6-texan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nardi-fn-315",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-b-cker-b-133",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-b-cker-b-131",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dewoitine-d-26",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-morane-saulnier-ms-229",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-9",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-d-h-100-mk-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-focke-wulf-fw-44",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-mosquito",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ruag-ranger-ads-95",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-w-ads-90",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-farner-kzd-85",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-mqm-61-cardinal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hiller-uh-12",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sud-ouest-djinn",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-alouette-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-alouette-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-as365-dauphin",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_aircraft_of_the_Swiss_Air_Force)."
+    },
+    {
       "equipmentId": "eq-soldatenmesser-08",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-bajonett-mod-1990",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig-p-220pistol-75",
+      "equipmentId": "eq-sig-p-220-pistol-75",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig-pro-spc-2009pistol-03",
+      "equipmentId": "eq-sig-pro-spc-2009-pistol-03",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-glock-17-gen-4pistol-12-15-standard",
+      "equipmentId": "eq-glock-17-gen-4-pistol-12-15-standard",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-glock-26pistol-12-kurz",
+      "equipmentId": "eq-glock-26-pistol-12-kurz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp5maschinenpistole",
+      "equipmentId": "eq-heckler-koch-mp5-maschinenpistole",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-b-t-mp9-nmaschinenpistole-14",
+      "equipmentId": "eq-b-t-mp9-n-maschinenpistole-14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig550sturmgewehr-90",
+      "equipmentId": "eq-sig550-sturmgewehr-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig552sturmgewehr-04",
+      "equipmentId": "eq-sig552-sturmgewehr-04",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig553sturmgewehr-07",
+      "equipmentId": "eq-sig553-sturmgewehr-07",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-lmt-mars-lsturmgewehr-25-sturmgewehr-25-kurz",
+      "equipmentId": "eq-lmt-mars-l-sturmgewehr-25-sturmgewehr-25-kurz",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-fn-minimileichtes-maschinengewehr-05",
+      "equipmentId": "eq-fn-minimi-leichtes-maschinengewehr-05",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-w-f-mg-51-71maschinengewehr-51",
+      "equipmentId": "eq-w-f-mg-51-71-maschinengewehr-51",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-w-f-mg-51-00maschinengewehr-51",
+      "equipmentId": "eq-w-f-mg-51-00-maschinengewehr-51",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m2-browningmaschinengewehr-63-93",
+      "equipmentId": "eq-m2-browning-maschinengewehr-63-93",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m2-browningmaschinengewehr-07",
+      "equipmentId": "eq-m2-browning-maschinengewehr-07",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig-550sturmgewehr-90",
+      "equipmentId": "eq-sig-550-sturmgewehr-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig751-sapr-sig-751-sapr-de",
+      "equipmentId": "eq-sig751-sapr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-lmt-mws-mars-hzielfernrohr-sturmgewehr-20",
+      "equipmentId": "eq-lmt-mws-mars-h-zielfernrohr-sturmgewehr-20",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sako-trg-42scharfsch-tzengewehr-04",
+      "equipmentId": "eq-sako-trg-42-scharfsch-tzengewehr-04",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sako-trg-42-a1scharfsch-tzengewehr-18",
+      "equipmentId": "eq-sako-trg-42-a1-scharfsch-tzengewehr-18",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-pgm-h-cate-iipr-zisions-sch-tzengewehr-04",
+      "equipmentId": "eq-pgm-h-cate-ii-pr-zisions-sch-tzengewehr-04",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-remington-model-870mehrzweckgewehr",
+      "equipmentId": "eq-remington-model-870-mehrzweckgewehr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-p2a1raketenpistole-78hk",
+      "equipmentId": "eq-heckler-koch-p2a1-raketenpistole-78hk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-ruag-hg-85",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-sig-gl-5040gewehraufsatz-97",
+      "equipmentId": "eq-sig-gl-5040-gewehraufsatz-97",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-b-t-gl06mehrzweckwerfer-10",
+      "equipmentId": "eq-b-t-gl06-mehrzweckwerfer-10",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-m72-law-mk-2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-panzerfaust-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-rgw-90-hh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-nlaw",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-bgm-71-tow-2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-richtladung-96-light",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-richtladung-96-heavy",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-hpd-2-minepanzerabwehrmine-88",
+      "equipmentId": "eq-hpd-2-mine-panzerabwehrmine-88",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-schuberth-gefechtshelm-m92schutzhelm-04",
+      "equipmentId": "eq-schuberth-gefechtshelm-m92-schutzhelm-04",
       "branch": "Ground Troops",
       "quantity": "2006",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-ops-core-fast-helmet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-schuberth-gefechtshelm-m100",
       "branch": "Ground Troops",
       "quantity": "2024",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-modular-ballistic-protectionballistischer-k-rperschutz-18",
+      "equipmentId": "eq-modular-ballistic-protection-ballistischer-k-rperschutz-18",
       "branch": "Ground Troops",
       "quantity": "2022",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-paul-boy-technologiesabc-einsatzanz-ge-21",
+      "equipmentId": "eq-paul-boy-technologies-abc-einsatzanz-ge-21",
       "branch": "Ground Troops",
       "quantity": "2023",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-paul-boy-technologiesabc-ausbildungsanz-ge",
+      "equipmentId": "eq-paul-boy-technologies-abc-ausbildungsanz-ge",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-combat-clothing-2006kampfbekleidung-90-06",
+      "equipmentId": "eq-combat-clothing-2006-kampfbekleidung-90-06",
       "branch": "Ground Troops",
       "quantity": "2006",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-med-eng",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-aku-tactical-kampfstiefel-schwer-19",
       "branch": "Ground Troops",
       "quantity": "2021",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-aku-tactical-kampfstiefel-schwer-14-gtx",
       "branch": "Ground Troops",
       "quantity": "2016",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-meindlkampfstiefel-schwer-08-agfa",
+      "equipmentId": "eq-meindl-kampfstiefel-schwer-08-agfa",
       "branch": "Ground Troops",
       "quantity": "2010",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-m-109-kawest-we",
       "branch": "Ground Troops",
       "quantity": "2009",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-smart-155",
       "branch": "Ground Troops",
       "quantity": "2004-05",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-elbit-laptopintaff-15",
+      "equipmentId": "eq-elbit-laptop-intaff-15",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-saph-simulator-m-109-kawest-we",
       "branch": "Ground Troops",
       "quantity": "1999",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-bofors-strix12-cm-minenwerfer-intelligentes-geschoss-96-stri",
+      "equipmentId": "eq-bofors-strix-12-cm-minenwerfer-intelligentes-geschoss-96-str",
       "branch": "Ground Troops",
       "quantity": "1998",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-expal-mx2-km-81-mm8-1cm-m-rser-19",
+      "equipmentId": "eq-expal-mx2-km-81-mm-8-1cm-m-rser-19",
       "branch": "Ground Troops",
       "quantity": "2021",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-saab-bofors-dynamics-switzerland-mapam-81mmwurfgranaten-94",
+      "equipmentId": "eq-saab-bofors-dynamics-switzerland-mapam-81mm-wurfgranaten-94",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-saab-bofors-dynamics-switzerland-81mmexplosiv-bungsgranaten-",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-rheinmetall-expal-cargo-illumination",
       "branch": "Ground Troops",
       "quantity": "2025",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-rheinmetall-expal-cargo-ir-illumination",
       "branch": "Ground Troops",
       "quantity": "2025",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-rheinmetall-expal-cargo-smoke",
       "branch": "Ground Troops",
       "quantity": "2025",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-panasonic-cf-20-toughpad-taranis-sms-scouts",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-panasonic-fz-m1-toughpadtaranis-sms-ballistic",
+      "equipmentId": "eq-panasonic-fz-m1-toughpad-taranis-sms-ballistic",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-radiose-189-small-radios",
+      "equipmentId": "eq-radio-se-189-small-radios",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-hirtenberger-defense-electronic-aiming-deviceelad",
+      "equipmentId": "eq-hirtenberger-defense-electronic-aiming-device-elad",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-6-cm-mortar-876-cm-werfer-87",
+      "equipmentId": "eq-6-cm-mortar-87-6-cm-werfer-87",
       "branch": "Ground Troops",
       "quantity": "1990",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-leopard-2a4panzer-87-we",
+      "equipmentId": "eq-leopard-2a4-panzer-87-we",
       "branch": "Ground Troops",
       "quantity": "1987",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-cv9030-ch-sch-tzenpanzer-2000",
       "branch": "Ground Troops",
       "quantity": "2003",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-cv9030-ch-kommando-sch-tzenpanzer-2000",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-ib-6-6-panzerj-ger-90-de",
+      "equipmentId": "eq-mowag-piranha-ib-6-6",
       "branch": "Ground Troops",
       "quantity": "1990",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-cv9030-ch-ausbildungsmittel-spz-2000",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m113-a1sch-tzpanzer-63-07-rpe",
+      "equipmentId": "eq-m113-a1-sch-tzpanzer-63-07-rpe",
       "branch": "Ground Troops",
       "quantity": "2008(after upgrade)",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m113-a1kommando-panzer-63-07",
+      "equipmentId": "eq-m113-a1-kommando-panzer-63-07",
       "branch": "Ground Troops",
       "quantity": "50",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m113-a1kommando-panzer-artillerie-63-97",
+      "equipmentId": "eq-m113-a1-kommando-panzer-artillerie-63-97",
       "branch": "Ground Troops",
       "quantity": "35",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m113-a1feuerleitpanzer-63-97",
+      "equipmentId": "eq-m113-a1-feuerleitpanzer-63-97",
       "branch": "Ground Troops",
       "quantity": "53",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-mowag-piranha-ib-6-6-6-6",
-      "branch": "Ground Troops",
-      "quantity": "2008",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-mowag-piranha-ib-6-6-sanit-tspanzer-de",
-      "branch": "Ground Troops",
-      "quantity": "2006",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-mowag-piranha-ib-6-6-panzerj-ger-fahrschule",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iic-8-8-radsch-tzenpanzer-93-de",
+      "equipmentId": "eq-mowag-piranha-iic-8-8",
       "branch": "Ground Troops",
       "quantity": "1995",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iic-8-8pal-pz-93",
+      "equipmentId": "eq-mowag-piranha-iic-8-8-pal-pz-93",
       "branch": "Ground Troops",
       "quantity": "141",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iic-8-8kommando-panzer-93-99",
+      "equipmentId": "eq-mowag-piranha-iic-8-8-kommando-panzer-93-99",
       "branch": "Ground Troops",
       "quantity": "92",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iic-8-8kommando-panzer-93-99-intaff",
+      "equipmentId": "eq-mowag-piranha-iic-8-8-kommando-panzer-93-99-intaff",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iic-8-8sch-tzpanzer-93-milit-rpolizei",
+      "equipmentId": "eq-mowag-piranha-iic-8-8-sch-tzpanzer-93-milit-rpolizei",
       "branch": "Ground Troops",
       "quantity": "1998",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iic-8-8sch-tzpanzer-93-fahrschule",
+      "equipmentId": "eq-mowag-piranha-iic-8-8-sch-tzpanzer-93-fahrschule",
       "branch": "Ground Troops",
       "quantity": "1995",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iiic-8-8f-hrung-panzer",
+      "equipmentId": "eq-mowag-piranha-iiic-8-8-f-hrung-panzer",
       "branch": "Ground Troops",
       "quantity": "2005",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranha-iiic-8-8f-hrung-panzer-fis-he-intaff",
+      "equipmentId": "eq-mowag-piranha-iiic-8-8-f-hrung-panzer-fis-he-intaff",
       "branch": "Ground Troops",
       "quantity": "2011",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-duro-iiip-6-6duro-gesch-tztes-mannschaft-transportfahr",
+      "equipmentId": "eq-mowag-duro-iiip-6-6-duro-gesch-tztes-mannschaft-transportfah",
       "branch": "Ground Troops",
       "quantity": "2010",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-duro-iiip-6-6duro-gmtf-swissint-kfor",
+      "equipmentId": "eq-mowag-duro-iiip-6-6-duro-gmtf-swissint-kfor",
       "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-duro-iiip-6-6duro-gmtf-swissint-kfor-ambulance",
+      "equipmentId": "eq-mowag-duro-iiip-6-6-duro-gmtf-swissint-kfor-ambulance",
       "branch": "Ground Troops",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-eagle-v-6-6aufkl-rungssystem-tasys",
+      "equipmentId": "eq-mowag-eagle-v-6-6-aufkl-rungssystem-tasys",
       "branch": "Ground Troops",
       "quantity": "2025",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-eagle-iiaufkl-rungsfahrzeug-97-06",
+      "equipmentId": "eq-mowag-eagle-ii-aufkl-rungsfahrzeug-97-06",
       "branch": "Ground Troops",
       "quantity": "1997",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-eagle-iiischiesskommandanten-fahrzeug-intaff",
+      "equipmentId": "eq-mowag-eagle-iii-schiesskommandanten-fahrzeug-intaff",
       "branch": "Ground Troops",
       "quantity": "2003",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-acs-enok-5-4-swissintpanzer-wagen-mercedes-benz-g300-cdi-4-4",
+      "equipmentId": "eq-acs-enok-5-4-swissint-panzer-wagen-mercedes-benz-g300-cdi-4-",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-bpz3-b-ffelbergpanzer-b-ffel",
+      "equipmentId": "eq-bpz3-b-ffel-bergpanzer-b-ffel",
       "branch": "Ground Troops",
       "quantity": "2004",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-leguanbr-ckenpanzer-leo",
+      "equipmentId": "eq-leguan-br-ckenpanzer-leo",
       "branch": "Ground Troops",
       "quantity": "2020",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-aev-3-kodiakgeniepanzer-kodiak",
+      "equipmentId": "eq-aev-3-kodiak-geniepanzer-kodiak",
       "branch": "Ground Troops",
       "quantity": "2008",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m113-a1minenr-umpanzer-63-00",
+      "equipmentId": "eq-m113-a1-minenr-umpanzer-63-00",
       "branch": "Ground Troops",
       "quantity": "2003",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m113-a1sappeur-panzer-63-05",
+      "equipmentId": "eq-m113-a1-sappeur-panzer-63-05",
       "branch": "Ground Troops",
       "quantity": "2005",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-duro-iiipeod-kamibes",
+      "equipmentId": "eq-mowag-duro-iiip-eod-kamibes",
       "branch": "Ground Troops",
       "quantity": "2008",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-eagle-iveod",
+      "equipmentId": "eq-mowag-eagle-iv-eod",
       "branch": "Ground Troops",
       "quantity": "2015",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-telerob-teodor",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-endeavor-robotics-packbot",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-ahlmann-as-200-prgpistenra-mwagen-98",
+      "equipmentId": "eq-ahlmann-as-200-prg-pistenra-mwagen-98",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-ahlmann-as-200-prgpistenra-mwagen-98-06",
+      "equipmentId": "eq-ahlmann-as-200-prg-pistenra-mwagen-98-06",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-cat-938g",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-piranha-iiic-8-8-abc-aufkl-rungsfahrzeug-08-de",
+      "equipmentId": "eq-piranha-iiic-8-8",
       "branch": "Ground Troops",
       "quantity": "2015",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-duro-iiipduro-abc-nachweis-fahrzeug",
+      "equipmentId": "eq-duro-iiip-duro-abc-nachweis-fahrzeug",
       "branch": "Ground Troops",
       "quantity": "2015",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-acs-enok-5-4radiometrie-wagen-l22-mercedes-benz-g280-cdi-4-4",
+      "equipmentId": "eq-acs-enok-5-4-radiometrie-wagen-l22-mercedes-benz-g280-cdi-4-",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-piranha-iiic-8-8radio-access-point-pz",
+      "equipmentId": "eq-piranha-iiic-8-8-radio-access-point-pz",
       "branch": "Ground Troops",
       "quantity": "2005",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-piranha-iiic-8-8mehrzweck-sender-ifass",
+      "equipmentId": "eq-piranha-iiic-8-8-mehrzweck-sender-ifass",
       "branch": "Ground Troops",
       "quantity": "2012",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-piranha-iiic-8-8kompak-pz",
+      "equipmentId": "eq-piranha-iiic-8-8-kompak-pz",
       "branch": "Ground Troops",
       "quantity": "2014",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-piranha-iiic-8-8kommunikation-panzer",
+      "equipmentId": "eq-piranha-iiic-8-8-kommunikation-panzer",
       "branch": "Ground Troops",
       "quantity": "2010",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-leopard-2a4-turret",
       "branch": "Ground Troops",
       "quantity": "1987",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-bae-bofors-e30",
       "branch": "Ground Troops",
       "quantity": "2003",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-kv-rner-nm142",
+      "equipmentId": "eq-kv-rner",
       "branch": "Ground Troops",
       "quantity": "1990",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-mowag-mbk-2",
       "branch": "Ground Troops",
       "quantity": "1999",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-kuka-606-a1-ch",
       "branch": "Ground Troops",
       "quantity": "1995 /1998",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-kongsberg-m151-protector",
       "branch": "Ground Troops",
       "quantity": "2008",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-kongsberg-m153-protector",
       "branch": "Ground Troops",
       "quantity": "2010",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-kongsberg-protector-rs4",
       "branch": "Ground Troops",
       "quantity": "2025",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-defenture-ringmount",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-rheinmetall-dm1112cm-pz-kan-mz-pat-21",
+      "equipmentId": "eq-rheinmetall-dm11-12cm-pz-kan-mz-pat-21",
       "branch": "Ground Troops",
       "quantity": "2025",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-dm12a1-mzhl-pat-87-lsp",
+      "equipmentId": "eq-dm12a1-mz-hl-pat-87-lsp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-dm33pfeil-pat-90-lsp",
+      "equipmentId": "eq-dm33-pfeil-pat-90-lsp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-dm53pfeil-pat-98-lsp",
+      "equipmentId": "eq-dm53-pfeil-pat-98-lsp",
       "branch": "Ground Troops",
       "quantity": "2001",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-rheinmetall-oerlikom-pmc-28730mm-spz-kan-00-pfeil-pat-lsp",
+      "equipmentId": "eq-rheinmetall-oerlikom-pmc-287-30mm-spz-kan-00-pfeil-pat-lsp",
       "branch": "Ground Troops",
       "quantity": "2003",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-rheinmetall-oerlikom-pmc-30830mm-spz-kan-00-mzwk-pat-lsp",
+      "equipmentId": "eq-rheinmetall-oerlikom-pmc-308-30mm-spz-kan-00-mzwk-pat-lsp",
       "branch": "Ground Troops",
       "quantity": "2003",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
       "equipmentId": "eq-sw-thun-nebelwerfer-7-6-cm-nebelwerfer-1987",
       "branch": "Ground Troops",
       "quantity": "1987",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-m548rpe-transport-wagen-68-05",
+      "equipmentId": "eq-m548-rpe-transport-wagen-68-05",
       "branch": "Ground Troops",
       "quantity": "1963",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-renault-ft",
+      "equipmentId": "eq-agf-serval-leicht-aufkl-rung-fahrzeug-06",
+      "branch": "Ground Troops",
+      "quantity": "2007",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mowag-duro-i-bucher-duro-i-we",
+      "branch": "Ground Troops",
+      "quantity": "2018",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mowag-duro-i",
+      "branch": "Ground Troops",
+      "quantity": "Around 800",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-g-g300cdi-leichter-gel-ndwagen",
+      "branch": "Ground Troops",
+      "quantity": "2016",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-g-g300cdi-l-motf-gl-fach-syst-kleinshelter-hess",
+      "branch": "Ground Troops",
+      "quantity": "2018",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sprinter-316-bt-4-4-sprinter-minibus-10-places",
+      "branch": "Ground Troops",
+      "quantity": "2015",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-316-cdi-4-4-sprinter-minibus-10-places",
+      "branch": "Ground Troops",
+      "quantity": "2012",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sprinter-316-cdi-4-4-sprinter-panel-van",
+      "branch": "Ground Troops",
+      "quantity": "2014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-vw-t5-4-4-reparatur-wagen-taflir-4-4-vw-t5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-vw-t6-2-0-tdi-4-4-hundef-hrer-ka-2box",
+      "branch": "Ground Troops",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-sprinter-516-cdi-sanit-tswagen-leicht",
+      "branch": "Ground Troops",
+      "quantity": "2013",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-civilian-equipped-ambulance",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-bmw-530d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-bmw-x3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-bmw-x5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volkswagen-transporter-t5",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volkswagen-transporter-t6",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mitsubishi-pajero",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-1-axle-trailer-1-7-ton-capacity-anh-nger-16",
+      "branch": "Ground Troops",
+      "quantity": "2022",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-toyota-hilux-double-cab-2-8-d-4d-pick-up-5-pl-4-4",
+      "branch": "Ground Troops",
+      "quantity": "2022",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-bmw-f700-gs",
+      "branch": "Ground Troops",
+      "quantity": "2017",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-pont-flottant-motoris",
+      "branch": "Ground Troops",
+      "quantity": "1996",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-wfel-dry-support-bridge-unterst-tzungsbr-cke-45m",
+      "branch": "Ground Troops",
+      "quantity": "2014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mabey-delta-bridge-ust-br-syst",
+      "branch": "Ground Troops",
+      "quantity": "2015",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mabey-bridge-compact-200-logistic-support-bridge-ust-br-syst",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-steel-bridge-stahltr-gerbr-cke-90-142-meters",
+      "branch": "Ground Troops",
+      "quantity": "1998",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-30-trackway-rollstrasse-08",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-r-912-lc-equipped-with-demag-hb14-rammger-t-94",
+      "branch": "Ground Troops",
+      "quantity": "1995",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-rammger-te-97",
+      "branch": "Ground Troops",
+      "quantity": "1998",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-ltm-1040-1-40-t-kranwagen-6-6",
+      "branch": "Ground Troops",
+      "quantity": "1995 / 98",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-ltm-1055-3-2-55-t-kranwagen-swissint-6-6",
+      "branch": "Ground Troops",
+      "quantity": "2014 / 20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-ltm-1090-4-1-90-t-kranwaagen-8-8",
+      "branch": "Ground Troops",
+      "quantity": "2006",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-m318f-pneubagger-gg-20-t",
+      "branch": "Ground Troops",
+      "quantity": "2018",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-m322d",
+      "branch": "Ground Troops",
+      "quantity": "2010",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-new-holland-mh-5-6",
+      "branch": "Ground Troops",
+      "quantity": "2006",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-komatsu-pw-160-7-eo",
+      "branch": "Ground Troops",
+      "quantity": "2011",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-hyundai-r55w-9a",
+      "branch": "Ground Troops",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-320e-l",
+      "branch": "Ground Troops",
+      "quantity": "2014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-320e-lrr",
+      "branch": "Ground Troops",
+      "quantity": "2015",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-320",
+      "branch": "Ground Troops",
+      "quantity": "2021",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-325",
+      "branch": "Ground Troops",
+      "quantity": "2021",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-hyundai-r60cr-9a",
+      "branch": "Ground Troops",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-ec-35c",
+      "branch": "Ground Troops",
+      "quantity": "2014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-ec-55c",
+      "branch": "Ground Troops",
+      "quantity": "2009",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-vovlvo-ecr-58d",
+      "branch": "Ground Troops",
+      "quantity": "2014",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-ec-210b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-ec-210b-nc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-volvo-ec-210b-nlc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-930k-ladeschaufel-gg-14-6-t",
+      "branch": "Ground Troops",
+      "quantity": "2013",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-caterpillar-930m",
+      "branch": "Ground Troops",
+      "quantity": "2015",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-lr-622b",
+      "branch": "Ground Troops",
+      "quantity": "2006",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-lr-624",
+      "branch": "Ground Troops",
+      "quantity": "2008",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-liebherr-lr-634",
+      "branch": "Ground Troops",
+      "quantity": "2009",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-menzi-muck-45rd-c",
+      "branch": "Ground Troops",
+      "quantity": "2025",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-jcb-fastrac-4220-4-4-jcb-fastrac-mit-seilwinde-20-t-pfahlrz",
+      "branch": "Ground Troops",
+      "quantity": "2018",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-rigitrac-skh-120-trak-4-4-gl-rigitrac-skh-120",
+      "branch": "Ground Troops",
+      "quantity": "2008",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-rigitrac-skh-95-trak-4-4-gl-rigitrac-skh-95-fuer-lw",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-dieci-apollo-25-6",
+      "branch": "Ground Troops",
+      "quantity": "2022",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-kalmar-dcg150-12",
+      "branch": "Ground Troops",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-linde-h30d-393",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-manitou-m30-4-dfg-4-4-gl",
+      "branch": "Ground Troops",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-watercat-1250",
+      "branch": "Ground Troops",
+      "quantity": "2019",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-feldtelefon-96",
+      "branch": "Ground Troops",
+      "quantity": "1997",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-ruag-ersa-imfs-integrated-military-telecommunications-system",
+      "branch": "Ground Troops",
+      "quantity": "2026",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-r-905-richtstrahlstation-905",
+      "branch": "Ground Troops",
+      "quantity": "2000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-r-990-thales-trc-4100",
+      "branch": "Ground Troops",
+      "quantity": "2026",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-thomson-csf-pr4g-station-principale-se-235-435",
+      "branch": "Air Force",
+      "quantity": "1999",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-thomson-csf-pr4g-metteur-r-cepteur-individuel-se-135",
+      "branch": "Ground Troops",
+      "quantity": "1999",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-ascom-systec-pentacom-se-138",
+      "branch": "Ground Troops",
+      "quantity": "1999",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-e-lynx-se-495",
+      "branch": "Ground Troops",
+      "quantity": "2026",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-ifass",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-varioray-llm-laser-licht-modul-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-leica-big-25-restlichtverst-rker-95-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-new-nyx-restlichtverst-rker-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-l3harris-gpnvg-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-safran-moskito-ti-w-rmebildger-t-medium-range-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-safran-jim-compact-w-rmebildger-t-long-range-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-wescam-mx-rsta-tasys",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-75",
+      "branch": "Ground Troops",
+      "quantity": "2004",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-70",
+      "branch": "Ground Troops",
+      "quantity": "1985",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-hensoldt-twinvis-silenzio-passive-radar-system",
+      "branch": "Ground Troops",
+      "quantity": "2024",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-hensoldt-asr-s-flugplatz-luftraum-berwachungsradar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-selex-par-2090-cf-milit-risches-anflugleitsystem-plus",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger-leichtes-fliegerabwehr-lenkwaffensystem-sting",
+      "branch": "Ground Troops",
+      "quantity": "1994",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-an-ppq-2",
+      "branch": "Ground Troops",
+      "quantity": "2002",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf-005-modified-35-mm-fliegerabwehrkanone-63-12",
+      "branch": "Ground Troops",
+      "quantity": "1963",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-skyguard-feuerleitger-t-75-10-skyguard",
+      "branch": "Ground Troops",
+      "quantity": "1975",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-orbiter-2b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-indago-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-dji-mavic-2-enterprise-advanced",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-anafi-t-se-anafi-thermal",
+      "branch": "Air Force",
+      "quantity": "2020",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-teledyne-flir-defense-black-hornet-4-prs",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-piranha-iv-10-10-aac",
+      "branch": "Ground Troops",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-155-mm-transport-container",
+      "branch": "Ground Troops",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mowag-piranha-iv",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-iveco-trakker",
+      "branch": "Ground Troops",
+      "quantity": "> 12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mowag-eagle-iii",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-120-mm-transport-container",
+      "branch": "Ground Troops",
+      "quantity": "> 36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-rheinmetall-expal-81-mm-ammunition",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mowag-piranha-iv-aev-pionier-panzerfahrzeug-21",
+      "branch": "Ground Troops",
+      "quantity": "84",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-defenture-vector",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-ssz-camouflage-mmcc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-saro-gmbh",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-saab-barracuda-mobile-camouflage-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-thales-gm200-mm-a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-leonardo-tmmr",
+      "branch": "Ground Troops",
+      "quantity": "1(+ additional planned)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-mim-104-patriot-pac-3-fire-units",
       "branch": "Ground Troops",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-vickers-carden-loyd-m1931",
+      "equipmentId": "eq-an-msq-132-toc-e",
       "branch": "Ground Troops",
-      "quantity": "8",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-landsverk-60",
-      "branch": "Ground Troops",
-      "quantity": "0",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-lth",
-      "branch": "Ground Troops",
-      "quantity": "24",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-renault-r35",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-nahkampfkanone-1",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-nahkampfkanone-2-gustav",
-      "branch": "Ground Troops",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-ram-tank",
-      "branch": "Ground Troops",
-      "quantity": "1 import France",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-m4-sherman",
-      "branch": "Ground Troops",
-      "quantity": "1 import France",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-panzerj-ger-g-13",
-      "branch": "Ground Troops",
-      "quantity": "158",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-amx-13",
-      "branch": "Ground Troops",
-      "quantity": "200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-m47-patton",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-panzer-55-centurion",
-      "branch": "Ground Troops",
-      "quantity": "100",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz55-mk5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz57-mk7",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz67-mk12",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-entpannungspanzer-56",
-      "branch": "Ground Troops",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-br-ckenpanzer-55-centurion",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-panzer-58",
-      "branch": "Ground Troops",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-panzer-61",
-      "branch": "Ground Troops",
-      "quantity": "150",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-panzer-68",
-      "branch": "Ground Troops",
-      "quantity": "170",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz68aa2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz68-75",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz68-aa5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-pz68-88",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-entpannungspanzer-65",
-      "branch": "Ground Troops",
-      "quantity": "69",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-br-ckenpanzer-68",
-      "branch": "Ground Troops",
-      "quantity": "30",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-panzerkanone-68",
-      "branch": "Ground Troops",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-fliegerabwehrpanzer-68",
-      "branch": "Ground Troops",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-zielfahrzeug-68",
-      "branch": "Ground Troops",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-mowag-shark",
+      "equipmentId": "eq-toc-c",
       "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-piranhaiiic-10x10",
+      "equipmentId": "eq-an-mpq-65a",
       "branch": "Ground Troops",
-      "quantity": "1",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-leopard-2-driving-trainer",
+      "equipmentId": "eq-epp-radar-v",
       "branch": "Ground Troops",
-      "quantity": "3",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-universal-carrier",
+      "equipmentId": "eq-m903",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "17",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-scorpion",
+      "equipmentId": "eq-oe-349-antenna-mast-group",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-pac-2-gem-t",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "70",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-pirat",
+      "equipmentId": "eq-iveco-mlt",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "~ 42",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-saurer-tartaruga",
+      "equipmentId": "eq-pac-3-mse",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "72",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-armored-dummy",
+      "equipmentId": "eq-iris-t-slm-fire-unit",
       "branch": "Ground Troops",
-      "quantity": "In Service",
+      "quantity": "7",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
-      "equipmentId": "eq-mowag-puma",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-mowag-piranha-10x10",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
-    },
-    {
-      "equipmentId": "eq-mowag-trojan",
+      "equipmentId": "eq-airbus-defence",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Swiss Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-hensoldt-trml-4d",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-iris-t-slm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-iris-t-slm-missile",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-securidrone",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-sig-p-320-pistol-9-mm-ch-a-ng",
+      "branch": "Ground Troops",
+      "quantity": "60,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
+      "equipmentId": "eq-spike-lr2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     }
   ],
   "suppliers": [
     {
       "country": "Switzerland",
-      "share": 41
+      "share": 28
     },
     {
       "country": "United States",
-      "share": 6
+      "share": 12
     },
     {
       "country": "Germany",
-      "share": 5
+      "share": 11
     },
     {
-      "country": "United States / Switzerland",
+      "country": "Germany / Switzerland",
       "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 43
+      "share": 44
     }
   ],
   "rightTrack": {
-    "score": 85,
+    "score": 87,
     "status": "On Track",
-    "modernization": 74,
+    "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 167 catalogued systems from 44 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 330 catalogued systems from 56 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Swiss Army",
-      "List of former equipment of the Swiss Army"
+      "List_of_aircraft_of_the_Swiss_Air_Force",
+      "List_of_equipment_of_the_Swiss_Army"
     ]
   }
 }

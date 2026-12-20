@@ -13,6 +13,7 @@ import {
   Award,
   RefreshCw,
   Radio,
+  Search,
 } from 'lucide-react';
 import type {
   CountryDossier as CountryDossierType,
@@ -26,6 +27,11 @@ import { Flag } from './Flag';
 import { DealModal, type DealWithContext } from './DealModal';
 import { REGISTRY_BY_ID } from '../data/countryRegistry';
 import { upgradeImageWidth } from '../lib/images';
+import {
+  CATEGORY_PRIORITY,
+  equipmentPriority,
+  groupForEquipment,
+} from '../lib/categories';
 
 interface CountryDossierProps {
   countries: CountryDossierType[];
@@ -37,6 +43,8 @@ interface CountryDossierProps {
   onToggleWatchlist: (id: string) => void;
   onSyncArsenal: (countryId: string) => void;
   isSyncingArsenal: boolean;
+  /** The legacy sync API is only reachable when the app is backed by it. */
+  canSyncArsenal: boolean;
 }
 
 type DossierTab = 'All' | MilitaryBranch | 'Deals' | 'In Talks' | 'Small Arms';
@@ -61,8 +69,11 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   onToggleWatchlist,
   onSyncArsenal,
   isSyncingArsenal,
+  canSyncArsenal,
 }) => {
   const [activeTab, setActiveTab] = useState<DossierTab>('All');
+  const [inventoryQuery, setInventoryQuery] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [expandedInventory, setExpandedInventory] = useState<Record<string, number>>({});
   const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(null);
 
@@ -79,25 +90,50 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
    * tab. Equipment type wins over the source page's service so helicopters land
    * in Air Force and rifles in Small Arms.
    */
-  const groupOf = (item: CountryDossierType['inventory'][number]): DossierTab => {
-    const category = getEquipment(item.equipmentId)?.category;
-    if (category === 'Small Arms') return 'Small Arms';
-    if (
-      category === 'Combat Aircraft' ||
-      category === 'Helicopters' ||
-      category === 'Drones'
-    )
-      return 'Air Force';
-    if (category === 'Naval') return 'Navy';
-    return item.branch;
+  const groupOf = (item: CountryDossierType['inventory'][number]): DossierTab =>
+    groupForEquipment(getEquipment(item.equipmentId)?.category, item.branch);
+
+  const itemPriority = (item: CountryDossierType['inventory'][number]): number => {
+    const eq = getEquipment(item.equipmentId);
+    return eq ? equipmentPriority(eq) : 0;
   };
 
-  const filteredInventory =
+  const baseTabInventory = (
     activeTab === 'All'
       ? country.inventory
       : activeTab === 'Deals' || activeTab === 'In Talks'
       ? []
-      : country.inventory.filter((item) => groupOf(item) === activeTab);
+      : country.inventory.filter((item) => groupOf(item) === activeTab)
+  )
+    .slice()
+    .sort((a, b) => itemPriority(b) - itemPriority(a));
+
+  const tabCategories = Array.from(
+    new Set(
+      baseTabInventory
+        .map((item) => getEquipment(item.equipmentId)?.category)
+        .filter((cat): cat is NonNullable<typeof cat> => Boolean(cat))
+    )
+  ).sort((a, b) => (CATEGORY_PRIORITY[b] ?? 0) - (CATEGORY_PRIORITY[a] ?? 0));
+
+  const activeCategory =
+    selectedCategory !== 'All' && tabCategories.includes(selectedCategory as never)
+      ? selectedCategory
+      : 'All';
+
+  const filteredInventory = baseTabInventory.filter((item) => {
+    const eq = getEquipment(item.equipmentId);
+    if (!eq) return false;
+    const matchesCategory =
+      activeCategory === 'All' || eq.category === activeCategory;
+    const q = inventoryQuery.trim().toLowerCase();
+    const matchesQuery =
+      !q ||
+      eq.name.toLowerCase().includes(q) ||
+      eq.role.toLowerCase().includes(q) ||
+      eq.manufacturer.toLowerCase().includes(q);
+    return matchesCategory && matchesQuery;
+  });
 
   const rumorDeals = country.deals.filter(
     (deal) => deal.stage === 'Rumor' || deal.stage === 'In Talks'
@@ -110,9 +146,16 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
     return country.inventory.filter((item) => groupOf(item) === tab).length;
   };
 
-  // Keyed by country + tab so switching country resets the visible page.
+  // Only paginate the unfiltered "All Branches" view; specific branches,
+  // categories, or search queries display everything at once.
+  const isUnfilteredAll =
+    activeTab === 'All' &&
+    activeCategory === 'All' &&
+    inventoryQuery.trim() === '';
   const inventoryKey = `${country.id}:${activeTab}`;
-  const visibleInventory = expandedInventory[inventoryKey] ?? 24;
+  const visibleInventory = isUnfilteredAll
+    ? expandedInventory[inventoryKey] ?? 24
+    : filteredInventory.length;
 
   // Circular gauge math
   const radius = 38;
@@ -248,6 +291,8 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         onSelect={(id) => {
           onSelectCountry(id);
           setActiveTab('All');
+          setSelectedCategory('All');
+          setInventoryQuery('');
         }}
         watchlist={watchlist}
         onToggleWatchlist={onToggleWatchlist}
@@ -261,7 +306,10 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             return (
               <button
                 key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
+                onClick={() => {
+                  setActiveTab(tab.id);
+                  setSelectedCategory('All');
+                }}
                 className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap border transition cursor-pointer ${
                   isActive
                     ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-transparent shadow-sm'
@@ -282,7 +330,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
           })}
         </div>
 
-        {country.dataStatus !== 'generated' && (
+        {canSyncArsenal && country.dataStatus !== 'generated' && (
           <button
             onClick={() => onSyncArsenal(country.id)}
             disabled={isSyncingArsenal}
@@ -565,6 +613,49 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         </div>
       </div>
 
+      {/* Force Composition Breakdown Bar */}
+      {country.inventory.length > 0 && (() => {
+        const air = tabCount('Air Force');
+        const ground = tabCount('Ground Troops');
+        const navy = tabCount('Navy');
+        const arms = tabCount('Small Arms');
+        const total = Math.max(air + ground + navy + arms, 1);
+        const segments = [
+          { label: 'Air Force', count: air, pct: Math.round((air / total) * 100), color: 'bg-sky-500' },
+          { label: 'Ground', count: ground, pct: Math.round((ground / total) * 100), color: 'bg-emerald-500' },
+          { label: 'Navy', count: navy, pct: Math.round((navy / total) * 100), color: 'bg-indigo-500' },
+          { label: 'Small Arms', count: arms, pct: Math.round((arms / total) * 100), color: 'bg-amber-500' },
+        ];
+        return (
+          <div className="glass-card rounded-2xl px-4 py-3 space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+              <span className="uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                Force Composition ({country.inventory.length} systems)
+              </span>
+              <div className="flex flex-wrap items-center gap-3">
+                {segments.map((s) => (
+                  <span key={s.label} className="inline-flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+                    <span className={`w-2 h-2 rounded-full ${s.color}`} />
+                    {s.label} <strong>{s.pct}%</strong> ({s.count})
+                  </span>
+                ))}
+              </div>
+            </div>
+            <div className="h-2 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden flex">
+              {segments.map((s) =>
+                s.count > 0 ? (
+                  <div
+                    key={s.label}
+                    className={`${s.color} h-full transition-all`}
+                    style={{ width: `${(s.count / total) * 100}%` }}
+                  />
+                ) : null
+              )}
+            </div>
+          </div>
+        );
+      })()}
+
       {/* Content Area */}
       {activeTab === 'Deals' ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -597,7 +688,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             </div>
           )}
         </div>
-      ) : filteredInventory.length === 0 ? (
+      ) : baseTabInventory.length === 0 ? (
         <div className="glass-card rounded-3xl p-10 text-center space-y-3">
           <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
             No {activeTab} systems logged yet. Click &ldquo;Sync Full {country.name} Arsenal&rdquo; above to pull live inventory from Wikipedia!
@@ -605,6 +696,45 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
         </div>
       ) : (
         <div className="space-y-4">
+          {/* In-Country Quick Search & Category Filter */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="relative w-full sm:w-72">
+              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={inventoryQuery}
+                onChange={(e) => setInventoryQuery(e.target.value)}
+                placeholder={`Filter ${country.name} systems...`}
+                className="w-full rounded-full bg-white/80 dark:bg-white/[0.05] border border-white dark:border-white/10 pl-9 pr-4 py-2 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-indigo-400 shadow-xs"
+              />
+            </div>
+
+            {tabCategories.length > 1 && (
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
+                {['All', ...tabCategories].map((cat) => (
+                  <button
+                    key={cat}
+                    onClick={() => setSelectedCategory(cat)}
+                    className={`px-3 py-1 rounded-full text-[11px] font-mono whitespace-nowrap border transition cursor-pointer ${
+                      activeCategory === cat
+                        ? 'bg-indigo-600 text-white border-transparent shadow-xs'
+                        : 'bg-white/60 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 border-white/80 dark:border-white/10 hover:bg-white dark:hover:bg-white/10'
+                    }`}
+                  >
+                    {cat === 'All' ? `All (${baseTabInventory.length})` : cat}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {filteredInventory.length === 0 ? (
+            <div className="glass-card rounded-3xl p-8 text-center">
+              <p className="text-xs font-mono text-slate-500 dark:text-slate-400">
+                No {country.name} systems match that filter.
+              </p>
+            </div>
+          ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {filteredInventory.slice(0, visibleInventory).map((item, idx) => {
             const eq = getEquipment(item.equipmentId);
@@ -627,13 +757,14 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
                   <SafeImage
                     src={eq.imageUrl}
                     alt={eq.name}
+                    eager={!isUnfilteredAll}
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
 
                   <div className="absolute top-3 left-3 flex items-center gap-1.5">
                     <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
-                      {item.branch}
+                      {groupOf(item) === 'Small Arms' ? 'Small Arms' : item.branch}
                     </span>
                     <span
                       className={`px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold border backdrop-blur-md bg-white/90 dark:bg-black/60 ${statusBadge(
@@ -722,6 +853,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
             );
           })}
           </div>
+          )}
 
           {filteredInventory.length > visibleInventory && (
             <div className="text-center">

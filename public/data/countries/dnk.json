@@ -5,7 +5,7 @@
   "region": "Northern Europe",
   "globalRank": 45,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Spike_LR_Nederlands.jpg/500px-Spike_LR_Nederlands.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
   "activePersonnel": "13,100",
   "activePersonnelNum": 13100,
   "economy": {
@@ -24,486 +24,1656 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-glock-gmbh-feldmesser-fm-78",
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "21+6 trainers (+16 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-challenger-604",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-8-poseidon",
+      "branch": "Air Force",
+      "quantity": "0 (+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-as550-fennec",
+      "branch": "Air Force",
+      "quantity": "11",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sh-60-seahawk",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-eh-101",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mfi-17-supporter",
+      "branch": "Air Force",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-general-atomics-mq-9-reaper",
+      "branch": "Air Force",
+      "quantity": "0 (+4 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-mrtt-multi-role-tanker-transport",
+      "branch": "Navy",
+      "quantity": "9 (+3 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-a330-mrtt-medevac-kit",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-northrop-grumman-rq-4-global-hawk",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nasams",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-multi-missile-launcher",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fire-distribution-center",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-an-mpq-64-sentinel",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-msp",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-martello-s723",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rat-31dl",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-tps-77",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rac-3d",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-psr-2d",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-deployerbare-containermoduler-til-f-35",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-unic-urw-706",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-e-one-eagle-6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rosenbauer",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nissan-navara",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-scania-l-6-4",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-scania-p280-b4-2lb",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-samp-t",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iris-t-sl",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-vl-mica",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-an-tpy-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-thales-gm200-mm-c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-glock-gmbh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-feltkniv-m-26",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-bajonet-m-95",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-sig-sauer-p320-x-carry",
+      "equipmentId": "eq-sig-sauer",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-sig-sauer-p365",
+      "equipmentId": "eq-colt-cz-group",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-glock-gmbh-g20",
+      "equipmentId": "eq-colt-canada",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-colt-cz-group-c8-mrr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-colt-canada-c8-iur",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-gev-r-m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-karabin",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-diemaco-c7",
+      "equipmentId": "eq-diemaco",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-diemaco-c8-carbine",
+      "equipmentId": "eq-benelli-armi",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-benelli-armi-m4-a-i-drone-guardian",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-gev-r-m-53-17-repeterriffel",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-fn-herstal-minimi",
+      "equipmentId": "eq-fn-herstal",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-fn-herstal-evolys",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-general-purpose-machine-gun",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-u-s-ordnance-m60e6",
+      "equipmentId": "eq-u-s-ordnance",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-fn-herstal-mag",
+      "equipmentId": "eq-rheinmetall",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-general-purpose-machine-gun-door-gunner",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-rheinmetall-mg3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-tungt-maskingev-r-m-2001",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-colt-canada-c20-dmr",
+      "equipmentId": "eq-sako",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-sako-trg",
+      "equipmentId": "eq-barrett-firearms-manufacturing",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-sako-trg-a1",
+      "equipmentId": "eq-accuracy-international",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-barrett-firearms-manufacturing-m82",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-accuracy-international-ax50",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-h-ndgranat-m-54",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-h-ndgranat-m-85a3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-minih-ndgranat",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-chokgranat-1-bang-m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-chokgranat-6-7-bang-m-05",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-r-gh-ndgranat-m-57",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-r-gh-ndbombe-m-77",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-r-gh-ndbombe-km-m-93",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-r-gh-ndgranat-m-03",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-r-gh-ndgranat-m-10",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-lewis-machine-tool-company-m203-grenade-launcher",
+      "equipmentId": "eq-lewis-machine-tool-company",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-milkor-mgl",
+      "equipmentId": "eq-milkor",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-nammo-m72-ec",
+      "equipmentId": "eq-nammo",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-saab-bofors-dynamics-at4",
+      "equipmentId": "eq-saab-bofors-dynamics",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-saab-bofors-dynamics-carl-gustav-m4",
+      "equipmentId": "eq-eurospike-gmbh",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
-    },
-    {
-      "equipmentId": "eq-eurospike-gmbh-spike-lr2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
       "equipmentId": "eq-middel-tung-mort-r-m-81",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-soltam-k6",
+      "equipmentId": "eq-soltam",
       "branch": "Ground Troops",
       "quantity": "20",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Royal Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-diemaco-m203-grenade-launcher",
+      "equipmentId": "eq-alarmmine-m-87",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-diemaco-lsw",
+      "equipmentId": "eq-personnelmine-m-80",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-knight-s-armament-company-sr-25",
+      "equipmentId": "eq-ffv-013",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-hk417-20",
+      "equipmentId": "eq-pansermine-m-56",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-cbrn-maske-m-93",
+      "equipmentId": "eq-pansermine-m-88",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-prr-m-07-bowman",
+      "equipmentId": "eq-termisk-kikkert-m-23",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-sig-combibloc-group-p210",
+      "equipmentId": "eq-termisk-kikkert-m-09",
       "branch": "Ground Troops",
-      "quantity": "2019",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-usp9-sd",
+      "equipmentId": "eq-raytheon-elcan-optical-technologies",
       "branch": "Ground Troops",
-      "quantity": "2019",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-glock-17",
+      "equipmentId": "eq-elcan-optical-technologies",
       "branch": "Ground Troops",
-      "quantity": "2019",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-carl-gustafs-stads-gev-rsfaktori-m-45",
+      "equipmentId": "eq-natsi-m-99",
       "branch": "Ground Troops",
-      "quantity": "1975",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-g3",
+      "equipmentId": "eq-spuhr-glsm",
       "branch": "Ground Troops",
-      "quantity": "1995",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-23e",
+      "equipmentId": "eq-aimpoint-t1-micro",
       "branch": "Ground Troops",
-      "quantity": "2014",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-heckler-koch-msg90",
+      "equipmentId": "eq-r-dpunktssigte-m-04",
       "branch": "Ground Troops",
-      "quantity": "2007",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-raytheon-missiles-defense-fim-92-stinger",
+      "equipmentId": "eq-magpul-m-bus-flip-up-irons",
       "branch": "Ground Troops",
-      "quantity": "2010-2014",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-let-mort-r-m-06",
+      "equipmentId": "eq-mission-first-tactical-flip-up-irons",
       "branch": "Ground Troops",
-      "quantity": "100",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-hjelm-m-96",
+      "equipmentId": "eq-fiber-magasin",
       "branch": "Ground Troops",
-      "quantity": "2023",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-fragmentationsvest-m-2000",
+      "equipmentId": "eq-colt-s-manufacturing-company",
       "branch": "Ground Troops",
-      "quantity": "2012",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
     },
     {
-      "equipmentId": "eq-kamp-vest-m-05",
+      "equipmentId": "eq-pmag",
       "branch": "Ground Troops",
-      "quantity": "2012",
+      "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of retired equipment of the Danish Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-steiner-defense-d-bal-a3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-brolis-lp5x",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-steiner-defence-mk4-battle-light",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-steiner-defence-mk4-battle-light-update",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-rvg",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-tangodown-bgv-mk46",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-mission-first-tactical-react",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-afg2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-br-gger-og-thomet-b-t-angled-foregrip",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-xtm-hand-stop-kit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-ergo-grips-surestop-tactical-handstop",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-ctr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-mission-first-tactical-battlelink-minimalist",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-miadgrip",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-mission-first-tactical-engage-ar-grip",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-ladder-rail-panel",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-xtm-rail-panel",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-ergo-grips-low-pro-ladder-rail-cover",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-ergo-grips-full-long-textured-rail-covers",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-blue-force-gear-vickers-combat-applications-sling",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-magpul-ms3-multi-mission-sling",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-blue-force-gear-vickers-padded-sling",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-blue-force-gear-vickers-m240-sling",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-cbrn-dragt-m-13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-hestra-gloves",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-let-m-18-haix",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-sv-r-m-18-haix",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-let-m-18-aku",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-sv-r-m-18-aku",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-let-m-18-meindl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-sv-r-m-18-meindl",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-st-vle-sikkerhed-m-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-rken-st-vle-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-jungle-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-kampst-vle-cold-weather-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-oppakningssystem-m-96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-oppakningssystem-m-25",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-rygs-k-m-17-35l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-rygs-k-m-17-70l",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-rygs-k-m-17-hlc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelsesvest-sv-r-m-26",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelsesvest-sv-r-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelsesvest-sv-r-kvinde-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelsesvest-let-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-brokos-b-lte-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-telehjelm-skal-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-gentex",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-hjelm-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-hjelm-m-20-ikke-operationel",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-hjelm-m-20-operationel",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-hjelm-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelses-brille-vapor-m-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelses-brille-saber-m-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-motorbrille-m-19",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-beskyttelses-visir-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-k-bebeskytter-m-12",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-3m-scott-fire-safety",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-feltspade-m-96",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-victorinox",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-multi-tool",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-pigtr-dssaks-m-x",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-m",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-sepura-stp9000-tetra",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-rdo152",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-rdo-spr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-rf-5800h",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-an-prc-117c",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-an-prc-117g",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-harris-rf-7880nr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Danish_Army)."
+    },
+    {
+      "equipmentId": "eq-absalon",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-esbern-snare",
+      "branch": "Navy",
+      "quantity": "F342",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-iver-huitfeldt",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-peter-willemoes",
+      "branch": "Navy",
+      "quantity": "F362",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-niels-juel",
+      "branch": "Navy",
+      "quantity": "F363",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-thetis-stanflex-3000",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-triton",
+      "branch": "Navy",
+      "quantity": "F358",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-v-dderen",
+      "branch": "Navy",
+      "quantity": "F359",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hvidbj-rnen",
+      "branch": "Navy",
+      "quantity": "F360",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-knud-rasmussen",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ejnar-mikkelsen",
+      "branch": "Navy",
+      "quantity": "P571",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-lauge-koch",
+      "branch": "Navy",
+      "quantity": "P572",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-diana",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-freja",
+      "branch": "Navy",
+      "quantity": "P521",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-havfruen",
+      "branch": "Navy",
+      "quantity": "P522",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-najaden",
+      "branch": "Navy",
+      "quantity": "P523",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-nymfen",
+      "branch": "Navy",
+      "quantity": "P524",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-rota",
+      "branch": "Navy",
+      "quantity": "P525",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sb90e",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-naja",
+      "branch": "Navy",
+      "quantity": "SAR2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mhv-rhib",
+      "branch": "Navy",
+      "quantity": "29",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-flyvefisken-sf300-serie-3",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-msf",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-holm",
+      "branch": "Navy",
+      "quantity": "2(2 Holm class in this configu",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-saltholm",
+      "branch": "Navy",
+      "quantity": "MSD6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sleipner",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-stena-4runner-i",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-supply",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-gunnar-seidenfaden",
+      "branch": "Navy",
+      "quantity": "A561",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-seatruck",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-marie-milj",
+      "branch": "Navy",
+      "quantity": "A564",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-milj",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-milj-102",
+      "branch": "Navy",
+      "quantity": "Y341",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-milj-103",
+      "branch": "Navy",
+      "quantity": "Y342",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-alholm",
+      "branch": "Navy",
+      "quantity": "A544",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-arvak",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-alsin",
+      "branch": "Navy",
+      "quantity": "Y345",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hermod",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mhv-800",
+      "branch": "Navy",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-carina",
+      "branch": "Navy",
+      "quantity": "MHV802",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-aries",
+      "branch": "Navy",
+      "quantity": "MHV803",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-andromeda",
+      "branch": "Navy",
+      "quantity": "MHV804",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-gemini",
+      "branch": "Navy",
+      "quantity": "MHV805",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-dubhe",
+      "branch": "Navy",
+      "quantity": "MHV806",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-jupiter",
+      "branch": "Navy",
+      "quantity": "MHV807",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-lyra",
+      "branch": "Navy",
+      "quantity": "MHV808",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-antares",
+      "branch": "Navy",
+      "quantity": "MHV809",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-luna",
+      "branch": "Navy",
+      "quantity": "MHV810",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-apollo",
+      "branch": "Navy",
+      "quantity": "MHV811",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hercules",
+      "branch": "Navy",
+      "quantity": "MHV812",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-baunen",
+      "branch": "Navy",
+      "quantity": "MHV813",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-budstikken",
+      "branch": "Navy",
+      "quantity": "MHV814",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-kureren",
+      "branch": "Navy",
+      "quantity": "MHV815",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-patrioten",
+      "branch": "Navy",
+      "quantity": "MHV816",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-partisan",
+      "branch": "Navy",
+      "quantity": "MHV817",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sabot-ren",
+      "branch": "Navy",
+      "quantity": "MHV851",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mhv900",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-man",
+      "branch": "Navy",
+      "quantity": "MHV902",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hjort",
+      "branch": "Navy",
+      "quantity": "MHV903",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ly",
+      "branch": "Navy",
+      "quantity": "MHV904",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ask",
+      "branch": "Navy",
+      "quantity": "MHV905",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-f-n",
+      "branch": "Navy",
+      "quantity": "MHV906",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-hvidsten",
+      "branch": "Navy",
+      "quantity": "MHV907",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-brigaden",
+      "branch": "Navy",
+      "quantity": "MHV908",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-spedit-ren",
+      "branch": "Navy",
+      "quantity": "MHV909",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-ringen",
+      "branch": "Navy",
+      "quantity": "MHV910",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-bopa",
+      "branch": "Navy",
+      "quantity": "MHV911",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-holger-danske",
+      "branch": "Navy",
+      "quantity": "MHV912",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-thyra",
+      "branch": "Navy",
+      "quantity": "Y102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-mpv80",
+      "branch": "Navy",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-vard-4-19",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Royal_Danish_Navy_ships)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 18
+      "share": 33
     },
     {
-      "country": "Germany",
-      "share": 12
+      "country": "Denmark",
+      "share": 10
     },
     {
       "country": "United Kingdom",
-      "share": 9
+      "share": 5
     },
     {
-      "country": "Canada",
-      "share": 7
+      "country": "Sweden",
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 48
     }
   ],
   "rightTrack": {
-    "score": 76,
+    "score": 83,
     "status": "On Track",
-    "modernization": 60,
-    "forceBalance": 79,
+    "modernization": 79,
+    "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 63 catalogued systems from 25 supplier nations, defence spending 3.3% of GDP (~$14.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 230 catalogued systems from 56 supplier nations, defence spending 3.3% of GDP (~$14.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Royal Danish Army",
-      "List of retired equipment of the Danish Army"
+      "Royal_Danish_Air_Force",
+      "List_of_equipment_of_the_Royal_Danish_Army",
+      "List_of_active_Royal_Danish_Navy_ships"
     ]
   }
 }

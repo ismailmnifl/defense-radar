@@ -5,7 +5,7 @@
   "region": "North Africa",
   "globalRank": 56,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Defense.gov%20News%20Photo%20070720-F-5502S-003.jpg?width=500",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
   "activePersonnel": "195,800",
   "activePersonnelNum": 195800,
   "economy": {
@@ -731,7 +731,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
     },
     {
-      "equipmentId": "eq-m16a1-m16a2-m16a3",
+      "equipmentId": "eq-m16a1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1166,7 +1166,7 @@
     },
     {
       "equipmentId": "eq-cobra",
-      "branch": "Air Force",
+      "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
@@ -1336,6 +1336,671 @@
       "equipmentId": "eq-ee-9-cascavel",
       "branch": "Ground Troops",
       "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-panhard-erc",
+      "branch": "Ground Troops",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-tata-kestrel",
+      "branch": "Ground Troops",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-ot-64-skot",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-vab-vci-vtt",
+      "branch": "Ground Troops",
+      "quantity": "45 VAB VCI+ 320 VAB VTT+ 20 mo",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-thyssen-henschel-ur-416",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-cougar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-oshkosh-m-atv",
+      "branch": "Ground Troops",
+      "quantity": "150",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-ejder-yal-n",
+      "branch": "Ground Troops",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-otokar-cobra-ii",
+      "branch": "Air Force",
+      "quantity": "220",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-hmmwv",
+      "branch": "Ground Troops",
+      "quantity": "4000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-uro-vamtacs",
+      "branch": "Ground Troops",
+      "quantity": "+1200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-sherpa-light",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-lenco-bearcat",
+      "branch": "Ground Troops",
+      "quantity": "88",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-polaris-rzr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-iai-harop",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-iai-harpy",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-skystriker",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-spyx",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-hero-drone",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-wander-b-vtol",
+      "branch": "Air Force",
+      "quantity": "Seen in use by Morocco, 150 in",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-thunder-b-vtol",
+      "branch": "Air Force",
+      "quantity": "Seen in use by Morocco, 150 in",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-thunder-b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-bm-21",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m142-himars",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-phl-03",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-lynx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-lora",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-predator-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-mgm-140-atacms",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-delilah",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-harpoon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-agm-154-joint-standoff-weapon",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m109",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-2s19-msta-s",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-mk-f3-155-mm",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-caesar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-atmos-2000",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-l118",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m101",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-130-mm-towed-field-gun-m1954",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-fh70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m114",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m198-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m125a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m1064",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-aml-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-david-s-sling",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-barak-mx",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-spyder",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-sky-dragon-50",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-mica",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-aster",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-aspide",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-crotale",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-kp-sam-chiron",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-mim-72-chaparral",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-9k32-strela-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-9k38-igla",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-tunguska-m1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-zu-23-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m163",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-zpu",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-zu-23-2",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-m167-vads",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-type-90",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-bofors-40-mm-l-60-gun",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-phalanx-ciws",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-mssr",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-63",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-70",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-el-m-2084",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-ylc-2-radar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-ground-master-403",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-ground-master-400",
+      "branch": "Ground Troops",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-77",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-79",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-tps-43",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-mpq-64-sentinel",
+      "branch": "Ground Troops",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-rasit",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-ratac-s",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-af902-fc",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-bor-a-550",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-pps-5a",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-an-mpq-49-forward-area-alerting-radar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-stentor-battlefield-radar",
+      "branch": "Ground Troops",
+      "quantity": "20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-arss-1",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-bur-radar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-alinet-system",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-koral-ew",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-bukovel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-skylock-dome",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
+    },
+    {
+      "equipmentId": "eq-aartos-system",
+      "branch": "Air Force",
+      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Royal_Moroccan_Army)."
     },
@@ -1511,37 +2176,37 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 30
+      "share": 29
     },
     {
       "country": "France",
-      "share": 14
+      "share": 13
     },
     {
-      "country": "Italy",
-      "share": 4
+      "country": "Israel",
+      "share": 6
     },
     {
-      "country": "Spain",
-      "share": 3
+      "country": "Soviet Union",
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 49
+      "share": 46
     }
   ],
   "rightTrack": {
-    "score": 82,
+    "score": 84,
     "status": "On Track",
-    "modernization": 77,
+    "modernization": 83,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 72,
-    "analysis": "Algorithmic baseline from open-source data: 212 catalogued systems from 64 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 307 catalogued systems from 80 supplier nations, defence spending 3.5% of GDP (~$6.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

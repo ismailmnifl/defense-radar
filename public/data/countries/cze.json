@@ -5,7 +5,7 @@
   "region": "Central Europe",
   "globalRank": 55,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg/1280px-Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg",
   "activePersonnel": "26,600",
   "activePersonnelNum": 26600,
   "economy": {
@@ -22,22 +22,326 @@
       "amountBillions": 7.1
     }
   ],
-  "inventory": [],
-  "suppliers": [],
+  "inventory": [
+    {
+      "equipmentId": "eq-saab-jas-39-gripen",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-159",
+      "branch": "Navy",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Navy",
+      "quantity": "0 (+24 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-let-l-410-turbolet",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-a319",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-c-390-millennium",
+      "branch": "Navy",
+      "quantity": "1 (+1 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-c295",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c295mw",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-let-l-410",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-ah-1-viper",
+      "branch": "Navy",
+      "quantity": "4 (+6 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-vip-transport",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-171",
+      "branch": "Navy",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-171shkm",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-uh-1-venom",
+      "branch": "Navy",
+      "quantity": "7 (+2 on order)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pzl-w-3-sok",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-l-159t2",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aw-101",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-saturnin-1",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mauser-bk-27",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-zvi-plamen-pl-20",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m197-electric-cannon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aim-9m",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-agm-65-maverick",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-agm-114-hellfire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-12-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gbu-16-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-crv7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hydra-70",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-apkws",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fn-m3p",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-pkm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m134-minigun",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m240",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rafael-litening-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-laser-guidance",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-helicopter-fuel-pods",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Czech_Air_Force)."
+    }
+  ],
+  "suppliers": [
+    {
+      "country": "United States",
+      "share": 36
+    },
+    {
+      "country": "Czech Republic",
+      "share": 13
+    },
+    {
+      "country": "Russia",
+      "share": 5
+    },
+    {
+      "country": "2",
+      "share": 3
+    },
+    {
+      "country": "Other suppliers",
+      "share": 43
+    }
+  ],
   "rightTrack": {
-    "score": 35,
-    "status": "At Risk",
-    "modernization": 10,
-    "forceBalance": 25,
-    "supplyResilience": 20,
+    "score": 75,
+    "status": "On Track",
+    "modernization": 54,
+    "forceBalance": 70,
+    "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 0 catalogued systems from 0 supplier nations, defence spending 1.8% of GDP (~$7.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 40 catalogued systems from 21 supplier nations, defence spending 1.8% of GDP (~$7.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
-    "equipment": []
+    "equipment": [
+      "Czech_Air_Force"
+    ]
   }
 }

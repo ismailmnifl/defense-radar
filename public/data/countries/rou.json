@@ -5,7 +5,7 @@
   "region": "Eastern Europe",
   "globalRank": 52,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/M1a2sepv3.jpg/500px-M1a2sepv3.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
   "activePersonnel": "69,900",
   "activePersonnelNum": 69900,
   "economy": {
@@ -24,1086 +24,1912 @@
   ],
   "inventory": [
     {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "64 / 67",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-30",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-27j-spartan",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-h175",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-h225",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iar-330",
+      "branch": "Air Force",
+      "quantity": "56",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iar-99",
+      "branch": "Air Force",
+      "quantity": "21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iar-316",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-yakovlev-yak-52",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mim-104-patriot",
+      "branch": "Air Force",
+      "quantity": "3 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mim-23-hawk",
+      "branch": "Air Force",
+      "quantity": "8 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-iris-t-sl",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-spyder",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-s-60-57mm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-skynex",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-14",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-18",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-p-37",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-prv-13",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-an-tps-79",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-an-fps-117",
+      "branch": "Air Force",
+      "quantity": "(5) FPS-117 / (7) TPS-77",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-gm200-mm-a",
+      "branch": "Air Force",
+      "quantity": "0",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Romanian_Air_Force)."
+    },
+    {
       "equipmentId": "eq-m2017",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-multicam",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-stimpex-st-4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-stimpex-sti-hc22",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-or-201",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ops-core-fast",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-schuberth-m100",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mich",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-stimpex-vst-1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-stimpex-vst-pc22",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-eod-9",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-an-pvs-14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ior-mvn-1x",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ior-ovn-c",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-6h3-ru",
+      "equipmentId": "eq-6h3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-6h4-ru",
+      "equipmentId": "eq-6h4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sig-sauer-p320",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pistol-model-2000",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-pistol-md-1995-ro",
+      "equipmentId": "eq-pistol-md-1995",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-glock-17",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-glock-19",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-heckler-koch-usp",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sig-sauer-p226",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-cz-p-10-c",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-hk-mp5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-hk-ump9",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-uzi",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sig516-g3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pa-md-86",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pm-md-63-65-90",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-hk416",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-hk-g36",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m4-carbine",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m5-carbine",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-steyr-aug",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sig-551-lb",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sig-553",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pm-md-64",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pm-md-93",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m249-light-machine-gun",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mitraliera-md-66",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-vektor-ss-77",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m240-medium-machine-gun",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-dillon-aero-m134d",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-dshk",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-browning-m2hb-qcb",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-psl",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m110",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-armalite-ar-10-supersass",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-br-gger-thomet-apr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-heckler-koch-psg1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sig-sauer-ssg-3000",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-barrett-m82",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-sks-m56",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mossberg-m500",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-f-1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m-92",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-rg-42",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-rkg-3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-gmm-multirole-hand-grenade-ro",
+      "equipmentId": "eq-gmm-multirole-hand-grenade",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ag-40",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-aga-40-model-85",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-cz-gl",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m203",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mk-19",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ag-9",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ag-7",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m72a5-law",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-9k111-fagot",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-fgm-148-javelin",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-spike-lr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-spike-lr2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-t-55",
       "branch": "Ground Troops",
       "quantity": "~162",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tr-85",
       "branch": "Ground Troops",
       "quantity": "103-226 54",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m1-abrams",
       "branch": "Ground Troops",
       "quantity": "0/54",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mli-84",
       "branch": "Ground Troops",
       "quantity": "23-41 101",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-lynx",
       "branch": "Ground Troops",
       "quantity": "0/233 0/19 0/22 0/24",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-piranha-v",
       "branch": "Ground Troops",
       "quantity": "227",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tabc-79",
       "branch": "Ground Troops",
       "quantity": "402",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tab-71",
       "branch": "Ground Troops",
       "quantity": "211",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tab-77",
       "branch": "Ground Troops",
       "quantity": "155",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tab-b33-zimbru",
       "branch": "Ground Troops",
       "quantity": "69",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mlvm",
       "branch": "Ground Troops",
       "quantity": "76",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-medevac-mli-84m",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-piranha-iiic",
       "branch": "Ground Troops",
       "quantity": "43",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-otokar-cobra-ii",
       "branch": "Air Force",
       "quantity": "378/1059",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-humvee",
       "branch": "Ground Troops",
       "quantity": "300",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-oshkosh-jltv",
+      "equipmentId": "eq-oshkosh",
       "branch": "Ground Troops",
       "quantity": "70/129",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-uro-vamtac",
       "branch": "Ground Troops",
       "quantity": "42 20 4+ 5/24",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-panhard-pvp",
       "branch": "Ground Troops",
       "quantity": "16",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-wolf-armoured-vehicle",
       "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-stimpex-dracon",
       "branch": "Ground Troops",
       "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-cougar",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-dmt-85m1",
       "branch": "Ground Troops",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m1150-assault-breacher-vehicle",
       "branch": "Ground Troops",
       "quantity": "0/4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tera-71l",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tera-77l",
       "branch": "Ground Troops",
       "quantity": "44",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ter-85",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mli-84m-tehevac",
       "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-bpz-2",
       "branch": "Ground Troops",
       "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m88-recovery-vehicle",
       "branch": "Ground Troops",
       "quantity": "0/4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-amt-125",
       "branch": "Ground Troops",
       "quantity": "20",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-amt-950",
       "branch": "Ground Troops",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-grove",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-autogreder",
       "branch": "Ground Troops",
       "quantity": "30",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-bulldozer",
       "branch": "Ground Troops",
       "quantity": "10",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-s-34-pl",
+      "equipmentId": "eq-s-34",
       "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-matenin-fr",
+      "equipmentId": "eq-matenin",
       "branch": "Ground Troops",
       "quantity": "10-15",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-mfrd-fr",
+      "equipmentId": "eq-mfrd",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pma",
       "branch": "Ground Troops",
       "quantity": "43",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m1110-joint-assault-bridge",
       "branch": "Ground Troops",
       "quantity": "0/4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-piap-gryf",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-caliber-t5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-foster-miller-talon",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-dacia-duster",
       "branch": "Ground Troops",
       "quantity": "886",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ford-ranger",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-chevrolet-lssv-tahoe",
       "branch": "Ground Troops",
       "quantity": "17",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-jeep-wrangler",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-technamm",
       "branch": "Ground Troops",
       "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-lapv-enok",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-polaris-mrzr",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-polaris-dagor",
       "branch": "Ground Troops",
       "quantity": "60",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-polaris-atv",
       "branch": "Ground Troops",
       "quantity": "143",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-arctic-cat-prowler",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-tgb-atv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-argo-8-8",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-bmw-r1250gs",
       "branch": "Ground Troops",
       "quantity": "17",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-citro-n-jumper",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-volkswagen-transporter",
       "branch": "Ground Troops",
       "quantity": "35",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mercedes-benz-sprinter",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-daimler-truck-bus-romania",
       "branch": "Ground Troops",
       "quantity": "0/137",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-iveco",
       "branch": "Ground Troops",
       "quantity": "2279/3139",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-am-dac",
       "branch": "Ground Troops",
       "quantity": "500",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-roman",
       "branch": "Ground Troops",
       "quantity": "183",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-fmtv",
       "branch": "Ground Troops",
       "quantity": "5410",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-ford-cargo",
       "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-oshkosh-m1070",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-hemtt",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-man",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-pr-71",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-st-140",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-mlc-240",
       "branch": "Ground Troops",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-mlc-300-ro",
+      "equipmentId": "eq-mlc-300",
       "branch": "Ground Troops",
       "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-bp-10",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-zodiac-mk3",
       "branch": "Ground Troops",
       "quantity": "34",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m-1988",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-m-1977-ro",
+      "equipmentId": "eq-m-1977",
       "branch": "Ground Troops",
       "quantity": "1,342",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-m-1982-ro",
+      "equipmentId": "eq-m-1982",
       "branch": "Ground Troops",
       "quantity": "315",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
-      "equipmentId": "eq-m82-ro",
+      "equipmentId": "eq-m82",
       "branch": "Ground Troops",
       "quantity": "82",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     },
     {
       "equipmentId": "eq-m30m",
       "branch": "Ground Troops",
       "quantity": "202",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Romanian Armed Forces)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-m1981",
+      "branch": "Ground Troops",
+      "quantity": "320",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-m1985",
+      "branch": "Ground Troops",
+      "quantity": "116",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-k9-tunet",
+      "branch": "Ground Troops",
+      "quantity": "5/54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-apr-40",
+      "branch": "Ground Troops",
+      "quantity": "135",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-larom",
+      "branch": "Ground Troops",
+      "quantity": "54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-m142-himars",
+      "branch": "Ground Troops",
+      "quantity": "54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-9m22u",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-lar-160",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-gmlrs",
+      "branch": "Ground Troops",
+      "quantity": "534",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-atacms",
+      "branch": "Ground Troops",
+      "quantity": "54",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-k10",
+      "branch": "Ground Troops",
+      "quantity": "1/36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-m1977",
+      "branch": "Ground Troops",
+      "quantity": "206",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-9p122",
+      "branch": "Ground Troops",
+      "quantity": "90",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-9p148",
+      "branch": "Ground Troops",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-dpm-4",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mai-2",
+      "branch": "Ground Troops",
+      "quantity": "110",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mai-6",
+      "branch": "Ground Troops",
+      "quantity": "90",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mai-68",
+      "branch": "Ground Troops",
+      "quantity": "120+120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mai-75",
+      "branch": "Ground Troops",
+      "quantity": "1940",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mss",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mat-62b",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mat-76",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-skyguard",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-an-tpq-53",
+      "branch": "Ground Troops",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-ppe-pgsr-3i-beagle",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-x-tar3d",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-zu-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-m-1980-88",
+      "branch": "Air Force",
+      "quantity": "300",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-gepard",
+      "branch": "Air Force",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-skyranger-35-lynx",
+      "branch": "Air Force",
+      "quantity": "0/240/6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-gdf-003",
+      "branch": "Air Force",
+      "quantity": "72 Unknown/24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-ca-94",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-chiron",
+      "branch": "Air Force",
+      "quantity": "83 (launchers)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mistral-3",
+      "branch": "Air Force",
+      "quantity": "0/231 (launchers)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-ca-95m",
+      "branch": "Air Force",
+      "quantity": "48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-9k33-osa",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-2k12-kub",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-skybeam",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-silenta-6001",
+      "branch": "Air Force",
+      "quantity": "30 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-noctua-3101",
+      "branch": "Air Force",
+      "quantity": "10 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-elbit-redrone",
+      "branch": "Air Force",
+      "quantity": "0/8 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-merops",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-bayraktar-tb2",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-scaneagle",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-11-raven",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-cfly-faith",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-dji",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-phoenix-30",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-potensic",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-quantum-systems",
+      "branch": "Air Force",
+      "quantity": "56 (systems)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-switchblade",
+      "branch": "Air Force",
+      "quantity": "25 systems Unknown",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-wb-electronics",
+      "branch": "Air Force",
+      "quantity": "70 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-f-16",
+      "branch": "Air Force",
+      "quantity": "64/67",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-f-35",
+      "branch": "Air Force",
+      "quantity": "0/32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-c-27j",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-c-130",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-c-17-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "3 (shared within NATO's SAC pr",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-an-30",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-an-26",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-aerostar-iak-52",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-h175m",
+      "branch": "Air Force",
+      "quantity": "0/6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-h225m",
+      "branch": "Air Force",
+      "quantity": "0/12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-rq-4-global-hawk",
+      "branch": "Air Force",
+      "quantity": "5 (shared within NATO's AGS pr",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-watchkeeper-x",
+      "branch": "Air Force",
+      "quantity": "1/21",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-s-60",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mim-23",
+      "branch": "Ground Troops",
+      "quantity": "8 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mim-104-patriot",
+      "branch": "Ground Troops",
+      "quantity": "3/4 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-iris-t-sl",
+      "branch": "Ground Troops",
+      "quantity": "0/3 systems",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-spyder",
+      "branch": "Ground Troops",
+      "quantity": "0/6 (systems)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-p-14",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-p-18",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-prv-13",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-tps-79",
+      "branch": "Ground Troops",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-an-fps-117",
+      "branch": "Ground Troops",
+      "quantity": "5 7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-an-mpq-65",
+      "branch": "Ground Troops",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-an-mpq-64-sentinel",
+      "branch": "Ground Troops",
+      "quantity": "4/8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-el-m-2106-atar",
+      "branch": "Ground Troops",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-gm200-mm",
+      "branch": "Ground Troops",
+      "quantity": "0/12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-daf",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-ziegler-z8",
+      "branch": "Ground Troops",
+      "quantity": "8/14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-agm-65-maverick",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-aim-120-amraam",
+      "branch": "Air Force",
+      "quantity": "30+ 0/186",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-aim-9-sidewinder",
+      "branch": "Air Force",
+      "quantity": "6022/386",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-spike-er",
+      "branch": "Air Force",
+      "quantity": "1,000 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-gbu-12-paveway-ii",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-gbu-39-small-diameter-bomb",
+      "branch": "Air Force",
+      "quantity": "0/400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-jdam",
+      "branch": "Air Force",
+      "quantity": "180",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-kilo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-m-r-e-ti",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-type-22",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-hisar",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
+    },
+    {
+      "equipmentId": "eq-tetal-i",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Romanian_Armed_Forces)."
     }
   ],
   "suppliers": [
     {
       "country": "Romania",
-      "share": 36
+      "share": 29
     },
     {
       "country": "United States",
-      "share": 21
-    },
-    {
-      "country": "Germany",
-      "share": 9
+      "share": 23
     },
     {
       "country": "Soviet Union",
-      "share": 3
+      "share": 7
+    },
+    {
+      "country": "Germany",
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 31
+      "share": 34
     }
   ],
   "rightTrack": {
-    "score": 84,
+    "score": 87,
     "status": "On Track",
-    "modernization": 72,
+    "modernization": 81,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 150 catalogued systems from 36 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 268 catalogued systems from 54 supplier nations, defence spending 2.3% of GDP (~$9.7B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1120,11 +1946,12 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Romanian Armed Forces"
+      "Romanian_Air_Force",
+      "List_of_equipment_of_the_Romanian_Armed_Forces"
     ]
   }
 }

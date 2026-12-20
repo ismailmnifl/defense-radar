@@ -5,7 +5,7 @@
   "region": "Middle East",
   "globalRank": 44,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/ORSIS_T-5000_.308Win_Sniping_competition_for_The_Armourers_Day_03.jpg/500px-ORSIS_T-5000_.308Win_Sniping_competition_for_The_Armourers_Day_03.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
   "activePersonnel": "193,000",
   "activePersonnelNum": 193000,
   "economy": {
@@ -73,7 +73,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-m4-m4a1",
+      "equipmentId": "eq-m4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -325,7 +325,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-t-72m-lion-of-babylon",
+      "equipmentId": "eq-t-72m",
       "branch": "Ground Troops",
       "quantity": "478",
       "status": "Active",
@@ -416,7 +416,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-mt-lb-mt-lbu",
+      "equipmentId": "eq-mt-lb",
       "branch": "Ground Troops",
       "quantity": "≈400",
       "status": "Active",
@@ -451,8 +451,8 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-cougar-ilav",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-cougar",
+      "branch": "Air Force",
       "quantity": "1,243",
       "status": "Active",
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
@@ -619,7 +619,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-m-46-type-59",
+      "equipmentId": "eq-m-46",
       "branch": "Ground Troops",
       "quantity": "+100",
       "status": "Active",
@@ -801,7 +801,7 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-mil-mi-8-mil-mi-17",
+      "equipmentId": "eq-mil-mi-8",
       "branch": "Air Force",
       "quantity": "41",
       "status": "Active",
@@ -857,287 +857,49 @@
       "note": "Synced from Wikipedia (List of current equipment of the Iraqi Ground Forces)."
     },
     {
-      "equipmentId": "eq-webley-revolver",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m1a1-thompson",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-sterling-l2a3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-lee-enfield",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-bren-light-machine-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-lewis-gun",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-boys-anti-tank-rifle",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m20-super-bazooka",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-l3-35",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m-13-40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-cruiser-a15-crusader-mk-i",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-light-tank-mk-vi",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m24-chaffee",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-churchill-mk-vii",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-centurion-mk-5-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-15-cm-sfh-13-1-gesch-tzwagen-lorraine-schlepper",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-vickers-crossley-armoured-car",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-indian-pattern-wheeled-carrier",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-crossley-india-pattern",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-daimler-armoured-car",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-humber-armoured-car",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-ferret-mk-1-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-land-rover-i-lwb",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-dodge-power-wagon-w100",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-willys-m38",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-dukw",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-austin-champ",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-chevrolet-c15",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-white-corbitt-model-666",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-aec-militant-mk-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-m4-high-speed-tractor",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-ford-fgt",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-diamond-t-980",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-thornycroft-antar-mk-2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of former equipment of the Iraqi Ground Forces)."
-    },
-    {
-      "equipmentId": "eq-denison-smock-united-kingdom",
+      "equipmentId": "eq-denison-smock",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-lizard-france",
+      "equipmentId": "eq-lizard",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-disruptive-pattern-material-united-kingdom",
+      "equipmentId": "eq-disruptive-pattern-material",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-erdl-pattern-united-states",
+      "equipmentId": "eq-erdl-pattern",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-m81-woodland-style-united-states",
+      "equipmentId": "eq-m81-woodland-style",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-desert-camouflage-pattern-united-states",
+      "equipmentId": "eq-desert-camouflage-pattern",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-tiger-stripe-camouflage-united-states",
+      "equipmentId": "eq-tiger-stripe-camouflage",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1158,14 +920,14 @@
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-multicam-united-states",
+      "equipmentId": "eq-multicam",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
     },
     {
-      "equipmentId": "eq-marpat-style-united-states",
+      "equipmentId": "eq-marpat-style",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1177,48 +939,644 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of Iraqi Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-mirage-f1eq-bq",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-f1k",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-7bmk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-20",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-22r",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-22m2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-22m3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-22um3-um3k",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-22m4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-24mk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-25k-ubk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-19",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-21",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23bn",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23ml",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23mf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23ms",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23um",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-25u",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-25rb",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-25pd-pds-pu-r",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-29b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-29ub",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-tu-16-ksr-2-11",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-tu-22b-u",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-xian-h-6d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-an-26",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-20",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon-50",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-lockheed-jetstar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-39-albatros",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-embraer-tucano",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-ffa-as-202-bravo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-eloris-trainer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-bac-jet-provost",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mbb-kawasaki-bk-117",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-23",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-25",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mig-29",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-22",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-24",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-su-25",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-f-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mirage-f1",
+      "branch": "Air Force",
+      "quantity": "108",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-20",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-22",
+      "branch": "Air Force",
+      "quantity": "133",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-24",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-sukhoi-su-25",
+      "branch": "Air Force",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-tupolev-tu-16",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-tupolev-tu-22",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-xian-h-6",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-28",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-ilyushin-il-76md",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-26",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-rafale",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-aero-l-159",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-kai-t-50",
+      "branch": "Air Force",
+      "quantity": "24",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-cessna-208",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-amd-alarus",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-super-king-air",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-dhc-6-twin-otter",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-32",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-gazelle",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-h225m-caracal",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-lasta-95",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-t-6-texan-ii",
+      "branch": "Air Force",
+      "quantity": "15",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-mfi-17-mushshak",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-ch-5-rainbow",
+      "branch": "Air Force",
+      "quantity": "~10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Air Force)."
+    },
+    {
+      "equipmentId": "eq-vice-admiral-ali-hussain-ali",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-rear-admiral-muafaq-najim-abid",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-rear-admiral-ahmed-jasim",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-assad-corvette",
+      "branch": "Navy",
+      "quantity": "Tariq ibn Ziyad (F212)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-saettia-mk4-fattah",
+      "branch": "Navy",
+      "quantity": "Fateh (PS 701)el-Naser (PS 702",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-al-basra",
+      "branch": "Navy",
+      "quantity": "Al Basra (OSV 401)Al Fayhaa (O",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-swiftships-model-35pb1208-e-1455",
+      "branch": "Navy",
+      "quantity": "(P-301)(P-302)(P-303)(P-304)(P",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-predator",
+      "branch": "Navy",
+      "quantity": "(P-101)(P-102)(P-103)(P-104)(P",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-fast-aluminum-boats",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-rigid-hulled-inflatable-boat",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
+    },
+    {
+      "equipmentId": "eq-al-shams",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Iraqi Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "United States",
-      "share": 28
-    },
-    {
-      "country": "United Kingdom",
-      "share": 12
+      "share": 25
     },
     {
       "country": "Soviet Union",
+      "share": 13
+    },
+    {
+      "country": "France",
       "share": 7
     },
     {
       "country": "Russia",
-      "share": 6
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 47
+      "share": 50
     }
   ],
   "rightTrack": {
-    "score": 85,
+    "score": 86,
     "status": "On Track",
-    "modernization": 74,
+    "modernization": 78,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 165 catalogued systems from 48 supplier nations, defence spending 2.4% of GDP (~$6.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 57 supplier nations, defence spending 2.4% of GDP (~$6.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of current equipment of the Iraqi Ground Forces",
-      "List of former equipment of the Iraqi Ground Forces",
-      "Uniforms of Iraqi Armed Forces"
+      "Uniforms of Iraqi Armed Forces",
+      "Iraqi Air Force",
+      "Iraqi Navy"
     ]
   }
 }

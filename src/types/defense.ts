@@ -7,16 +7,25 @@ export type DealStage = 'Rumor' | 'In Talks' | 'Signed' | 'Delivering' | 'Operat
 export type DealConfidence = 'Confirmed' | 'Likely' | 'Unverified';
 
 export type EquipmentCategory =
-  | 'Combat Aircraft'
+  | 'Fighter Aircraft'
+  | 'Bombers & Attack'
+  | 'Transport & Tankers'
+  | 'Trainers & Recon'
   | 'Helicopters'
-  | 'Armor'
-  | 'Artillery'
+  | 'Drones & UAVs'
+  | 'Aircraft Carriers'
+  | 'Submarines'
+  | 'Destroyers & Cruisers'
+  | 'Frigates & Corvettes'
+  | 'Patrol & Support Ships'
+  | 'Main Battle Tanks'
+  | 'Armored Vehicles'
+  | 'Artillery & MLRS'
   | 'Air Defense'
-  | 'Missiles'
+  | 'MANPADS'
+  | 'Anti-Tank & Missiles'
   | 'Small Arms'
-  | 'Naval'
-  | 'Drones'
-  | 'Support';
+  | 'Support & Logistics';
 
 export type RadarCategory = 'Purchase' | 'Rumor' | 'Movement' | 'Economy';
 

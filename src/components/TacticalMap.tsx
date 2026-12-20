@@ -8,7 +8,13 @@ import {
   ShieldCheck,
   Crosshair,
 } from 'lucide-react';
-import { geoNaturalEarth1, geoPath, geoGraticule10, geoCentroid } from 'd3-geo';
+import {
+  geoNaturalEarth1,
+  geoPath,
+  geoGraticule10,
+  geoCentroid,
+  geoCircle,
+} from 'd3-geo';
 import { feature } from 'topojson-client';
 import worldData from 'world-atlas/countries-110m.json';
 import type { CountryDossier, RadarItem } from '../types/defense';
@@ -51,6 +57,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
   const [activeId, setActiveId] = useState<string>(countries[0]?.id ?? 'mar');
   const [filterWatchlist, setFilterWatchlist] = useState(false);
   const [theater, setTheater] = useState<TheaterView>('global');
+  const [rangeKm, setRangeKm] = useState<number>(0);
 
   const visibleCountries = filterWatchlist
     ? countries.filter((c) => watchlist.includes(c.id))
@@ -66,7 +73,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
   const isStarred = watchlist.includes(activeCountry.id);
 
   // Build Natural Earth vector paths, country geography & graticule once
-  const { countryPaths, graticulePath, projectPoint, geoByCountryId, trackedIso } =
+  const { countryPaths, graticulePath, projectPoint, pathGenerator, geoByCountryId, trackedIso } =
     useMemo(() => {
       const topology = worldData as unknown as Parameters<typeof feature>[0] & {
         objects: { countries: Parameters<typeof feature>[1] };
@@ -125,6 +132,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
         countryPaths: paths,
         graticulePath: grat,
         projectPoint: proj,
+        pathGenerator: pathGen,
         geoByCountryId: geoMap,
         trackedIso: new Set(
           Object.values(geoMap).map((entry) => entry.isoNumeric)
@@ -135,6 +143,11 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
   const activeGeo = geoByCountryId[activeCountry.id];
   const activeIso = activeGeo?.isoNumeric;
   const activePin = activeGeo ? projectPoint(activeGeo.lonLat) : null;
+  const rangePath = useMemo(() => {
+    if (!rangeKm || !activeGeo) return null;
+    const deg = (rangeKm / 6371) * (180 / Math.PI);
+    return pathGenerator(geoCircle().center(activeGeo.lonLat).radius(deg)()) ?? null;
+  }, [rangeKm, activeGeo, pathGenerator]);
 
   return (
     <div className="space-y-6">
@@ -170,6 +183,29 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
                 }`}
               >
                 {t.label}
+              </button>
+            ))}
+          </div>
+
+          {/* Range Rings (km) */}
+          <div className="inline-flex p-1 rounded-full bg-white/60 dark:bg-white/[0.05] border border-white/80 dark:border-white/10">
+            {[
+              { km: 0, label: 'Ring: Off' },
+              { km: 500, label: '500km' },
+              { km: 1500, label: '1,500km' },
+              { km: 2500, label: '2,500km' },
+              { km: 5500, label: '5,500km' },
+            ].map((opt) => (
+              <button
+                key={opt.km}
+                onClick={() => setRangeKm(opt.km)}
+                className={`px-2.5 py-1.5 rounded-full text-[11px] font-mono transition cursor-pointer ${
+                  rangeKm === opt.km
+                    ? 'bg-rose-600 text-white shadow-xs'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                }`}
+              >
+                {opt.label}
               </button>
             ))}
           </div>
@@ -221,6 +257,18 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
               viewBox={THEATER_VIEWBOX[theater]}
               className="w-full h-full transition-all duration-500"
             >
+              {/* Geodesic Range Ring Overlay */}
+              {rangePath && (
+                <path
+                  d={rangePath}
+                  fill="rgba(244, 63, 94, 0.12)"
+                  stroke="#f43f5e"
+                  strokeWidth="1.4"
+                  strokeDasharray="5 4"
+                  className="pointer-events-none"
+                />
+              )}
+
               {/* Graticule Lat/Lon Lines */}
               <path
                 d={graticulePath}

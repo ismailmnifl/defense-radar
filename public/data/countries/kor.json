@@ -5,7 +5,7 @@
   "region": "East Asia",
   "globalRank": 5,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/K2_black_panther3.jpg/500px-K2_black_panther3.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/K2_black_panther3.jpg/1280px-K2_black_panther3.jpg",
   "activePersonnel": "500,000",
   "activePersonnelNum": 500000,
   "economy": {
@@ -23,6 +23,251 @@
     }
   ],
   "inventory": [
+    {
+      "equipmentId": "eq-f-5-tiger-ii",
+      "branch": "Air Force",
+      "quantity": "61",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-15e-strike-eagle",
+      "branch": "Air Force",
+      "quantity": "59",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-16-fighting-falcon",
+      "branch": "Air Force",
+      "quantity": "118",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kf-16d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-f-35-lightning-ii",
+      "branch": "Air Force",
+      "quantity": "40",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kf-21-boramae",
+      "branch": "Air Force",
+      "quantity": "6 prototypes, 1 in service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-t-50-golden-eagle",
+      "branch": "Air Force",
+      "quantity": "60",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bombardier-global-6500",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-e-7-wedgetail",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-hawker-800",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-mrtt",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-antonov-an-2",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-737",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-boeing-747",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-casa-cn-235",
+      "branch": "Air Force",
+      "quantity": "18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-130-hercules",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-130j-super-hercules",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-c-390-millennium",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-as332-super-puma",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bell-412",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "9",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-70",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-92",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kc-100-naraon",
+      "branch": "Air Force",
+      "quantity": "23",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kt-1-woongbi",
+      "branch": "Air Force",
+      "quantity": "103",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-light-attack",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aerobatic-specialized",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lift",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rq-4-global-hawk",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mim-104-patriot",
+      "branch": "Air Force",
+      "quantity": "8 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-km-sam-cheongung",
+      "branch": "Air Force",
+      "quantity": "18 batteries",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-m167-vads",
+      "branch": "Air Force",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-kp-sam-shingung",
+      "branch": "Air Force",
+      "quantity": "2,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Republic_of_Korea_Air_Force)."
+    },
     {
       "equipmentId": "eq-granite-b",
       "branch": "Ground Troops",
@@ -339,7 +584,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-k6-machine-gun-ko",
+      "equipmentId": "eq-k6-machine-gun",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -367,7 +612,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-k201-ko",
+      "equipmentId": "eq-k201",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -493,7 +738,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-t-80u-t-80uk",
+      "equipmentId": "eq-t-80u",
       "branch": "Ground Troops",
       "quantity": "33 T-80U2 T-80UK",
       "status": "Active",
@@ -536,14 +781,14 @@
     },
     {
       "equipmentId": "eq-k806-white-tiger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "100",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
       "equipmentId": "eq-k808-white-tiger",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "500",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
@@ -913,7 +1158,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
-      "equipmentId": "eq-saab-arthur-k",
+      "equipmentId": "eq-saab",
       "branch": "Ground Troops",
       "quantity": "8",
       "status": "Active",
@@ -1053,6 +1298,349 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
     },
     {
+      "equipmentId": "eq-m2-m2a1-m3-m101",
+      "branch": "Ground Troops",
+      "quantity": "3,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-m114",
+      "branch": "Ground Troops",
+      "quantity": "1,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-kh179",
+      "branch": "Ground Troops",
+      "quantity": "1,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k55-k55a1",
+      "branch": "Ground Troops",
+      "quantity": "1,040",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k9-a1-thunder",
+      "branch": "Ground Troops",
+      "quantity": "1,240",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k105a1",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k281a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k242a1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k532",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k56-arv",
+      "branch": "Ground Troops",
+      "quantity": "(700 planned)",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k10-arv",
+      "branch": "Ground Troops",
+      "quantity": "450",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k77-fdcv",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-km167a3-vulcan",
+      "branch": "Ground Troops",
+      "quantity": "≈1,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-oerlikon-35-mm",
+      "branch": "Ground Troops",
+      "quantity": "36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k263a1",
+      "branch": "Ground Troops",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k30-biho",
+      "branch": "Ground Troops",
+      "quantity": "176",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-k-sam-chunma",
+      "branch": "Ground Troops",
+      "quantity": "120",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-javelin",
+      "branch": "Ground Troops",
+      "quantity": "100 launchers 1,500 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-mistral",
+      "branch": "Ground Troops",
+      "quantity": "406 launchers2,760 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-sa-16-igla-1e",
+      "branch": "Ground Troops",
+      "quantity": "50 launchers 750 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-shingung",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-fim-92-stinger",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-hyunmoo-1",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-hyunmoo-2",
+      "branch": "Ground Troops",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-hyunmoo-3",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-atacms",
+      "branch": "Ground Troops",
+      "quantity": "111 110",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-pbr-15",
+      "branch": "Ground Troops",
+      "quantity": "26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-bell-505",
+      "branch": "Air Force",
+      "quantity": "50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-bell-ah-1-cobra",
+      "branch": "Air Force",
+      "quantity": "75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-boeing-ah-64-apache",
+      "branch": "Air Force",
+      "quantity": "72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47-chinook",
+      "branch": "Air Force",
+      "quantity": "35",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-ch-47f",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-kai-kuh-1-surion",
+      "branch": "Air Force",
+      "quantity": "218",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-kai-lah",
+      "branch": "Air Force",
+      "quantity": "200 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-md-helicopters-md-500-defender",
+      "branch": "Air Force",
+      "quantity": "250 50",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-messerschmitt",
+      "branch": "Air Force",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60-black-hawk",
+      "branch": "Air Force",
+      "quantity": "200",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-kai-rq-101-songgolmae",
+      "branch": "Air Force",
+      "quantity": "4 corps",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-iai-searcher",
+      "branch": "Air Force",
+      "quantity": "2 corps",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-elbit-skylark",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-ucon-system-remoeye",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-iai-heron-1",
+      "branch": "Air Force",
+      "quantity": "0 (3)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-korean-air-kus-duas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-korean-air-kus-ft",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-km138",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-m58-miclic",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-miles",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-kia-4-4-truck-medium-standard-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "7,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
+      "equipmentId": "eq-kia-6-6-truck-5-tonne-bulletproof-kit-vehicle",
+      "branch": "Ground Troops",
+      "quantity": "3,400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Republic_of_Korea_Army)."
+    },
+    {
       "equipmentId": "eq-ssm-051",
       "branch": "Navy",
       "quantity": "051",
@@ -1060,7 +1648,7 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     },
     {
-      "equipmentId": "eq-ulsan-clas-s",
+      "equipmentId": "eq-ulsan-clas",
       "branch": "Navy",
       "quantity": "951",
       "status": "Active",
@@ -1284,7 +1872,7 @@
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     },
     {
-      "equipmentId": "eq-gearing-fram-ii",
+      "equipmentId": "eq-gearing",
       "branch": "Navy",
       "quantity": "95 →915a",
       "status": "Active",
@@ -1308,13 +1896,6 @@
       "equipmentId": "eq-98-918a",
       "branch": "Navy",
       "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
-    },
-    {
-      "equipmentId": "eq-gearing",
-      "branch": "Navy",
-      "quantity": "99 →919a",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     },
@@ -1667,38 +2248,192 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-edenton",
+      "branch": "Navy",
+      "quantity": "27",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-diver",
+      "branch": "Navy",
+      "quantity": "25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-maricopa",
+      "branch": "Navy",
+      "quantity": "2 →31a",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-sotoyomo",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-achelous",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-rincon",
+      "branch": "Navy",
+      "quantity": "55",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-yo-55",
+      "branch": "Navy",
+      "quantity": "5 →52a",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-u-s-army-fs-design-381",
+      "branch": "Navy",
+      "quantity": "907",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-camano",
+      "branch": "Navy",
+      "quantity": "Gunsan → Cheonsu (1980)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-909-62a",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-910-63a",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-lct-mk6",
+      "branch": "Navy",
+      "quantity": "1 →71a",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-tacoma",
+      "branch": "Navy",
+      "quantity": "61",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-pcs-1376",
+      "branch": "Navy",
+      "quantity": "201",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-chungmugong",
+      "branch": "Navy",
+      "quantity": "313",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-lst-491",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-lcs-1",
+      "branch": "Navy",
+      "quantity": "107",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-lci-351",
+      "branch": "Navy",
+      "quantity": "101",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-ijn-service-craft-tug-minelayer",
+      "branch": "Navy",
+      "quantity": "301",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-u-s-army-fs-design-330",
+      "branch": "Navy",
+      "quantity": "901",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-yo-65",
+      "branch": "Navy",
+      "quantity": "YO 1 →YO 106 →YO 1 (1955) →AO",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
+    },
+    {
+      "equipmentId": "eq-us-army-ocean-tug",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Republic_of_Korea_Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "South Korea",
-      "share": 32
+      "share": 27
     },
     {
       "country": "United States",
-      "share": 6
+      "share": 11
     },
     {
       "country": "Daewoo Precision Industries",
-      "share": 5
+      "share": 3
     },
     {
-      "country": "SNT Motiv",
+      "country": "United States / South Korea",
       "share": 3
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 56
     }
   ],
   "rightTrack": {
-    "score": 86,
+    "score": 87,
     "status": "On Track",
-    "modernization": 79,
+    "modernization": 84,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 235 catalogued systems from 67 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 340 catalogued systems from 102 supplier nations, defence spending 2.6% of GDP (~$47.8B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1715,10 +2450,11 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
+      "Republic_of_Korea_Air_Force",
       "List_of_equipment_of_the_Republic_of_Korea_Army",
       "List_of_ships_of_the_Republic_of_Korea_Navy"
     ]

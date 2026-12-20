@@ -3,16 +3,25 @@ import { z } from 'zod';
 export const BranchSchema = z.enum(['Air Force', 'Ground Troops', 'Navy']);
 
 export const CategorySchema = z.enum([
-  'Combat Aircraft',
+  'Fighter Aircraft',
+  'Bombers & Attack',
+  'Transport & Tankers',
+  'Trainers & Recon',
   'Helicopters',
-  'Armor',
-  'Artillery',
+  'Drones & UAVs',
+  'Aircraft Carriers',
+  'Submarines',
+  'Destroyers & Cruisers',
+  'Frigates & Corvettes',
+  'Patrol & Support Ships',
+  'Main Battle Tanks',
+  'Armored Vehicles',
+  'Artillery & MLRS',
   'Air Defense',
-  'Missiles',
+  'MANPADS',
+  'Anti-Tank & Missiles',
   'Small Arms',
-  'Naval',
-  'Drones',
-  'Support',
+  'Support & Logistics',
 ]);
 
 export const GeneratedEquipmentSchema = z.object({

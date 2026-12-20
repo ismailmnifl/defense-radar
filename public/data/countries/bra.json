@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 11,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/TaurusPT92.jpg/500px-TaurusPT92.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg/1280px-Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg",
   "activePersonnel": "374,500",
   "activePersonnelNum": 374500,
   "economy": {
@@ -24,582 +24,792 @@
   ],
   "inventory": [
     {
-      "equipmentId": "eq-taurus-pt92af",
+      "equipmentId": "eq-jas-39-gripen",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-northrop-f-5",
+      "branch": "Air Force",
+      "quantity": "34",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-amx-international",
+      "branch": "Air Force",
+      "quantity": "10",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-314",
+      "branch": "Air Force",
+      "quantity": "81",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-e-99",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-r-99",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-110",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-learjet-35",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-110",
+      "branch": "Air Force",
+      "quantity": "8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-lockheed-p-3",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a330-200",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-a319acj",
+      "branch": "Air Force",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-c-390",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-casa-c-295",
+      "branch": "Air Force",
+      "quantity": "13",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-100",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-120",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-190",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-cessna-208",
+      "branch": "Air Force",
+      "quantity": "30",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-erj-145",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec725",
+      "branch": "Air Force",
+      "quantity": "14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-ec-135",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60",
+      "branch": "Air Force",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-embraer-emb-312",
+      "branch": "Air Force",
+      "quantity": "31",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-neiva-universal",
+      "branch": "Air Force",
+      "quantity": "168",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as-350",
+      "branch": "Air Force",
+      "quantity": "19",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hermes-450",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hermes-900",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as550",
+      "branch": "Air Force",
+      "quantity": "33",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as565",
+      "branch": "Air Force",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as532",
+      "branch": "Air Force",
+      "quantity": "7",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-a-4-skyhawk",
+      "branch": "Air Force",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-sh-60",
+      "branch": "Air Force",
+      "quantity": "6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-westland-lynx",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as350",
+      "branch": "Air Force",
+      "quantity": "17",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-airbus-h135",
+      "branch": "Air Force",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-bell-206",
+      "branch": "Air Force",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Brazilian_military_aircraft)."
+    },
+    {
+      "equipmentId": "eq-riachuelo",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-humait",
+      "branch": "Navy",
+      "quantity": "S41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-tonelero",
+      "branch": "Navy",
+      "quantity": "S42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-almirante-karam",
+      "branch": "Navy",
+      "quantity": "S43",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-tupi-type-209",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-amrj",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-taurus-pt-24-7g2",
+      "equipmentId": "eq-tamandar",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-jer-nimo-de-albuquerque",
+      "branch": "Navy",
+      "quantity": "F201",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-cunha-moreira",
+      "branch": "Navy",
+      "quantity": "F202",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-niter-i-type-21",
+      "branch": "Navy",
+      "quantity": "5",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-constitui-o",
+      "branch": "Navy",
+      "quantity": "F42",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-liberal",
+      "branch": "Navy",
+      "quantity": "F43",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-uni-o",
+      "branch": "Navy",
+      "quantity": "F45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-broadsword-type-22",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-inha-ma",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-albion",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-foudre",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-round-table",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-amazonas",
+      "branch": "Navy",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-apa",
+      "branch": "Navy",
+      "quantity": "P121",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-araguari",
+      "branch": "Navy",
+      "quantity": "P122",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-maca",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-macau",
+      "branch": "Navy",
+      "quantity": "P71",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-mangaratiba",
+      "branch": "Navy",
+      "quantity": "P73",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-bracu",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-benevente",
+      "branch": "Navy",
+      "quantity": "P61",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-boca-na",
+      "branch": "Navy",
+      "quantity": "P62",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-babitonga",
+      "branch": "Navy",
+      "quantity": "P63",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-graja",
+      "branch": "Navy",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-gua-ba",
+      "branch": "Navy",
+      "quantity": "P41",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-goiana",
+      "branch": "Navy",
+      "quantity": "P43",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-peene-werft",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-taurus-mt-9a",
+      "equipmentId": "eq-guapor",
+      "branch": "Navy",
+      "quantity": "P45",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-gurup",
+      "branch": "Navy",
+      "quantity": "P46",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-gurupi",
+      "branch": "Navy",
+      "quantity": "P47",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-inace",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp5sd",
+      "equipmentId": "eq-guaruj",
+      "branch": "Navy",
+      "quantity": "P49",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-gravata",
+      "branch": "Navy",
+      "quantity": "P51",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-amorim-do-valle",
+      "branch": "Navy",
+      "quantity": "1",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-aratu",
+      "branch": "Navy",
+      "quantity": "2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-ara-atuba",
+      "branch": "Navy",
+      "quantity": "M18",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-garnier-sampaio",
+      "branch": "Navy",
+      "quantity": "H37",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-comandante-varella",
+      "branch": "Navy",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-estaleiro-s-o-jo-o",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-heckler-koch-mp5ka4",
+      "equipmentId": "eq-comandante-manh-es",
+      "branch": "Navy",
+      "quantity": "H20",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
+    },
+    {
+      "equipmentId": "eq-estaleiro-s-o-jo-o-estanave",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-imi-mini-uzi",
+      "equipmentId": "eq-niter-i",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-mauser-1908",
+      "equipmentId": "eq-aspirante-nascimento",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-safn-49",
+      "equipmentId": "eq-guarda-marinha-jansen",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "U11",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-m1-garand",
+      "equipmentId": "eq-guarda-marinha-brito",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "U12",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-fn-fal",
+      "equipmentId": "eq-mearim",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-colt-m16a2",
+      "equipmentId": "eq-iguatemi",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "G151",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-colt-m4",
+      "equipmentId": "eq-purus",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "G152",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-mossberg-590",
+      "equipmentId": "eq-triunfo",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-fuzil-autom-tico-pesado",
+      "equipmentId": "eq-imperial-marinheiro",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "1",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-fn-mag",
+      "equipmentId": "eq-piratini-cape-cutter",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "5",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-fn-minimi",
+      "equipmentId": "eq-piraj",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P11",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-browning-m2hb",
+      "equipmentId": "eq-pampeiro",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P12",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-parker-hale-m85",
+      "equipmentId": "eq-penedo",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P14",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-pgm-ultima-ratio",
+      "equipmentId": "eq-poti",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P15",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-pgm-hecate-ii",
+      "equipmentId": "eq-pedro-teixeira",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-sb-lag-40",
+      "equipmentId": "eq-raposo-tavares",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P21",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-m203",
+      "equipmentId": "eq-roraima",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "3",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-mk-19",
+      "equipmentId": "eq-rond-nia",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P31",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-m20-super-bazooka",
+      "equipmentId": "eq-amap",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "P32",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-m40a1-gun",
+      "equipmentId": "eq-rio-tocantins",
       "branch": "Navy",
-      "quantity": "8 (1997)",
+      "quantity": "4",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-at-4",
+      "equipmentId": "eq-rio-xingu",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "H13",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-rbs-56-bill",
+      "equipmentId": "eq-rio-solim-es",
       "branch": "Navy",
-      "quantity": "18 (2012)",
+      "quantity": "H14",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-max-1-2-ac",
+      "equipmentId": "eq-rio-negro",
       "branch": "Navy",
-      "quantity": "In Service",
+      "quantity": "H15",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-m60-brandt",
+      "equipmentId": "eq-oswaldo-cruz",
       "branch": "Navy",
-      "quantity": "103 (2012) 67 (2019)",
+      "quantity": "2",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     },
     {
-      "equipmentId": "eq-m29a1",
+      "equipmentId": "eq-carlos-chagas",
       "branch": "Navy",
-      "quantity": "26 (2012) 32 (2019) 18 (2024)",
+      "quantity": "U19",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-sk-105-k-rassier",
-      "branch": "Navy",
-      "quantity": "17 A2S and 1 4KH7FA (recovery",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Brazilian Marine Corps)."
-    },
-    {
-      "equipmentId": "eq-imbel-m973",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-taurus-m975",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-imbel-md1-gc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-taurus-m972",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-taurus-smt-9",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-mp5sd",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-ump",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-fuzil-7-62-mm-m964",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-fuzil-7-62mm-m964-a1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-mosquet-o-7-62-mm-m968",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-imbel-ia2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-hk417",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-heckler-koch-hk416",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-colt-m4",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-mossberg-590a1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-boito",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-cbc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-browning-m2",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-fuzil-metralhadora-7-62-m964-fap",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-m971-mag",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-fn-minimi",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-mg3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-imbel-aglc",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-remington-m40",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-remington-msr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-m110-semi-automatic-sniper-system",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-m79",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-condor-am-600",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-st-engineering-40gl-mk1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-m203",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-carl-gustaf-m3",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-at4",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-max-1-2-ac",
-      "branch": "Ground Troops",
-      "quantity": "50 to 60 missiles, 200 ordered",
-      "status": "On Order",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-spike-lr2",
-      "branch": "Ground Troops",
-      "quantity": "10 launchers and 100 missiles",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-morteiro-60-mm-m949-agr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-morteiro-leve-60-mm-hotchkiss",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-morteiro-m-dio-81-mm-brandt",
-      "branch": "Ground Troops",
-      "quantity": "651 (2024)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-morteiro-m-dio-81-mm-m936-agr",
-      "branch": "Ground Troops",
-      "quantity": "484 (2024)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-l16a2",
-      "branch": "Ground Troops",
-      "quantity": "72 (2024)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-morteiro-m-dio-antecarga-81-mm",
-      "branch": "Ground Troops",
-      "quantity": "92 (2024)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-personnel-armor-system-for-ground-troops",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-advanced-combat-helmet",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-coral-cr",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-loris",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-an-pvs-7-bravo",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-lunos",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
-    },
-    {
-      "equipmentId": "eq-munos",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of modern equipment of the Brazilian Army)."
+      "note": "Synced from Wikipedia (List_of_ships_of_the_Brazilian_Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "Brazil",
-      "share": 37
+      "share": 21
     },
     {
       "country": "United States",
-      "share": 24
-    },
-    {
-      "country": "Germany",
-      "share": 11
+      "share": 7
     },
     {
       "country": "France",
       "share": 7
     },
     {
+      "country": "United Kingdom",
+      "share": 6
+    },
+    {
       "country": "Other suppliers",
-      "share": 21
+      "share": 59
     }
   ],
   "rightTrack": {
-    "score": 74,
+    "score": 83,
     "status": "On Track",
-    "modernization": 63,
-    "forceBalance": 58,
+    "modernization": 68,
+    "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 78 catalogued systems from 14 supplier nations, defence spending 1.1% of GDP (~$23.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 108 catalogued systems from 44 supplier nations, defence spending 1.1% of GDP (~$23.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -616,12 +826,12 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the Brazilian Marine Corps",
-      "List of modern equipment of the Brazilian Army"
+      "List_of_active_Brazilian_military_aircraft",
+      "List_of_ships_of_the_Brazilian_Navy"
     ]
   }
 }

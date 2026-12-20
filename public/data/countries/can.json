@@ -5,7 +5,7 @@
   "region": "North America",
   "globalRank": 28,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Leopard_2A6_tank_-_IL%C3%9C_2012.jpg/500px-Leopard_2A6_tank_-_IL%C3%9C_2012.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/CAFDay-27_%28cropped%29.jpg/1280px-CAFDay-27_%28cropped%29.jpg",
   "activePersonnel": "62,300",
   "activePersonnelNum": 62300,
   "economy": {
@@ -129,30 +129,23 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-rheinmetall-canada-integrated-soldier-system-suite",
+      "equipmentId": "eq-rheinmetall-canada",
       "branch": "Ground Troops",
       "quantity": "4,138",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-harris-falcon-iii-prc-152a",
+      "equipmentId": "eq-harris",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-selex-personal-role-radio",
+      "equipmentId": "eq-selex",
       "branch": "Ground Troops",
       "quantity": "7,200",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-harris-prc-117g",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
@@ -227,7 +220,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-fn-herstal-p90",
+      "equipmentId": "eq-fn-herstal",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -423,7 +416,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-tlav-m113a3-mtvl",
+      "equipmentId": "eq-tlav",
       "branch": "Ground Troops",
       "quantity": "73 (in 2023)",
       "status": "Active",
@@ -480,7 +473,7 @@
     },
     {
       "equipmentId": "eq-cougar-h-jerrv",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "7",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
@@ -802,7 +795,7 @@
     },
     {
       "equipmentId": "eq-aerovironment-switchblade",
-      "branch": "Ground Troops",
+      "branch": "Air Force",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Canadian Armed Forces)."
@@ -969,7 +962,7 @@
       "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-forage-cap-citation-needed",
+      "equipmentId": "eq-forage-cap",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1144,7 +1137,7 @@
       "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
     },
     {
-      "equipmentId": "eq-balmoral-bonnet-tam-o-shanter-glengarry",
+      "equipmentId": "eq-balmoral-bonnet",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1541,38 +1534,1620 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Uniforms of the Canadian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-advanced-ceramics-research-silver-fox",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-11-raven",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-aerovironment-rq-20-puma",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-agustawestland-ch-149-cormorant",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airbus-cc-150-polaris",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airbus-cc-295-kingfisher",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airbus-cc-330",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airbus-h135",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-4",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airco-dh-9a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airspeed-horsa",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-airspeed-oxford",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-armstrong-whitworth-atlas",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-armstrong-whitworth-siskin",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-auster-aop-6-t-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-504",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-552-viper",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-avian-mk-ivm",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-621-tutor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-626-prefect",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-anson",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-lancaster",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-lincoln",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-wright",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-canada-cf-105-arrow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-avro-canada-cf-100-canuck",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bae-systems-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bae-systems-silver-fox",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-barkley-grow-t8p-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-expeditor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-harvard-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-king-air",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-mentor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-beechcraft-musketeer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bell-47d-g",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bell-griffon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bell-iroquois",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bell-jet-ranger",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bell-kiowa",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bell-twin-huey",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bellanca-ch-300-pacemaker",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-blackburn-shark-mk-ii-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-247d",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-bomarc",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-cc-137",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-fortress-mk-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-globemaster-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-insitu-scaneagle",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-stratojet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47c-chinook",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47d-chinook",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-ch-47f-chinook",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-boeing-p-8a-poseidon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-brewster-bermuda",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-beaufort",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-blenheim-mk-iv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-f-2b-fighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-fairchild-bolingbroke",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-bristol-freighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-burgess-dunne",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-argus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-c-5-north-star",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-cf-5-freedom-fighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-challenger",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-cosmopolitan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-cl-84-dynavert",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-north-star",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-sabre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-silver-star",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-starfighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-tutor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadair-yukon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-vancouver",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-vanessa",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-varuna",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-vedette",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-velos",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-vigil",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-canadian-vickers-vista",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-cessna-l-182",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-cessna-l-19-bird-dog",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-cessna-crane",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-consolidated-catalina-canso",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-consolidated-courier",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-consolidated-liberator",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-consolidated-privateer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-canuck",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-h-16",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-hs-2l",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-kittyhawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-seamew",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-tomahawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-warhawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-curtiss-reid-rambler",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-dassault-falcon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-comet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dragonfly",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-fox-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-genet-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-hawk-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-menasco-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-mosquito",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-puss-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-sea-hornet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-dh-82c-tiger-moth",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-vampire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-buffalo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-caribou",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-chipmunk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-dash-7",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-dash-8",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-otter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-twin-otter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-douglas-boston",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-douglas-dakota",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-douglas-digby",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-douglas-mo-2b",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-eads-eagle-1",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-elbit-skylark",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-51-51a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-71-71b-71c",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-argus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-cornell",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-fc-2-2l-2w",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-kr-34",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-super-71",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairchild-flying-boxcar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairey-iii-c-iii-f",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairey-albacore",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairey-battle",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fairey-swordfish-mk-ii-iii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-felixstowe-f-3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fleet-fawn",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fleet-finch",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fleet-fort",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fleet-freighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-fokker-super-universal",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-ford-6-at-trimotor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-general-aircraft-hotspur-mk-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-general-atomics-altair",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-gloster-meteor",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-grob-g-120a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-grumman-albatross",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-grumman-goblin",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-grumman-goose",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-grumman-cs2f-tracker",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-handley-page-hampden",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-handley-page-harrow",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-handley-page-halifax",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-audax",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-hart",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-hind",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-hurricane",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-sea-hurricane",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-tempest-mk-vi",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hawker-tomtit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-hiller-nomad",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-iai-heron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-keystone-puffer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-arcturus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-aurora",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-electra",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-electra-junior",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-martin-cc-130j-hercules",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-hudson",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-lodestar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-model-212",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-neptune",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-shooting-star",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-starfighter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-starlifter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-lockheed-ventura",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-martin-baltimore",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-martinsyde-f6",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-mbb-kawasaki-bk-117",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-douglas-cf-18-hornet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-mcdonnell-voodoo",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-8",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-mil-mi-17-v5",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-meggitt",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-noorduyn-norseman",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-at-6d-texan",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-harvard",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-mitchell",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-mustang-mk-iv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-na-26",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-na-44",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-sabre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-north-american-yale",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-northrop-delta",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-northrop-nomad",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-percival-prentice",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-piasecki-h-21a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-piasecki-model-44a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-pilatus-pc-21-siskin-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-pitcairn-mailwing",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-prioria-robotics-maveric",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-radioplane-oq-19",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-royal-aircraft-factory-s-e-5a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-ryan-firebee",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sagem-sperwer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-schweizer-2-12",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-cyclone",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-h-5-dragonfly",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-h-19",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-h-34a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-sea-king",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-slingsby-firefly",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sopwith-camel",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-sopwith-snipe",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-stearman-75-kaydet",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-stinson-105-voyager",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-supermarine-spitfire",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-supermarine-stranraer",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-supermarine-walrus",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-ums-cu-176-gargoyle",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-vertol-labrador-voyageur",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-vickers-viking-mk-iv",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-waco-aqc-6-custom",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-waco-cg-15a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-waco-hadrian-mk-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-waco-pg-2a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-westland-lysander",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
+    },
+    {
+      "equipmentId": "eq-westland-wapiti",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of aircraft of Canada's air forces)."
     }
   ],
   "suppliers": [
     {
       "country": "Canada",
-      "share": 30
+      "share": 24
+    },
+    {
+      "country": "US",
+      "share": 24
     },
     {
       "country": "United States",
-      "share": 22
+      "share": 12
     },
     {
-      "country": "Germany",
-      "share": 8
-    },
-    {
-      "country": "United Kingdom",
-      "share": 6
+      "country": "UK",
+      "share": 11
     },
     {
       "country": "Other suppliers",
-      "share": 34
+      "share": 29
     }
   ],
   "rightTrack": {
-    "score": 86,
+    "score": 88,
     "status": "On Track",
-    "modernization": 78,
+    "modernization": 88,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 217 catalogued systems from 28 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 442 catalogued systems from 38 supplier nations, defence spending 1.6% of GDP (~$37.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1589,12 +3164,13 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
       "List of equipment of the Canadian Armed Forces",
-      "Uniforms of the Canadian Armed Forces"
+      "Uniforms of the Canadian Armed Forces",
+      "List of aircraft of Canada's air forces"
     ]
   }
 }

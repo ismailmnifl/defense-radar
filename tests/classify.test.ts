@@ -17,7 +17,7 @@ describe('equipment category classification', () => {
   it('keeps vehicles out of small arms', () => {
     expect(
       classifyEquipmentCategory('M1A2 Abrams', 'Main battle tank', 'Ground Troops', 'Vehicles')
-    ).toBe('Armor');
+    ).toBe('Main Battle Tanks');
     expect(
       classifyEquipmentCategory(
         'Namer',
@@ -25,27 +25,39 @@ describe('equipment category classification', () => {
         'Ground Troops',
         'Infantry fighting vehicles'
       )
-    ).toBe('Armor');
+    ).toBe('Armored Vehicles');
     expect(
       classifyEquipmentCategory('M777', 'Howitzer', 'Ground Troops', 'Artillery')
-    ).toBe('Artillery');
+    ).toBe('Artillery & MLRS');
   });
 
-  it('classifies air defense and aircraft correctly', () => {
+  it('classifies air defense, MANPADS, drones, and aircraft correctly', () => {
     expect(
       classifyEquipmentCategory('MIM-104 Patriot', 'Air defense system', 'Air Force')
     ).toBe('Air Defense');
+    expect(
+      classifyEquipmentCategory('FIM-92 Stinger', 'MANPADS', 'Ground Troops')
+    ).toBe('MANPADS');
+    expect(
+      classifyEquipmentCategory('MQ-9 Reaper', 'Unmanned aerial vehicle', 'Air Force')
+    ).toBe('Drones & UAVs');
     expect(
       classifyEquipmentCategory('AH-64 Apache', 'Attack helicopter', 'Ground Troops')
     ).toBe('Helicopters');
     expect(
       classifyEquipmentCategory('F-35A', 'Stealth fighter', 'Air Force')
-    ).toBe('Combat Aircraft');
+    ).toBe('Fighter Aircraft');
   });
 
-  it('classifies naval equipment as naval', () => {
+  it('classifies naval equipment into naval subcategories', () => {
     expect(
       classifyEquipmentCategory('FREMM', 'Frigate', 'Navy')
-    ).toBe('Naval');
+    ).toBe('Frigates & Corvettes');
+    expect(
+      classifyEquipmentCategory('Virginia-class', 'Nuclear attack submarine', 'Navy')
+    ).toBe('Submarines');
+    expect(
+      classifyEquipmentCategory('HMS Queen Elizabeth', 'Aircraft carrier', 'Navy')
+    ).toBe('Aircraft Carriers');
   });
 });

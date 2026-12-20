@@ -5,7 +5,7 @@
   "region": "Southern Africa",
   "globalRank": 40,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f4/SANDF_Olifant_Tank_AAD_2018.jpeg/500px-SANDF_Olifant_Tank_AAD_2018.jpeg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f4/SANDF_Olifant_Tank_AAD_2018.jpeg/1280px-SANDF_Olifant_Tank_AAD_2018.jpeg",
   "activePersonnel": "69,200",
   "activePersonnelNum": 69200,
   "economy": {
@@ -19,486 +19,1481 @@
   "budgetHistory": [],
   "inventory": [
     {
+      "equipmentId": "eq-date",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-may-1978",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-jul-1979",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-jun-1980",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-dec-1980",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aug-sep-1981",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nov-1981",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mar-1982",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aug-1982",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-oct-1982",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-apr-jun-1983",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-may-1983",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-aug-1983",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nov-1983-jan-1984",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sep-oct-1985",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-jun-nov-1987",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-nov-1987-mar-1988",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mar-may-1988",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-squadron-number",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-2-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-15-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-15-squadron-c-flight",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-16-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-17-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-19-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-21-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-22-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-28-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-35-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-41-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-44-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-60-squadron-saaf",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-80-air-navigation-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-85-combat-flying-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-87-helicopter-flying-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-central-flying-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-test-flight-and-development-centre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sa-air-force-college",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-saaf-museum-historic-flight",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-joint-air-reconnaissance-intelligence-centre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-101-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-102-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-104-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-105-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-106-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-107-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-108-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-110-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-111-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-1-air-servicing-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-2-air-servicing-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-3-air-servicing-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-4-air-servicing-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-5-air-servicing-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-7-air-servicing-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-10-air-depot",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-68-air-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-18-deployment-support-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-92-tactical-airfield-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-97-tactical-airfield-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-140-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-142-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-500-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-501-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-502-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-503-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-504-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-505-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-506-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-508-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-514-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-515-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-525-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-526-squadron",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-air-force-gymnasium",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-bushveld-airspace-control-sector",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-lowveld-airspace-control-sector",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-mobile-communications-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rapid-deployment-air-operations-team-43",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-rapid-deployment-air-operations-team-46",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-air-publications-service-centre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-sa-air-force-band",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-command-and-control-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-school-of-cookery",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-fire-training-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-air-force-command-and-control-school",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-airspace-control-unit",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-central-photographic-institute",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-combined-auction-centre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-ellisras-reporting-post",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-saaf-police",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-saaf-telecommunications-centre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
+      "equipmentId": "eq-electronic-warfare-centre",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (South_African_Air_Force)."
+    },
+    {
       "equipmentId": "eq-vektor-z88",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-vektor-sp1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-vektor-r4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-vektor-r5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-vektor-r1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-vektor-r2",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-truvelo-cms",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-denel-ntw-20",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-kale-kmr-762",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-hk-mp5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-fn-mag",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-vektor-ss-77",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-m2-browning",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-mg4-browning",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-stoeger-sp312",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-milkor-mgl",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-denel-y3-agl-mk1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-rpg-7",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-carl-gustaf-m4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-at4",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-denel-ft5",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-starstreak",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-milan-adt-er",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-zt3-ingwe",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-m40a1-recoilless-rifle",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-m26",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-m1a1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-m83",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-two-star-instant-light",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-red-phosphorus",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-ap65",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-r1m1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-r2m1",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-mini-ms-803",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
       "equipmentId": "eq-olifant",
       "branch": "Ground Troops",
       "quantity": "~ 203",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the South African Army)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-tt-33",
+      "equipmentId": "eq-rooikat",
+      "branch": "Ground Troops",
+      "quantity": "~ 174",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-ratel-ifv",
+      "branch": "Ground Troops",
+      "quantity": "~ 1,186 (Ratel 20, 60, 90, and",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-badger-ifv",
+      "branch": "Ground Troops",
+      "quantity": "~ 244 on order (22 pre-product",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-casspir",
+      "branch": "Ground Troops",
+      "quantity": "~ 2,500 built (About 370 in ac",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-mamba-mk2",
+      "branch": "Ground Troops",
+      "quantity": "~ 400",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-mamba-mk3",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-makarov-pm",
+      "equipmentId": "eq-milkor-bushcat",
+      "branch": "Ground Troops",
+      "quantity": "~ 462 on order",
+      "status": "On Order",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-bateleur",
+      "branch": "Ground Troops",
+      "quantity": "~ 25",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-valkiri",
+      "branch": "Ground Troops",
+      "quantity": "~ 26",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-ro-107",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-stechkin-aps",
+      "equipmentId": "eq-g6-rhino",
+      "branch": "Ground Troops",
+      "quantity": "~ 43",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-t5-52",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-ppsh-41",
+      "equipmentId": "eq-g5-leopard",
+      "branch": "Ground Troops",
+      "quantity": "~ 72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-g4-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "~ 32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-g2-howitzer",
+      "branch": "Ground Troops",
+      "quantity": "~ 75",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-g1-howitzer",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-sa-vz-25",
+      "equipmentId": "eq-m5-mortar",
+      "branch": "Ground Troops",
+      "quantity": "~ 36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-m3-mortar",
+      "branch": "Ground Troops",
+      "quantity": "~ 1,190",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-m1-mortar",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-korpion-vz-61",
+      "equipmentId": "eq-m4-mortar",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-sterling",
+      "equipmentId": "eq-m6-mortar",
+      "branch": "Ground Troops",
+      "quantity": "~ 102",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-starstreak-lml",
+      "branch": "Ground Troops",
+      "quantity": "> 12 launchers > 178 missiles",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-umkhonto",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-uzi",
+      "equipmentId": "eq-oerlikon-gdf",
+      "branch": "Ground Troops",
+      "quantity": "~ 48",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-bosvark",
+      "branch": "Ground Troops",
+      "quantity": "~ 36",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-ystervark",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-sks",
+      "equipmentId": "eq-esr-220",
+      "branch": "Ground Troops",
+      "quantity": "~ 4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-thales-page",
+      "branch": "Ground Troops",
+      "quantity": "~ 2",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-thales-squire",
+      "branch": "Ground Troops",
+      "quantity": "~ 14",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-thales-sophie",
+      "branch": "Ground Troops",
+      "quantity": "~ 65",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-ratel-baos",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-ak-47",
+      "equipmentId": "eq-ratel-eaos",
+      "branch": "Ground Troops",
+      "quantity": "~ 6",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-samil-ew",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-akm",
+      "equipmentId": "eq-s-h-e-cavallo",
+      "branch": "Ground Troops",
+      "quantity": "~ 72",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-man-40-440",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-pm-md-63",
+      "equipmentId": "eq-iveco-trakker",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-dragunov-svd",
+      "equipmentId": "eq-samil-20",
+      "branch": "Ground Troops",
+      "quantity": "More than 15,000",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-samil-50",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-rpd",
+      "equipmentId": "eq-samil-100",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-rpk",
+      "equipmentId": "eq-samil-50-mpv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-rp-46",
+      "equipmentId": "eq-samil-100-mpv",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-pk",
+      "equipmentId": "eq-ud-croner-h30",
+      "branch": "Ground Troops",
+      "quantity": "~ 8",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
+    },
+    {
+      "equipmentId": "eq-ud-70",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-9m14-malyutka",
+      "equipmentId": "eq-toyota-dyna",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_South_African_Army)."
     },
     {
-      "equipmentId": "eq-f1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-manthatisi",
+      "branch": "Navy",
+      "quantity": "S101",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-rg-42",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-charlotte-maxeke",
+      "branch": "Navy",
+      "quantity": "S102",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-rgd-5",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-queen-modjadji",
+      "branch": "Navy",
+      "quantity": "S103",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-tm-57",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-amatola",
+      "branch": "Navy",
+      "quantity": "F145",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-mpm-type-158",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-isandlwana",
+      "branch": "Navy",
+      "quantity": "F146",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-9p132-grad-p",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-spioenkop",
+      "branch": "Navy",
+      "quantity": "F147",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-b-10",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-mendi",
+      "branch": "Navy",
+      "quantity": "F148",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-b-11",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-displacement-1-000-tlength-62-metres-complement-62",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-zpu-1",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
+      "equipmentId": "eq-sas-king-sekhukhune-i",
+      "branch": "Navy",
+      "quantity": "P1571",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     },
     {
-      "equipmentId": "eq-9k32-strela-2",
-      "branch": "Ground Troops",
+      "equipmentId": "eq-sas-king-shaka-zulu",
+      "branch": "Navy",
+      "quantity": "P1572",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-adam-kok-iii",
+      "branch": "Navy",
+      "quantity": "P1573",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-displacement-450-tlength-62-2-metres-complement-52",
+      "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (List of military equipment used by UMkhonto we Sizwe)."
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-makhanda",
+      "branch": "Navy",
+      "quantity": "P1569",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-galeshewe",
+      "branch": "Navy",
+      "quantity": "P1567",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-isaac-dyobha",
+      "branch": "Navy",
+      "quantity": "P1565",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-displacement-37-t-length-22-metres-complement-16",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-tobie",
+      "branch": "Navy",
+      "quantity": "P1552",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-tern",
+      "branch": "Navy",
+      "quantity": "P1553",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-tekwane",
+      "branch": "Navy",
+      "quantity": "P1554",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-displacement-8-t-length-12-metres-complement-12",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-displacement-4-t-length-9-5-metres-complement-4",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-displacement-390-t-full-loadlength-48-metres-complement-40",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-umkomaas",
+      "branch": "Navy",
+      "quantity": "M1499",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-umgeni",
+      "branch": "Navy",
+      "quantity": "M1213",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-umzimkulu",
+      "branch": "Navy",
+      "quantity": "M1142",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-umhloti",
+      "branch": "Navy",
+      "quantity": "M1212",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-drakensberg",
+      "branch": "Navy",
+      "quantity": "A301",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sas-protea",
+      "branch": "Navy",
+      "quantity": "A324",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-imvubu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-inyathi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-indlovu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-tschukundu",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-umalusi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_South_African_Navy_ships)."
     }
   ],
   "suppliers": [
     {
       "country": "South Africa",
-      "share": 28
+      "share": 51
     },
     {
-      "country": "Soviet Union",
-      "share": 28
+      "country": "United States",
+      "share": 6
     },
     {
-      "country": "Turkey",
-      "share": 3
+      "country": "United Kingdom",
+      "share": 6
     },
     {
-      "country": "Sweden",
-      "share": 3
+      "country": "Japan",
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 38
+      "share": 33
     }
   ],
   "rightTrack": {
-    "score": 68,
-    "status": "Mixed",
-    "modernization": 60,
-    "forceBalance": 77,
+    "score": 75,
+    "status": "On Track",
+    "modernization": 77,
+    "forceBalance": 87,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 63 catalogued systems from 24 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 205 catalogued systems from 24 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [
-      "List of equipment of the South African Army",
-      "List of military equipment used by UMkhonto we Sizwe"
+      "South_African_Air_Force",
+      "List_of_equipment_of_the_South_African_Army",
+      "List_of_active_South_African_Navy_ships"
     ]
   }
 }

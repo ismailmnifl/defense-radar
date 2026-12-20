@@ -5,7 +5,7 @@
   "region": "South America",
   "globalRank": 32,
   "gfpRankSource": "Global Firepower 2026",
-  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Desfile_militar_argentino-2019-6.jpg/500px-Desfile_militar_argentino-2019-6.jpg",
+  "heroImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Veh%C3%ADculo_oruga_lanzamisiles.JPG/1280px-Veh%C3%ADculo_oruga_lanzamisiles.JPG",
   "activePersonnel": "72,100",
   "activePersonnelNum": 72100,
   "economy": {
@@ -1529,6 +1529,132 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-casa-airbus-military-c-212-200-aviocar",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-diamond-da42m-twin-star",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-de-havilland-canada-dhc-6-200-300-twin-otter",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-fairchild-swearingen-sa226",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-north-american-sabreliner-75a",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-550b-citation-ii",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-t207-turbo-skywagon",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-208b-grand-caravan-grand-caravan-ex",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-cessna-t-41d-mescalero",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-bell-uh-1h-iroquois",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-bell-212",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-eurocopter-as332b-super-puma",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-a-rospatiale-sa-315b-lama",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-bell-206",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-uh-60l-black-hawk",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-lip-n-m3",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-mavic",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
+    },
+    {
+      "equipmentId": "eq-tehuelche-320",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Argentine Army)."
     }
   ],
   "suppliers": [
@@ -1545,26 +1671,26 @@
       "share": 7
     },
     {
-      "country": "Germany",
-      "share": 5
+      "country": "Italy",
+      "share": 4
     },
     {
       "country": "Other suppliers",
-      "share": 46
+      "share": 47
     }
   ],
   "rightTrack": {
     "score": 76,
     "status": "On Track",
-    "modernization": 78,
+    "modernization": 79,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 216 catalogued systems from 41 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 234 catalogued systems from 45 supplier nations, defence spending unreported. This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-19T21:39:17.030Z",
+  "generatedAt": "2026-12-19T22:43:13.049Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists",
     "equipment": [

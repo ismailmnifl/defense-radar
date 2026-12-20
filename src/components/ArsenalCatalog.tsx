@@ -3,20 +3,26 @@ import { Crosshair, Search, ChevronRight } from 'lucide-react';
 import type {
   Equipment,
   EquipmentCategory,
-  MilitaryBranch,
 } from '../types/defense';
 import { SafeImage } from './SafeImage';
+import {
+  CATEGORY_PRIORITY,
+  equipmentPriority,
+  groupForEquipment,
+  type ArsenalGroup,
+} from '../lib/categories';
 
 interface ArsenalCatalogProps {
   equipmentList: Equipment[];
   onSelectEquipment: (equipment: Equipment) => void;
 }
 
-const BRANCHES: ('All' | MilitaryBranch)[] = [
+const BRANCHES: ('All' | ArsenalGroup)[] = [
   'All',
   'Air Force',
   'Ground Troops',
   'Navy',
+  'Small Arms',
 ];
 
 const CATEGORY_LABELS: Record<string, string> = {
@@ -27,7 +33,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
   equipmentList,
   onSelectEquipment,
 }) => {
-  const [selectedBranch, setSelectedBranch] = useState<'All' | MilitaryBranch>('All');
+  const [selectedBranch, setSelectedBranch] = useState<'All' | ArsenalGroup>('All');
   const [selectedCategory, setSelectedCategory] = useState<
     'All' | EquipmentCategory
   >('All');
@@ -39,31 +45,50 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
       Array.from(
         new Set(
           equipmentList
+            .filter(
+              (eq) =>
+                selectedBranch === 'All' ||
+                groupForEquipment(eq.category, eq.branch) === selectedBranch
+            )
             .map((eq) => eq.category)
             .filter((category): category is EquipmentCategory =>
               Boolean(category)
             )
         )
-      ),
-    [equipmentList]
+      ).sort((a, b) => (CATEGORY_PRIORITY[b] ?? 0) - (CATEGORY_PRIORITY[a] ?? 0)),
+    [equipmentList, selectedBranch]
   );
 
-  const filtered = equipmentList.filter((eq) => {
-    const matchesBranch =
-      selectedBranch === 'All' || eq.branch === selectedBranch;
-    const matchesCategory =
-      selectedCategory === 'All' || eq.category === selectedCategory;
-    const matchesQuery =
-      eq.name.toLowerCase().includes(query.toLowerCase()) ||
-      eq.manufacturer.toLowerCase().includes(query.toLowerCase()) ||
-      eq.role.toLowerCase().includes(query.toLowerCase());
-    return matchesBranch && matchesCategory && matchesQuery;
-  });
+  const activeCategory =
+    selectedCategory !== 'All' && categories.includes(selectedCategory)
+      ? selectedCategory
+      : 'All';
 
-  // Keep the DOM light when the catalog holds thousands of systems. The limit
-  // is keyed by the active filters so changing a filter resets it naturally.
-  const filterKey = `${selectedBranch}|${selectedCategory}|${query}`;
-  const visibleCount = visibleByKey[filterKey] ?? 36;
+  const filtered = equipmentList
+    .filter((eq) => {
+      const matchesBranch =
+        selectedBranch === 'All' ||
+        groupForEquipment(eq.category, eq.branch) === selectedBranch;
+      const matchesCategory =
+        activeCategory === 'All' || eq.category === activeCategory;
+      const matchesQuery =
+        eq.name.toLowerCase().includes(query.toLowerCase()) ||
+        eq.manufacturer.toLowerCase().includes(query.toLowerCase()) ||
+        eq.role.toLowerCase().includes(query.toLowerCase());
+      return matchesBranch && matchesCategory && matchesQuery;
+    })
+    .sort((a, b) => equipmentPriority(b) - equipmentPriority(a));
+
+  // Only paginate the unfiltered "All" view; specific branches/categories
+  // display all systems and load images immediately.
+  const isUnfilteredAll =
+    selectedBranch === 'All' &&
+    activeCategory === 'All' &&
+    query.trim() === '';
+  const filterKey = `${selectedBranch}|${activeCategory}|${query}`;
+  const visibleCount = isUnfilteredAll
+    ? visibleByKey[filterKey] ?? 36
+    : filtered.length;
   const visible = filtered.slice(0, visibleCount);
 
   return (
@@ -117,7 +142,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 key={category}
                 onClick={() => setSelectedCategory(category)}
                 className={`px-3.5 py-1 rounded-full text-[11px] font-mono whitespace-nowrap border transition cursor-pointer ${
-                  selectedCategory === category
+                  activeCategory === category
                     ? 'bg-indigo-600 text-white border-transparent shadow-sm'
                     : 'bg-white/60 dark:bg-white/[0.05] text-slate-600 dark:text-slate-300 border-white/80 dark:border-white/10 hover:bg-white dark:hover:bg-white/10'
                 }`}
@@ -151,13 +176,14 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
                 <SafeImage
                   src={eq.imageUrl}
                   alt={eq.name}
+                  eager={!isUnfilteredAll}
                   className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
 
                 <div className="absolute top-3 left-3 flex items-center gap-1.5">
                   <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-white/20 text-white border border-white/25 backdrop-blur-md">
-                    {eq.branch}
+                    {eq.category === 'Small Arms' ? 'Small Arms' : eq.branch}
                   </span>
                   {eq.category && (
                     <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-indigo-500/30 text-indigo-100 border border-indigo-300/30 backdrop-blur-md">
