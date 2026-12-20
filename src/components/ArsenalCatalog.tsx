@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useDeferredValue, useMemo, useState } from 'react';
 import { Crosshair, Search, ChevronRight } from 'lucide-react';
 import type {
   Equipment,
@@ -39,6 +39,7 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
     'All' | EquipmentCategory
   >('All');
   const [query, setQuery] = useState('');
+  const deferredQuery = useDeferredValue(query);
   const [sortBy, setSortBy] = useState<'priority' | 'rating' | 'name'>(
     'priority'
   );
@@ -84,36 +85,47 @@ export const ArsenalCatalog: React.FC<ArsenalCatalogProps> = ({
     return counts;
   }, [equipmentList, selectedBranch]);
 
-  const filtered = equipmentList.filter((eq) => {
-    const matchesBranch =
-      selectedBranch === 'All' ||
-      groupForEquipment(eq.category, eq.branch) === selectedBranch;
-    const matchesCategory =
-      activeCategory === 'All' || eq.category === activeCategory;
-    const matchesQuery =
-      eq.name.toLowerCase().includes(query.toLowerCase()) ||
-      eq.manufacturer.toLowerCase().includes(query.toLowerCase()) ||
-      eq.role.toLowerCase().includes(query.toLowerCase());
-    return matchesBranch && matchesCategory && matchesQuery;
-  });
-
-  const sorted = [...filtered].sort((a, b) => {
-    if (sortBy === 'name') return a.name.localeCompare(b.name);
-    if (sortBy === 'rating') {
-      return (
-        b.ratings.overall - a.ratings.overall || a.name.localeCompare(b.name)
-      );
-    }
-    return equipmentPriority(b) - equipmentPriority(a);
-  });
+  const sorted = useMemo(() => {
+    const q = deferredQuery.trim().toLowerCase();
+    return equipmentList
+      .filter((eq) => {
+        const matchesBranch =
+          selectedBranch === 'All' ||
+          groupForEquipment(eq.category, eq.branch) === selectedBranch;
+        const matchesCategory =
+          activeCategory === 'All' || eq.category === activeCategory;
+        const matchesQuery =
+          !q ||
+          eq.name.toLowerCase().includes(q) ||
+          eq.manufacturer.toLowerCase().includes(q) ||
+          eq.role.toLowerCase().includes(q);
+        return matchesBranch && matchesCategory && matchesQuery;
+      })
+      .sort((a, b) => {
+        if (sortBy === 'name') return a.name.localeCompare(b.name);
+        if (sortBy === 'rating') {
+          return (
+            b.ratings.overall - a.ratings.overall ||
+            a.name.localeCompare(b.name)
+          );
+        }
+        return equipmentPriority(b) - equipmentPriority(a);
+      });
+  }, [
+    equipmentList,
+    selectedBranch,
+    activeCategory,
+    deferredQuery,
+    sortBy,
+  ]);
 
   // Every view paginates; a broad category can hold thousands of systems.
   const PAGE_SIZE = 36;
   const isUnfilteredAll =
     selectedBranch === 'All' &&
     activeCategory === 'All' &&
-    query.trim() === '';
-  const filterKey = `${selectedBranch}|${activeCategory}|${query}|${sortBy}`;
+    deferredQuery.trim() === '';
+  const filterKey = `${selectedBranch}|${activeCategory}|${deferredQuery}|${sortBy}`;
   const visibleCount = visibleByKey[filterKey] ?? PAGE_SIZE;
   const visible = sorted.slice(0, visibleCount);
 

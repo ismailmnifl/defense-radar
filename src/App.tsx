@@ -1,4 +1,6 @@
 import {
+  lazy,
+  Suspense,
   useState,
   useEffect,
   useRef,
@@ -15,21 +17,35 @@ import { ALL_COUNTRIES, EQUIPMENT, RADAR_ITEMS } from './data/mockData';
 import {
   loadStaticBoot,
   loadStaticCountries,
-  loadStaticEquipment,
+  loadStaticEquipmentIndex,
 } from './data/staticData';
 import { buildHash, parseHash, sectionSlug } from './lib/routing';
 import { readStoredStrings } from './lib/storage';
 import { Navbar } from './components/Navbar';
 import { BootSkeleton } from './components/BootSkeleton';
 import { RadarFeed } from './components/RadarFeed';
-import { TacticalMap } from './components/TacticalMap';
-import { CountryDossier } from './components/CountryDossier';
 import { ArsenalCatalog } from './components/ArsenalCatalog';
-import { CompareView } from './components/CompareView';
 import { EquipmentModal } from './components/EquipmentModal';
 import { BriefingModal } from './components/BriefingModal';
 import { CommandPalette } from './components/CommandPalette';
 import { ErrorBoundary } from './components/ErrorBoundary';
+
+// Heavy tabs (map libraries, big comparison views) load on demand.
+const TacticalMap = lazy(() =>
+  import('./components/TacticalMap').then((module) => ({
+    default: module.TacticalMap,
+  }))
+);
+const CountryDossier = lazy(() =>
+  import('./components/CountryDossier').then((module) => ({
+    default: module.CountryDossier,
+  }))
+);
+const CompareView = lazy(() =>
+  import('./components/CompareView').then((module) => ({
+    default: module.CompareView,
+  }))
+);
 
 interface ServerPayload {
   countries?: CountryDossierType[];
@@ -67,6 +83,7 @@ export function App() {
   );
   // The boot sequence only needs the country that was in the URL at mount.
   const bootCountryRef = useRef(selectedCountryId);
+  const equipmentRequestedRef = useRef(false);
 
   const [bootReady, setBootReady] = useState(false);
   const [dataOrigin, setDataOrigin] = useState<
@@ -171,12 +188,8 @@ export function App() {
       setBootReady(true);
       if (!hasStatic) return;
 
-      // Phase 2 (background hydration): equipment first (dossiers need it to
-      // render their inventory), then the remaining country files.
-      const fullEquipment = await loadStaticEquipment();
-      if (cancelled) return;
-      if (fullEquipment?.length) setEquipment(fullEquipment);
-
+      // Phase 2 (background hydration): the remaining country dossiers. The
+      // 6 MB equipment index loads only when a tab (or search) needs it.
       const remaining = await loadStaticCountries(
         boot.countries?.map((country) => country.id) ?? []
       );
@@ -191,8 +204,29 @@ export function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const showSyncNotice = (message: string) => {
-    setSyncNotice(message);
+  // The equipment catalog is large (~6 MB): only fetch it when a view that
+  // resolves inventory or lists systems is actually opened.
+  useEffect(() => {
+    const needsEquipment =
+      isSearchOpen ||
+      activeTab === 'countries' ||
+      activeTab === 'arsenal' ||
+      activeTab === 'compare';
+    if (
+      !needsEquipment ||
+      dataOrigin !== 'static' ||
+      equipmentRequestedRef.current
+    ) {
+      return;
+    }
+    equipmentRequestedRef.current = true;
+    loadStaticEquipmentIndex().then((catalog) => {
+      if (catalog?.length) setEquipment(catalog);
+      else equipmentRequestedRef.current = false;
+    });
+  }, [isSearchOpen, activeTab, dataOrigin]);
+
+  const showSyncNotice = (message: string) => {    setSyncNotice(message);
     window.setTimeout(() => {
       setSyncNotice((current) => (current === message ? null : current));
     }, 4000);
@@ -440,6 +474,7 @@ export function App() {
             <BootSkeleton />
           ) : (
             <ErrorBoundary key={activeTab}>
+              <Suspense fallback={<BootSkeleton />}>
               <>
               {activeTab === 'radar' && (
                 <RadarFeed
@@ -495,6 +530,7 @@ export function App() {
                 />
               )}
               </>
+              </Suspense>
             </ErrorBoundary>
           )}
         </main>

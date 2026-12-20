@@ -69,8 +69,20 @@ async function main() {
         `equipment.json has ${entries.length - equipmentIds.size} duplicate ids`
       );
     }
+
+    // The app loads the slim index instead of the full file.
+    const indexFile = (await readJson(
+      path.join(OUT_DIR, 'equipment-index.json')
+    )) as { equipment?: { id: string }[] };
+    const indexIds = new Set((indexFile.equipment ?? []).map((entry) => entry.id));
+    const missingFromIndex = [...equipmentIds].filter((id) => !indexIds.has(id));
+    if (missingFromIndex.length > 0) {
+      problems.push(
+        `equipment-index.json is missing ${missingFromIndex.length} ids from equipment.json`
+      );
+    }
   } catch {
-    problems.push('equipment.json is missing or invalid');
+    problems.push('equipment.json or equipment-index.json is missing or invalid');
   }
 
   const ranks = new Map<number, string>();

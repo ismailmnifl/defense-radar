@@ -16,7 +16,7 @@ const FALLBACK_ISO = 'UN';
  * does not render flag emoji (it shows "MA" instead of the Moroccan flag).
  * Unknown codes and failed loads fall back to the neutral UN flag.
  */
-export const Flag: React.FC<FlagProps> = ({
+const FlagComponent: React.FC<FlagProps> = ({
   iso2,
   className = '',
   title,
@@ -41,3 +41,6 @@ export const Flag: React.FC<FlagProps> = ({
     />
   );
 };
+
+// Flags are rendered in long lists (maps, switchers, rankings): memoize them.
+export const Flag = React.memo(FlagComponent);

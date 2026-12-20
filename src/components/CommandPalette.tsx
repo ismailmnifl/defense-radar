@@ -1,4 +1,10 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, {
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import {
   Bookmark,
   Crosshair,
@@ -79,6 +85,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   onToggleTheme,
 }) => {
   const [query, setQuery] = useState('');
+  const deferredQuery = useDeferredValue(query);
   const [activeIndex, setActiveIndex] = useState(0);
   const [recents, setRecents] = useState<string[]>(() =>
     readStoredStrings(RECENTS_KEY, [])
@@ -98,8 +105,18 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     [countries]
   );
 
+  // Search index built once per catalog; filtering then stays cheap.
+  const equipmentIndex = useMemo(
+    () =>
+      equipment.map((eq) => ({
+        eq,
+        haystack: `${eq.name} ${eq.manufacturer} ${eq.role}`.toLowerCase(),
+      })),
+    [equipment]
+  );
+
   const groups = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = deferredQuery.trim().toLowerCase();
     const countryResults = (list: CountryDossier[]) =>
       list
         .filter(
@@ -164,16 +181,10 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       groups.push({ title: 'Countries', items: matchedCountries });
     }
 
-    const matchedEquipment = equipment
-      .filter(
-        (eq) =>
-          !q ||
-          includes(eq.name, q) ||
-          includes(eq.manufacturer, q) ||
-          includes(eq.role, q)
-      )
+    const matchedEquipment = equipmentIndex
+      .filter(({ haystack }) => !q || haystack.includes(q))
       .slice(0, MAX_PER_GROUP)
-      .map<PaletteResult>((eq) => ({
+      .map<PaletteResult>(({ eq }) => ({
         id: `equipment:${eq.id}`,
         kind: 'equipment',
         label: eq.name,
@@ -300,7 +311,16 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     }
 
     return groups;
-  }, [query, countries, equipment, radarItems, allDeals, recents, isDark]);
+  }, [
+    deferredQuery,
+    countries,
+    equipment,
+    equipmentIndex,
+    radarItems,
+    allDeals,
+    recents,
+    isDark,
+  ]);
 
   const flatResults = useMemo(
     () => groups.flatMap((group) => group.items),

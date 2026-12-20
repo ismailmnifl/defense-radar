@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useDeferredValue, useMemo, useState } from 'react';
 import {
   Plane,
   Shield,
@@ -84,6 +84,13 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
   const [expandedInventory, setExpandedInventory] = useState<Record<string, number>>({});
   const [selectedDeal, setSelectedDeal] = useState<DealWithContext | null>(null);
 
+  // O(1) equipment lookups instead of scanning the catalog per inventory row.
+  const equipmentById = useMemo(
+    () => new Map(equipmentList.map((eq) => [eq.id, eq])),
+    [equipmentList]
+  );
+  const deferredInventoryQuery = useDeferredValue(inventoryQuery);
+
   const country =
     countries.find((c) => c.id === selectedCountryId) ?? countries[0];
 
@@ -99,8 +106,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
 
   const isStarred = watchlist.includes(country.id);
 
-  const getEquipment = (id: string) =>
-    equipmentList.find((e) => e.id === id);
+  const getEquipment = (id: string) => equipmentById.get(id);
 
   /** Inventory the grid can actually render (equipment present in the catalog). */
   const knownInventory = country.inventory.filter((item) =>
@@ -148,7 +154,7 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
     if (!eq) return false;
     const matchesCategory =
       activeCategory === 'All' || eq.category === activeCategory;
-    const q = inventoryQuery.trim().toLowerCase();
+    const q = deferredInventoryQuery.trim().toLowerCase();
     const matchesQuery =
       !q ||
       eq.name.toLowerCase().includes(q) ||
@@ -168,16 +174,14 @@ export const CountryDossier: React.FC<CountryDossierProps> = ({
     return knownInventory.filter((item) => groupOf(item) === tab).length;
   };
 
-  // Only paginate the unfiltered "All Branches" view; specific branches,
-  // categories, or search queries display everything at once.
+  // Every view paginates: a country can carry hundreds of catalogued systems
+  // and broad filters would otherwise mount them all at once.
   const isUnfilteredAll =
     activeTab === 'All' &&
     activeCategory === 'All' &&
-    inventoryQuery.trim() === '';
-  const inventoryKey = `${country.id}:${activeTab}`;
-  const visibleInventory = isUnfilteredAll
-    ? expandedInventory[inventoryKey] ?? 24
-    : filteredInventory.length;
+    deferredInventoryQuery.trim() === '';
+  const inventoryKey = `${country.id}:${activeTab}:${activeCategory}:${deferredInventoryQuery}`;
+  const visibleInventory = expandedInventory[inventoryKey] ?? 24;
 
   // Circular gauge math
   const radius = 38;

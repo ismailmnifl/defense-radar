@@ -72,9 +72,10 @@ function stableStringify(value: unknown): string {
  */
 async function writeJsonIfChanged(
   filePath: string,
-  data: unknown
+  data: unknown,
+  compact = false
 ): Promise<boolean> {
-  const next = JSON.stringify(data, null, 2);
+  const next = compact ? JSON.stringify(data) : JSON.stringify(data, null, 2);
   const normalize = (value: string) =>
     value
       .replace(/\r\n/g, '\n')
@@ -665,10 +666,34 @@ async function main() {
     }
   }
   if (
-    await writeJsonIfChanged(path.join(OUT_DIR, 'equipment.json'), {
-      generatedAt,
-      equipment: [...equipmentCatalog.values()],
-    })
+    await writeJsonIfChanged(
+      path.join(OUT_DIR, 'equipment.json'),
+      { generatedAt, equipment: [...equipmentCatalog.values()] },
+      true
+    )
+  ) {
+    written += 1;
+  }
+  // Slim catalog the frontend loads instead of the full equipment file.
+  if (
+    await writeJsonIfChanged(
+      path.join(OUT_DIR, 'equipment-index.json'),
+      {
+        generatedAt,
+        equipment: [...equipmentCatalog.values()].map((entry) => ({
+          id: entry.id,
+          name: entry.name,
+          role: entry.role,
+          branch: entry.branch,
+          category: entry.category,
+          manufacturer: entry.manufacturer,
+          originCountry: entry.originCountry,
+          imageUrl: entry.imageUrl,
+          sourcePage: entry.sourcePage,
+        })),
+      },
+      true
+    )
   ) {
     written += 1;
   }

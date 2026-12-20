@@ -17,13 +17,14 @@ function nextSmallerWidth(url: string): string | null {
  * through the available Wikimedia thumbnail sizes, then fall back to the
  * bundled placeholder.
  */
-export const SafeImage: React.FC<
+const SafeImageComponent: React.FC<
   React.ImgHTMLAttributes<HTMLImageElement> & { eager?: boolean }
 > = ({ src, alt = '', eager = false, ...props }) => (
   <img
     src={src || placeholderUrl}
     alt={alt}
     loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
     onError={(event) => {
       const img = event.currentTarget;
       const smaller = nextSmallerWidth(img.src);
@@ -37,3 +38,6 @@ export const SafeImage: React.FC<
     {...props}
   />
 );
+
+// Cards re-render often; memo keeps image elements stable.
+export const SafeImage = React.memo(SafeImageComponent);
