@@ -304,9 +304,9 @@
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
     {
-      "equipmentId": "eq-patria-6-6",
+      "equipmentId": "eq-patria-xa-330n",
       "branch": "Ground Troops",
-      "quantity": "0 (+20 on order)",
+      "quantity": "2 (+18 on order)",
       "status": "On Order",
       "note": "Synced from Wikipedia (List of equipment of the Norwegian Army)."
     },
@@ -965,7 +965,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 24
+      "share": 23
     },
     {
       "country": "Norway",
@@ -981,7 +981,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 52
+      "share": 53
     }
   ],
   "rightTrack": {
@@ -991,11 +991,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 130 catalogued systems from 45 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 130 catalogued systems from 46 supplier nations, defence spending 3.3% of GDP (~$17.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

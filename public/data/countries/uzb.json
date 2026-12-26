@@ -157,39 +157,95 @@
       "note": "Synced from Wikipedia (Uzbekistan Air and Air Defence Forces)."
     },
     {
-      "equipmentId": "eq-northwest-military-district",
+      "equipmentId": "eq-andijan-region-uzbek-andijon-viloyati",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbekistan)."
     },
     {
-      "equipmentId": "eq-southwest-special-military-district",
+      "equipmentId": "eq-bukhara-region-uzbek-buxoro-viloyati",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbekistan)."
     },
     {
-      "equipmentId": "eq-central-military-district",
+      "equipmentId": "eq-fergana-region-uzbek-farg-ona-viloyati",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbekistan)."
     },
     {
-      "equipmentId": "eq-eastern-military-district",
+      "equipmentId": "eq-jizzakh-region-uzbek-jizzax-viloyati",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbekistan)."
     },
     {
-      "equipmentId": "eq-tashkent-military-district",
+      "equipmentId": "eq-republic-of-karakalpakstan",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
-      "note": "Synced from Wikipedia (Armed Forces of the Republic of Uzbekistan)."
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-kashkadarya-region-uzbek-qashqadaryo-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-khorezm-region-uzbek-xorazm-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-namangan-region-uzbek-namangan-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-navoiy-region-uzbek-navoiy-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-samarkand-region-uzbek-samarqand-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-syrdarya-region-uzbek-sirdaryo-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-tashkent-city-uzbek-toshkent-shahri",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
+    },
+    {
+      "equipmentId": "eq-tashkent-region-uzbek-toshkent-viloyati",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Uzbekistan)."
     }
   ],
   "suppliers": [
@@ -215,22 +271,22 @@
     }
   ],
   "rightTrack": {
-    "score": 53,
+    "score": 54,
     "status": "Mixed",
-    "modernization": 46,
+    "modernization": 50,
     "forceBalance": 45,
     "supplyResilience": 74,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 24 catalogued systems from 9 supplier nations, defence spending unreported (~$1.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 32 catalogued systems from 9 supplier nations, defence spending unreported (~$1.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "Uzbekistan Air and Air Defence Forces",
-      "Armed Forces of the Republic of Uzbekistan"
+      "Uzbekistan"
     ]
   }
 }

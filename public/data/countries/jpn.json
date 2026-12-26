@@ -1821,6 +1821,18 @@
   },
   "deals": [
     {
+      "id": "news-rss-3ae885369e3961a9",
+      "title": "Japan to fortify Iwo Jima with new military base",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-23",
+      "summary": "Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
       "id": "news-rss-d23004a415ca3f73",
       "title": "Japan Plans Fighter Jet Base on Pacific Island of Iwo Jima: Report",
       "supplier": "The Defense Post",
@@ -1846,7 +1858,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

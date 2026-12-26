@@ -213,6 +213,13 @@
       "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
     },
     {
+      "equipmentId": "eq-giraffe-1x",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Royal_Danish_Air_Force)."
+    },
+    {
       "equipmentId": "eq-psr-2d",
       "branch": "Air Force",
       "quantity": "3",
@@ -1672,16 +1679,16 @@
       "share": 10
     },
     {
+      "country": "Sweden",
+      "share": 5
+    },
+    {
       "country": "United Kingdom",
       "share": 4
     },
     {
-      "country": "Sweden",
-      "share": 4
-    },
-    {
       "country": "Other suppliers",
-      "share": 50
+      "share": 49
     }
   ],
   "rightTrack": {
@@ -1691,11 +1698,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 74,
-    "analysis": "Algorithmic baseline from open-source data: 230 catalogued systems from 56 supplier nations, defence spending 3.3% of GDP (~$14.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 231 catalogued systems from 56 supplier nations, defence spending 3.3% of GDP (~$14.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

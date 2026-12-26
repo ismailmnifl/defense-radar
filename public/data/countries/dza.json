@@ -1174,7 +1174,7 @@
     {
       "equipmentId": "eq-agustawestland-aw139",
       "branch": "Air Force",
-      "quantity": "14",
+      "quantity": "11",
       "status": "Active",
       "note": "Synced from Wikipedia (Algerian Air Force)."
     },
@@ -1289,216 +1289,47 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (Algerian Air Force)."
-    },
-    {
-      "equipmentId": "eq-project-636-1",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-project-877ekm",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-san-giorgio",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-kalaat-beni-hammed",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-kalaat-beni-rached",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-meko-a200",
-      "branch": "Navy",
-      "quantity": "2",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-adhafer",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-koni",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-nanuchka",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-djebel-chenoua",
-      "branch": "Navy",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-type-056",
-      "branch": "Navy",
-      "quantity": "1",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-lerici",
-      "branch": "Navy",
-      "quantity": "3",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-osa-ii-missile-boat",
-      "branch": "Navy",
-      "quantity": "8",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-kebir-patrol-boat",
-      "branch": "Navy",
-      "quantity": "14",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-fpb98-mki-ocea-patrol-boat",
-      "branch": "Navy",
-      "quantity": "41",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-alusafe-2000",
-      "branch": "Navy",
-      "quantity": "12",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-el-idrissi",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-osv-95",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-soummam",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-el-mellah",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-el-mourafik",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-el-mounjid",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-westland-super-lynx",
-      "branch": "Air Force",
-      "quantity": "10",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
-    },
-    {
-      "equipmentId": "eq-agustawestland-aw101",
-      "branch": "Air Force",
-      "quantity": "5",
-      "status": "Active",
-      "note": "Synced from Wikipedia (Algerian National Navy)."
     }
   ],
   "suppliers": [
     {
       "country": "Soviet Union",
-      "share": 27
+      "share": 28
     },
     {
       "country": "Russia",
-      "share": 14
+      "share": 16
     },
     {
       "country": "China",
-      "share": 11
+      "share": 10
     },
     {
       "country": "United States",
-      "share": 6
+      "share": 7
     },
     {
       "country": "Other suppliers",
-      "share": 42
+      "share": 39
     }
   ],
   "rightTrack": {
-    "score": 71,
+    "score": 70,
     "status": "On Track",
-    "modernization": 77,
+    "modernization": 75,
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 25,
-    "analysis": "Algorithmic baseline from open-source data: 201 catalogued systems from 50 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 177 catalogued systems from 44 supplier nations, defence spending 8.8% of GDP (~$25.4B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
       "List of equipment of the Algerian Land Forces",
-      "Algerian Air Force",
-      "Algerian National Navy"
+      "Algerian Air Force"
     ]
   }
 }

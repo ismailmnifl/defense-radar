@@ -654,14 +654,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
-      "equipmentId": "eq-tecnesis-3000",
+      "equipmentId": "eq-2b14",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
-      "equipmentId": "eq-2b14",
+      "equipmentId": "eq-tecnesis-3000",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -1070,6 +1070,20 @@
       "equipmentId": "eq-m102",
       "branch": "Ground Troops",
       "quantity": "80",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-av8-gempita-spm-120",
+      "branch": "Ground Troops",
+      "quantity": "16",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-cendana-auto-mt-815",
+      "branch": "Ground Troops",
+      "quantity": "264",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
@@ -1788,20 +1802,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
     },
     {
-      "equipmentId": "eq-agustawestland-aw139",
-      "branch": "Air Force",
-      "quantity": "4",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
-    },
-    {
-      "equipmentId": "eq-scan-eagle",
-      "branch": "Air Force",
-      "quantity": "18",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Armed Forces)."
-    },
-    {
       "equipmentId": "eq-volvo-fl10-lrv",
       "branch": "Ground Troops",
       "quantity": "9",
@@ -2138,6 +2138,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
     },
     {
+      "equipmentId": "eq-2b14-mortar",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
+    },
+    {
       "equipmentId": "eq-tecnesis-3000-mortar",
       "branch": "Ground Troops",
       "quantity": "In Service",
@@ -2146,13 +2153,6 @@
     },
     {
       "equipmentId": "eq-expal-m86-mortar",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Malaysian Army)."
-    },
-    {
-      "equipmentId": "eq-2b14-mortar",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -2782,6 +2782,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Air Force)."
     },
     {
+      "equipmentId": "eq-agustawestland-aw139",
+      "branch": "Air Force",
+      "quantity": "2+(2)",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Royal Malaysian Navy)."
+    },
+    {
       "equipmentId": "eq-boeing-insitu-scaneagle",
       "branch": "Air Force",
       "quantity": "18",
@@ -3408,7 +3415,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 19
+      "share": 18
     },
     {
       "country": "Germany",
@@ -3424,7 +3431,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 56
+      "share": 57
     }
   ],
   "rightTrack": {
@@ -3434,11 +3441,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 479 catalogued systems from 63 supplier nations, defence spending unreported (~$4.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 480 catalogued systems from 63 supplier nations, defence spending unreported (~$4.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

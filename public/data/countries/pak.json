@@ -3580,7 +3580,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Army)."
     },
     {
-      "equipmentId": "eq-oto-melara-76-mm-gun",
+      "equipmentId": "eq-oto-melara-super-rapid",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3622,7 +3622,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
     },
     {
-      "equipmentId": "eq-phalanx",
+      "equipmentId": "eq-mark-15-phalanx-1b",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -3665,6 +3665,13 @@
     },
     {
       "equipmentId": "eq-stamp",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Pakistan Navy)."
+    },
+    {
+      "equipmentId": "eq-hitrole-n",
       "branch": "Navy",
       "quantity": "In Service",
       "status": "Active",
@@ -4288,11 +4295,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 79,
-    "analysis": "Algorithmic baseline from open-source data: 601 catalogued systems from 104 supplier nations, defence spending 2.9% of GDP (~$11.9B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 602 catalogued systems from 104 supplier nations, defence spending 2.9% of GDP (~$11.9B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

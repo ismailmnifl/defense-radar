@@ -96,7 +96,7 @@
     {
       "equipmentId": "eq-shenyang-j-11",
       "branch": "Air Force",
-      "quantity": "245",
+      "quantity": "440 - 450",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
     },
@@ -545,6 +545,13 @@
       "equipmentId": "eq-carrier-trainer",
       "branch": "Air Force",
       "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
+      "equipmentId": "eq-hongdu-jl-15",
+      "branch": "Air Force",
+      "quantity": "4",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
     },
@@ -3273,9 +3280,33 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 456 catalogued systems from 33 supplier nations, defence spending 1.7% of GDP (~$335.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 457 catalogued systems from 33 supplier nations, defence spending 1.7% of GDP (~$335.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-31e575835063ae39",
+      "title": "Congress Clears AI Chip Curbs Barring Top Processors From Chinese Military Firms",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-26",
+      "summary": "Congress has passed a bill that would bar the most powerful artificial intelligence chips from China and from overseas units of companies the Pentagon lists as tied to the Chinese military. The post Congress Clears AI Ch...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-c41b4695eba30a10",
+      "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-20",
+      "summary": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Upda...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
     {
       "id": "news-rss-d82a60de7545292e",
       "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
@@ -3302,7 +3333,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

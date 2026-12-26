@@ -2239,7 +2239,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 35
+      "share": 34
     },
     {
       "country": "Israel",
@@ -2255,7 +2255,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 28
+      "share": 29
     }
   ],
   "rightTrack": {
@@ -2268,6 +2268,18 @@
     "analysis": "Algorithmic baseline from open-source data: 312 catalogued systems from 34 supplier nations, defence spending 7.8% of GDP (~$48.3B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-546fee02bbe9b703",
+      "title": "Israel’s Defense Minister Seeks Criminal Probe of Netanyahu’s Iran Strike Order",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-26",
+      "summary": "Israel’s defense minister has asked the attorney general to consider a criminal investigation into the former prime minister’s order, issued on his last full day in office, for the military to prepare to attack Iran with...",
+      "confidence": "Likely",
+      "source": "The Defense Post"
+    },
     {
       "id": "news-rss-cadd92c17122c8f1",
       "title": "Israel Picks Builder for $105.5-Million Navy Base in Eilat",
@@ -2282,7 +2294,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

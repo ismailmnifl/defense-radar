@@ -2400,9 +2400,34 @@
     "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 51 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-d83ab1460255f129",
+      "title": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-26",
+      "summary": "Iran-backed Iraqi militia Kataib Hezbollah has claimed a drone attack on a US base in Kuwait, which Kuwait said was launched from Iraqi territory. The post Kataib Hezbollah Claims Drone Attack on US Base in Kuwait appear...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-00bdf94283462de2",
+      "title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review",
+      "supplier": "Breaking Defense",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-22",
+      "summary": "A look at some of the top stories that defined the air beat this year.",
+      "confidence": "Confirmed",
+      "source": "Breaking Defense"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

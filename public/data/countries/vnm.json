@@ -94,13 +94,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-lockheed-c-130j-hercules",
-      "branch": "Air Force",
-      "quantity": "(+3)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
       "equipmentId": "eq-mil-mi-8",
       "branch": "Air Force",
       "quantity": "16",
@@ -111,13 +104,6 @@
       "equipmentId": "eq-mil-mi-17",
       "branch": "Air Force",
       "quantity": "6 8 (incl 4 SAR)",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-sikorsky-s-92",
-      "branch": "Air Force",
-      "quantity": "(+3)",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
@@ -647,20 +633,6 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
-      "equipmentId": "eq-hs-6l",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-uav2-20",
-      "branch": "Air Force",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
       "equipmentId": "eq-vu-male",
       "branch": "Air Force",
       "quantity": "In Service",
@@ -682,9 +654,23 @@
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
     {
+      "equipmentId": "eq-c-130j",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
       "equipmentId": "eq-tp-150",
       "branch": "Air Force",
       "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
+    },
+    {
+      "equipmentId": "eq-sikorsky-s-92",
+      "branch": "Air Force",
+      "quantity": "(+3)",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
@@ -706,13 +692,6 @@
       "equipmentId": "eq-btm-250",
       "branch": "Air Force",
       "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
-    },
-    {
-      "equipmentId": "eq-dassault-mirage-2000",
-      "branch": "Air Force",
-      "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Air Force)."
     },
@@ -2350,7 +2329,7 @@
     {
       "equipmentId": "eq-xtc-02",
       "branch": "Ground Troops",
-      "quantity": "(+9)",
+      "quantity": "10",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Vietnam People's Ground Forces)."
     },
@@ -2397,7 +2376,7 @@
     },
     {
       "country": "Vietnam",
-      "share": 22
+      "share": 23
     },
     {
       "country": "United States",
@@ -2409,7 +2388,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 34
+      "share": 33
     }
   ],
   "rightTrack": {
@@ -2419,11 +2398,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 334 catalogued systems from 49 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 45 supplier nations, defence spending 2.2% of GDP (~$10.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

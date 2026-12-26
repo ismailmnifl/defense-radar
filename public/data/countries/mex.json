@@ -1032,9 +1032,30 @@
       "note": "Synced from Wikipedia (Mexican_Army)."
     },
     {
+      "equipmentId": "eq-karnaf",
+      "branch": "Ground Troops",
+      "quantity": "20 in active service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican_Army)."
+    },
+    {
       "equipmentId": "eq-dn-xi",
       "branch": "Ground Troops",
       "quantity": "1,000+ in active service still",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican_Army)."
+    },
+    {
+      "equipmentId": "eq-dn-xii",
+      "branch": "Ground Troops",
+      "quantity": "30 in active service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican_Army)."
+    },
+    {
+      "equipmentId": "eq-dn-xiii",
+      "branch": "Ground Troops",
+      "quantity": "Initial production batch of 20",
       "status": "Active",
       "note": "Synced from Wikipedia (Mexican_Army)."
     },
@@ -1977,6 +1998,13 @@
       "note": "Synced from Wikipedia (Mexican_Navy)."
     },
     {
+      "equipmentId": "eq-dn-xi",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Mexican_Navy)."
+    },
+    {
       "equipmentId": "eq-land-rover",
       "branch": "Navy",
       "quantity": "In Service",
@@ -2344,11 +2372,11 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 29
+      "share": 28
     },
     {
       "country": "Mexico",
-      "share": 25
+      "share": 27
     },
     {
       "country": "France",
@@ -2360,7 +2388,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 37
+      "share": 36
     }
   ],
   "rightTrack": {
@@ -2370,11 +2398,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 327 catalogued systems from 43 supplier nations, defence spending 0.7% of GDP (~$13.6B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 44 supplier nations, defence spending 0.7% of GDP (~$13.6B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

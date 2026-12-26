@@ -437,6 +437,13 @@
       "note": "Synced from Wikipedia (Finnish_Air_Force)."
     },
     {
+      "equipmentId": "eq-timo-herranen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish_Air_Force)."
+    },
+    {
       "equipmentId": "eq-leopard-2a6",
       "branch": "Ground Troops",
       "quantity": "100",
@@ -1887,9 +1894,21 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 258 catalogued systems from 49 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 259 catalogued systems from 49 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-3acf782734a0afb2",
+      "title": "Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-23",
+      "summary": "What was shot down or where it originated from remains unclear, but it flew deep into Finnish airspace after crossing the border with Russia. The post Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Ai...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
     {
       "id": "news-rss-449fba07113ef52f",
       "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
@@ -1904,7 +1923,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

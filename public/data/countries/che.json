@@ -2341,6 +2341,13 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
     },
     {
+      "equipmentId": "eq-skyranger-35",
+      "branch": "Ground Troops",
+      "quantity": "32",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Swiss_Army)."
+    },
+    {
       "equipmentId": "eq-securidrone",
       "branch": "Air Force",
       "quantity": "In Service",
@@ -2377,11 +2384,11 @@
     },
     {
       "country": "Germany / Switzerland",
-      "share": 5
+      "share": 6
     },
     {
       "country": "Other suppliers",
-      "share": 44
+      "share": 43
     }
   ],
   "rightTrack": {
@@ -2391,11 +2398,24 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 330 catalogued systems from 52 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 52 supplier nations, defence spending 0.8% of GDP (~$7.6B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-43dad88fdcaa926b",
+      "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
+      "supplier": "Rheinmetall",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-22",
+      "summary": "Switzerland agreed to buy eight fire units of Rheinmetall’s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2026-12-26T12:27:11.116Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
