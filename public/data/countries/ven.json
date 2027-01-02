@@ -224,7 +224,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
-      "equipmentId": "eq-amx-13",
+      "equipmentId": "eq-amx-13v",
       "branch": "Ground Troops",
       "quantity": "31",
       "status": "Active",
@@ -371,7 +371,7 @@
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
-      "equipmentId": "eq-9a52-smerch",
+      "equipmentId": "eq-9a52-bm-30-smerch",
       "branch": "Ground Troops",
       "quantity": "12",
       "status": "Active",
@@ -413,16 +413,23 @@
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
-      "equipmentId": "eq-2s12",
+      "equipmentId": "eq-2s12-sani",
       "branch": "Ground Troops",
       "quantity": "24",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
-      "equipmentId": "eq-brandt",
+      "equipmentId": "eq-brandt-mo-120-rt-61",
       "branch": "Ground Troops",
       "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
+      "equipmentId": "eq-brandt-mo-81-61",
+      "branch": "Ground Troops",
+      "quantity": "165",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
@@ -609,14 +616,14 @@
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
-      "equipmentId": "eq-m42",
+      "equipmentId": "eq-m42a1-duster",
       "branch": "Ground Troops",
       "quantity": "6",
       "status": "Active",
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
-      "equipmentId": "eq-l-70",
+      "equipmentId": "eq-bofors-l-70",
       "branch": "Ground Troops",
       "quantity": "114",
       "status": "Active",
@@ -1008,6 +1015,13 @@
       "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
     },
     {
+      "equipmentId": "eq-brandt",
+      "branch": "Ground Troops",
+      "quantity": "12",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List of equipment of the Venezuelan Armed Forces)."
+    },
+    {
       "equipmentId": "eq-constancia",
       "branch": "Ground Troops",
       "quantity": "18",
@@ -1151,23 +1165,23 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 26
+      "share": 27
     },
     {
       "country": "Russia",
       "share": 8
     },
     {
-      "country": "China",
-      "share": 6
+      "country": "France",
+      "share": 7
     },
     {
-      "country": "France",
-      "share": 6
+      "country": "China",
+      "share": 5
     },
     {
       "country": "Other suppliers",
-      "share": 54
+      "share": 53
     }
   ],
   "rightTrack": {
@@ -1177,11 +1191,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 45,
-    "analysis": "Algorithmic baseline from open-source data: 160 catalogued systems from 40 supplier nations, defence spending unreported (~$2.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 162 catalogued systems from 40 supplier nations, defence spending unreported (~$2.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

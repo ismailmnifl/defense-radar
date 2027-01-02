@@ -2400,9 +2400,34 @@
     "sustainability": 85,
     "analysis": "Algorithmic baseline from open-source data: 331 catalogued systems from 51 supplier nations, defence spending 2.1% of GDP (~$7.4B). This is a computed indicator, not an analyst assessment."
   },
-  "deals": [],
+  "deals": [
+    {
+      "id": "news-rss-d6ec3df60155e527",
+      "title": "US Drops ‘Mother of All Bombs’ on Iranian Island Near Hormuz",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2027-01-02",
+      "summary": "The United States has dropped its most powerful conventional bomb on an Iranian island that it says the Islamic Revolutionary Guard Corps used to threaten ships in the Strait of Hormuz. The post US Drops ‘Mother of All B...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-45e1fc3cf6a989cc",
+      "title": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2027-01-02",
+      "summary": "If the MOAB had to be used, the island was a logical choice due to a number of factors, with access to it being the most important. The post This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The P...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    }
+  ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

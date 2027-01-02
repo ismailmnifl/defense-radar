@@ -1333,7 +1333,7 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_United_States_Army)."
     },
     {
-      "equipmentId": "eq-benelli-m4",
+      "equipmentId": "eq-m1014",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -2659,7 +2659,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 35
+      "share": 34
     },
     {
       "country": "Boeing",
@@ -2675,7 +2675,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 48
+      "share": 49
     }
   ],
   "rightTrack": {
@@ -2685,9 +2685,45 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 77,
-    "analysis": "Algorithmic baseline from open-source data: 372 catalogued systems from 76 supplier nations, defence spending 3.1% of GDP (~$954.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 372 catalogued systems from 77 supplier nations, defence spending 3.1% of GDP (~$954.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-0ec8ec368e7b25ad",
+      "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-30",
+      "summary": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
+      "id": "news-rss-79ab7e15b4cc0928",
+      "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-30",
+      "summary": "USS Hershel \"Woody\" Williams is one of the Navy's most versatile assets, giving commanders a ton of flexibility for a slew of Cuba contingency operations. The post U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentago...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
+    {
+      "id": "news-rss-31b8692939e7001d",
+      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-29",
+      "summary": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
     {
       "id": "news-rss-95aed0d022ddef5e",
       "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
@@ -2774,7 +2810,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

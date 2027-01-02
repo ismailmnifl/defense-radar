@@ -250,7 +250,7 @@
     {
       "equipmentId": "eq-bayraktar-k-z-lelma",
       "branch": "Air Force",
-      "quantity": "3",
+      "quantity": "5",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Turkish_Air_Force_aircraft)."
     },
@@ -3562,7 +3562,7 @@
   "suppliers": [
     {
       "country": "Turkey",
-      "share": 23
+      "share": 22
     },
     {
       "country": "United States",
@@ -3574,7 +3574,7 @@
     },
     {
       "country": "United States / Turkey",
-      "share": 2
+      "share": 3
     },
     {
       "country": "Other suppliers",
@@ -3588,11 +3588,11 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 501 catalogued systems from 113 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 501 catalogued systems from 111 supplier nations, defence spending 1.9% of GDP (~$30.0B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

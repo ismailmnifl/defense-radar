@@ -1039,9 +1039,23 @@
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
     },
     {
-      "equipmentId": "eq-lcu-2001",
+      "equipmentId": "eq-nihonbare",
       "branch": "Navy",
-      "quantity": "1",
+      "quantity": "3",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-amatsusora",
+      "branch": "Navy",
+      "quantity": "LCU-4152",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
+    },
+    {
+      "equipmentId": "eq-js-aozora",
+      "branch": "Navy",
+      "quantity": "LCU-4153",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Japan_Maritime_Self-Defense_Force_ships)."
     },
@@ -1791,7 +1805,7 @@
   "suppliers": [
     {
       "country": "United States",
-      "share": 37
+      "share": 36
     },
     {
       "country": "Japan",
@@ -1807,7 +1821,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 24
+      "share": 25
     }
   ],
   "rightTrack": {
@@ -1817,9 +1831,21 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 248 catalogued systems from 24 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 250 catalogued systems from 25 supplier nations, defence spending 1.4% of GDP (~$62.2B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-ca282d3f53d76199",
+      "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
+      "supplier": "Raytheon",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Navy",
+      "date": "2026-12-24",
+      "summary": "Raytheon tells Naval News SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates, alongside a JPY 949M supplier investment. The post Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Ae...",
+      "confidence": "Confirmed",
+      "source": "Naval News"
+    },
     {
       "id": "news-rss-d23004a415ca3f73",
       "title": "Japan Plans Fighter Jet Base on Pacific Island of Iwo Jima: Report",
@@ -1846,7 +1872,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

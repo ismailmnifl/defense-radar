@@ -3095,6 +3095,13 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-trout",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Indian_Navy_ships)."
     }
   ],
   "suppliers": [
@@ -3104,7 +3111,7 @@
     },
     {
       "country": "United States",
-      "share": 8
+      "share": 7
     },
     {
       "country": "Soviet Union",
@@ -3116,7 +3123,7 @@
     },
     {
       "country": "Other suppliers",
-      "share": 43
+      "share": 44
     }
   ],
   "rightTrack": {
@@ -3126,7 +3133,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 435 catalogued systems from 70 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 436 catalogued systems from 70 supplier nations, defence spending 2.3% of GDP (~$92.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -3155,7 +3162,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

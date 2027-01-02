@@ -2159,13 +2159,6 @@
       "note": "Synced from Wikipedia (List_of_active_Russian_Navy_ships)."
     },
     {
-      "equipmentId": "eq-671rtmk",
-      "branch": "Navy",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_active_Russian_Navy_ships)."
-    },
-    {
       "equipmentId": "eq-akula",
       "branch": "Navy",
       "quantity": "In Service",
@@ -3844,6 +3837,13 @@
       "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_Russian_Navy_ships)."
+    },
+    {
+      "equipmentId": "eq-sb-737",
+      "branch": "Navy",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_Russian_Navy_ships)."
     }
   ],
   "suppliers": [
@@ -3879,6 +3879,54 @@
   },
   "deals": [
     {
+      "id": "news-rss-90fa999386daf4a3",
+      "title": "Russia Opens Year-Round Draft of 286,000 Conscripts",
+      "supplier": "The Defense Post",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2027-01-02",
+      "summary": "Russia has opened a draft that will run all year and is meant to bring 286,000 conscripts into its armed forces by the end of December. The post Russia Opens Year-Round Draft of 286,000 Conscripts appeared first on The D...",
+      "confidence": "Confirmed",
+      "source": "The Defense Post"
+    },
+    {
+      "id": "news-rss-5c60bf83a1303421",
+      "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-31",
+      "summary": "Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an alternative to Elon Musk’s network.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
+      "id": "news-rss-169345d8851b0fbf",
+      "title": "Turkey says Russian S-400s have left the country. Does it pave the way for F-35?",
+      "supplier": "Breaking Defense",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-30",
+      "summary": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”",
+      "confidence": "Confirmed",
+      "source": "Breaking Defense"
+    },
+    {
+      "id": "news-rss-5db88525716b039b",
+      "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Air Force",
+      "date": "2026-12-30",
+      "summary": "The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
+    {
       "id": "news-rss-2b24c37e389a120c",
       "title": "Russia Says Ukraine Fired Over 200 Drones, Missiles at Crimean Bridge",
       "supplier": "The Defense Post",
@@ -3904,7 +3952,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T14:19:46.939Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

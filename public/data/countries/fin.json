@@ -437,6 +437,13 @@
       "note": "Synced from Wikipedia (Finnish_Air_Force)."
     },
     {
+      "equipmentId": "eq-timo-herranen",
+      "branch": "Air Force",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (Finnish_Air_Force)."
+    },
+    {
       "equipmentId": "eq-leopard-2a6",
       "branch": "Ground Troops",
       "quantity": "100",
@@ -971,8 +978,15 @@
     {
       "equipmentId": "eq-mercedes-benz-zetros-1833",
       "branch": "Ground Troops",
-      "quantity": "60+ units",
+      "quantity": "> 60",
       "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_Finnish_Army)."
+    },
+    {
+      "equipmentId": "eq-mercedes-benz-zetros-3851a",
+      "branch": "Ground Troops",
+      "quantity": "0 (+55 on order)",
+      "status": "On Order",
       "note": "Synced from Wikipedia (List_of_equipment_of_the_Finnish_Army)."
     },
     {
@@ -1887,7 +1901,7 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 83,
-    "analysis": "Algorithmic baseline from open-source data: 258 catalogued systems from 49 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 260 catalogued systems from 49 supplier nations, defence spending 2.6% of GDP (~$8.1B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
     {
@@ -1904,7 +1918,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [

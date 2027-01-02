@@ -96,7 +96,7 @@
     {
       "equipmentId": "eq-shenyang-j-11",
       "branch": "Air Force",
-      "quantity": "245",
+      "quantity": "440 - 450",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
     },
@@ -138,7 +138,7 @@
     {
       "equipmentId": "eq-xian-h-6",
       "branch": "Air Force",
-      "quantity": "12",
+      "quantity": "In Service",
       "status": "Active",
       "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
     },
@@ -549,6 +549,13 @@
       "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
     },
     {
+      "equipmentId": "eq-hongdu-jl-15",
+      "branch": "Air Force",
+      "quantity": "4",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_active_People's_Liberation_Army_aircraft)."
+    },
+    {
       "equipmentId": "eq-aisheng-asn-209",
       "branch": "Air Force",
       "quantity": "In Service",
@@ -704,6 +711,13 @@
     },
     {
       "equipmentId": "eq-qnl-95",
+      "branch": "Ground Troops",
+      "quantity": "In Service",
+      "status": "Active",
+      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
+    },
+    {
+      "equipmentId": "eq-qnl-191",
       "branch": "Ground Troops",
       "quantity": "In Service",
       "status": "Active",
@@ -2397,13 +2411,6 @@
       "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
     },
     {
-      "equipmentId": "eq-gsl-133",
-      "branch": "Ground Troops",
-      "quantity": "In Service",
-      "status": "Active",
-      "note": "Synced from Wikipedia (List_of_equipment_of_the_People's_Liberation_Army_Ground_Force)."
-    },
-    {
       "equipmentId": "eq-type-094-submarine",
       "branch": "Navy",
       "quantity": "6",
@@ -3273,9 +3280,33 @@
     "forceBalance": 90,
     "supplyResilience": 90,
     "sustainability": 85,
-    "analysis": "Algorithmic baseline from open-source data: 456 catalogued systems from 33 supplier nations, defence spending 1.7% of GDP (~$335.5B). This is a computed indicator, not an analyst assessment."
+    "analysis": "Algorithmic baseline from open-source data: 457 catalogued systems from 33 supplier nations, defence spending 1.7% of GDP (~$335.5B). This is a computed indicator, not an analyst assessment."
   },
   "deals": [
+    {
+      "id": "news-rss-1a5ad77c3128e97f",
+      "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+      "supplier": "The War Zone",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-31",
+      "summary": "The United States had assessed that China would have 1,000 warheads by 2030, but that is increasingly in question. The post China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why appeared first on ...",
+      "confidence": "Confirmed",
+      "source": "The War Zone"
+    },
+    {
+      "id": "news-rss-0b08391f9ac36c00",
+      "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+      "supplier": "Defense News",
+      "stage": "In Talks",
+      "value": "Undisclosed",
+      "branch": "Ground Troops",
+      "date": "2026-12-31",
+      "summary": "Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.",
+      "confidence": "Confirmed",
+      "source": "Defense News"
+    },
     {
       "id": "news-rss-d82a60de7545292e",
       "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
@@ -3302,7 +3333,7 @@
     }
   ],
   "dataStatus": "generated",
-  "generatedAt": "2026-12-20T13:42:52.252Z",
+  "generatedAt": "2027-01-02T13:00:36.170Z",
   "sources": {
     "budget": "SIPRI via Wikipedia military expenditure lists + World Bank",
     "equipment": [
